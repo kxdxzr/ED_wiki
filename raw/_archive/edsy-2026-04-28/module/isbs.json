@@ -1,0 +1,35 @@
+[
+  {
+    "id": 10150,
+    "mtype": "isbs",
+    "name": "Basic Discovery Scanner",
+    "fdname": "Int_StellarBodyDiscoveryScanner_Standard",
+    "rating": "E",
+    "class": 1,
+    "cost": 1000,
+    "mass": 2,
+    "integ": 40
+  },
+  {
+    "id": 10140,
+    "mtype": "isbs",
+    "name": "Intermediate Discovery Scanner",
+    "fdname": "Int_StellarBodyDiscoveryScanner_Intermediate",
+    "rating": "D",
+    "class": 1,
+    "cost": 505000,
+    "mass": 2,
+    "integ": 40
+  },
+  {
+    "id": 10130,
+    "mtype": "isbs",
+    "name": "Advanced Discovery Scanner",
+    "fdname": "Int_StellarBodyDiscoveryScanner_Advanced",
+    "rating": "C",
+    "class": 1,
+    "cost": 1545000,
+    "mass": 2,
+    "integ": 40
+  }
+]

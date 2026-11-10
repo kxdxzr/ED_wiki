@@ -1,0 +1,111 @@
+{
+  "id": 45,
+  "fdname": "Asp_Scout",
+  "name": "Asp Scout",
+  "stype": "ex",
+  "cost": 3811220,
+  "retail": 3961160,
+  "class": 2,
+  "topspd": 270,
+  "bstspd": 360,
+  "mnv": 5,
+  "shields": 120,
+  "armour": 180,
+  "mass": 140,
+  "fwdacc": 40,
+  "revacc": 30,
+  "latacc": 20,
+  "minthrust": 50,
+  "boostcost": 13,
+  "boostint": 4.5,
+  "pitch": 40,
+  "yaw": 18,
+  "roll": 110,
+  "minpitch": 35,
+  "heatcap": 210,
+  "heatdismin": 1.8,
+  "heatdismax": 29.65,
+  "fuelcost": 50,
+  "fuelreserve": 0.47,
+  "hardness": 52,
+  "masslock": 8,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4
+    ],
+    "military": [],
+    "internal": [
+      5,
+      4,
+      3,
+      3,
+      2,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41450,
+      42450,
+      43450,
+      44350,
+      45450,
+      46450,
+      47430
+    ],
+    "military": [],
+    "internal": [
+      350,
+      350,
+      30350,
+      0,
+      0,
+      0,
+      3152
+    ]
+  },
+  "slotnames": {
+    "internal": [
+      "Slot01_Size4",
+      "Slot02_Size4",
+      "Slot03_Size3",
+      "Slot04_Size3",
+      "Slot05_Size2",
+      "Slot06_Size2",
+      "Slot07_Size1"
+    ]
+  },
+  "type": "Explorer"
+}

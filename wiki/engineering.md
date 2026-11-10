@@ -1,0 +1,608 @@
+---
+tags: [entity, engineering, upgrades, ships, suits, weapons]
+type: entity
+---
+
+# 工程改造 (Engineering)
+
+## 概述
+
+工程改造是精英：危险中增强飞船模块、地面套装和武器的核心系统。通过解锁分布在银河系中的工程师，使用材料对装备进行等级1-5的改造，并附加特殊实验效果。
+
+本 wiki 的 [[ships]] 页面所有飞船配置数据均基于"完全改造"(Engineered)状态，但改造本身此前无专属解释页面。本页面填补这一空白。
+
+## 核心概念
+
+### 改造等级 (Grade 1-5)
+- 每个模块可从 G1逐步升级至G5
+- 每个等级消耗不同类型的材料（原始/制造/编码）
+- G5比G1的效果提升可达数倍
+- 改造效果有随机范围——同等级不同次改造结果不同
+
+### 实验效果 (Experimental Effects)
+- 在改造达到一定等级后，可附加一个特殊实验效果
+- 每个模块只能有一个实验效果
+- 提供独特的超出数值范围的加成（如FSD的"Mass Manager（质量优化）"等效增加跳跃距离、热扩散等）
+
+## 常见改造目标
+
+### FSD (Frame Shift Drive) — 最重要的改造
+- **增加跳跃距离 (Increased Range)**: 最高优先级。G5改造 + 实验效果"Mass Manager（质量优化）"——优化FSD最优质量系数，等效增加跳跃距离。
+- **实验效果选择（旧 manifest 原文）**: G4 及以上 FSD 推荐 **Mass Manager**；G3 及以下推荐 **Deep Charge**。
+- FSD改造是新手最先应追求的改造
+- FSD 五代演进史（世代飞船→Faraway/Quirium→Type 2b→FSD→SCO FSD）详见 [[fsd-technology]]
+
+### 推进器 (Thrusters)
+- **肮脏驱动 (Dirty Drives)**: 大幅提高速度与机动性（轻微增加热负荷）
+- 实验效果: "拖动驱动"(Drag Drives)进一步提高速度
+
+### 护盾生成器 (Shield Generator)
+
+#### 三种护盾类型对比
+
+| 特性 | Bi-Weave (C级) | Standard (A级) | Prismatic (PP获取) |
+|------|---------------|---------------|-------------------|
+| **基础强度** | ~比A级弱20% (约D级强度) | 基准值 | ~比A级强20-30% |
+| **充能速度** | ~1.5×标准（活跃恢复快得多） | 中等 | 极慢（大型船上一旦破裂几乎不可能在战斗中恢复） |
+| **破裂恢复** | 最快 | 中等 | 最慢 |
+| **功耗** | 较低 | 中等 | **最高** |
+| **重量** | 最轻 | 中等 | **最重** |
+| **获取** | 任意空间站 | 任意空间站 | PowerPlay—pledge Aisling Duval 4周+ Rank 3 |
+
+| 场景 | 推荐护盾 | 改造 |
+|------|---------|------|
+| **PvE CZ/RES 持久战（中小船）** | **Bi-Weave** | Thermal Resistant + Fast Charge |
+| **PvE CZ/RES 持久战（大船）** | **Prismatic** | Reinforced + Hi-Cap |
+| **PvP / Wing Assassination** | **Prismatic** + SCB | Reinforced + Hi-Cap |
+| **贸易/运输** | **Prismatic** (降1级尺寸) | Reinforced + Hi-Cap |
+| **采矿** | **Bi-Weave（双编盾）** | Reinforced + Fast Charge |
+| **探索/走私** | **D级 Standard** | Enhanced Low Power + Lo-Draw |
+| **Hull-tank中小船** | **Bi-Weave** | Thermal Resistant + Fast Charge |
+
+> **大船补充（用户口径，2026-11-10）**：PvE CZ/RES 持久战如果是大船，推荐 **Prismatic（公主盾）+ Reinforced + Hi-Cap**，已并入上表。
+
+> **Bi-Weave 的数学优势**: Prismatic 比 Bi-Weave 多 ~1,500 MJ（Cutter例），但 Bi-Weave 的更快恢复在大约**6分钟**战斗后会超过 Prismatic 的有效耐久。PvE 持久战用 Bi-Weave，PvP 短爆用 Prismatic。
+
+- **热能抗性 (Thermal Resistant)** 或 **增强低功率 (Reinforced)**
+- 实验效果: "快速充能"(Fast Charge)或"高容量"(Hi-Cap)
+- ⚠️ 抗性硬上限 **75%** (Patch 4.3.0.1)。护盾增强器只增加容量不加速充能——充能时间不变但要充的总量增加了
+
+#### 护盾电池与护盾增强器（用户口径，2026-11-10）
+
+> 来源：**用户提供（中队口径）**，不是 EDSY 数值。
+
+| 模块 | 场景/类型 | 蓝图 | 实验效果 | 理由 |
+|------|-----------|------|----------|------|
+| 护盾电池 (SCB) | PvE | Specialised | Boss Cells | 提升回盾量 |
+| 护盾电池 (SCB) | PvP | Rapid Charge | Recycling Cell | 缩短启动时间，降低被 Feedback Cascade 命中的概率 |
+| 护盾增强器 (Shield Booster) | 通用容量 | Heavy Duty | Super Capacitors | — |
+| 护盾增强器 (Shield Booster) | 全抗 | Resistance Augmented | Super Capacitors | — |
+| 护盾增强器 (Shield Booster) | 热抗 | Thermal Resistant | Thermo Block | — |
+
+### 动力分配器 (Power Distributor)
+- **充能增强 (Charge Enhanced)**: 全面提升SYS/ENG/WEP充能速度
+- 实验效果: "超充能"(Super Conduits)
+
+### 其他核心与装甲推荐（用户口径，2026-11-10）
+
+> 来源：**用户提供（中队口径）**，不是 EDSY 数值；与 EDSY 冲突时以游戏内为准。
+
+| 模块 | 常用选择 | 特殊场景 | 实验效果 |
+|------|----------|----------|----------|
+| 发电厂 (Power Plant) | Overcharged | 需要压热：Armoured；低温船：Low Emissions | 一般 Thermal Spread（散热）或 Stripped Down（降重）；缺电：Monstered |
+| 传感器 (Sensors) | 战斗船：D 级 + Long Range | 探索船：D 级 + Lightweight | — |
+| 生命维持 (Life Support) | 探索船：Lightweight | 战斗船：Lightweight 或不改造 | — |
+| 装甲 (Armour) | Heavy Duty | — | Deep Plating |
+
+### 其他 Optional 内部模块（用户口径，2026-11-10）
+
+> 来源：**用户提供（中队口径）**，不是 EDSY 数值。
+
+| 模块 | 推荐 | 说明 |
+|------|------|------|
+| 表面扫描仪 (DSS) | 预改版本（Long Range DSS，人类科技商） | 通常直接用预改版本，探针半径比自行改造更大；**红币（Merc）版本无意义——过于昂贵且效果与预改版本一致，不要买** |
+| 燃料勺 (Fuel Scoop) | 加油速度（Scoop Rate Enhanced） | 按需选择，不是必需 |
+| 船体增强包 (HRP) | Heavy Duty + Deep Plating | 也可按特定抗性配 Deep Plating；特定抗性通常用**最小的 HRP**，用来平衡装甲抗性 |
+| 无人机控制器 (Limpet Controllers) | Lightweight | 可选，不完全必要 |
+| FSD 拦截器 / AFMU / 精炼厂 / MRP | 不必魔改 | 用户口径：没有改造必要 |
+
+> 本地 EDSY 数据中，燃料勺的 Scoop Rate Enhanced（`ifs_sre`）与 MRP 的 Heavy Duty（`imrp_hd`）仅标注为 Merc 模块；DSS 的 Long Range（`iss_lrd`）标注为仅预改造变体。
+
+### 功能模块 (Utility)（用户口径，2026-11-10）
+
+> 来源：**用户提供（中队口径）**，不是 EDSY 数值。
+
+| 模块 | 常用改造 |
+|------|----------|
+| 干扰箔发射器 (Chaff) | Ammo Capacity（弹药容量） |
+| 散热片发射器 (Heat Sink) | Ammo Capacity（弹药容量）；也可用预改版本 |
+| 点防御 (Point Defence) | Ammo Capacity（弹药容量） |
+| 其他 Utility（ECM、KWS、Manifest、Wake Scanner） | 暂无推荐口径 |
+
+> **散热片预改版本（用户口径，2026-11-10）**：Heat Sink 也有预改版本可选（天狼星科技商 Sirius Tech Broker），弹药量比自行改造多一发。
+
+### 武器
+
+武器改造按武器类型有不同蓝图；所有武器共享一组通用蓝图名称，但具体数值和可用蓝图因武器而异。各武器 stock 数值见 [[modules-weapons]]，完整逐级清单见 [[engineering-blueprints]]（EDSY 2026-10-21）。
+
+| 通用蓝图 | 效果方向 | 适用场景 |
+|----------|----------|----------|
+| Overcharged（过充） | 大幅提高伤害 (DPS)，增加电力消耗和热负荷 | PvE 战斗、速杀 |
+| Efficient（高效） | 降低电力消耗、电容消耗和热负荷，并小幅提高伤害 | 持续战斗、热敏感配置；主要用于能量武器 |
+| Long Range（长距离） | 消除伤害衰减（最高达 6 km），增加弹速 | PvP、远距离交火 |
+| Short Range（短距离） | 近距离极大伤害提升，但射程锐减 | 贴身格斗 |
+| Sturdy（坚固） | 大幅增加 integrity 和 armour piercing | 需要高穿透力的场景 |
+| Focused（聚焦） | 增加射程和 armour piercing，轻微增加热负荷 | 混合型 |
+| Lightweight（轻型化） | 减少质量，并降低功耗/电容消耗 | — |
+
+#### 各武器魔改推荐（用户口径，2026-11-10）
+
+> 来源：**用户提供（中队口径）**，不是 EDSY 数值；与 EDSY 冲突时以游戏内为准。SRB = Short Range（短距离）。
+
+| 武器 | 主改造 | 实验效果 | 说明 |
+|------|--------|----------|------|
+| Beam Laser | Long Range / Efficient | Oversized、Flow Control；治疗类（Concordant Sequence / Regeneration Sequence）视用途 | 激光伤害衰减从 600 m 开始，Long Range 移除衰减；Efficient 降产热与 PD 消耗，适合近身缠斗 |
+| Burst Laser | Long Range / Efficient | Oversized；PvE 可 Thermal Shock（CZ 迫使 NPC 停机）；另有 SRB + Inertial Impact 近身爆发（邪道玩法） | 同上 |
+| Pulse Laser | Long Range / Efficient | Oversized；PvE 可 Thermal Shock（CZ 迫使 NPC 停机） | 同上 |
+| Cannon | Short Range（SRB） | Oversized / Auto Loader | — |
+| Fragment Cannon | Overcharged（OC） | 装填（Screening Shell） | 用户口径：OC 配装填 |
+| Multi-Cannon | Overcharged 或 Short Range（SRB），按缠斗距离二选一 | H 级：Auto Loader；其他：Incendiary Rounds；小型：一个 Corrosive Shell + 一个 Emissive Munitions | SRB 伤害更高，但射程 1.5 km，比 OC 的衰减起点短 500 m |
+| Plasma Accelerator | Efficient | Thermal Conduit（TC）；可另带一个 Target Lock Breaker / Dazzle Shell / Dispersal Field；PvE 可用 Plasma Slug | 若热量不足以触发 TC，可带少量 SRB（Short Range）硬点补热 |
+| Rail Gun | Long Range 或 Short Range（SRB） | Feedback Cascade / Super Penetrator / Plasma Slug | — |
+| Missile Rack（Pack-Hound） | High Capacity | Drag Munitions；另可选 Overload Munitions（转热伤）、Thermal Cascade（提升热量）、Oversized（加伤害） | Pack-Hound 不能对地 |
+| Missile Rack（对地/直射） | High Capacity | Oversized | 对地/直射用途，非 Pack-Hound |
+| Torpedo Pylon | 无所谓（G5 可选 Sturdy 降产热 / Lightweight 减重） | 按用途：Reverberating Cascade（破盾）/ 反 FSD（Mass Lock Munition）/ Penetrator Payload（模组破坏） | 通常 G1 即可；点 G5 时选 Sturdy 或 Lightweight |
+| Mine Launcher | Rapid Fire（点满） | 按用途选破盾/反 FSD 等（同鱼雷） | — |
+
+#### Multi-Cannon（多管炮）— G5: Tod "The Blaster" McQuinn
+
+Tod McQuinn（Wolf 397 / Trophy Camp）是 Multi-Cannon 与 Rail Gun 的 G5 专精工程师。EDSY（2026-10-21）中 MC 共有 8 条常规蓝图；另有 **Merc Coins 预改造变体 Rapid Phase（`wpn_rp`）**。Merc 蓝图 Plasma Conversion 仅适用于光束/爆裂/脉冲激光的 Merc 模块，不适用于 MC：
+
+| 蓝图 | 效果方向 |
+|------|----------|
+| Efficient（高效） | 降低功耗/电容消耗/热负荷，小幅提高伤害 |
+| High Capacity（高容量） | 增加弹匣与总弹药，代价是质量与功耗 |
+| Lightweight（轻型化） | 大幅降低质量与功耗/电容消耗，代价是完整度 |
+| Long Range（长距离） | 增加射程与弹速，消除伤害衰减 |
+| Overcharged（过充） | 大幅提高伤害，代价是功耗/热负荷/弹匣容量 |
+| Rapid Fire（速射） | 提高射速、缩短装填，代价是伤害与散射 |
+| Short Range（短距离） | 大幅提高近距离伤害，射程锐减 |
+| Sturdy（坚固） | 提高完整度与穿透力，代价是质量 |
+
+**Merc Coins 预改造：Rapid Phase（快速相位）**
+
+Rapid Phase 是 Operations 4.4 的预改造 Multi-Cannon 变体，不能用普通工程师蓝图改造；其 G1-G5 升级消耗 **Merc Coins** 与工程材料。
+
+| 项目 | 内容 |
+|------|------|
+| 蓝图 ID | `wpn_rp` |
+| 适用 | 仅 Rapid Phase Multi-Cannon 预改造变体 |
+| 效果 | +每轮投射量、弹匣容量、射速；−最大射程、+抖动 |
+| 完整数值 | [[engineering-blueprints#Rapid Phase（快速相位）]] |
+
+**Overcharged（过充）G1-G5**
+
+| 等级 | 伤害 | 电容消耗 | 热负荷 | 弹匣容量 | 材料（每次 roll） |
+|------|------|----------|--------|----------|------------------|
+| G1 | +30% | +15% | +3% | -3% | 1× Nickel |
+| G2 | +40% | +20% | +6% | -6% | 1× Nickel、1× Conductive Components |
+| G3 | +50% | +25% | +9% | -9% | 1× Nickel、1× Conductive Components、1× Electrochemical Arrays |
+| G4 | +60% | +30% | +12% | -12% | 1× Zinc、1× Conductive Ceramics、1× Polymer Capacitors |
+| G5 | +70% | +35% | +15% | -15% | 1× Zirconium、1× Conductive Polymers、1× Modified Embedded Firmware |
+
+> ⚠️ 旧 `raw/engineering-manifest-3-weapons.md` 的 MC 段（伤害 +15%→+55%，Mechanical Scrap 系材料）与 EDSY/Inara 当前数据不符，已按 EDSY 更正。材料为每次 roll 消耗，G1→G5 需要多次 roll。完整 87 条蓝图见 [[engineering-blueprints]]，86 条实验效果见 [[engineering-experimental]]。
+
+**实验效果**
+
+| 实验效果 | 说明 | 推荐度 |
+|----------|------|--------|
+| Auto Loader | 射击中持续装填，无需手动装弹 | ⭐⭐⭐ |
+| Corrosive Shell | 降低目标船体硬度，使其受到的全伤害提高；弹药上限 -20%，同类效果不叠加 | ⭐⭐⭐ |
+| Incendiary Rounds | 约 90% 伤害转为热能，用于打击护盾；连发间隔 +5.3%、热负荷 +200% | ⭐⭐ |
+| Oversized | 伤害 +3%、功耗 +5%，通用基础选择 | ⭐⭐ |
+
+MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、Smart Rounds、Stripped Down、Thermal Shock 等实验效果；完整 86 条见 [[engineering-experimental]]。
+
+### 地面套装与武器 (Odyssey)
+- Odyssey 中可对套装和手持武器进行工程改造
+- 使用**独立的材料池**（Goods / Chemical / Circuit / Tech / Data）
+- G1→G5每级解锁一个改装槽位，最多4个改装
+- 详情参见 [[odyssey#个人装备]] 和下方 [[#地面套装与武器-Odyssey]]
+- 预改造 G2-G3 装备可在高人口军事经济空间站的 Pioneer Supplies 购买（每周四刷新）
+
+## 材料系统
+
+### 飞船改造材料（三类）
+
+| 类型 | 获取方式 | 用途 |
+|:---|:---|:---|
+| **原始 (Raw)** | 行星表面SRV采集、[[mining|采矿]] | 基础改造材料 |
+| **制造 (Manufactured)** | 击毁飞船残骸、信号源 | 中级改造材料 |
+| **编码 (Encoded)** | 扫描飞船/信标/定居点数据点 | 高级改造材料 |
+
+> 完整 146 种材料的目录（含等级、工程用途、合成用途和来源）见 [[materials]] 与 `raw/materials/_index.json`；商品侧见 [[commodities]]、[[rare-commodities]]，总览见 [[commodities-and-materials]]。本页后续的采集点/工程师信息为本地整理，材料条目以该目录为索引。
+
+### Odyssey 地面材料（五类）
+
+| 类型 | 获取方式 | 用途 |
+|:---|:---|:---|
+| **Goods** | 任务奖励、定居点储物柜、Impact Site卫星 | 升级和改装基础材料 |
+| **Assets - Chemical** | 定居点储物柜、Bartender交换 | 套装升级、化学改装 |
+| **Assets - Circuit** | 同上 | 武器升级、电子改装 |
+| **Assets - Tech** | 同上 | 套装/武器升级、技术改装 |
+| **Data** | 数据端口下载、任务奖励 | Engineer解锁、高端改装 |
+
+### 材料交易商 (Material Trader)
+- 飞船材料：三种类型各有独立的交易商（原始/制造/编码），按比例跨级交换
+- Odyssey 材料：通过站点大厅的 **Bartender（酒保）** 在同类别内交换
+- 使用 Inara 搜索最近的交易商
+
+> 玩家殖民地目前**无法**拥有飞船材料商人。
+
+### 飞船材料最佳获取点 (Material Farming)
+
+#### 制造材料 (Manufactured) → HGE 信号源
+
+**核心策略**: 收集 G5 材料，通过材料交易商向下兑换 G1-G4。单个 HGE 可几乎填满一种 G5 材料。
+
+| 星系 | 掉落 (100%保证) |
+|------|----------------|
+| **EZ Aquarii** | Core Dynamics Composites, Proto Heat Alloys, Proto Radiolic Alloys (2-3个HGE) |
+| **21 Eridani** | Imperial Shielding |
+| **Laguz** | Imperial Shielding |
+| **LTT 3010** | Proprietary Composites, Core Dynamics Composites |
+| **LP 413-18** | Proprietary Composites, Core Dynamics Composites |
+
+**HGE 状态-材料速查表**:
+
+| 星系状态 | 掉落 G5 材料 |
+|----------|-------------|
+| Boom (帝国) | Proto Heat Radiators, Proto Radiolic Alloys |
+| Boom (独立) | Proto Light Alloys, Proto Radiolic Alloys |
+| War / Civil War | Military Grade Alloys, Military Supercapacitors |
+| Civil Unrest | Improvised Components |
+| Outbreak | Pharmaceutical Isolators（极稀有——推荐用 Imperial Shielding 6:1向下兑换代替） |
+| 帝国星系 | Imperial Shielding（最丰富G5——大量收集后跨类兑换） |
+| 联邦星系 | Core Dynamics Composites, Proprietary Composites |
+
+**HGE 操作流程**:
+1. 装配收集无人机控制器(≥3主动无人机)+货舱+大量无人机
+2. 用 Inara 查找高人口+目标状态的星系
+3. 进入剩余时间 ≥15分钟的 HGE → 部署无人机收集
+4. **重登刷新**: 退出至桌面 → 重新登录 → HGE 重生在船后（可反复刷至满仓）
+5. 在材料交易商处向下兑换 (如 Patterson Enterprise, Sirius 星系)
+
+**高效全材料循环路线** (全在几个跳跃内):
+- Crashed Anaconda (Raw) → Jameson Crash Site (Encoded) → EZ Aquarii HGE (Manufactured) → Magnus/EZ Aquarii (数据交易商) → Patterson Enterprise/Sirius (制造交易商) → Solo Orbiter/Altair (原始交易商)
+
+> **Dav's Hope** (Hyades Sector DR-V c2-23, A 5, 44.8/-31.3): 已被大幅削弱——主要掉落 G1-G4。仅推荐用于 SRV 练习或补足低级材料。HGE 效率远超 Dav's Hope。
+
+#### 编码材料 (Encoded) → Jameson 坠机点
+
+**地点**: **HIP 12099 1 B** (坠毁 Cobra MkIII)
+
+显著加强版——**9个扫描点**（原4个），每个给~30-40材料（原4个）。一次完整扫描：
+- **Adaptive Encryptors Capture** (G5) — 5个扫描点
+- **Atypical Encryption Archives** (G4) — 4个扫描点
+
+**流程**: 扫描全部9个数据点 → 如需更多则重登重复（~3次满仓）→ 在 **Diaguandri 的 Gateway** 的数据交易商处向下兑换。
+
+**Datamined Wake Exceptions** (SCO FSD 需要): 装配 Frame Shift Wake Scanner 在繁忙空间站外扫描高能量尾流。**Famine 状态**星系产出更高。或通过任务面板获取——任务奖励的编码材料数量已被大幅提升。
+
+**被动获取**: 装配广角传感器在超巡航中自动扫描 NPC——每3-5个NPC掉落编码数据。
+
+#### 原始材料 (Raw) → 坠毁 Anaconda 或 Brain Trees
+
+**坠毁 Anaconda** (推荐——最近被加强，15-16个货架):
+
+| 星系 | 行星 | 备注 |
+|------|------|------|
+| **Koli Discii** | C 6 A | 平坦地形（推荐） |
+| **Orrere** | 2 B | 斜坡——材料会滚动 |
+| **HIP 16613** | 1 A | 另一个坠毁点 |
+
+**流程**: DSS 扫描行星 → 锁定"Crashed Ship"信号 → 用 SRV 射击货架并收集材料。
+
+**Brain Trees** (最高效的原始材料获取):
+
+使用装配远程释放高射炮(Flak)和收集无人机的飞船。停在树群正上方 >1.23km 高度 → 射击树木释放碎片 → 无人机收集。
+
+**交易商**: Solo Orbiter, Altair 星系（原始材料交易商）。
+
+## 常见工程师解锁
+
+> 完整工程师数据库参见 `raw/engineers-database.md`。以下为按地域分组的全工程师列表。
+
+### 一、Bubble 飞船工程师 (按解锁阶段)
+
+#### 入门级（公开信息即可解锁，无需推荐人）
+
+| 工程师 | 位置 | 专长 (最高等级) | 解锁条件 |
+|--------|------|---------------|---------|
+| **Felicity Farseer** | Deciat / Farseer Inc. | FSD (G5), Thruster (G3), DSS (G3) | 探索 Scout + 1 Meta-Alloy |
+| **Elvira Martuuk** | Khun / Long Sight Base | FSD (G5), Shield Gen (G3), Thruster (G2) | 距起始区 300ly+ 旅行 |
+| **The Dweller** | Wyrd / Black Hide | Power Distributor (G5), Pulse Laser (G4) | 黑市卖出 5 件货物 |
+| **Liz Ryder** | Eurybia / Demolition Unlimited | Missile (G5), Torpedo (G5) | Eurybia Blue Mafia Cordial |
+| **Tod McQuinn** | Wolf 397 / Trophy Camp | Multi-Cannon (G5), Rail Gun (G5) | 上交 10万Cr 赏金 |
+
+#### 中级（需要推荐人 + 额外条件）
+
+| 工程师 | 位置 | 专长 (最高等级) | 推荐人 | 额外条件 |
+|--------|------|---------------|--------|---------|
+| **Zacariah Nemo** | Yoru / Nemo Cyber Party Base | Fragment Cannon (G5) | Elvira Martuuk | Party of Yoru Friendly |
+| **Lei Cheung** | Laksak / Trader's Rest | Shield Gen (G5), DSS (G5) | The Dweller | 50+ 市场交易 |
+| **Hera Tani** | Kuwemaki / The Jet's Hole | Power Plant (G5), DSS (G5) | Liz Ryder | 帝国 Outsider |
+| **Juri Ishmaak** | Giryak / Pater's Memorial | Mine (G5), Sensors (G5) | Felicity Farseer | 战斗 Expert |
+| **Selene Jean** | Kuk / Prospector's Rest | Armour (G5), HRP (G5) | Tod McQuinn | 采矿 500t |
+| **Marco Qwent** | Sirius / Qwent Research Base | Power Plant (G4) | Elvira Martuuk | Sirius Corp Allied |
+| **Ram Tah** | Meene / Phoenix Base | Utilities (G5) | Lei Cheung | 探索 Surveyor |
+| **Broo Tarquin** | Muang / Broo's Legacy | 全激光 (G5) | Hera Tani | 50 Fujin Tea |
+| **Didi Vatermann** | Leesti / Vatermann LLC | Shield Booster (G5) | Selene Jean | 贸易 Merchant |
+
+#### 高级（深层解锁链）
+
+| 工程师 | 位置 | 专长 (最高等级) | 推荐人 | 额外条件 |
+|--------|------|---------------|--------|---------|
+| **Prof. Palin** | Maia / Palin Research Centre | **Thruster (G5)** | Marco Qwent | 25 Sensor Fragments |
+| **Chloe Sedesi** | Witch Head Nebula / Cinder Dock | **Thruster (G5)** | Marco Qwent | — |
+| **Col. Bris Dekker** | Sol / Dekker's Yard | FSD Interdictor (G4) | Juri Ishmaak | 联邦 Midshipman |
+| **Lori Jameson** | Shinrarta Dezhra / Jameson Base | Sensors/DSS (G5), Life Support (G4) | Marco Qwent | 战斗 Dangerous |
+| **Tiana Fortune** | Achenar / Fortune's Loss | Scanners (G5), Limpets (G5) | Hera Tani | 帝国 Earl |
+| **The Sarge** | Beta-3 Tucani / The Beach | Cannon (G5), Limpets (G5) | Juri Ishmaak | 联邦 Midshipman |
+| **Bill Turner** | Alioth / Turner Metallics Inc | Plasma Accel (G5), DSS (G5) | Selene Jean | Alioth Independents Allied |
+
+### 二、Colonia 飞船工程师 (~22,000ly)
+
+#### 如何前往 Colonia
+
+| 方法 | 耗时 | 说明 |
+|------|------|------|
+| **中子星高速公路** | ~40分钟-2小时 | 用 Spansh 规划中子星跳跃链。需 AFMU 维修 FSD 耐久。装备油勺 |
+| **Colonia Bridge** | 悠闲多日 | 56艘 Brewer Corp 巨型飞船每400-500光年间隔——可逐站停靠加油/维修 |
+| **航母跳跃** | ~15小时 | 500ly/跳 × ~44跳。~1/4满油可完成全程。约需11,000吨 Tritium |
+| **常规飞行** | 数天-数周 | 不推荐——除非配合探索目标 |
+
+> Bubble G5 缺失的 Life Support、Fuel Scoop、Refinery、AFMU、FSD Interdictor 的 **G5 改造在 Colonia 独占**。
+
+| 工程师 | 位置 | 独占 G5 改造 | 推荐人 |
+|--------|------|------------|--------|
+| **Mel Brandon** | Luchtaine / The Brig | FSD Interdictor, Shield Cell Bank (G4) | Elvira Martuuk |
+| **Marsha Hicks** | Tir / The Watchtower | **Fuel Scoop, Refinery** | The Dweller |
+| **Petra Olmanova** | Asura / Sanctuary | **AFMU** | Tod McQuinn |
+| **Etienne Dorn** | Los / Kraken's Retreat | **Life Support** | Liz Ryder |
+
+### 三、Odyssey 地面工程师
+
+#### 入门起点（3选1）
+
+| 工程师 | 位置 |
+|--------|------|
+| **Domino Green** (推荐) | Orishis / The Jackrabbit |
+| **Hero Ferrari** | Siris / Nevermore Terrace |
+| **Jude Navarro** | Aurai / Marshall's Drift |
+
+> 三人各引出两条解锁链，共 9 位 Bubble 地面工程师 + 4 位 Colonia 地面工程师（Baltanos、Eleanor Bresa、Rosa Dayette、Yi Shen）。
+
+### 四、关键改造速查 (G5)
+
+| 模块 | Bubble | Colonia 替代 |
+|------|--------|-------------|
+| FSD | Felicity Farseer, Elvira Martuuk | Mel Brandon |
+| **Thrusters** | **Prof. Palin**, Chloe Sedesi | Mel Brandon |
+| Power Plant | Hera Tani | — |
+| Power Distributor | The Dweller | — |
+| Shield Generator | Lei Cheung | Mel Brandon |
+| Shield Booster | Didi Vatermann | Mel Brandon |
+| Armour / HRP | Selene Jean | Petra Olmanova |
+| Beam/Burst/Pulse | Broo Tarquin | Mel Brandon |
+| Multi-Cannon / Rail | Tod McQuinn | — |
+| Plasma Accel | Bill Turner | — |
+| Cannon | The Sarge | Marsha Hicks |
+| Life Support | **无** (最高 G4) | **Etienne Dorn** |
+| Fuel Scoop | **无** (最高 G4) | **Marsha Hicks** |
+| AFMU | **无** (最高 G4) | **Petra Olmanova** |
+| Refinery | **无** (最高 G4) | **Marsha Hicks** |
+| FSD Interdictor | **无** (最高 G4) | **Mel Brandon** |
+
+> ⚠️ 根据 Patch 4.3.0.1 (2025-12-02)，工程改造的护盾/船体**抗性已硬上限为 75%**。
+
+## Odyssey 地面工程改造
+
+> **改装推荐图**：套装与武器的改装搭配见整张图 `关键词图片/地面装备.jpg`（图片关键词：地面装备）。
+
+### 套装改装 (14种通用 + 2种专属)
+
+所有套装（Maverick/Artemis/Dominator）可应用以下通用改装。Maverick 和 Artemis 各有一个专属改装。每件装备最多 **4个改装槽**。
+
+| 改装 | 效果 | 理念 |
+|------|------|------|
+| Added Melee Damage | +50% 近战伤害 | Force |
+| Combat Movement Speed | +10% 持枪移动速度 | Dynamic |
+| Damage Resistance | +5% 全抗性 | Force |
+| Extra Ammo Capacity | +50% 弹药/手雷/电池 | Force |
+| Extra Backpack Capacity | +50% 物品格数 | Strategic |
+| Faster Shield Regen | +25% 护盾恢复 | Force |
+| Improved Battery Capacity | +15% 电池上限 | Strategic |
+| Improved Jump Assist | +300% 喷气助推时间 | Dynamic |
+| Increased Air Reserves | +300% 氧气储备 | Dynamic |
+| Increased Sprint Duration | +50% 冲刺时间 | Dynamic |
+| Night Vision | 目镜夜视 | Hybrid |
+| Quieter Footsteps | 缩小脚步声范围 | Hybrid |
+| Reduced Tool Battery Usage | -20% 工具电池消耗 | Strategic |
+| Enhanced Tracking | +50% 扫描范围与速度 | Strategic |
+
+Maverick 专属：**Improved Arc Cutter**（更快切割面板）
+Artemis 专属：**Improved Genetic Sampler**（更快基因采样）
+
+### 武器改装 (13种)
+
+| 改装 | 效果 | 理念 |
+|------|------|------|
+| Accuracy / Higher Accuracy | +10%/+15% 精确度 | Dynamic |
+| Audio Masking | 室内开火不惊动室外敌人 | Strategic |
+| Faster Handling | +30% ADS/换弹/切换速度 | Dynamic |
+| Greater Range | +25% 有效射程 | Strategic |
+| Headshot Damage | +50% 爆头倍率 | Force |
+| Hip Fire Accuracy | +30% 腰射精确度 | Dynamic |
+| Magazine Size | +20% 弹匣容量 | Force |
+| Noise Suppressor | 消音器（射程128m, Patch 4.3.3.0） | Strategic |
+| Reload Speed | +15% 换弹速度 | Force |
+| Scope | +50% 瞄准距离（步枪专属） | Dynamic |
+| Stability | +15% 稳定性 | Strategic |
+| Stowed Reloading | 武器收起时自动换弹 | Force |
+
+### Odyssey 工程师理念体系
+
+| 理念 | Bubble 工程师 | Colonia 替代 | 改装方向 |
+|------|-------------|-------------|---------|
+| **Strategic** | Domino Green → Kit Fowler → Yarden Bond | Rosa Dayette | 背包/扫描/稳定性/射程/消音 |
+| **Force** | Hero Ferrari → Wellington Beck → Uma Laszlo | Eleanor Bresa | 抗性/护盾/近战/弹药/弹匣/爆头 |
+| **Dynamic** | Jude Navarro → Terra Velasquez → Oden Geiger | Baltanos | 移动/跳跃/冲刺/氧气/操作 |
+| **Hybrid** | — | Yi Shen (需完成前三位) | 夜视/轻步/爆头/掩蔽型消音 |
+
+> Odyssey 地面工程详情和逐级材料数据参见 `raw/engineering-manifest-5-odyssey.md`。
+
+## 飞船改造蓝图详细参考
+
+完整的 G1-G5 逐级材料清单、属性变化和实验效果参见以下清单文件。各模块的 stock 基础数值（价格、质量、功耗、容量等）见 [[modules]]。
+
+| 卷 | 文件 | 内容 |
+|------|------|------|
+| EDSY | [[engineering-blueprints]] | **当前权威**：87 条蓝图 G1-G5 数值与材料 |
+| EDSY | [[engineering-experimental]] | **当前权威**：86 条实验效果与材料 |
+| I | `raw/engineering-manifest-1-core-internal.md` | Power Plant / Thrusters / FSD / Life Support / Power Distributor / Sensors |
+| II | `raw/engineering-manifest-2-optional-internal.md` | Shield Gen / SCB / Shield Booster / Armour / HRP / MRP / AFMU / Fuel Scoop / Refinery / DSS / Limpets |
+| III | `raw/engineering-manifest-3-weapons.md` | 全11类飞船武器 + 实验效果速查（旧存档，MC 段数值已被 EDSY 更正） |
+| IV | `raw/engineering-manifest-4-utilities.md` | 功能模块 (KWS/Chaff/ECM等) + Odyssey基础 |
+| V | `raw/engineering-manifest-5-odyssey.md` | Odyssey 地面工程完整（13位工程师+材料+升级） |
+
+## 守护者模块解锁 (Guardian Technology)
+
+守护者模块是一次性解锁——解锁后可在任意 Guardian Technology Broker 处用 Cr 购买任意等级和数量。
+
+### 守护者 FSD 助推器 (Guardian FSD Booster) ⭐ 最重要
+
+提供 **+4.0 ~ +10.5 ly** 固定跳跃距离加成（按 Class 1-5）。与工程改造、中子超充和 FSD 注入**叠加**。
+
+#### 解锁总需材料
+
+| 材料 | 数量 | 来源 |
+|------|------|------|
+| Guardian Module Blueprint Fragment | 1 | 守护者建筑数据终端 |
+| Guardian Power Cell | 21 | 守护者建筑的可破坏面板 |
+| Guardian Technology Component | 21 | 同上 |
+| Focus Crystals | 24 | Dav's Hope / 任务奖励 / 材料交易商向下兑换 |
+| HN Shock Mounts | 8 | 空间站商品市场购买 |
+
+#### 解锁流程
+
+**1. 前往 Module Blueprint 站点**: **Synuefe NL-N c23-4, Planet B 3**。用 DSS 扫描行星定位 Guardian Structure（守护者建筑）。降落贴近建筑边缘（确保船顶点防御覆盖 SRV 范围）。
+
+**2. 收集 Ancient Relic**: 射击建筑中升起的塔顶蓝色发光棱柱，用 SRV 收集。
+
+**3. 激活六根 Pylons**: SRV 靠近 Pylon（接近时从地面升起），射击约炮塔高度的蓝色发光球。每激活一根延长计时器。从最远的 Pylon 开始，在 Machine（位于建筑"顶部"）处结束。
+
+**4. 战斗 Sentinels**: 每次 Pylon 激活会生成 Guardian Sentinels。SRV PIPS 设为 2/0/4 用于战斗（手刹防止被导弹击飞），1/4/1 用于在 Pylon 之间行驶。船的 Point Defense 将帮助拦截导弹。
+
+**5. 在 Machine 投放 Ancient Relic**: 所有 Sentinels 被消灭后，驶过 Machine 前方的三角孔，从 SRV 货舱中**丢弃(abandon)** Ancient Relic。
+
+**6. 扫描数据终端**: Machine 打开露出发光球体。用 **Data Link Scanner** 扫描——获得 **1 Guardian Module Blueprint Fragment**。击败最后一批 Sentinels。
+
+**7. 收集 Guardian 材料**: 切换到 Solo 模式。留在建筑南半部（远离 Machine 以避免生成 Sentinels）。射击周边倾斜塔和悬垂结构上的**可破坏面板**获取 Power Cells 和 Technology Components（每次拾取 3 单位）。
+
+> 队伍中每位玩家可重新激活 Pylons（不会再生成新 Sentinels）来循环 Machine 获取自己的蓝图。单人需要多个蓝图的，退出至主菜单重登即可重置实例。
+
+**8. 获取 Focus Crystals**: 从任务奖励的 Exquisite Focus Crystals 在制造材料交易商按 3→24 向下兑换。或前往 Dav's Hope 刷取。
+
+**9. 购买 HN Shock Mounts**: 用 Inara 搜索附近出售此商品的空间站。注意：它们占用货舱空间，飞船被毁会丢失。
+
+**10. 解锁**: 前往 Guardian Technology Broker——推荐 **LHS 28, Flade Enterprise**（Li Yong-Rui 势力范围，享 15% 折扣）。在 Contacts → Technology Broker 中解锁。解锁后所有 Class 1-5 均可在任何 Guardian Tech Broker 处以 Cr 购买。
+
+> 每个飞船只能装**一个** Guardian FSD Booster。解锁是一次性的——不需要为每个尺寸或飞船单独解锁。
+
+### 其他守护者模块速查
+
+| 模块 | 额外需要 |
+|------|---------|
+| Guardian Shield Reinforcement | Pattern Epsilon Obelisk Data |
+| Guardian Hull Reinforcement | Pattern Epsilon Obelisk Data |
+| Guardian Module Reinforcement | Pattern Epsilon Obelisk Data |
+| Guardian Fighter (SLF) | Guardian Ship Blueprint Fragment + Ancient Key (从 Guardian Beacon 获得) + Pattern Epsilon & Beta Obelisk Data |
+
+> Obelisk Data 在 Ancient Ruins（同星球的 Ancient Ruins 1 POI）或专门的 Ancient Ruins 站点获取——这些站点没有 Sentinels，可在 SRV 中安全地重登刷取。
+
+> ⚠️ **Titan 反守护者场警告**: 守护者模块（Gauss/Shard/Plasma/Guardian HRP/MRP）在 Titan 附近会被**摧毁**。Titan 战中仅使用人类 AX 武器 + Nanite Torpedo Launcher（例外——不受反守护者场影响）。参见 [[anti-xeno]] 获取完整 AX 装备指南。
+
+## MercGear — Merc Coins 改造项目
+
+> Operations 系统 (Patch 4.4.0.0, 2026-06-30) 引入。Merc Coins 为 Operations 专属货币——通过完成 Operations 获取，在 **Outfitting** 和 **Engineers** 处消费。共 **15 件**物品。
+
+### 蓝图 (Blueprints) — 从 Engineers 购买
+
+> Merc 蓝图只能用于对应的 **MercGear 模块**，不会把普通模块变成 Merc 变体（官方 Operations 说明）。
+
+| 蓝图 | 适用 | 效果 |
+|------|------|------|
+| **Thermal Plasma Conversion** | Beam/Pulse/Burst Laser 的 Merc 变体 | 增加功耗→将部分伤害转为**Plasma**（穿透抗性）。适合对抗高抗性目标 |
+| **Scoop Rate Enhanced** | Fuel Scoop 的 Merc 变体 | 增加功耗→**提高油勺速率**。深空探索时大幅减少加油时间 |
+
+### 预改造武器挂架 (Pre-Engineered Hardpoints)
+
+| 武器 | 关键特性 |
+|------|---------|
+| **Enduring Feedback Rail Gun** | +装弹速度/热管理/射程/弹量。内置 **Feedback Cascade**（反SCB）。−伤害/质量/功耗 |
+| **Far-Reaching Abrasion Blaster** | −功耗/热负荷。+弹速/+最大射程。核心爆破后收集碎片的顶级工具 |
+| **Double Screaming Fragment Cannon** | +弹量/弹匣/连发/装弹速度。−射程/射速。近距离爆发输出 |
+| **Long Range Mining Laser** | +射程/−功耗/热负荷。−完整性/伤害。矿工福音——更远距离开采 |
+| **Rapid Phase Multi-Cannon** | +每轮投射量/弹匣/射速。−射程/+抖动。G1-G5 升级消耗 Merc Coins；完整蓝图见 [[engineering-blueprints#Rapid Phase（快速相位）]] |
+| **Drag Seeker Missile Rack** | +弹量/弹匣/射速。+质量/功耗。高效导弹平台 |
+| **Lightweight Thermal Seeker Missile Rack** | +弹量/弹匣/射速。−质量/功耗。探索/轻量化配置 |
+| **Lockdown Seeker Missile Rack** | +弹量/完整性/−热负荷。−射速/伤害。持久战导弹平台 |
+
+### 预改造核心模块 (Pre-Engineered Core Modules)
+
+| 模块 | 效果 |
+|------|------|
+| **Support Focused Power Distributor** | +ENG/SYS 容量与充能率。−WEP 容量与充能率。探索/货运专用——放弃武器换取引擎和系统性能 |
+| **Balanced Power Distributor** | 中等全属性提升+降低功耗。+质量/−完整性。通用升级 |
+
+### 预改造可选内部模块 (Pre-Engineered Optional Modules)
+
+| 模块 | 效果 |
+|------|------|
+| **Extended Cargo Rack** | +货舱容量。运输优化 |
+| **Long Range Detailed Surface Scanner** | +质量/功耗=更大的探针半径。比常规工程改造 DSS (+30%) 更强——**+40%** 探针半径 |
+| **Heavy Duty Module Reinforcement Package** | +模块保护/−质量惩罚。保护关键内部模块 |
+
+> ⚠️ 所有 MercGear 装备为**基础级**——需拜访对应工程师进行进一步升级。Merc Coins 不可交易——仅通过完成 Operations 获取。Hard 难度奖励远高于 Easy。另见 [[ship-operations#小队行动-operations]]。
+
+## 工程改造对BGS的影响
+
+- FSD改造使BGS特工能更高效地在星系间移动
+- 武器/护盾改造直接影响冲突区域(CZ)的战斗效率
+- 无直接BGS机制效应——改造仅通过提升玩家操作效率间接影响
+
+## 相关页面
+
+- [[ships]] — 飞船配置推荐（所有数据基于"完全改造"状态）
+- [[modules]] — 965 个模块变体的 stock 基础数值（改造前）
+- [[engineering-blueprints]] — 87 条工程蓝图 G1-G5 数值与材料（EDSY）
+- [[engineering-experimental]] — 86 条实验效果与材料（EDSY）
+- [[ship-operations]] — FSD改造对跳跃距离和操作效率的影响
+- [[odyssey]] — 地面套装与武器的工程改造
+- [[new-player-guide]] — 新手入门路径（含材料与工程入门）
+- [[tools-and-resources]] — 用于查询工程师需求和材料的工具
+
+## 来源
+
+- [[source-ed-steam-beginner-guide]] — Steam 新手教学 2026 版（第58章及后续）
+- [[source-ed-bgs-guide]] — BGS 指南（建造BGS专用飞船章节）
+- `raw/engineers-database.md` — 全工程师原始数据库（2026-07-23 从 Inara/Fandom Wiki 爬取归档）
+- `raw/engineering-manifest-1-core-internal.md` — 核心内部模块完整材料清单
+- `raw/engineering-manifest-2-optional-internal.md` — 可选内部模块完整材料清单
+- `raw/engineering-manifest-3-weapons.md` — 武器改造完整材料清单
+- `raw/engineering-manifest-4-utilities.md` — 功能模块 + Odyssey 装备清单
+- `raw/engineering-manifest-5-odyssey.md` — Odyssey 地面工程完整清单
+- EDSY `eddb.js` — https://edsy.org/eddb.js （HTTP Last-Modified 2026-10-21；蓝图/实验效果/材料数值）
+- `raw/engineering/edsy-engineering.json` — EDSY 工程数据的机器可读提取
+- Inara.cz Engineers — https://inara.cz/elite/engineers/ （实时数据源）

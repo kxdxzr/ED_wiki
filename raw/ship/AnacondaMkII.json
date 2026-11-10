@@ -1,0 +1,152 @@
+{
+  "id": 18,
+  "fdname": "AnacondaMkII",
+  "name": "Anaconda Mk II",
+  "stype": "sh",
+  "cost": 372041780,
+  "retail": 384958850,
+  "class": 3,
+  "topspd": 190,
+  "bstspd": 250,
+  "mnv": 2,
+  "shields": 450,
+  "armour": 745,
+  "mass": 940,
+  "minthrust": 47,
+  "boostcost": 27,
+  "boostint": 6,
+  "pitch": 27,
+  "yaw": 14,
+  "roll": 65,
+  "minpitch": 22,
+  "fuelcost": 50,
+  "fuelreserve": 1.08,
+  "hardness": 65,
+  "crew": 4,
+  "slots": {
+    "hardpoint": [
+      4,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      8,
+      7,
+      8,
+      5,
+      8,
+      8,
+      6
+    ],
+    "military": [
+      5,
+      5
+    ],
+    "internal": [
+      8,
+      7,
+      7,
+      6,
+      5,
+      5,
+      5,
+      4,
+      4,
+      3,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41850,
+      42750,
+      43851,
+      44550,
+      45850,
+      46850,
+      47630
+    ],
+    "military": [
+      0,
+      0
+    ],
+    "internal": [
+      750,
+      650,
+      30750,
+      0,
+      450,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3152,
+      3151
+    ]
+  },
+  "slotnames": {
+    "internal": [
+      "Slot01_Size8",
+      "Slot02_Size7",
+      "Slot03_Size7",
+      "Cargo01",
+      "Slot04_Size5",
+      "Slot05_Size5",
+      "Slot06_Size5",
+      "Slot07_Size4",
+      "Slot08_Size4",
+      "Slot09_Size3",
+      "Slot10_Size2",
+      "Slot11_Size1"
+    ]
+  },
+  "reserved": {
+    "internal": [
+      null,
+      null,
+      null,
+      {
+        "cft": 1,
+        "icr": 1
+      }
+    ]
+  },
+  "type": "Capital"
+}

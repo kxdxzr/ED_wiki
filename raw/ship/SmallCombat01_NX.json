@@ -1,0 +1,104 @@
+{
+  "id": 29,
+  "fdname": "SmallCombat01_NX",
+  "name": "Kestrel Mk II",
+  "stype": "co",
+  "cost": 13776380,
+  "retail": 14273820,
+  "class": 1,
+  "topspd": 270,
+  "bstspd": 360,
+  "mnv": 8,
+  "shields": 225,
+  "armour": 70,
+  "mass": 190,
+  "minthrust": 89,
+  "boostcost": 14,
+  "boostint": 4.5,
+  "pitch": 50,
+  "yaw": 24,
+  "roll": 120,
+  "minpitch": 40,
+  "heatcap": 276,
+  "heatdismax": 39.85,
+  "fuelcost": 50,
+  "fuelreserve": 0.61,
+  "hardness": 55,
+  "masslock": 11,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      3,
+      3,
+      3,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      5,
+      5,
+      4,
+      1,
+      5,
+      2,
+      4
+    ],
+    "military": [
+      4
+    ],
+    "internal": [
+      5,
+      4,
+      3,
+      2,
+      2,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      0,
+      72160,
+      72160
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41550,
+      42550,
+      43451,
+      44150,
+      45550,
+      46250,
+      47430
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      30550,
+      0,
+      250,
+      0,
+      0,
+      3152,
+      3151
+    ]
+  },
+  "type": "Combat"
+}

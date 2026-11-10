@@ -1,0 +1,68 @@
+{
+  "id": 1,
+  "fdname": "SideWinder",
+  "name": "Sidewinder",
+  "stype": "mp",
+  "cost": 5070,
+  "retail": 32000,
+  "class": 1,
+  "topspd": 220,
+  "bstspd": 320,
+  "mnv": 5,
+  "shields": 40,
+  "armour": 60,
+  "mass": 25,
+  "fwdacc": 44.39,
+  "revacc": 29.96,
+  "latacc": 29.96,
+  "minthrust": 45.454,
+  "boostcost": 7,
+  "boostint": 4,
+  "pitch": 42,
+  "yaw": 16,
+  "roll": 110,
+  "pitchacc": 220,
+  "yawacc": 110,
+  "rollacc": 240,
+  "minpitch": 34,
+  "heatcap": 140,
+  "heatdismin": 1.18,
+  "heatdismax": 18.15,
+  "fuelcost": 50,
+  "fuelreserve": 0.3,
+  "hardness": 20,
+  "masslock": 6,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0
+    ],
+    "component": [
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "type": "Multipurpose"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": 80190,
+    "mtype": "hm",
+    "name": "Mine Launcher",
+    "fdname": "Hpt_MineLauncher_Fixed_Small",
+    "class": 1,
+    "cost": 24260,
+    "mass": 2,
+    "integ": 40,
+    "pwrdraw": 0.4,
+    "boottime": 0,
+    "ammoclip": 1,
+    "ammomax": 36,
+    "ammocost": 209
+  },
+  {
+    "id": 80191,
+    "mtype": "hm",
+    "name": "Shock Mine Launcher",
+    "fdname": "Hpt_MineLauncher_Fixed_Small_Impulse",
+    "class": 1,
+    "cost": 36390,
+    "mass": 2,
+    "integ": 40,
+    "pwrdraw": 0.4,
+    "boottime": 0,
+    "ammoclip": 1,
+    "ammomax": 36,
+    "ammocost": 209
+  },
+  {
+    "id": 80290,
+    "mtype": "hm",
+    "name": "Mine Launcher",
+    "fdname": "Hpt_MineLauncher_Fixed_Medium",
+    "class": 2,
+    "cost": 294080,
+    "mass": 4,
+    "integ": 51,
+    "pwrdraw": 0.4,
+    "boottime": 0,
+    "ammoclip": 3,
+    "ammomax": 72,
+    "ammocost": 209
+  }
+]

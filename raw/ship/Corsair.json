@@ -1,0 +1,109 @@
+{
+  "id": 17,
+  "fdname": "Corsair",
+  "name": "Corsair",
+  "stype": "mp",
+  "cost": 76884160,
+  "retail": 79304750,
+  "class": 2,
+  "topspd": 280,
+  "bstspd": 355,
+  "mnv": 4,
+  "shields": 235,
+  "armour": 270,
+  "mass": 265,
+  "minthrust": 65,
+  "boostcost": 19,
+  "boostint": 5,
+  "pitch": 26,
+  "yaw": 10,
+  "roll": 80,
+  "minpitch": 23,
+  "heatcap": 230,
+  "heatdismin": 1.62,
+  "heatdismax": 52,
+  "fuelcost": 50,
+  "fuelreserve": 0.41,
+  "hardness": 65,
+  "masslock": 17,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      3,
+      3,
+      2,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      7,
+      7,
+      5,
+      4,
+      7,
+      6,
+      5
+    ],
+    "military": [],
+    "internal": [
+      6,
+      6,
+      6,
+      5,
+      5,
+      5,
+      4,
+      3,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      0,
+      62160,
+      62160,
+      0
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41750,
+      42750,
+      43551,
+      44450,
+      45750,
+      46650,
+      47530
+    ],
+    "military": [],
+    "internal": [
+      550,
+      30550,
+      0,
+      450,
+      0,
+      0,
+      0,
+      0,
+      3152,
+      3151
+    ]
+  },
+  "type": "Multipurpose"
+}

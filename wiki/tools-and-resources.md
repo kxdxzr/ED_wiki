@@ -1,0 +1,154 @@
+---
+tags: [entity, tools, community, reference]
+type: entity
+---
+
+# 第三方工具与资源 (Tools & Resources)
+
+## 概述
+
+精英：危险的大量深度机制依赖社区开发的第三方工具来高效运作。本页面汇总了在 wiki 各页面中被频繁引用但从未集中介绍的核心工具和资源。熟练使用这些工具是高效进行BGS和殖民操作的基础。
+
+## 必备工具
+
+### Inara.cz
+- **网址**: https://inara.cz
+- **用途**: 综合数据库——搜索星系、派系、商品、贸易路线、工程师需求、材料、中队管理
+- **核心功能**:
+  - 派系概览与"快速变动者"列表（BGS日常扫描核心依据）
+  - 贸易路线规划（数据→贸易路线，设置利润/距离/需求筛选）
+  - 工程师需求查询
+  - 承包商订单发布
+  - **需注册账号并链接 Frontier 账号**
+  - 建议链接后设置隐私（航行日志/任务日志/战斗日志/当前位置 → 仅中队成员可见）
+
+### ED Market Connector (EDMC)
+- **网址**: https://github.com/EDCD/EDMarketConnector
+- **用途**: 自动将游戏内数据（市场、船坞、星系）实时上报到 Inara、EliteBGS、EDSM 等数据库
+- **配置**: 安装后在设置中填入 Inara API 密钥
+- **注意**: 部分秘密BGS行动可能要求暂停使用
+
+### Spansh
+- **网址**: https://spansh.co.uk
+- **核心工具**:
+  - **贸易路线规划**: 寻找当前最优贸易路线
+  - **殖民搭桥规划 (Colonization Plotter)**: 设计向远方星系的搭桥链
+  - **财富之路 (Road to Riches)**: 生成高价值探索路线——快速获取探索数据的首选工具
+
+### Coriolis / EDSY
+- **网址**: https://coriolis.edcd.io（EDCD社区维护分支） / https://edsy.org
+- **用途**: 飞船配置模拟器——在购买和改造前模拟飞船各项性能
+- EDSY提供更详细的能量/热量数值计算
+
+## 探索工具
+
+| 工具 | 用途 |
+|:---|:---|
+| **Elite Observatory** (含BioInsights插件) | 外星生物学识别、高价值生物自动筛选 |
+| **Exploration Buddy (EDEB)** | 探索辅助、首次发现追踪 |
+| **EDDiscovery** | 船长日志+3D星图。50+面板追踪旅行/战斗/贸易/等级。语音输出+识别 |
+| **EDSM (Elite Dangerous Star Map)** | 星系数据库、远征日志、社区活动 |
+| **EDISON** | 行星坐标导航——精确着陆到指定经纬度 |
+
+## 语音与 AI 助手
+
+| 工具 | 用途 |
+|:---|:---|
+| **EDCoPilot** | 全功能虚拟助手——30+面板、书签管理、路线规划、VR支持(可在头显内固定UI) |
+| **COVAS:NEXT** | AI飞船电脑——视觉能力、持久记忆、LLM支持。TOS合规 |
+| **Voice Attack + HCS Voice Packs** | 语音控制飞船——专业语音包(William Shatner/Brent Spiner等) |
+| **EDDI** | 语音反馈+Inara/EDSM集成+游戏内事件响应 |
+
+## 工程与材料工具
+
+| 工具 | 用途 |
+|:---|:---|
+| **EDEngineer** | 追踪飞船材料/数据/货物——工程升级管理 |
+| **Odyssey Materials Helper** | 追踪 Odyssey+Horizons 材料——套装/武器/工程师解锁/蓝图需求清单 |
+| **SRV Survey** | 探索辅助——表面元素追踪 |
+
+## 视觉、HUD 与 VR
+
+| 工具 | 用途 |
+|:---|:---|
+| **EDHM UI** | 自定义 HUD 元素颜色（如夜视改为红色） |
+| **Touch Portal** | 将手机/平板当宏按键面板使用 |
+| **ICARUS Terminal** | 终端风格沉浸式仪表盘——JavaScript可定制 |
+
+## 轻型 / 配套工具
+
+| 工具 | 用途 |
+|:---|:---|
+| **EDDLite** | 轻型日志读取器——Inara/EDSM/EDDN 集成 |
+| **Trade Computer Extension Mk.II** | 多功能交易/探索 HUD 叠加层 |
+| **EliteMining** | 采矿伴侣——实时会话追踪+61,000+预载热点位置 |
+| **EDHM UI** | 自定义 HUD 元素颜色 |
+
+## BGS与势力工具
+
+| 工具 | 用途 |
+|:---|:---|
+| **EliteBGS** | BGS数据分析、派系追踪（注：Web版本核心仓库最后更新2023年11月，依赖已关闭的EDDB。考虑使用更活跃的**BGS-Tally**替代） |
+| **Colonia Census** | 详细的BGS行动效果数据库 (https://cdb.sotl.org.uk/) |
+| **Aussi's BGS Tally** | 个人BGS活动记录与汇报 |
+| **Novaforce BGS Guide** | BGS参考资源（原始域名已失效，现由 https://sinc.science/bgsguide.pdf 托管） |
+| **Remlok Industries BGS Guide** | BGS参考（最近更新2020年2月，缺乏Odyssey/PP2.0/殖民覆盖。建议补充使用sinc.science 2025版） |
+
+## 殖民工具
+
+| 工具 | 用途 |
+|:---|:---|
+| **Raven Colonial** | 网页星系规划工具 (https://ravencolonial.com/) |
+| **DaftMav's Spreadsheet** | 殖民模拟电子表格 |
+| **Ian Doncaster's Hybrid Market Planner** | 复合经济市场规划 (https://cdb.sotl.org.uk/specialisation/hybrid) |
+| **殖民物流需求统计表** | 中文社区半自动建材规划 (https://www.kdocs.cn/l/ces2uv6wMNji) |
+
+## 承包商与货运社区
+
+| 组织 | 服务 | 平台 |
+|:---|:---|:---|
+| **SCCN** (System Colonization Contractors) | 殖民承包建设 | https://sccn.space/ |
+| **F.R.E.I.G.H.T.** | 货运服务 | Discord |
+| **Operation Ida** | 大规模空间站修复/建设 | https://www.operationida.com/ |
+| **CTN** (Colonizers Trade Network) | 殖民贸易网络（公开文档有限，可能与SCCN重叠） | Discord |
+| **FCOC** (Fleet Carrier Owners Club) | 航母服务交易 | Discord |
+| **PTN** (Pilots Trade Network) | 贸易网络 | Discord |
+
+> 国内社区通过各大精英危险QQ/微信群发布承包商订单。中文社区承包商利润率约100,000-200,000 Cr/吨（基于实际贴吧数据，非此前估算的35,000-55,000）。英文社区PTN标准最低约为10,000 Cr/吨。利润率随供需大幅波动。
+
+## BGS外交平台
+
+| 平台 | 用途 |
+|:---|:---|
+| **ED BGS Discord** | BGS争端与外交协调的首要地点 |
+| **南境外交 (Southern Edge Diplomacy)** | 特定区域外交 |
+| **各势力Discord** | 势力范围内的派系协调 |
+
+## 实用参考站点
+
+| 站点 | 内容 |
+|:---|:---|
+| **精英危险维基百科 (Elite Dangerous Codex / Fandom)** | 基础游戏信息 |
+| **Novaforce BGS** | BGS指南与冲突规则表 |
+| **Remlok Industries** | BGS状态参考 |
+| **r/EliteDangerous** | Reddit主社区 |
+| **r/EliteMiners** | 采矿专版（采矿船配置与市场分析） |
+| **r/EliteOutfitters** | 飞船配置讨论 |
+
+## 相关页面
+
+- [[new-player-guide]] — 新手入门（含基本工具推荐）
+- [[bgs-manipulation]] — BGS日常操作中如何利用这些工具
+- [[colonization-planning]] — 殖民规划工具使用
+- [[trade-optimization]] — 贸易工具与社区承包商
+- [[diplomacy]] — 外交平台列表
+- [[engineering]] — 使用Inara查询工程师需求
+- [[source-ed-bgs-guide]] — BGS指南的参考书目附录
+- [[source-ed-colonization-guide]] — 殖民手册的链接与资源附录
+- [[source-ed-steam-beginner-guide]] — Steam 新手教学
+
+## 来源
+
+- [[source-ed-bgs-guide]] — BGS 指南（"BGS必备的互联网资源与软件工具箱"章节）
+- [[source-ed-colonization-guide]] — 殖民手册（附录B链接和资源）
+- [[source-ed-steam-beginner-guide]] — Steam 新手教学（工具推荐分散在各章中）

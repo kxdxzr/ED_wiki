@@ -1,0 +1,422 @@
+[
+  {
+    "id": 41250,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "E",
+    "class": 2,
+    "cost": 1980,
+    "mass": 2.5,
+    "integ": 46
+  },
+  {
+    "id": 41240,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "D",
+    "class": 2,
+    "cost": 5930,
+    "mass": 1,
+    "integ": 41
+  },
+  {
+    "id": 41230,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "C",
+    "class": 2,
+    "cost": 17790,
+    "mass": 1.3,
+    "integ": 51
+  },
+  {
+    "id": 41220,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "B",
+    "class": 2,
+    "cost": 53380,
+    "mass": 2,
+    "integ": 61
+  },
+  {
+    "id": 41210,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "A",
+    "class": 2,
+    "cost": 160140,
+    "mass": 1.3,
+    "integ": 56
+  },
+  {
+    "id": 41350,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "E",
+    "class": 3,
+    "cost": 5930,
+    "mass": 5,
+    "integ": 58
+  },
+  {
+    "id": 41340,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "D",
+    "class": 3,
+    "cost": 17790,
+    "mass": 2,
+    "integ": 51
+  },
+  {
+    "id": 41330,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "C",
+    "class": 3,
+    "cost": 53380,
+    "mass": 2.5,
+    "integ": 64
+  },
+  {
+    "id": 41320,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "B",
+    "class": 3,
+    "cost": 160140,
+    "mass": 4,
+    "integ": 77
+  },
+  {
+    "id": 41310,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "A",
+    "class": 3,
+    "cost": 480410,
+    "mass": 2.5,
+    "integ": 70
+  },
+  {
+    "id": 41450,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "E",
+    "class": 4,
+    "cost": 17790,
+    "mass": 10,
+    "integ": 72
+  },
+  {
+    "id": 41440,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "D",
+    "class": 4,
+    "cost": 53380,
+    "mass": 4,
+    "integ": 64
+  },
+  {
+    "id": 41430,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "C",
+    "class": 4,
+    "cost": 160140,
+    "mass": 5,
+    "integ": 80
+  },
+  {
+    "id": 41420,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "B",
+    "class": 4,
+    "cost": 480410,
+    "mass": 8,
+    "integ": 96
+  },
+  {
+    "id": 41410,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "A",
+    "class": 4,
+    "cost": 1441230,
+    "mass": 5,
+    "integ": 88
+  },
+  {
+    "id": 41550,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "E",
+    "class": 5,
+    "cost": 53380,
+    "mass": 20,
+    "integ": 86
+  },
+  {
+    "id": 41540,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "D",
+    "class": 5,
+    "cost": 160140,
+    "mass": 8,
+    "integ": 77
+  },
+  {
+    "id": 41530,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "C",
+    "class": 5,
+    "cost": 480410,
+    "mass": 10,
+    "integ": 96
+  },
+  {
+    "id": 41520,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "B",
+    "class": 5,
+    "cost": 1441230,
+    "mass": 16,
+    "integ": 115
+  },
+  {
+    "id": 41510,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "A",
+    "class": 5,
+    "cost": 4323700,
+    "mass": 10,
+    "integ": 106
+  },
+  {
+    "id": 41650,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "E",
+    "class": 6,
+    "cost": 160140,
+    "mass": 40,
+    "integ": 102
+  },
+  {
+    "id": 41640,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "D",
+    "class": 6,
+    "cost": 480410,
+    "mass": 16,
+    "integ": 90
+  },
+  {
+    "id": 41630,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "C",
+    "class": 6,
+    "cost": 1441230,
+    "mass": 20,
+    "integ": 113
+  },
+  {
+    "id": 41620,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "B",
+    "class": 6,
+    "cost": 4323700,
+    "mass": 32,
+    "integ": 136
+  },
+  {
+    "id": 41610,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "A",
+    "class": 6,
+    "cost": 12971100,
+    "mass": 20,
+    "integ": 124
+  },
+  {
+    "id": 41750,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "E",
+    "class": 7,
+    "cost": 480410,
+    "mass": 80,
+    "integ": 118
+  },
+  {
+    "id": 41740,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "D",
+    "class": 7,
+    "cost": 1441230,
+    "mass": 32,
+    "integ": 105
+  },
+  {
+    "id": 41730,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "C",
+    "class": 7,
+    "cost": 4323700,
+    "mass": 40,
+    "integ": 131
+  },
+  {
+    "id": 41720,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "B",
+    "class": 7,
+    "cost": 12971100,
+    "mass": 64,
+    "integ": 157
+  },
+  {
+    "id": 41710,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "A",
+    "class": 7,
+    "cost": 38913290,
+    "mass": 40,
+    "integ": 144
+  },
+  {
+    "id": 41850,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "E",
+    "class": 8,
+    "cost": 1441230,
+    "mass": 160,
+    "integ": 135
+  },
+  {
+    "id": 41840,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "D",
+    "class": 8,
+    "cost": 4323700,
+    "mass": 64,
+    "integ": 120
+  },
+  {
+    "id": 41830,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "C",
+    "class": 8,
+    "cost": 12971100,
+    "mass": 80,
+    "integ": 150
+  },
+  {
+    "id": 41820,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "B",
+    "class": 8,
+    "cost": 38913290,
+    "mass": 128,
+    "integ": 180
+  },
+  {
+    "id": 41810,
+    "mtype": "cpp",
+    "name": "Power Plant",
+    "rating": "A",
+    "class": 8,
+    "cost": 116739870,
+    "mass": 80,
+    "integ": 165
+  },
+  {
+    "id": 41211,
+    "mtype": "cpp",
+    "name": "Guardian Hybrid Power Plant",
+    "rating": "A",
+    "class": 2,
+    "cost": 192170,
+    "mass": 1.5,
+    "integ": 56
+  },
+  {
+    "id": 41311,
+    "mtype": "cpp",
+    "name": "Guardian Hybrid Power Plant",
+    "rating": "A",
+    "class": 3,
+    "cost": 576490,
+    "mass": 2.9,
+    "integ": 70
+  },
+  {
+    "id": 41411,
+    "mtype": "cpp",
+    "name": "Guardian Hybrid Power Plant",
+    "rating": "A",
+    "class": 4,
+    "cost": 1729480,
+    "mass": 5.9,
+    "integ": 88
+  },
+  {
+    "id": 41511,
+    "mtype": "cpp",
+    "name": "Guardian Hybrid Power Plant",
+    "rating": "A",
+    "class": 5,
+    "cost": 5188440,
+    "mass": 11.7,
+    "integ": 106
+  },
+  {
+    "id": 41611,
+    "mtype": "cpp",
+    "name": "Guardian Hybrid Power Plant",
+    "rating": "A",
+    "class": 6,
+    "cost": 15565320,
+    "mass": 23.4,
+    "integ": 124
+  },
+  {
+    "id": 41711,
+    "mtype": "cpp",
+    "name": "Guardian Hybrid Power Plant",
+    "rating": "A",
+    "class": 7,
+    "cost": 46695950,
+    "mass": 46.8,
+    "integ": 144
+  },
+  {
+    "id": 41811,
+    "mtype": "cpp",
+    "name": "Guardian Hybrid Power Plant",
+    "rating": "A",
+    "class": 8,
+    "cost": 140087850,
+    "mass": 93.6,
+    "integ": 165
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "id": 8,
+  "fdname": "CobraMkIV",
+  "name": "Cobra Mk IV",
+  "stype": "mp",
+  "cost": 584200,
+  "retail": 764720,
+  "class": 1,
+  "topspd": 200,
+  "bstspd": 300,
+  "mnv": 3,
+  "shields": 120,
+  "armour": 120,
+  "mass": 210,
+  "fwdacc": 27.84,
+  "revacc": 19.91,
+  "latacc": 15.03,
+  "minthrust": 50,
+  "boostcost": 10,
+  "boostint": 5,
+  "pitch": 30,
+  "yaw": 10,
+  "roll": 90,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 220,
+  "minpitch": 25,
+  "heatcap": 228,
+  "heatdismin": 1.99,
+  "heatdismax": 31.68,
+  "fuelcost": 50,
+  "fuelreserve": 0.51,
+  "hardness": 35,
+  "masslock": 8,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0
+    ],
+    "component": [
+      1,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3,
+      4
+    ],
+    "military": [],
+    "internal": [
+      4,
+      4,
+      4,
+      4,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      62160,
+      62160,
+      0,
+      0,
+      0
+    ],
+    "utility": [
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41450,
+      42450,
+      43450,
+      44350,
+      45350,
+      46350,
+      47430
+    ],
+    "military": [],
+    "internal": [
+      30450,
+      350,
+      350,
+      350,
+      250,
+      250,
+      150,
+      0,
+      3152,
+      3151
+    ]
+  },
+  "type": "Multipurpose"
+}

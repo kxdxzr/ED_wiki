@@ -1,0 +1,71 @@
+{
+  "id": 23,
+  "fdname": "Vulture",
+  "name": "Vulture",
+  "stype": "co",
+  "cost": 4670100,
+  "retail": 4925620,
+  "class": 1,
+  "topspd": 210,
+  "bstspd": 340,
+  "mnv": 5,
+  "shields": 240,
+  "armour": 160,
+  "mass": 230,
+  "fwdacc": 39.55,
+  "revacc": 29.88,
+  "latacc": 19.98,
+  "minthrust": 90.476,
+  "boostcost": 16,
+  "boostint": 4.5,
+  "pitch": 42,
+  "yaw": 17,
+  "roll": 110,
+  "pitchacc": 180,
+  "yawacc": 90,
+  "rollacc": 200,
+  "minpitch": 35,
+  "heatcap": 237,
+  "heatdismin": 1.87,
+  "heatdismax": 35.63,
+  "fuelcost": 50,
+  "fuelreserve": 0.57,
+  "hardness": 55,
+  "masslock": 10,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      3
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      4,
+      5,
+      4,
+      3,
+      5,
+      4,
+      3
+    ],
+    "military": [
+      5
+    ],
+    "internal": [
+      5,
+      4,
+      2,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "type": "Combat"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": 88140,
+    "mtype": "hexgg",
+    "name": "Guardian Gauss Cannon",
+    "fdname": "Hpt_Guardian_GaussCannon_Fixed_Small",
+    "rating": "D",
+    "class": 1,
+    "cost": 167250,
+    "mass": 2,
+    "integ": 40,
+    "pwrdraw": 1.91,
+    "boottime": 0,
+    "ammoclip": 1,
+    "ammomax": 80,
+    "ammocost": 75
+  },
+  {
+    "id": 88220,
+    "mtype": "hexgg",
+    "name": "Guardian Gauss Cannon",
+    "fdname": "Hpt_Guardian_GaussCannon_Fixed_Medium",
+    "rating": "B",
+    "class": 2,
+    "cost": 543800,
+    "mass": 4,
+    "integ": 42,
+    "pwrdraw": 2.61,
+    "boottime": 0,
+    "ammoclip": 1,
+    "ammomax": 80,
+    "ammocost": 75
+  }
+]

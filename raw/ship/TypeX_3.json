@@ -1,0 +1,119 @@
+{
+  "id": 13,
+  "fdname": "TypeX_3",
+  "name": "Alliance Challenger",
+  "stype": "co",
+  "cost": 29561170,
+  "retail": 30472250,
+  "class": 2,
+  "topspd": 200,
+  "bstspd": 310,
+  "mnv": 4,
+  "shields": 220,
+  "armour": 300,
+  "mass": 450,
+  "fwdacc": 31.65,
+  "revacc": 25.94,
+  "latacc": 20.09,
+  "minthrust": 65,
+  "boostcost": 19,
+  "boostint": 6,
+  "pitch": 35,
+  "yaw": 16,
+  "roll": 90,
+  "pitchacc": 120,
+  "yawacc": 50,
+  "rollacc": 120,
+  "minpitch": 32,
+  "heatcap": 316,
+  "heatdismin": 2.87,
+  "heatdismax": 51.4,
+  "fuelcost": 50,
+  "fuelreserve": 0.77,
+  "hardness": 65,
+  "masslock": 13,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      6,
+      5,
+      5,
+      6,
+      4,
+      4
+    ],
+    "military": [
+      4,
+      4,
+      4
+    ],
+    "internal": [
+      6,
+      6,
+      3,
+      3,
+      2,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      62160,
+      62160,
+      0,
+      0,
+      0,
+      0
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41650,
+      42650,
+      43550,
+      44550,
+      45650,
+      46450,
+      47430
+    ],
+    "military": [
+      0,
+      0,
+      0
+    ],
+    "internal": [
+      550,
+      30650,
+      250,
+      250,
+      0,
+      0,
+      3152
+    ]
+  },
+  "type": "Combat"
+}

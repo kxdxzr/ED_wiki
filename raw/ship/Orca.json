@@ -1,0 +1,107 @@
+{
+  "id": 51,
+  "fdname": "Orca",
+  "name": "Orca",
+  "stype": "pa",
+  "cost": 47792090,
+  "retail": 48539890,
+  "class": 3,
+  "topspd": 300,
+  "bstspd": 380,
+  "mnv": 1,
+  "shields": 220,
+  "armour": 220,
+  "mass": 290,
+  "fwdacc": 29.66,
+  "revacc": 25.08,
+  "latacc": 19.95,
+  "minthrust": 66.667,
+  "boostcost": 16,
+  "boostint": 4,
+  "pitch": 25,
+  "yaw": 18,
+  "roll": 55,
+  "pitchacc": 220,
+  "yawacc": 110,
+  "rollacc": 240,
+  "minpitch": 20,
+  "heatcap": 262,
+  "heatdismin": 2.3,
+  "heatdismax": 42.68,
+  "fuelcost": 50,
+  "fuelreserve": 0.79,
+  "hardness": 55,
+  "masslock": 15,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      5,
+      6,
+      5,
+      6,
+      5,
+      4,
+      5
+    ],
+    "military": [],
+    "internal": [
+      6,
+      5,
+      5,
+      5,
+      4,
+      3,
+      2,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41550,
+      42650,
+      43550,
+      44650,
+      45550,
+      46450,
+      47530
+    ],
+    "military": [],
+    "internal": [
+      6650,
+      6450,
+      450,
+      30550,
+      350,
+      0,
+      0,
+      0,
+      3152
+    ]
+  },
+  "type": "Passenger"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 14,
+  "fdname": "Krait_MkII",
+  "name": "Krait Mk II",
+  "stype": "mp",
+  "cost": 44152080,
+  "retail": 45814210,
+  "class": 2,
+  "topspd": 240,
+  "bstspd": 330,
+  "mnv": 3,
+  "shields": 220,
+  "armour": 220,
+  "mass": 320,
+  "fwdacc": 28.01,
+  "revacc": 18.04,
+  "latacc": 15.12,
+  "minthrust": 62.3,
+  "boostcost": 13,
+  "boostint": 4.5,
+  "pitch": 31,
+  "yaw": 10,
+  "roll": 90,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 200,
+  "minpitch": 26,
+  "heatcap": 300,
+  "heatdismin": 2.68,
+  "heatdismax": 52.05,
+  "fuelcost": 50,
+  "fuelreserve": 0.63,
+  "hardness": 55,
+  "masslock": 16,
+  "crew": 3,
+  "slots": {
+    "hardpoint": [
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      7,
+      6,
+      5,
+      4,
+      7,
+      6,
+      5
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      6,
+      6,
+      5,
+      5,
+      4,
+      3,
+      3,
+      2,
+      1
+    ]
+  },
+  "type": "Multipurpose"
+}

@@ -1,0 +1,125 @@
+{
+  "id": 3,
+  "fdname": "Empire_Trader",
+  "name": "Imperial Clipper",
+  "stype": "mp",
+  "cost": 21035250,
+  "retail": 22295860,
+  "class": 3,
+  "topspd": 300,
+  "bstspd": 380,
+  "mnv": 5,
+  "shields": 200,
+  "armour": 270,
+  "mass": 350,
+  "fwdacc": 24.74,
+  "revacc": 20.05,
+  "latacc": 10.1,
+  "minthrust": 60,
+  "boostcost": 19,
+  "boostint": 4.5,
+  "pitch": 40,
+  "yaw": 18,
+  "roll": 80,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 220,
+  "minpitch": 30,
+  "heatcap": 304,
+  "heatdismin": 2.63,
+  "heatdismax": 46.8,
+  "fuelcost": 50,
+  "fuelreserve": 0.74,
+  "hardness": 60,
+  "masslock": 12,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      3,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      6,
+      5,
+      5,
+      6,
+      5,
+      5
+    ],
+    "military": [],
+    "internal": [
+      7,
+      7,
+      6,
+      4,
+      4,
+      3,
+      3,
+      2,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41650,
+      42650,
+      43550,
+      44550,
+      45650,
+      46550,
+      47530
+    ],
+    "military": [],
+    "internal": [
+      0,
+      650,
+      30650,
+      350,
+      0,
+      0,
+      0,
+      150,
+      0,
+      3152
+    ]
+  },
+  "slotnames": {
+    "internal": [
+      "Slot00_Size7",
+      "Slot01_Size7",
+      "Slot02_Size6",
+      "Slot03_Size4",
+      "Slot04_Size4",
+      "Slot05_Size3",
+      "Slot06_Size3",
+      "Slot07_Size2",
+      "Slot08_Size2",
+      "Slot09_Size1"
+    ]
+  },
+  "type": "Multipurpose"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 88299,
+    "mtype": "hextp",
+    "name": "Guardian Nanite Torpedo Pylon",
+    "fdname": "Hpt_ATVentDisruptorPylon_Fixed_Medium",
+    "class": 2,
+    "cost": 843170,
+    "mass": 3,
+    "integ": 50,
+    "pwrdraw": 0.4,
+    "boottime": 0,
+    "ammoclip": 1,
+    "ammomax": 64,
+    "ammocost": 15000
+  },
+  {
+    "id": 88399,
+    "mtype": "hextp",
+    "name": "Guardian Nanite Torpedo Pylon",
+    "fdname": "Hpt_ATVentDisruptorPylon_Fixed_Large",
+    "class": 3,
+    "cost": 1627420,
+    "mass": 5,
+    "integ": 80,
+    "pwrdraw": 0.7,
+    "boottime": 0,
+    "ammoclip": 1,
+    "ammomax": 128,
+    "ammocost": 15000
+  }
+]

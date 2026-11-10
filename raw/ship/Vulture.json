@@ -1,0 +1,116 @@
+{
+  "id": 23,
+  "fdname": "Vulture",
+  "name": "Vulture",
+  "stype": "co",
+  "cost": 4670100,
+  "retail": 4925620,
+  "class": 1,
+  "topspd": 210,
+  "bstspd": 340,
+  "mnv": 5,
+  "shields": 240,
+  "armour": 160,
+  "mass": 230,
+  "fwdacc": 39.55,
+  "revacc": 29.88,
+  "latacc": 19.98,
+  "minthrust": 90.476,
+  "boostcost": 16,
+  "boostint": 4.5,
+  "pitch": 42,
+  "yaw": 17,
+  "roll": 110,
+  "pitchacc": 180,
+  "yawacc": 90,
+  "rollacc": 200,
+  "minpitch": 35,
+  "heatcap": 237,
+  "heatdismin": 1.87,
+  "heatdismax": 35.63,
+  "fuelcost": 50,
+  "fuelreserve": 0.57,
+  "hardness": 55,
+  "masslock": 10,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      3
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      4,
+      5,
+      4,
+      3,
+      5,
+      4,
+      3
+    ],
+    "military": [
+      5
+    ],
+    "internal": [
+      5,
+      4,
+      2,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41450,
+      42550,
+      43450,
+      44350,
+      45550,
+      46450,
+      47330
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      30550,
+      350,
+      0,
+      0,
+      0,
+      3152,
+      3151
+    ]
+  },
+  "slotnames": {
+    "internal": [
+      "Slot01_Size5",
+      "Slot02_Size4",
+      "Slot03_Size2",
+      "Slot05_Size1",
+      "Slot06_Size1",
+      "Slot07_Size1",
+      "Slot08_Size1"
+    ]
+  },
+  "type": "Combat"
+}

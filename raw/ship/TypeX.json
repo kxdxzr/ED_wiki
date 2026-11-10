@@ -1,0 +1,115 @@
+{
+  "id": 9,
+  "fdname": "TypeX",
+  "name": "Alliance Chieftain",
+  "stype": "co",
+  "cost": 18603850,
+  "retail": 19382250,
+  "class": 2,
+  "topspd": 230,
+  "bstspd": 330,
+  "mnv": 4,
+  "shields": 200,
+  "armour": 280,
+  "mass": 400,
+  "fwdacc": 37.84,
+  "revacc": 25.84,
+  "latacc": 20.01,
+  "minthrust": 65.217,
+  "boostcost": 19,
+  "boostint": 6,
+  "pitch": 38,
+  "yaw": 16,
+  "roll": 90,
+  "pitchacc": 170,
+  "yawacc": 60,
+  "rollacc": 150,
+  "minpitch": 32,
+  "heatcap": 289,
+  "heatdismin": 2.6,
+  "heatdismax": 46.5,
+  "fuelcost": 50,
+  "fuelreserve": 0.77,
+  "hardness": 65,
+  "masslock": 13,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      6,
+      5,
+      5,
+      6,
+      4,
+      4
+    ],
+    "military": [
+      4,
+      4,
+      4
+    ],
+    "internal": [
+      6,
+      5,
+      4,
+      2,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      62160,
+      0,
+      62160,
+      0,
+      0,
+      0
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41650,
+      42650,
+      43550,
+      44550,
+      45650,
+      46450,
+      47430
+    ],
+    "military": [
+      0,
+      0,
+      0
+    ],
+    "internal": [
+      550,
+      30550,
+      350,
+      0,
+      0,
+      3152
+    ]
+  },
+  "type": "Combat"
+}

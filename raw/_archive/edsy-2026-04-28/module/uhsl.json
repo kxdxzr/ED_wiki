@@ -1,0 +1,32 @@
+[
+  {
+    "id": 52090,
+    "mtype": "uhsl",
+    "name": "Heat Sink Launcher",
+    "fdname": "Hpt_HeatSinkLauncher_Turret_Tiny",
+    "class": 0,
+    "cost": 3500,
+    "mass": 1.3,
+    "integ": 45,
+    "pwrdraw": 0.2,
+    "boottime": 0,
+    "ammoclip": 1,
+    "ammomax": 2,
+    "ammocost": 25
+  },
+  {
+    "id": 52091,
+    "mtype": "uhsl",
+    "name": "Caustic Sink Launcher",
+    "fdname": "Hpt_CausticSinkLauncher_Turret_Tiny",
+    "class": 0,
+    "cost": 50000,
+    "mass": 1.7,
+    "integ": 45,
+    "pwrdraw": 0.6,
+    "boottime": 0,
+    "ammoclip": 1,
+    "ammomax": 5,
+    "ammocost": 10
+  }
+]

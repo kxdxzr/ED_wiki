@@ -1,0 +1,72 @@
+{
+  "id": 28,
+  "fdname": "Viper_MkIV",
+  "name": "Viper Mk IV",
+  "stype": "co",
+  "cost": 290680,
+  "retail": 437930,
+  "class": 1,
+  "topspd": 270,
+  "bstspd": 340,
+  "mnv": 3,
+  "shields": 150,
+  "armour": 150,
+  "mass": 190,
+  "fwdacc": 53.84,
+  "revacc": 30.14,
+  "latacc": 24.97,
+  "minthrust": 64.815,
+  "boostcost": 10,
+  "boostint": 5,
+  "pitch": 30,
+  "yaw": 12,
+  "roll": 90,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 220,
+  "minpitch": 25,
+  "heatcap": 209,
+  "heatdismin": 1.82,
+  "heatdismax": 28.98,
+  "fuelcost": 50,
+  "fuelreserve": 0.46,
+  "hardness": 35,
+  "masslock": 7,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0
+    ],
+    "component": [
+      1,
+      4,
+      4,
+      4,
+      2,
+      3,
+      3,
+      4
+    ],
+    "military": [
+      3
+    ],
+    "internal": [
+      4,
+      4,
+      3,
+      2,
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  "type": "Combat"
+}

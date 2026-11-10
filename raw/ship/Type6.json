@@ -1,0 +1,116 @@
+{
+  "id": 32,
+  "fdname": "Type6",
+  "name": "Type-6 Transporter",
+  "stype": "fr",
+  "cost": 858010,
+  "retail": 1045950,
+  "class": 2,
+  "topspd": 220,
+  "bstspd": 350,
+  "mnv": 3,
+  "shields": 125,
+  "armour": 180,
+  "mass": 155,
+  "fwdacc": 20.1,
+  "revacc": 14.96,
+  "latacc": 15.07,
+  "minthrust": 40.909,
+  "boostcost": 10,
+  "boostint": 4,
+  "pitch": 30,
+  "yaw": 17,
+  "roll": 100,
+  "pitchacc": 220,
+  "yawacc": 110,
+  "rollacc": 240,
+  "minpitch": 23,
+  "heatcap": 179,
+  "heatdismin": 1.7,
+  "heatdismax": 24.55,
+  "fuelcost": 50,
+  "fuelreserve": 0.39,
+  "hardness": 35,
+  "masslock": 8,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      3,
+      4,
+      4,
+      2,
+      3,
+      2,
+      4
+    ],
+    "military": [],
+    "internal": [
+      6,
+      5,
+      5,
+      4,
+      4,
+      3,
+      2,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41350,
+      42450,
+      43450,
+      44250,
+      45350,
+      46250,
+      47430
+    ],
+    "military": [],
+    "internal": [
+      0,
+      450,
+      450,
+      350,
+      350,
+      30350,
+      150,
+      0,
+      3152
+    ]
+  },
+  "slotnames": {
+    "internal": [
+      "Slot00_Size6",
+      "Slot01_Size5",
+      "Slot02_Size5",
+      "Slot03_Size4",
+      "Slot04_Size4",
+      "Slot05_Size3",
+      "Slot06_Size2",
+      "Slot07_Size2",
+      "Slot08_Size1"
+    ]
+  },
+  "type": "Freighter"
+}

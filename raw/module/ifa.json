@@ -1,0 +1,47 @@
+[
+  {
+    "id": 3150,
+    "mtype": "ifa",
+    "cost": 4500,
+    "name": "Standard Docking Computer",
+    "class": 1,
+    "rating": "E",
+    "integ": 10,
+    "pwrdraw": 0.39,
+    "boottime": 3,
+    "limit": "ifa_dc",
+    "fdid": 128049549,
+    "fdname": "Int_DockingComputer_Standard",
+    "eddbid": 890
+  },
+  {
+    "id": 3152,
+    "mtype": "ifa",
+    "cost": 9120,
+    "name": "Supercruise Assist",
+    "class": 1,
+    "rating": "E",
+    "integ": 10,
+    "pwrdraw": 0.3,
+    "boottime": 3,
+    "limit": "ifa_sc",
+    "fdid": 128932273,
+    "fdname": "Int_SuperCruiseAssist",
+    "eddbid": 1809
+  },
+  {
+    "id": 3151,
+    "mtype": "ifa",
+    "cost": 13510,
+    "name": "Advanced Docking Computer",
+    "class": 1,
+    "rating": "E",
+    "integ": 10,
+    "pwrdraw": 0.45,
+    "boottime": 3,
+    "limit": "ifa_dc",
+    "fdid": 128935155,
+    "fdname": "Int_DockingComputer_Advanced",
+    "eddbid": 1810
+  }
+]

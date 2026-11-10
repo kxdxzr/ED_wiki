@@ -1,0 +1,106 @@
+{
+  "id": 12,
+  "fdname": "Mamba",
+  "name": "Mamba",
+  "stype": "co",
+  "cost": 55434290,
+  "retail": 55867040,
+  "class": 2,
+  "topspd": 310,
+  "bstspd": 380,
+  "mnv": 3,
+  "shields": 270,
+  "armour": 230,
+  "mass": 250,
+  "minthrust": 77.42,
+  "boostcost": 16,
+  "boostint": 5,
+  "pitch": 30,
+  "yaw": 10,
+  "roll": 75,
+  "pitchacc": 180,
+  "yawacc": 90,
+  "rollacc": 200,
+  "minpitch": 27,
+  "heatcap": 165,
+  "heatdismin": 2.05,
+  "heatdismax": 41.63,
+  "fuelcost": 50,
+  "fuelreserve": 0.5,
+  "hardness": 70,
+  "masslock": 12,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      4,
+      3,
+      3,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      5,
+      4,
+      4,
+      6,
+      4,
+      3
+    ],
+    "military": [],
+    "internal": [
+      5,
+      4,
+      3,
+      2,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41650,
+      42550,
+      43450,
+      44450,
+      45650,
+      46450,
+      47330
+    ],
+    "military": [],
+    "internal": [
+      450,
+      30450,
+      250,
+      0,
+      0,
+      3152
+    ]
+  },
+  "type": "Combat"
+}

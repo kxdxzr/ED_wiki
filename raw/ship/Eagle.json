@@ -1,0 +1,99 @@
+{
+  "id": 21,
+  "fdname": "Eagle",
+  "name": "Eagle",
+  "stype": "co",
+  "cost": 7490,
+  "retail": 44800,
+  "class": 1,
+  "topspd": 240,
+  "bstspd": 350,
+  "mnv": 7,
+  "shields": 80,
+  "armour": 40,
+  "mass": 50,
+  "fwdacc": 43.97,
+  "revacc": 29.97,
+  "latacc": 29.86,
+  "minthrust": 75,
+  "boostcost": 8,
+  "boostint": 4.5,
+  "pitch": 50,
+  "yaw": 18,
+  "roll": 120,
+  "pitchacc": 220,
+  "yawacc": 110,
+  "rollacc": 240,
+  "minpitch": 40,
+  "heatcap": 165,
+  "heatdismin": 1.38,
+  "heatdismax": 21.48,
+  "fuelcost": 50,
+  "fuelreserve": 0.34,
+  "hardness": 28,
+  "masslock": 6,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      1,
+      1,
+      1
+    ],
+    "utility": [
+      0
+    ],
+    "component": [
+      1,
+      2,
+      3,
+      3,
+      1,
+      2,
+      2,
+      2
+    ],
+    "military": [
+      2
+    ],
+    "internal": [
+      3,
+      2,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      62160,
+      62160,
+      0
+    ],
+    "utility": [
+      0
+    ],
+    "component": [
+      40131,
+      41240,
+      42350,
+      43350,
+      44150,
+      45250,
+      46250,
+      47230
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      30350,
+      150,
+      0,
+      0,
+      -3152,
+      -3151
+    ]
+  },
+  "type": "Combat"
+}

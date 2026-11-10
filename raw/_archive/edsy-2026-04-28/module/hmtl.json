@@ -1,0 +1,87 @@
+[
+  {
+    "id": 81141,
+    "mtype": "hmtl",
+    "name": "Abrasion Blaster",
+    "rating": "D",
+    "class": 1,
+    "cost": 9700,
+    "mass": 2,
+    "integ": 40,
+    "pwrdraw": 0.34,
+    "boottime": 0
+  },
+  {
+    "id": 81143,
+    "mtype": "hmtl",
+    "name": "Abrasion Blaster",
+    "rating": "D",
+    "class": 1,
+    "cost": 27480,
+    "mass": 2,
+    "integ": 40,
+    "pwrdraw": 0.47,
+    "boottime": 0
+  },
+  {
+    "id": 81140,
+    "mtype": "hmtl",
+    "name": "Mining Laser",
+    "fdname": "Hpt_MiningLaser_Fixed_Small",
+    "rating": "D",
+    "class": 1,
+    "cost": 6800,
+    "mass": 2,
+    "integ": 40,
+    "pwrdraw": 0.5,
+    "boottime": 0
+  },
+  {
+    "id": 81142,
+    "mtype": "hmtl",
+    "name": "Mining Laser",
+    "rating": "D",
+    "class": 1,
+    "cost": 9400,
+    "mass": 2,
+    "integ": 40,
+    "pwrdraw": 0.5,
+    "boottime": 0
+  },
+  {
+    "id": 81240,
+    "mtype": "hmtl",
+    "name": "Mining Laser",
+    "rating": "D",
+    "class": 2,
+    "cost": 22580,
+    "mass": 2,
+    "integ": 51,
+    "pwrdraw": 0.75,
+    "boottime": 0
+  },
+  {
+    "id": 81242,
+    "mtype": "hmtl",
+    "name": "Mining Laser",
+    "rating": "D",
+    "class": 2,
+    "cost": 32580,
+    "mass": 2,
+    "integ": 51,
+    "pwrdraw": 0.75,
+    "boottime": 0
+  },
+  {
+    "id": 81144,
+    "mtype": "hmtl",
+    "name": "Mining Lance Beam Laser",
+    "rating": "D",
+    "class": 1,
+    "cost": 33860,
+    "mass": 2,
+    "integ": 40,
+    "pwrdraw": 0.7,
+    "boottime": 0
+  }
+]

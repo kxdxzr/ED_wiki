@@ -1,0 +1,17 @@
+[
+  {
+    "id": 53090,
+    "mtype": "upd",
+    "name": "Point Defence",
+    "fdname": "Hpt_PlasmaPointDefence_Turret_Tiny",
+    "class": 0,
+    "cost": 18550,
+    "mass": 0.5,
+    "integ": 30,
+    "pwrdraw": 0.2,
+    "boottime": 0,
+    "ammoclip": 12,
+    "ammomax": 10000,
+    "ammocost": 1
+  }
+]

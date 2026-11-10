@@ -1,0 +1,11 @@
+[
+  {
+    "id": 49180,
+    "mtype": "cch",
+    "name": "Cargo Hatch",
+    "fdname": "ModularCargoBayDoor",
+    "class": 1,
+    "cost": 0,
+    "pwrdraw": 0.6
+  }
+]

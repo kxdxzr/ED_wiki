@@ -1,0 +1,103 @@
+{
+  "id": 2,
+  "fdname": "CobraMkIII",
+  "name": "Cobra Mk III",
+  "stype": "mp",
+  "cost": 186260,
+  "retail": 349720,
+  "class": 1,
+  "topspd": 280,
+  "bstspd": 400,
+  "mnv": 5,
+  "shields": 80,
+  "armour": 120,
+  "mass": 180,
+  "fwdacc": 35.03,
+  "revacc": 25.16,
+  "latacc": 20.02,
+  "minthrust": 50,
+  "boostcost": 10,
+  "boostint": 5,
+  "pitch": 40,
+  "yaw": 10,
+  "roll": 100,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 220,
+  "minpitch": 30,
+  "heatcap": 225,
+  "heatdismin": 1.92,
+  "heatdismax": 30.63,
+  "fuelcost": 50,
+  "fuelreserve": 0.49,
+  "hardness": 35,
+  "masslock": 8,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0
+    ],
+    "component": [
+      1,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3,
+      4
+    ],
+    "military": [],
+    "internal": [
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      62160,
+      62160,
+      0,
+      0
+    ],
+    "utility": [
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41450,
+      42450,
+      43450,
+      44350,
+      45350,
+      46350,
+      47430
+    ],
+    "military": [],
+    "internal": [
+      350,
+      350,
+      30450,
+      150,
+      0,
+      0,
+      3152,
+      3151
+    ]
+  },
+  "type": "Multipurpose"
+}

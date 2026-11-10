@@ -1,0 +1,67 @@
+[
+  {
+    "id": 54050,
+    "mtype": "usb",
+    "name": "Shield Booster",
+    "fdname": "Hpt_ShieldBooster_Size0_Class1",
+    "rating": "E",
+    "class": 0,
+    "cost": 10000,
+    "mass": 0.5,
+    "integ": 25,
+    "pwrdraw": 0.2,
+    "boottime": 0
+  },
+  {
+    "id": 54040,
+    "mtype": "usb",
+    "name": "Shield Booster",
+    "fdname": "Hpt_ShieldBooster_Size0_Class2",
+    "rating": "D",
+    "class": 0,
+    "cost": 23000,
+    "mass": 1,
+    "integ": 35,
+    "pwrdraw": 0.5,
+    "boottime": 0
+  },
+  {
+    "id": 54030,
+    "mtype": "usb",
+    "name": "Shield Booster",
+    "fdname": "Hpt_ShieldBooster_Size0_Class3",
+    "rating": "C",
+    "class": 0,
+    "cost": 53000,
+    "mass": 2,
+    "integ": 40,
+    "pwrdraw": 0.7,
+    "boottime": 0
+  },
+  {
+    "id": 54020,
+    "mtype": "usb",
+    "name": "Shield Booster",
+    "fdname": "Hpt_ShieldBooster_Size0_Class4",
+    "rating": "B",
+    "class": 0,
+    "cost": 122000,
+    "mass": 3,
+    "integ": 45,
+    "pwrdraw": 1,
+    "boottime": 0
+  },
+  {
+    "id": 54010,
+    "mtype": "usb",
+    "name": "Shield Booster",
+    "fdname": "Hpt_ShieldBooster_Size0_Class5",
+    "rating": "A",
+    "class": 0,
+    "cost": 281000,
+    "mass": 3.5,
+    "integ": 48,
+    "pwrdraw": 1.2,
+    "boottime": 0
+  }
+]

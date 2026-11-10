@@ -1,0 +1,113 @@
+{
+  "id": 5,
+  "fdname": "Python",
+  "name": "Python",
+  "stype": "mp",
+  "cost": 55316050,
+  "retail": 56978180,
+  "class": 2,
+  "topspd": 230,
+  "bstspd": 300,
+  "mnv": 2,
+  "shields": 260,
+  "armour": 260,
+  "mass": 350,
+  "fwdacc": 29.59,
+  "revacc": 18.02,
+  "latacc": 15.92,
+  "minthrust": 60.87,
+  "boostcost": 23,
+  "boostint": 4.5,
+  "pitch": 29,
+  "yaw": 10,
+  "roll": 90,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 220,
+  "minpitch": 24,
+  "heatcap": 300,
+  "heatdismin": 2.68,
+  "heatdismax": 52.05,
+  "fuelcost": 50,
+  "fuelreserve": 0.83,
+  "hardness": 65,
+  "masslock": 17,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      7,
+      6,
+      5,
+      4,
+      7,
+      6,
+      5
+    ],
+    "military": [],
+    "internal": [
+      6,
+      6,
+      6,
+      5,
+      5,
+      4,
+      3,
+      3,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41750,
+      42650,
+      43550,
+      44450,
+      45750,
+      46650,
+      47530
+    ],
+    "military": [],
+    "internal": [
+      550,
+      550,
+      30650,
+      450,
+      0,
+      0,
+      0,
+      0,
+      150,
+      3152
+    ]
+  },
+  "type": "Multipurpose"
+}

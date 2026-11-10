@@ -1,0 +1,186 @@
+{
+  "id": 38,
+  "fdname": "LakonMiner",
+  "name": "Type-11 Prospector",
+  "stype": "mi",
+  "cost": 66346710,
+  "retail": 67861850,
+  "class": 2,
+  "topspd": 270,
+  "bstspd": 365,
+  "mnv": 2,
+  "shields": 275,
+  "armour": 350,
+  "mass": 320,
+  "minthrust": 70.5,
+  "boostcost": 25,
+  "boostint": 6,
+  "pitch": 25,
+  "yaw": 22,
+  "roll": 37.5,
+  "minpitch": 22,
+  "heatcap": 300,
+  "heatdismin": 2.68,
+  "heatdismax": 52.15,
+  "fuelcost": 50,
+  "fuelreserve": 0.6,
+  "hardness": 58,
+  "masslock": 15,
+  "crew": 3,
+  "slots": {
+    "hardpoint": [
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      5,
+      5,
+      3,
+      7,
+      3,
+      5
+    ],
+    "military": [],
+    "internal": [
+      6,
+      6,
+      6,
+      5,
+      5,
+      5,
+      5,
+      4,
+      3,
+      2,
+      1,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41650,
+      42550,
+      43551,
+      44350,
+      45750,
+      46350,
+      47530
+    ],
+    "military": [],
+    "internal": [
+      550,
+      550,
+      30550,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3151,
+      3152
+    ]
+  },
+  "slotnames": {
+    "hardpoint": [
+      "LargeMiningHardpoint1",
+      "MediumMiningHardpoint1",
+      "MediumMiningHardpoint2",
+      "MediumHardpoint3",
+      "SmallMiningHardpoint1",
+      "SmallHardpoint2",
+      "SmallHardpoint3",
+      "SmallHardpoint4"
+    ],
+    "internal": [
+      "Slot01_Size6",
+      "Slot02_Size6",
+      "Slot03_Size6",
+      "Slot04_Size5",
+      "Slot05_Size5",
+      "LimpetController01",
+      "FighterBay01",
+      "Slot06_Size4",
+      "Slot07_Size3",
+      "Slot08_Size2",
+      "Slot09_Size1",
+      "Slot10_Size1"
+    ]
+  },
+  "reserved": {
+    "hardpoint": [
+      {
+        "hmtl": 1,
+        "hmtm": 1
+      },
+      {
+        "hmtl": 1,
+        "hmtm": 1
+      },
+      {
+        "hmtl": 1,
+        "hmtm": 1
+      },
+      null,
+      {
+        "hmtl": 1,
+        "hmtm": 1
+      }
+    ],
+    "internal": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "iclc": 1,
+        "idlc": 1,
+        "iftlc": 1,
+        "ihblc": 1,
+        "imlc": 1,
+        "iplc": 1,
+        "inlc": 1,
+        "irlc": 1,
+        "islc": 1
+      },
+      {
+        "ifh": 1,
+        "ipvh": 1
+      }
+    ]
+  },
+  "type": "Mining"
+}

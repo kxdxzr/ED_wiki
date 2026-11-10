@@ -1,0 +1,72 @@
+[
+  {
+    "id": 40131,
+    "mtype": "cbh",
+    "name": "Lightweight Alloy",
+    "rating": "C",
+    "class": 1
+  },
+  {
+    "id": 40122,
+    "mtype": "cbh",
+    "name": "Reinforced Alloy",
+    "rating": "B",
+    "class": 1
+  },
+  {
+    "id": 40113,
+    "mtype": "cbh",
+    "name": "Military Grade Composite",
+    "rating": "A",
+    "class": 1
+  },
+  {
+    "id": 40114,
+    "mtype": "cbh",
+    "name": "Mirrored Surface Composite",
+    "rating": "A",
+    "class": 1
+  },
+  {
+    "id": 40115,
+    "mtype": "cbh",
+    "name": "Reactive Surface Composite",
+    "rating": "A",
+    "class": 1
+  },
+  {
+    "id": 40136,
+    "mtype": "cbh",
+    "name": "Mk II Ablative Lightweight Alloy",
+    "rating": "C",
+    "class": 1
+  },
+  {
+    "id": 40127,
+    "mtype": "cbh",
+    "name": "Mk II Ablative Reinforced Alloy",
+    "rating": "B",
+    "class": 1
+  },
+  {
+    "id": 40118,
+    "mtype": "cbh",
+    "name": "Mk II Ablative Military Grade Composite",
+    "rating": "A",
+    "class": 1
+  },
+  {
+    "id": 40119,
+    "mtype": "cbh",
+    "name": "Mk II Ablative Mirrored Surface Composite",
+    "rating": "A",
+    "class": 1
+  },
+  {
+    "id": 40110,
+    "mtype": "cbh",
+    "name": "Mk II Ablative Reactive Surface Composite",
+    "rating": "A",
+    "class": 1
+  }
+]

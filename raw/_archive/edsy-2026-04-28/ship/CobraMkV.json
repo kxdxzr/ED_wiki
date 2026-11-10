@@ -1,0 +1,69 @@
+{
+  "id": 16,
+  "fdname": "CobraMkV",
+  "name": "Cobra Mk V",
+  "stype": "mp",
+  "cost": 1473191,
+  "retail": 1989461,
+  "class": 1,
+  "topspd": 290,
+  "bstspd": 410,
+  "mnv": 5,
+  "shields": 160,
+  "armour": 180,
+  "mass": 150,
+  "minthrust": 79,
+  "boostcost": 10,
+  "boostint": 5,
+  "pitch": 45,
+  "yaw": 33,
+  "roll": 120,
+  "minpitch": 40,
+  "heatcap": 245,
+  "heatdismax": 40.5,
+  "fuelcost": 50,
+  "fuelreserve": 0.49,
+  "hardness": 40,
+  "masslock": 8,
+  "crew": 3,
+  "slots": {
+    "hardpoint": [
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      4,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      5,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3,
+      2,
+      1
+    ]
+  },
+  "type": "Multipurpose"
+}

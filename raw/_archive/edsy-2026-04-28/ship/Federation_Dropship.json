@@ -1,0 +1,76 @@
+{
+  "id": 4,
+  "fdname": "Federation_Dropship",
+  "name": "Federal Dropship",
+  "stype": "co",
+  "cost": 13501480,
+  "retail": 14314210,
+  "class": 2,
+  "topspd": 180,
+  "bstspd": 300,
+  "mnv": 3,
+  "shields": 200,
+  "armour": 300,
+  "mass": 580,
+  "fwdacc": 29.99,
+  "revacc": 20.34,
+  "latacc": 10.19,
+  "minthrust": 55.556,
+  "boostcost": 19,
+  "boostint": 6,
+  "pitch": 30,
+  "yaw": 14,
+  "roll": 80,
+  "pitchacc": 100,
+  "yawacc": 50,
+  "rollacc": 80,
+  "minpitch": 20,
+  "heatcap": 331,
+  "heatdismin": 2.6,
+  "heatdismax": 46.5,
+  "fuelcost": 50,
+  "fuelreserve": 0.83,
+  "hardness": 60,
+  "masslock": 14,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      6,
+      5,
+      5,
+      6,
+      4,
+      4
+    ],
+    "military": [
+      4,
+      4
+    ],
+    "internal": [
+      6,
+      5,
+      5,
+      4,
+      3,
+      3,
+      2,
+      1
+    ]
+  },
+  "type": "Combat"
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "id": 28150,
+    "mtype": "islc",
+    "cost": 1749600,
+    "name": "Research Limpet Controller",
+    "class": 1,
+    "rating": "E",
+    "mass": 1.3,
+    "integ": 20,
+    "pwrdraw": 0.4,
+    "boottime": 0,
+    "maxlimpet": 1,
+    "lpactrng": 5000,
+    "limpettime": 300,
+    "maxspd": 200,
+    "fdid": 128793116,
+    "fdname": "Int_DroneControl_UnkVesselResearch",
+    "eddbid": 1617
+  }
+]

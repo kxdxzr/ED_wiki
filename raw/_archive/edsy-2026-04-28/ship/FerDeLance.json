@@ -1,0 +1,75 @@
+{
+  "id": 24,
+  "fdname": "FerDeLance",
+  "name": "Fer-de-Lance",
+  "stype": "co",
+  "cost": 51126980,
+  "retail": 51567040,
+  "class": 2,
+  "topspd": 260,
+  "bstspd": 350,
+  "mnv": 4,
+  "shields": 300,
+  "armour": 225,
+  "mass": 250,
+  "fwdacc": 29.31,
+  "revacc": 24.34,
+  "latacc": 20.04,
+  "minthrust": 84.615,
+  "boostcost": 19,
+  "boostint": 5,
+  "pitch": 38,
+  "yaw": 12,
+  "roll": 90,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 220,
+  "minpitch": 30,
+  "heatcap": 224,
+  "heatdismin": 2.05,
+  "heatdismax": 41.63,
+  "fuelcost": 50,
+  "fuelreserve": 0.67,
+  "hardness": 70,
+  "masslock": 12,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      4,
+      2,
+      2,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      5,
+      4,
+      4,
+      6,
+      4,
+      3
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      5,
+      4,
+      4,
+      2,
+      1,
+      1
+    ]
+  },
+  "type": "Combat"
+}

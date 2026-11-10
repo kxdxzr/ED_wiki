@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "c082e6cec4c514b4",
+    "type": "split",
+    "children": [
+      {
+        "id": "d186ed6dedb0bf75",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d964e096f964647",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "470b8e00c98b3cd9",
+    "type": "split",
+    "children": [
+      {
+        "id": "13921bdbdc0f788f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc551d575d680fe8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "ffef8ad86a01fa28",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "1c180b1a403ebfa0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4224e0f892c7321d",
+    "type": "split",
+    "children": [
+      {
+        "id": "cd06d76fe1cd618f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ff763e67725f5716",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/bgs-manipulation.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "bgs-manipulation 的反向链接列表"
+            }
+          },
+          {
+            "id": "2b23c292854a1477",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/bgs-manipulation.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "bgs-manipulation 的出链列表"
+            }
+          },
+          {
+            "id": "371dccf49ff5c4b0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "d44b0505e352ef20",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "269876d25d9975a4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/bgs-manipulation.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "bgs-manipulation 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "5d964e096f964647",
+  "lastOpenFiles": [
+    "system_prompt.md",
+    "images.md",
+    "wiki/source-ed-steam-beginner-guide.md",
+    "wiki/powerplay.md.tmp.114156.ee23977c1146",
+    "wiki/colonization.md.tmp.114156.1561defb4954",
+    "CLAUDE.md.tmp.114156.3ba4e7e09767",
+    "wiki/conflict-management.md.tmp.114156.66a336f2d40a",
+    "wiki/bgs-manipulation.md.tmp.114156.b962702b7ca9",
+    "wiki/bgs.md.tmp.114156.85a2582b7890",
+    "wiki/bgs.md.tmp.114156.b75804849fc2",
+    "wiki/ship-operations.md.tmp.114156.538fb8419e1c",
+    "raw/glossary-zh-en.md.tmp.114156.6471b5fb093f",
+    "wiki/engineering.md.tmp.114156.2edba7d92ab9",
+    "audit/steam-guide-coverage.md",
+    "skill/wiki-manager.md",
+    "wiki/engineering.md",
+    "wiki/ships.md",
+    "wiki/anti-xeno.md",
+    "wiki/fleet-carriers.md",
+    "audit/health-check-2026-07-23-r2.md",
+    "audit/new-player-gap-analysis-2.md",
+    "audit/new-player-gap-analysis.md",
+    "audit/health-check-2026-07-23.md",
+    "raw/game_lore.md",
+    "raw/engineering-manifest-5-odyssey.md",
+    "raw/engineering-manifest-4-utilities.md",
+    "raw/engineering-manifest-3-weapons.md",
+    "raw/engineering-manifest-2-optional-internal.md",
+    "raw/engineering-manifest-1-core-internal.md",
+    "wiki/powerplay.md",
+    "raw/glossary-zh-en.md",
+    "raw/engineers-database.md",
+    "wiki/facilities.md",
+    "wiki/factions.md",
+    "wiki/odyssey.md",
+    "wiki/population.md"
+  ]
+}

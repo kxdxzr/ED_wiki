@@ -1,0 +1,37 @@
+[
+  {
+    "id": 13360,
+    "mtype": "iex",
+    "cost": 2000000,
+    "name": "Experimental Weapon Stabiliser",
+    "class": 3,
+    "rating": "F",
+    "mass": 8,
+    "pwrdraw": 0,
+    "powerlock": 1,
+    "limit": "iex",
+    "unlimit": "hex",
+    "unlimitcount": 1,
+    "fdid": 129019260,
+    "fdname": "Int_ExpModuleStabiliser_Size3_Class3",
+    "eddbid": 1836
+  },
+  {
+    "id": 13560,
+    "mtype": "iex",
+    "cost": 4000000,
+    "namekey": 13360,
+    "name": "Experimental Weapon Stabiliser",
+    "class": 5,
+    "rating": "F",
+    "mass": 20,
+    "pwrdraw": 0,
+    "powerlock": 1,
+    "limit": "iex",
+    "unlimit": "hex",
+    "unlimitcount": 2,
+    "fdid": 129019261,
+    "fdname": "Int_ExpModuleStabiliser_Size5_Class3",
+    "eddbid": 1837
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 32151,
+    "mtype": "isrp",
+    "name": "Guardian Shield Reinforcement Package",
+    "fdname": "Int_GuardianShieldReinforcement_Size1_Class1",
+    "rating": "E",
+    "class": 1,
+    "cost": 10000,
+    "mass": 2,
+    "integ": 36,
+    "pwrdraw": 0.35
+  },
+  {
+    "id": 32141,
+    "mtype": "isrp",
+    "name": "Guardian Shield Reinforcement Package",
+    "fdname": "Int_GuardianShieldReinforcement_Size1_Class2",
+    "rating": "D",
+    "class": 1,
+    "cost": 30000,
+    "mass": 1,
+    "integ": 36,
+    "pwrdraw": 0.46
+  },
+  {
+    "id": 32251,
+    "mtype": "isrp",
+    "name": "Guardian Shield Reinforcement Package",
+    "fdname": "Int_GuardianShieldReinforcement_Size2_Class1",
+    "rating": "E",
+    "class": 2,
+    "cost": 24000,
+    "mass": 4,
+    "integ": 36,
+    "pwrdraw": 0.56
+  },
+  {
+    "id": 32241,
+    "mtype": "isrp",
+    "name": "Guardian Shield Reinforcement Package",
+    "fdname": "Int_GuardianShieldReinforcement_Size2_Class2",
+    "rating": "D",
+    "class": 2,
+    "cost": 72000,
+    "mass": 2,
+    "integ": 36,
+    "pwrdraw": 0.67
+  },
+  {
+    "id": 32351,
+    "mtype": "isrp",
+    "name": "Guardian Shield Reinforcement Package",
+    "fdname": "Int_GuardianShieldReinforcement_Size3_Class1",
+    "rating": "E",
+    "class": 3,
+    "cost": 57600,
+    "mass": 8,
+    "integ": 36,
+    "pwrdraw": 0.74
+  },
+  {
+    "id": 32341,
+    "mtype": "isrp",
+    "name": "Guardian Shield Reinforcement Package",
+    "fdname": "Int_GuardianShieldReinforcement_Size3_Class2",
+    "rating": "D",
+    "class": 3,
+    "cost": 172800,
+    "mass": 4,
+    "integ": 36,
+    "pwrdraw": 0.84
+  },
+  {
+    "id": 32451,
+    "mtype": "isrp",
+    "name": "Guardian Shield Reinforcement Package",
+    "fdname": "Int_GuardianShieldReinforcement_Size4_Class1",
+    "rating": "E",
+    "class": 4,
+    "cost": 138240,
+    "mass": 16,
+    "integ": 36,
+    "pwrdraw": 0.95
+  },
+  {
+    "id": 32441,
+    "mtype": "isrp",
+    "name": "Guardian Shield Reinforcement Package",
+    "fdname": "Int_GuardianShieldReinforcement_Size4_Class2",
+    "rating": "D",
+    "class": 4,
+    "cost": 414720,
+    "mass": 8,
+    "integ": 36,
+    "pwrdraw": 1.05
+  },
+  {
+    "id": 32551,
+    "mtype": "isrp",
+    "name": "Guardian Shield Reinforcement Package",
+    "fdname": "Int_GuardianShieldReinforcement_Size5_Class1",
+    "rating": "E",
+    "class": 5,
+    "cost": 331780,
+    "mass": 32,
+    "integ": 36,
+    "pwrdraw": 1.16
+  },
+  {
+    "id": 32541,
+    "mtype": "isrp",
+    "name": "Guardian Shield Reinforcement Package",
+    "fdname": "Int_GuardianShieldReinforcement_Size5_Class2",
+    "rating": "D",
+    "class": 5,
+    "cost": 995330,
+    "mass": 16,
+    "integ": 36,
+    "pwrdraw": 1.26
+  }
+]

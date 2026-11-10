@@ -1,0 +1,639 @@
+---
+tags: [entity, modules, outfitting, optional]
+type: entity
+---
+
+# 可选内部模块 (Optional Internals)
+
+[[modules]] · [[modules-core]] · [[modules-optional]] · [[modules-weapons]] · [[modules-utility]]
+
+## 概述
+
+可选内部模块占用内部槽位，用于护盾、货舱、燃料、维修、无人机、客舱、车库与机库等。内部槽位数量与级别因船体而异，是配装时最主要的取舍空间。
+
+本页共收录 **477 个变体 / 27 个类型**。数值为 EDSY stock 数据，工程改造后数值请用 EDSY 配船器计算。
+
+## Shield Generator（isg）— 55 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最优质量 (t) | 最优护盾 (%) | 动能抗性 | 热能抗性 | 爆炸抗性 |
+|------|------|------|------|------|------|------|------|------|------|------|
+| Shield Generator | 1 | E | 300 | 1.3 | 0.72 | 25.0 | 80.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 1 | D | 1,240 | 0.5 | 0.96 | 25.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 1 | C | 5,140 | 1.3 | 1.20 | 25.0 | 100.0% | 40.0% | -20.0% | 50.0% |
+| Bi-Weave Shield Generator | 1 | C | 7,710 | 1.3 | 1.20 | 25.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 1 | A | 88,075 | 1.3 | 1.68 | 25.0 | 120.0% | 40.0% | -20.0% | 50.0% |
+| Prismatic Shield Generator | 1 | A | 132,200 | 2.6 | 2.52 | 25.0 | 150.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 2 | E | 1,980 | 2.5 | 0.90 | 55.0 | 80.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 2 | D | 5,930 | 1.0 | 1.20 | 55.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 2 | C | 17,800 | 2.5 | 1.50 | 55.0 | 100.0% | 40.0% | -20.0% | 50.0% |
+| Bi-Weave Shield Generator | 2 | C | 26,710 | 2.5 | 1.50 | 55.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 2 | B | 53,410 | 4.0 | 1.80 | 55.0 | 110.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 2 | A | 160,220 | 2.5 | 2.10 | 55.0 | 120.0% | 40.0% | -20.0% | 50.0% |
+| Prismatic Shield Generator | 2 | A | 240,340 | 5.0 | 3.15 | 55.0 | 150.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 3 | E | 6,270 | 5.0 | 1.08 | 165.0 | 80.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 3 | D | 18,810 | 2.0 | 1.44 | 165.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 3 | C | 56,440 | 5.0 | 1.80 | 165.0 | 100.0% | 40.0% | -20.0% | 50.0% |
+| Bi-Weave Shield Generator | 3 | C | 84,650 | 5.0 | 1.80 | 165.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 3 | B | 169,300 | 8.0 | 2.16 | 165.0 | 110.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 3 | A | 507,910 | 5.0 | 2.52 | 165.0 | 120.0% | 40.0% | -20.0% | 50.0% |
+| Prismatic Shield Generator | 3 | A | 761,870 | 10.0 | 3.78 | 165.0 | 150.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 4 | E | 19,880 | 10.0 | 1.32 | 285.0 | 80.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 4 | D | 59,630 | 4.0 | 1.76 | 285.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 4 | C | 178,900 | 10.0 | 2.20 | 285.0 | 100.0% | 40.0% | -20.0% | 50.0% |
+| Bi-Weave Shield Generator | 4 | C | 268,350 | 10.0 | 2.20 | 285.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 4 | B | 536,690 | 16.0 | 2.64 | 285.0 | 110.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 4 | A | 1,610,080 | 10.0 | 3.08 | 285.0 | 120.0% | 40.0% | -20.0% | 50.0% |
+| Prismatic Shield Generator | 4 | A | 2,415,120 | 20.0 | 4.62 | 285.0 | 150.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 5 | E | 63,010 | 20.0 | 1.56 | 405.0 | 80.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 5 | D | 189,040 | 8.0 | 2.08 | 405.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 5 | C | 567,110 | 20.0 | 2.60 | 405.0 | 100.0% | 40.0% | -20.0% | 50.0% |
+| Bi-Weave Shield Generator | 5 | C | 850,660 | 20.0 | 2.60 | 405.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 5 | B | 1,701,320 | 32.0 | 3.12 | 405.0 | 110.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 5 | A | 5,103,950 | 20.0 | 3.64 | 405.0 | 120.0% | 40.0% | -20.0% | 50.0% |
+| Prismatic Shield Generator | 5 | A | 7,655,930 | 40.0 | 5.46 | 405.0 | 150.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 6 | E | 199,750 | 40.0 | 1.86 | 540.0 | 80.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 6 | D | 599,240 | 16.0 | 2.48 | 540.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 6 | C | 1,797,730 | 40.0 | 3.10 | 540.0 | 100.0% | 40.0% | -20.0% | 50.0% |
+| Bi-Weave Shield Generator | 6 | C | 2,696,590 | 40.0 | 3.10 | 540.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 6 | B | 5,393,180 | 64.0 | 3.72 | 540.0 | 110.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 6 | A | 16,179,530 | 40.0 | 4.34 | 540.0 | 120.0% | 40.0% | -20.0% | 50.0% |
+| Prismatic Shield Generator | 6 | A | 24,269,300 | 80.0 | 6.51 | 540.0 | 150.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 7 | E | 633,200 | 80.0 | 2.10 | 1,060.0 | 80.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 7 | D | 1,899,600 | 32.0 | 2.80 | 1,060.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 7 | C | 5,698,790 | 80.0 | 3.50 | 1,060.0 | 100.0% | 40.0% | -20.0% | 50.0% |
+| Bi-Weave Shield Generator | 7 | C | 8,548,190 | 80.0 | 3.50 | 1,060.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 7 | B | 17,096,370 | 128.0 | 4.20 | 1,060.0 | 110.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 7 | A | 51,289,110 | 80.0 | 4.90 | 1,060.0 | 120.0% | 40.0% | -20.0% | 50.0% |
+| Prismatic Shield Generator | 7 | A | 76,933,670 | 160.0 | 7.35 | 1,060.0 | 150.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 8 | E | 2,007,240 | 160.0 | 2.40 | 1,800.0 | 80.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 8 | D | 6,021,720 | 64.0 | 3.20 | 1,800.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 8 | C | 18,065,170 | 160.0 | 4.00 | 1,800.0 | 100.0% | 40.0% | -20.0% | 50.0% |
+| Bi-Weave Shield Generator | 8 | C | 27,097,750 | 160.0 | 4.00 | 1,800.0 | 90.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 8 | B | 54,195,500 | 256.0 | 4.80 | 1,800.0 | 110.0% | 40.0% | -20.0% | 50.0% |
+| Shield Generator | 8 | A | 162,586,490 | 160.0 | 5.60 | 1,800.0 | 120.0% | 40.0% | -20.0% | 50.0% |
+| Prismatic Shield Generator | 8 | A | 243,879,730 | 320.0 | 8.40 | 1,800.0 | 150.0% | 40.0% | -20.0% | 50.0% |
+
+## Shield Cell Bank（iscb）— 40 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 护盾恢复/秒 | 持续 (s) | 总弹药 |
+|------|------|------|------|------|------|------|------|------|
+| Shield Cell Bank | 1 | E | 520 | 1.3 | 0.41 | 12.0 | 1.0 | 3 |
+| Shield Cell Bank | 1 | D | 1,290 | 0.5 | 0.55 | 16.0 | 1.0 | 1 |
+| Shield Cell Bank | 1 | C | 3,230 | 1.3 | 0.69 | 20.0 | 1.0 | 2 |
+| Shield Cell Bank | 1 | B | 8,080 | 2.0 | 0.83 | 24.0 | 1.0 | 3 |
+| Shield Cell Bank | 1 | A | 20,200 | 1.3 | 0.97 | 28.0 | 1.0 | 2 |
+| Shield Cell Bank | 2 | E | 1,450 | 2.5 | 0.50 | 14.0 | 1.5 | 4 |
+| Shield Cell Bank | 2 | D | 3,620 | 1.0 | 0.67 | 18.0 | 1.5 | 2 |
+| Shield Cell Bank | 2 | C | 9,050 | 2.5 | 0.84 | 23.0 | 1.5 | 3 |
+| Shield Cell Bank | 2 | B | 22,620 | 4.0 | 1.01 | 28.0 | 1.5 | 4 |
+| Shield Cell Bank | 2 | A | 56,550 | 2.5 | 1.18 | 32.0 | 1.5 | 3 |
+| Shield Cell Bank | 3 | E | 4,050 | 5.0 | 0.61 | 17.0 | 2.3 | 4 |
+| Shield Cell Bank | 3 | D | 10,130 | 2.0 | 0.82 | 23.0 | 2.3 | 2 |
+| Shield Cell Bank | 3 | C | 25,330 | 5.0 | 1.02 | 29.0 | 2.3 | 3 |
+| Shield Cell Bank | 3 | B | 63,330 | 8.0 | 1.22 | 35.0 | 2.3 | 4 |
+| Shield Cell Bank | 3 | A | 158,330 | 5.0 | 1.43 | 41.0 | 2.3 | 3 |
+| Shield Cell Bank | 4 | E | 11,350 | 10.0 | 0.74 | 20.0 | 3.4 | 4 |
+| Shield Cell Bank | 4 | D | 28,370 | 4.0 | 0.98 | 26.0 | 3.4 | 2 |
+| Shield Cell Bank | 4 | C | 70,930 | 10.0 | 1.23 | 33.0 | 3.4 | 3 |
+| Shield Cell Bank | 4 | B | 177,330 | 16.0 | 1.48 | 39.0 | 3.4 | 4 |
+| Shield Cell Bank | 4 | A | 443,330 | 10.0 | 1.72 | 46.0 | 3.4 | 3 |
+| Shield Cell Bank | 5 | E | 31,780 | 20.0 | 0.90 | 21.0 | 5.1 | 4 |
+| Shield Cell Bank | 5 | D | 79,440 | 8.0 | 1.20 | 28.0 | 5.1 | 2 |
+| Shield Cell Bank | 5 | C | 198,610 | 20.0 | 1.50 | 35.0 | 5.1 | 3 |
+| Shield Cell Bank | 5 | B | 496,530 | 32.0 | 1.80 | 41.0 | 5.1 | 4 |
+| Shield Cell Bank | 5 | A | 1,241,320 | 20.0 | 2.10 | 48.0 | 5.1 | 3 |
+| Shield Cell Bank | 6 | E | 88,980 | 40.0 | 1.06 | 20.0 | 7.6 | 5 |
+| Shield Cell Bank | 6 | D | 222,440 | 16.0 | 1.42 | 26.0 | 7.6 | 3 |
+| Shield Cell Bank | 6 | C | 556,110 | 40.0 | 1.77 | 33.0 | 7.6 | 4 |
+| Shield Cell Bank | 6 | B | 1,390,280 | 64.0 | 2.12 | 39.0 | 7.6 | 5 |
+| Shield Cell Bank | 6 | A | 3,475,690 | 40.0 | 2.48 | 46.0 | 7.6 | 4 |
+| Shield Cell Bank | 7 | E | 249,140 | 80.0 | 1.24 | 24.0 | 11.4 | 5 |
+| Shield Cell Bank | 7 | D | 622,840 | 32.0 | 1.66 | 32.0 | 11.4 | 3 |
+| Shield Cell Bank | 7 | C | 1,557,110 | 80.0 | 2.07 | 41.0 | 11.4 | 4 |
+| Shield Cell Bank | 7 | B | 3,892,770 | 128.0 | 2.48 | 49.0 | 11.4 | 5 |
+| Shield Cell Bank | 7 | A | 9,731,930 | 80.0 | 2.90 | 57.0 | 11.4 | 4 |
+| Shield Cell Bank | 8 | E | 697,580 | 160.0 | 1.44 | 28.0 | 17.1 | 5 |
+| Shield Cell Bank | 8 | D | 1,743,960 | 64.0 | 1.92 | 37.0 | 17.1 | 3 |
+| Shield Cell Bank | 8 | C | 4,359,900 | 160.0 | 2.40 | 47.0 | 17.1 | 4 |
+| Shield Cell Bank | 8 | B | 10,899,760 | 256.0 | 2.88 | 56.0 | 17.1 | 5 |
+| Shield Cell Bank | 8 | A | 27,249,390 | 160.0 | 3.36 | 65.0 | 17.1 | 4 |
+
+## Auto Field-Maintenance Unit（iafmu）— 40 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 功耗 (MW) | 维修容量 | 维修速率 |
+|------|------|------|------|------|------|------|
+| Auto Field-Maintenance Unit | 1 | E | 10,000 | 0.54 | 1,000 | 0.012 |
+| Auto Field-Maintenance Unit | 1 | D | 30,000 | 0.72 | 900 | 0.016 |
+| Auto Field-Maintenance Unit | 1 | C | 90,000 | 0.90 | 1,000 | 0.020 |
+| Auto Field-Maintenance Unit | 1 | B | 270,000 | 1.04 | 1,200 | 0.023 |
+| Auto Field-Maintenance Unit | 1 | A | 810,000 | 1.26 | 1,100 | 0.028 |
+| Auto Field-Maintenance Unit | 2 | E | 18,000 | 0.68 | 2,300 | 0.012 |
+| Auto Field-Maintenance Unit | 2 | D | 54,000 | 0.90 | 2,100 | 0.016 |
+| Auto Field-Maintenance Unit | 2 | C | 162,000 | 1.13 | 2,300 | 0.020 |
+| Auto Field-Maintenance Unit | 2 | B | 486,000 | 1.29 | 2,800 | 0.023 |
+| Auto Field-Maintenance Unit | 2 | A | 1,458,000 | 1.58 | 2,500 | 0.028 |
+| Auto Field-Maintenance Unit | 3 | E | 32,400 | 0.81 | 3,600 | 0.012 |
+| Auto Field-Maintenance Unit | 3 | D | 97,200 | 1.08 | 3,200 | 0.016 |
+| Auto Field-Maintenance Unit | 3 | C | 291,600 | 1.35 | 3,600 | 0.020 |
+| Auto Field-Maintenance Unit | 3 | B | 874,800 | 1.55 | 4,300 | 0.023 |
+| Auto Field-Maintenance Unit | 3 | A | 2,624,400 | 1.89 | 4,000 | 0.028 |
+| Auto Field-Maintenance Unit | 4 | E | 58,320 | 0.99 | 4,900 | 0.012 |
+| Auto Field-Maintenance Unit | 4 | D | 174,960 | 1.32 | 4,400 | 0.016 |
+| Auto Field-Maintenance Unit | 4 | C | 524,880 | 1.65 | 4,900 | 0.020 |
+| Auto Field-Maintenance Unit | 4 | B | 1,574,640 | 1.90 | 5,900 | 0.023 |
+| Auto Field-Maintenance Unit | 4 | A | 4,723,920 | 2.31 | 5,400 | 0.028 |
+| Auto Field-Maintenance Unit | 5 | E | 104,980 | 1.17 | 6,100 | 0.012 |
+| Auto Field-Maintenance Unit | 5 | D | 314,930 | 1.56 | 5,500 | 0.016 |
+| Auto Field-Maintenance Unit | 5 | C | 944,780 | 1.95 | 6,100 | 0.020 |
+| Auto Field-Maintenance Unit | 5 | B | 2,834,350 | 2.24 | 7,300 | 0.023 |
+| Auto Field-Maintenance Unit | 5 | A | 8,503,060 | 2.73 | 6,700 | 0.028 |
+| Auto Field-Maintenance Unit | 6 | E | 188,960 | 1.40 | 7,400 | 0.012 |
+| Auto Field-Maintenance Unit | 6 | D | 566,870 | 1.86 | 6,700 | 0.016 |
+| Auto Field-Maintenance Unit | 6 | C | 1,700,610 | 2.33 | 7,400 | 0.020 |
+| Auto Field-Maintenance Unit | 6 | B | 5,101,830 | 2.67 | 8,900 | 0.023 |
+| Auto Field-Maintenance Unit | 6 | A | 15,305,500 | 3.26 | 8,100 | 0.028 |
+| Auto Field-Maintenance Unit | 7 | E | 340,120 | 1.58 | 8,700 | 0.012 |
+| Auto Field-Maintenance Unit | 7 | D | 1,020,370 | 2.10 | 7,800 | 0.016 |
+| Auto Field-Maintenance Unit | 7 | C | 3,061,100 | 2.63 | 8,700 | 0.020 |
+| Auto Field-Maintenance Unit | 7 | B | 9,183,300 | 3.02 | 10,400 | 0.023 |
+| Auto Field-Maintenance Unit | 7 | A | 27,549,900 | 3.68 | 9,600 | 0.028 |
+| Auto Field-Maintenance Unit | 8 | E | 612,220 | 1.80 | 10,000 | 0.012 |
+| Auto Field-Maintenance Unit | 8 | D | 1,836,660 | 2.40 | 9,000 | 0.016 |
+| Auto Field-Maintenance Unit | 8 | C | 5,509,980 | 3.00 | 10,000 | 0.020 |
+| Auto Field-Maintenance Unit | 8 | B | 16,529,940 | 3.45 | 12,000 | 0.023 |
+| Auto Field-Maintenance Unit | 8 | A | 49,589,820 | 4.20 | 11,000 | 0.028 |
+
+## Guardian Shield Reinforcement（isrp）— 10 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 护盾强化 |
+|------|------|------|------|------|------|------|
+| Guardian Shield Reinforcement Package | 1 | E | 10,000 | 2.0 | 0.35 | 44.0 |
+| Guardian Shield Reinforcement Package | 1 | D | 30,000 | 1.0 | 0.46 | 61.0 |
+| Guardian Shield Reinforcement Package | 2 | E | 24,000 | 4.0 | 0.56 | 83.0 |
+| Guardian Shield Reinforcement Package | 2 | D | 72,000 | 2.0 | 0.67 | 105.0 |
+| Guardian Shield Reinforcement Package | 3 | E | 57,600 | 8.0 | 0.74 | 127.0 |
+| Guardian Shield Reinforcement Package | 3 | D | 172,800 | 4.0 | 0.84 | 143.0 |
+| Guardian Shield Reinforcement Package | 4 | E | 138,240 | 16.0 | 0.95 | 165.0 |
+| Guardian Shield Reinforcement Package | 4 | D | 414,720 | 8.0 | 1.05 | 182.0 |
+| Guardian Shield Reinforcement Package | 5 | E | 331,780 | 32.0 | 1.16 | 198.0 |
+| Guardian Shield Reinforcement Package | 5 | D | 995,330 | 16.0 | 1.26 | 215.0 |
+
+## Hull Reinforcement Package（ihrp）— 20 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 船体强化 | 动能抗性 | 热能抗性 | 爆炸抗性 |
+|------|------|------|------|------|------|------|------|------|
+| Hull Reinforcement Package | 1 | E | 5,000 | 2.0 | 80.0 | 0.5% | 0.5% | 0.5% |
+| Guardian Hull Reinforcement Package | 1 | E | 10,000 | 2.0 | 100.0 | — | 2.0% | — |
+| Hull Reinforcement Package | 1 | D | 15,000 | 1.0 | 110.0 | 0.5% | 0.5% | 0.5% |
+| Guardian Hull Reinforcement Package | 1 | D | 30,000 | 1.0 | 138.0 | — | 2.0% | — |
+| Hull Reinforcement Package | 2 | E | 12,000 | 4.0 | 150.0 | 1.0% | 1.0% | 1.0% |
+| Guardian Hull Reinforcement Package | 2 | E | 24,000 | 4.0 | 188.0 | — | 2.0% | — |
+| Hull Reinforcement Package | 2 | D | 36,000 | 2.0 | 190.0 | 1.0% | 1.0% | 1.0% |
+| Guardian Hull Reinforcement Package | 2 | D | 72,000 | 2.0 | 238.0 | — | 2.0% | — |
+| Hull Reinforcement Package | 3 | E | 28,000 | 8.0 | 230.0 | 1.5% | 1.5% | 1.5% |
+| Guardian Hull Reinforcement Package | 3 | E | 57,600 | 8.0 | 288.0 | — | 2.0% | — |
+| Hull Reinforcement Package | 3 | D | 84,000 | 4.0 | 260.0 | 1.5% | 1.5% | 1.5% |
+| Guardian Hull Reinforcement Package | 3 | D | 172,800 | 4.0 | 325.0 | — | 2.0% | — |
+| Hull Reinforcement Package | 4 | E | 65,000 | 16.0 | 300.0 | 2.0% | 2.0% | 2.0% |
+| Guardian Hull Reinforcement Package | 4 | E | 138,240 | 16.0 | 375.0 | — | 2.0% | — |
+| Hull Reinforcement Package | 4 | D | 195,000 | 8.0 | 330.0 | 2.0% | 2.0% | 2.0% |
+| Guardian Hull Reinforcement Package | 4 | D | 414,720 | 8.0 | 413.0 | — | 2.0% | — |
+| Hull Reinforcement Package | 5 | E | 150,000 | 32.0 | 360.0 | 2.5% | 2.5% | 2.5% |
+| Guardian Hull Reinforcement Package | 5 | E | 331,780 | 32.0 | 450.0 | — | 2.0% | — |
+| Hull Reinforcement Package | 5 | D | 450,000 | 16.0 | 390.0 | 2.5% | 2.5% | 2.5% |
+| Guardian Hull Reinforcement Package | 5 | D | 995,330 | 16.0 | 488.0 | — | 2.0% | — |
+
+## Module Reinforcement Package（imrp）— 20 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 模块保护 (%) |
+|------|------|------|------|------|------|
+| Module Reinforcement Package | 1 | E | 5,000 | 2.0 | 30.0% |
+| Guardian Module Reinforcement Package | 1 | E | 10,000 | 2.0 | 30.0% |
+| Module Reinforcement Package | 1 | D | 15,000 | 1.0 | 60.0% |
+| Guardian Module Reinforcement Package | 1 | D | 30,000 | 1.0 | 60.0% |
+| Module Reinforcement Package | 2 | E | 12,000 | 4.0 | 30.0% |
+| Guardian Module Reinforcement Package | 2 | E | 24,000 | 4.0 | 30.0% |
+| Module Reinforcement Package | 2 | D | 36,000 | 2.0 | 60.0% |
+| Guardian Module Reinforcement Package | 2 | D | 72,000 | 2.0 | 60.0% |
+| Module Reinforcement Package | 3 | E | 28,000 | 8.0 | 30.0% |
+| Guardian Module Reinforcement Package | 3 | E | 57,600 | 8.0 | 30.0% |
+| Module Reinforcement Package | 3 | D | 84,000 | 4.0 | 60.0% |
+| Guardian Module Reinforcement Package | 3 | D | 172,800 | 4.0 | 60.0% |
+| Module Reinforcement Package | 4 | E | 65,000 | 16.0 | 30.0% |
+| Guardian Module Reinforcement Package | 4 | E | 138,240 | 16.0 | 30.0% |
+| Module Reinforcement Package | 4 | D | 195,000 | 8.0 | 60.0% |
+| Guardian Module Reinforcement Package | 4 | D | 414,720 | 8.0 | 60.0% |
+| Module Reinforcement Package | 5 | E | 150,000 | 32.0 | 30.0% |
+| Guardian Module Reinforcement Package | 5 | E | 331,780 | 32.0 | 30.0% |
+| Module Reinforcement Package | 5 | D | 450,000 | 16.0 | 60.0% |
+| Guardian Module Reinforcement Package | 5 | D | 995,330 | 16.0 | 60.0% |
+
+## Meta-Alloy Hull Reinforcement（imahrp）— 10 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 船体强化 | 腐蚀抗性 |
+|------|------|------|------|------|------|------|
+| Meta Alloy Hull Reinforcement Package | 1 | E | 7,500 | 2.0 | 72.0 | 3.0% |
+| Meta Alloy Hull Reinforcement Package | 1 | D | 22,500 | 1.0 | 99.0 | 3.0% |
+| Meta Alloy Hull Reinforcement Package | 2 | E | 18,000 | 4.0 | 135.0 | 3.0% |
+| Meta Alloy Hull Reinforcement Package | 2 | D | 54,000 | 2.0 | 171.0 | 3.0% |
+| Meta Alloy Hull Reinforcement Package | 3 | E | 42,000 | 8.0 | 207.0 | 3.0% |
+| Meta Alloy Hull Reinforcement Package | 3 | D | 126,000 | 4.0 | 234.0 | 3.0% |
+| Meta Alloy Hull Reinforcement Package | 4 | E | 97,500 | 16.0 | 270.0 | 3.0% |
+| Meta Alloy Hull Reinforcement Package | 4 | D | 292,500 | 8.0 | 297.0 | 3.0% |
+| Meta Alloy Hull Reinforcement Package | 5 | E | 225,000 | 32.0 | 324.0 | 3.0% |
+| Meta Alloy Hull Reinforcement Package | 5 | D | 675,000 | 16.0 | 351.0 | 3.0% |
+
+## Fuel Scoop（ifs）— 40 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 功耗 (MW) | 汲取速率 (t/s) |
+|------|------|------|------|------|------|
+| Fuel Scoop | 1 | E | 310 | 0.14 | 0.018 |
+| Fuel Scoop | 1 | D | 1,290 | 0.18 | 0.024 |
+| Fuel Scoop | 1 | C | 5,140 | 0.23 | 0.030 |
+| Fuel Scoop | 1 | B | 20,570 | 0.28 | 0.036 |
+| Fuel Scoop | 1 | A | 82,270 | 0.32 | 0.042 |
+| Fuel Scoop | 2 | E | 1,070 | 0.17 | 0.032 |
+| Fuel Scoop | 2 | D | 4,450 | 0.22 | 0.043 |
+| Fuel Scoop | 2 | C | 17,800 | 0.28 | 0.054 |
+| Fuel Scoop | 2 | B | 71,210 | 0.34 | 0.065 |
+| Fuel Scoop | 2 | A | 284,840 | 0.39 | 0.075 |
+| Fuel Scoop | 3 | E | 3,390 | 0.20 | 0.075 |
+| Fuel Scoop | 3 | D | 14,110 | 0.27 | 0.100 |
+| Fuel Scoop | 3 | C | 56,440 | 0.34 | 0.126 |
+| Fuel Scoop | 3 | B | 225,740 | 0.41 | 0.151 |
+| Fuel Scoop | 3 | A | 902,950 | 0.48 | 0.176 |
+| Fuel Scoop | 4 | E | 10,730 | 0.25 | 0.147 |
+| Fuel Scoop | 4 | D | 44,720 | 0.33 | 0.196 |
+| Fuel Scoop | 4 | C | 178,900 | 0.41 | 0.245 |
+| Fuel Scoop | 4 | B | 715,590 | 0.49 | 0.294 |
+| Fuel Scoop | 4 | A | 2,862,360 | 0.57 | 0.342 |
+| Fuel Scoop | 5 | E | 34,030 | 0.30 | 0.247 |
+| Fuel Scoop | 5 | D | 141,780 | 0.40 | 0.330 |
+| Fuel Scoop | 5 | C | 567,110 | 0.50 | 0.412 |
+| Fuel Scoop | 5 | B | 2,268,420 | 0.60 | 0.494 |
+| Fuel Scoop | 5 | A | 9,073,690 | 0.70 | 0.577 |
+| Fuel Scoop | 6 | E | 107,860 | 0.35 | 0.376 |
+| Fuel Scoop | 6 | D | 449,430 | 0.47 | 0.502 |
+| Fuel Scoop | 6 | C | 1,797,730 | 0.59 | 0.627 |
+| Fuel Scoop | 6 | B | 7,190,900 | 0.71 | 0.752 |
+| Fuel Scoop | 6 | A | 28,763,610 | 0.83 | 0.878 |
+| Fuel Scoop | 7 | E | 341,930 | 0.41 | 0.534 |
+| Fuel Scoop | 7 | D | 1,424,700 | 0.55 | 0.712 |
+| Fuel Scoop | 7 | C | 5,698,790 | 0.69 | 0.890 |
+| Fuel Scoop | 7 | B | 22,795,160 | 0.83 | 1.068 |
+| Fuel Scoop | 7 | A | 91,180,640 | 0.97 | 1.245 |
+| Fuel Scoop | 8 | E | 1,083,910 | 0.48 | 0.720 |
+| Fuel Scoop | 8 | D | 4,516,290 | 0.64 | 0.960 |
+| Fuel Scoop | 8 | C | 18,065,170 | 0.80 | 1.200 |
+| Fuel Scoop | 8 | B | 72,260,660 | 0.96 | 1.440 |
+| Fuel Scoop | 8 | A | 289,042,640 | 1.12 | 1.680 |
+
+## Guardian FSD Booster（ifsdb）— 5 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 跳跃加成 (ly) |
+|------|------|------|------|------|------|------|
+| Guardian Frame Shift Drive Booster | 1 | H | 405,020 | 1.3 | 0.75 | 4.0 |
+| Guardian Frame Shift Drive Booster | 2 | H | 810,520 | 1.3 | 0.98 | 6.0 |
+| Guardian Frame Shift Drive Booster | 3 | H | 1,620,430 | 1.3 | 1.27 | 7.8 |
+| Guardian Frame Shift Drive Booster | 4 | H | 3,245,010 | 1.3 | 1.65 | 9.3 |
+| Guardian Frame Shift Drive Booster | 5 | H | 6,483,100 | 1.3 | 2.14 | 10.5 |
+
+## Detailed Surface Scanner（iss）— 1 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 探测器半径 |
+|------|------|------|------|------|
+| Detailed Surface Scanner | 1 | I | 250,000 | 20 |
+
+## Cargo Rack（icr）— 17 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 容量 (t) |
+|------|------|------|------|------|
+| Cargo Rack (Cap: 2) | 1 | E | 1,000 | 2 |
+| Anti-Corrosion Cargo Rack (Cap: 1) | 1 | E | 6,250 | 1 |
+| Anti-Corrosion Cargo Rack (Cap: 2) | 1 | F | 12,560 | 2 |
+| Anti-Corrosion Cargo Rack (Cap: 4) | 2 | E | — | 4 |
+| Cargo Rack (Cap: 4) | 2 | E | 3,250 | 4 |
+| Cargo Rack (Cap: 8) | 3 | E | 10,560 | 8 |
+| Cargo Rack (Cap: 16) | 4 | E | 34,330 | 16 |
+| Anti-Corrosion Cargo Rack (Cap: 16) | 4 | E | 94,330 | 16 |
+| Anti-Corrosion Cargo Rack (Cap: 32) | 5 | E | 0 | 32 |
+| Cargo Rack (Cap: 32) | 5 | E | 111,570 | 32 |
+| Anti-Corrosion Cargo Rack (Cap: 64) | 6 | E | 0 | 64 |
+| Cargo Rack (Cap: 64) | 6 | E | 362,590 | 64 |
+| Mk II Cargo Rack (Cap: 96) | 6 | D | 587,400 | 96 |
+| Cargo Rack (Cap: 128) | 7 | E | 1,178,420 | 128 |
+| Mk II Cargo Rack (Cap: 192) | 7 | D | 1,958,680 | 192 |
+| Cargo Rack (Cap: 256) | 8 | E | 3,829,870 | 256 |
+| Mk II Cargo Rack (Cap: 384) | 8 | D | 4,929,320 | 384 |
+
+## Refinery（ir）— 20 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 功耗 (MW) | 精炼仓位数 |
+|------|------|------|------|------|------|
+| Refinery | 1 | E | 6,000 | 0.14 | 1 |
+| Refinery | 1 | D | 18,000 | 0.18 | 1 |
+| Refinery | 1 | C | 54,000 | 0.23 | 2 |
+| Refinery | 1 | B | 162,000 | 0.28 | 3 |
+| Refinery | 1 | A | 486,000 | 0.32 | 4 |
+| Refinery | 2 | E | 12,600 | 0.17 | 2 |
+| Refinery | 2 | D | 37,800 | 0.22 | 3 |
+| Refinery | 2 | C | 113,400 | 0.28 | 4 |
+| Refinery | 2 | B | 340,200 | 0.34 | 5 |
+| Refinery | 2 | A | 1,020,600 | 0.39 | 6 |
+| Refinery | 3 | E | 26,460 | 0.20 | 3 |
+| Refinery | 3 | D | 79,380 | 0.27 | 4 |
+| Refinery | 3 | C | 238,140 | 0.34 | 6 |
+| Refinery | 3 | B | 714,420 | 0.41 | 7 |
+| Refinery | 3 | A | 2,143,260 | 0.48 | 8 |
+| Refinery | 4 | E | 55,570 | 0.25 | 4 |
+| Refinery | 4 | D | 166,700 | 0.33 | 5 |
+| Refinery | 4 | C | 500,090 | 0.41 | 7 |
+| Refinery | 4 | B | 1,500,280 | 0.49 | 9 |
+| Refinery | 4 | A | 4,500,850 | 0.57 | 10 |
+
+## Frame Shift Drive Interdictor（ifsdi）— 20 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 拦截距离 (km) | 角度限制 (°) |
+|------|------|------|------|------|------|------|------|
+| Frame Shift Drive Interdictor | 1 | E | 12,000 | 1.3 | 0.14 | 3.0 | 50 |
+| Frame Shift Drive Interdictor | 1 | D | 36,000 | 0.5 | 0.18 | 4.0 | 50 |
+| Frame Shift Drive Interdictor | 1 | C | 108,000 | 1.3 | 0.23 | 5.0 | 50 |
+| Frame Shift Drive Interdictor | 1 | B | 324,000 | 2.0 | 0.28 | 6.0 | 50 |
+| Frame Shift Drive Interdictor | 1 | A | 972,000 | 1.3 | 0.32 | 7.0 | 50 |
+| Frame Shift Drive Interdictor | 2 | E | 33,600 | 2.5 | 0.17 | 6.0 | 50 |
+| Frame Shift Drive Interdictor | 2 | D | 100,800 | 1.0 | 0.22 | 7.0 | 50 |
+| Frame Shift Drive Interdictor | 2 | C | 302,400 | 2.5 | 0.28 | 8.0 | 50 |
+| Frame Shift Drive Interdictor | 2 | B | 907,200 | 4.0 | 0.34 | 9.0 | 50 |
+| Frame Shift Drive Interdictor | 2 | A | 2,721,600 | 2.5 | 0.39 | 10.0 | 50 |
+| Frame Shift Drive Interdictor | 3 | E | 94,080 | 5.0 | 0.20 | 9.0 | 50 |
+| Frame Shift Drive Interdictor | 3 | D | 282,240 | 2.0 | 0.27 | 10.0 | 50 |
+| Frame Shift Drive Interdictor | 3 | C | 846,720 | 5.0 | 0.34 | 11.0 | 50 |
+| Frame Shift Drive Interdictor | 3 | B | 2,540,160 | 8.0 | 0.41 | 12.0 | 50 |
+| Frame Shift Drive Interdictor | 3 | A | 7,620,480 | 5.0 | 0.48 | 13.0 | 50 |
+| Frame Shift Drive Interdictor | 4 | E | 263,420 | 10.0 | 0.25 | 12.0 | 50 |
+| Frame Shift Drive Interdictor | 4 | D | 790,270 | 4.0 | 0.33 | 13.0 | 50 |
+| Frame Shift Drive Interdictor | 4 | C | 2,370,820 | 10.0 | 0.41 | 14.0 | 50 |
+| Frame Shift Drive Interdictor | 4 | B | 7,112,450 | 16.0 | 0.49 | 15.0 | 50 |
+| Frame Shift Drive Interdictor | 4 | A | 21,337,340 | 10.0 | 0.57 | 16.0 | 50 |
+
+## Experimental Weapon Stabiliser（iex）— 2 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 稳定上限 |
+|------|------|------|------|------|------|------|
+| Experimental Weapon Stabiliser | 3 | F | 2,000,000 | 8.0 | 0.00 | 1 |
+| Experimental Weapon Stabiliser | 5 | F | 4,000,000 | 20.0 | 0.00 | 2 |
+
+## Collector Limpet Controller（iclc）— 20 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 多目标速度 (m/s) |
+|------|------|------|------|------|------|------|------|------|------|------|
+| Collector Limpet Controller | 1 | E | 600 | 0.5 | 0.14 | 1 | 800 | 300 | 200 | 60 |
+| Collector Limpet Controller | 1 | D | 1,200 | 0.5 | 0.18 | 1 | 600 | 600 | 200 | 60 |
+| Collector Limpet Controller | 1 | C | 2,400 | 1.3 | 0.23 | 1 | 1,000 | 510 | 200 | 60 |
+| Collector Limpet Controller | 1 | B | 4,800 | 2.0 | 0.28 | 1 | 1,400 | 420 | 200 | 60 |
+| Collector Limpet Controller | 1 | A | 9,600 | 2.0 | 0.32 | 1 | 1,200 | 720 | 200 | 60 |
+| Collector Limpet Controller | 3 | E | 5,400 | 2.0 | 0.20 | 2 | 880 | 300 | 200 | 60 |
+| Collector Limpet Controller | 3 | D | 10,800 | 2.0 | 0.27 | 2 | 660 | 600 | 200 | 60 |
+| Collector Limpet Controller | 3 | C | 21,600 | 5.0 | 0.34 | 2 | 1,100 | 510 | 200 | 60 |
+| Collector Limpet Controller | 3 | B | 43,200 | 8.0 | 0.41 | 2 | 1,540 | 420 | 200 | 60 |
+| Collector Limpet Controller | 3 | A | 86,400 | 8.0 | 0.48 | 2 | 1,320 | 720 | 200 | 60 |
+| Collector Limpet Controller | 5 | E | 48,600 | 8.0 | 0.30 | 3 | 1,040 | 300 | 200 | 60 |
+| Collector Limpet Controller | 5 | D | 97,200 | 8.0 | 0.40 | 3 | 780 | 600 | 200 | 60 |
+| Collector Limpet Controller | 5 | C | 194,400 | 20.0 | 0.50 | 3 | 1,300 | 510 | 200 | 60 |
+| Collector Limpet Controller | 5 | B | 388,800 | 32.0 | 0.60 | 3 | 1,820 | 420 | 200 | 60 |
+| Collector Limpet Controller | 5 | A | 777,600 | 32.0 | 0.70 | 3 | 1,560 | 720 | 200 | 60 |
+| Collector Limpet Controller | 7 | E | 437,400 | 32.0 | 0.41 | 4 | 1,360 | 300 | 200 | 60 |
+| Collector Limpet Controller | 7 | D | 874,800 | 32.0 | 0.55 | 4 | 1,020 | 600 | 200 | 60 |
+| Collector Limpet Controller | 7 | C | 1,749,600 | 80.0 | 0.69 | 4 | 1,700 | 510 | 200 | 60 |
+| Collector Limpet Controller | 7 | B | 3,499,200 | 128.0 | 0.83 | 4 | 2,380 | 420 | 200 | 60 |
+| Collector Limpet Controller | 7 | A | 6,998,400 | 128.0 | 0.97 | 4 | 2,040 | 720 | 200 | 60 |
+
+## Prospector Limpet Controller（iplc）— 20 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 最大速度 (m/s) | 采矿加成 (x) |
+|------|------|------|------|------|------|------|------|------|------|
+| Prospector Limpet Controller | 1 | E | 600 | 1.3 | 0.18 | 1 | 3,000 | 200 | 1.0 |
+| Prospector Limpet Controller | 1 | D | 1,200 | 0.5 | 0.14 | 1 | 4,000 | 200 | 2.0 |
+| Prospector Limpet Controller | 1 | C | 2,400 | 1.3 | 0.23 | 1 | 5,000 | 200 | 2.5 |
+| Prospector Limpet Controller | 1 | B | 4,800 | 2.0 | 0.32 | 1 | 6,000 | 200 | 3.0 |
+| Prospector Limpet Controller | 1 | A | 9,600 | 1.3 | 0.28 | 1 | 7,000 | 200 | 3.5 |
+| Prospector Limpet Controller | 3 | E | 5,400 | 5.0 | 0.27 | 2 | 3,300 | 200 | 1.0 |
+| Prospector Limpet Controller | 3 | D | 10,800 | 2.0 | 0.20 | 2 | 4,400 | 200 | 2.0 |
+| Prospector Limpet Controller | 3 | C | 21,600 | 5.0 | 0.34 | 2 | 5,500 | 200 | 2.5 |
+| Prospector Limpet Controller | 3 | B | 43,200 | 8.0 | 0.48 | 2 | 6,600 | 200 | 3.0 |
+| Prospector Limpet Controller | 3 | A | 86,400 | 5.0 | 0.41 | 2 | 7,700 | 200 | 3.5 |
+| Prospector Limpet Controller | 5 | E | 48,600 | 20.0 | 0.40 | 4 | 3,900 | 200 | 1.0 |
+| Prospector Limpet Controller | 5 | D | 97,200 | 8.0 | 0.30 | 4 | 5,200 | 200 | 2.0 |
+| Prospector Limpet Controller | 5 | C | 194,400 | 20.0 | 0.50 | 4 | 6,500 | 200 | 2.5 |
+| Prospector Limpet Controller | 5 | B | 388,800 | 32.0 | 0.72 | 4 | 7,800 | 200 | 3.0 |
+| Prospector Limpet Controller | 5 | A | 777,600 | 20.0 | 0.60 | 4 | 9,100 | 200 | 3.5 |
+| Prospector Limpet Controller | 7 | E | 437,400 | 80.0 | 0.55 | 8 | 5,100 | 200 | 1.0 |
+| Prospector Limpet Controller | 7 | D | 874,800 | 32.0 | 0.41 | 8 | 6,800 | 200 | 2.0 |
+| Prospector Limpet Controller | 7 | C | 1,749,600 | 80.0 | 0.69 | 8 | 8,500 | 200 | 2.5 |
+| Prospector Limpet Controller | 7 | B | 3,499,200 | 128.0 | 0.97 | 8 | 10,200 | 200 | 3.0 |
+| Prospector Limpet Controller | 7 | A | 6,998,400 | 80.0 | 0.83 | 8 | 11,900 | 200 | 3.5 |
+
+## Repair Limpet Controller（irlc）— 20 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 维修容量 |
+|------|------|------|------|------|------|------|------|------|------|------|
+| Repair Limpet Controller | 1 | E | 600 | 1.3 | 0.18 | 1 | 600 | 300 | 200 | 60 |
+| Repair Limpet Controller | 1 | D | 1,200 | 0.5 | 0.14 | 1 | 800 | 300 | 200 | 60 |
+| Repair Limpet Controller | 1 | C | 2,400 | 1.3 | 0.23 | 1 | 1,000 | 300 | 200 | 60 |
+| Repair Limpet Controller | 1 | B | 4,800 | 2.0 | 0.32 | 1 | 1,200 | 300 | 200 | 60 |
+| Repair Limpet Controller | 1 | A | 9,600 | 1.3 | 0.28 | 1 | 1,400 | 300 | 200 | 60 |
+| Repair Limpet Controller | 3 | E | 5,400 | 5.0 | 0.27 | 2 | 660 | 300 | 200 | 180 |
+| Repair Limpet Controller | 3 | D | 10,800 | 2.0 | 0.20 | 2 | 880 | 300 | 200 | 180 |
+| Repair Limpet Controller | 3 | C | 21,600 | 5.0 | 0.34 | 2 | 1,100 | 300 | 200 | 180 |
+| Repair Limpet Controller | 3 | B | 43,200 | 8.0 | 0.48 | 2 | 1,320 | 300 | 200 | 180 |
+| Repair Limpet Controller | 3 | A | 86,400 | 5.0 | 0.41 | 2 | 1,540 | 300 | 200 | 180 |
+| Repair Limpet Controller | 5 | E | 48,600 | 20.0 | 0.40 | 3 | 780 | 300 | 200 | 310 |
+| Repair Limpet Controller | 5 | D | 97,200 | 8.0 | 0.30 | 3 | 1,040 | 300 | 200 | 310 |
+| Repair Limpet Controller | 5 | C | 194,400 | 20.0 | 0.50 | 3 | 1,300 | 300 | 200 | 310 |
+| Repair Limpet Controller | 5 | B | 388,800 | 32.0 | 0.72 | 3 | 1,560 | 300 | 200 | 310 |
+| Repair Limpet Controller | 5 | A | 777,600 | 20.0 | 0.60 | 3 | 1,820 | 300 | 200 | 310 |
+| Repair Limpet Controller | 7 | E | 437,400 | 80.0 | 0.55 | 4 | 1,020 | 300 | 200 | 450 |
+| Repair Limpet Controller | 7 | D | 874,800 | 32.0 | 0.41 | 4 | 1,360 | 300 | 200 | 450 |
+| Repair Limpet Controller | 7 | C | 1,749,600 | 80.0 | 0.69 | 4 | 1,700 | 300 | 200 | 450 |
+| Repair Limpet Controller | 7 | B | 3,499,200 | 128.0 | 0.97 | 4 | 2,040 | 300 | 200 | 450 |
+| Repair Limpet Controller | 7 | A | 6,998,400 | 80.0 | 0.83 | 4 | 2,380 | 300 | 200 | 450 |
+
+## Fuel Transfer Limpet Controller（iftlc）— 20 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 燃料传输 (t) |
+|------|------|------|------|------|------|------|------|------|------|------|
+| Fuel Transfer Limpet Controller | 1 | E | 600 | 1.3 | 0.18 | 1 | 600 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 1 | D | 1,200 | 0.5 | 0.14 | 1 | 800 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 1 | C | 2,400 | 1.3 | 0.23 | 1 | 1,000 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 1 | B | 4,800 | 2.0 | 0.32 | 1 | 1,200 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 1 | A | 9,600 | 1.3 | 0.28 | 1 | 1,400 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 3 | E | 5,400 | 5.0 | 0.27 | 2 | 660 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 3 | D | 10,800 | 2.0 | 0.20 | 2 | 880 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 3 | C | 21,600 | 5.0 | 0.34 | 2 | 1,100 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 3 | B | 43,200 | 8.0 | 0.48 | 2 | 1,320 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 3 | A | 86,400 | 5.0 | 0.41 | 2 | 1,540 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 5 | E | 48,600 | 20.0 | 0.40 | 4 | 780 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 5 | D | 97,200 | 8.0 | 0.30 | 4 | 1,040 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 5 | C | 194,400 | 20.0 | 0.50 | 4 | 1,300 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 5 | B | 388,800 | 32.0 | 0.72 | 4 | 1,560 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 5 | A | 777,600 | 20.0 | 0.60 | 4 | 1,820 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 7 | E | 437,400 | 80.0 | 0.55 | 8 | 1,020 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 7 | D | 874,800 | 32.0 | 0.41 | 8 | 1,360 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 7 | C | 1,749,600 | 80.0 | 0.69 | 8 | 1,700 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 7 | B | 3,499,200 | 128.0 | 0.97 | 8 | 2,040 | 60 | 200 | 1 |
+| Fuel Transfer Limpet Controller | 7 | A | 6,998,400 | 80.0 | 0.83 | 8 | 2,380 | 60 | 200 | 1 |
+
+## Hatch Breaker Limpet Controller（ihblc）— 21 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 破解时间 (s) | 目标距离 (m) |
+|------|------|------|------|------|------|------|------|------|------|------|------|
+| Hatch Breaker Limpet Controller | 1 | E | 600 | 1.3 | 0.12 | 2 | 1,600 | 120 | 500 | 22 | 1,500 |
+| Hatch Breaker Limpet Controller | 1 | D | 1,200 | 0.5 | 0.16 | 1 | 2,100 | 120 | 500 | 19 | 2,000 |
+| Hatch Breaker Limpet Controller | 1 | C | 2,400 | 1.3 | 0.20 | 1 | 2,600 | 120 | 500 | 16 | 2,500 |
+| Hatch Breaker Limpet Controller | 1 | B | 4,800 | 2.0 | 0.24 | 2 | 3,100 | 120 | 500 | 13 | 3,000 |
+| Hatch Breaker Limpet Controller | 1 | A | 9,600 | 1.3 | 0.28 | 1 | 3,600 | 120 | 500 | 10 | 3,500 |
+| Limpet Control | 1 | I | 18,040 | — | 0.40 | 2 | 1,000 | 60 | 200 | 5 | — |
+| Hatch Breaker Limpet Controller | 3 | E | 5,400 | 5.0 | 0.18 | 4 | 1,720 | 120 | 500 | 17 | 1,620 |
+| Hatch Breaker Limpet Controller | 3 | D | 10,800 | 2.0 | 0.24 | 3 | 2,260 | 120 | 500 | 14 | 2,160 |
+| Hatch Breaker Limpet Controller | 3 | C | 21,600 | 5.0 | 0.30 | 3 | 2,800 | 120 | 500 | 12 | 2,700 |
+| Hatch Breaker Limpet Controller | 3 | B | 43,200 | 8.0 | 0.36 | 4 | 3,340 | 120 | 500 | 10 | 3,240 |
+| Hatch Breaker Limpet Controller | 3 | A | 86,400 | 5.0 | 0.42 | 3 | 3,870 | 120 | 500 | 7 | 3,780 |
+| Hatch Breaker Limpet Controller | 5 | E | 48,600 | 20.0 | 0.30 | 9 | 2,080 | 120 | 500 | 11 | 1,980 |
+| Hatch Breaker Limpet Controller | 5 | D | 97,200 | 8.0 | 0.40 | 6 | 2,740 | 120 | 500 | 10 | 2,640 |
+| Hatch Breaker Limpet Controller | 5 | C | 194,400 | 20.0 | 0.50 | 7 | 3,400 | 120 | 500 | 8 | 3,300 |
+| Hatch Breaker Limpet Controller | 5 | B | 388,800 | 32.0 | 0.60 | 9 | 4,060 | 120 | 500 | 6 | 3,960 |
+| Hatch Breaker Limpet Controller | 5 | A | 777,600 | 20.0 | 0.70 | 6 | 4,720 | 120 | 500 | 5 | 4,620 |
+| Hatch Breaker Limpet Controller | 7 | E | 437,400 | 80.0 | 0.42 | 18 | 2,680 | 120 | 500 | 6 | 2,580 |
+| Hatch Breaker Limpet Controller | 7 | D | 874,800 | 32.0 | 0.56 | 12 | 3,540 | 120 | 500 | 5 | 3,440 |
+| Hatch Breaker Limpet Controller | 7 | C | 1,749,600 | 80.0 | 0.70 | 15 | 4,400 | 120 | 500 | 4 | 4,300 |
+| Hatch Breaker Limpet Controller | 7 | B | 3,499,200 | 128.0 | 0.84 | 18 | 5,260 | 120 | 500 | 3 | 5,160 |
+| Hatch Breaker Limpet Controller | 7 | A | 6,998,400 | 80.0 | 0.98 | 12 | 6,120 | 120 | 500 | 2 | 6,020 |
+
+## Decontamination Limpet Controller（idlc）— 4 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 维修容量 |
+|------|------|------|------|------|------|------|------|------|------|------|
+| Decontamination Limpet Controller | 1 | E | 3,600 | 1.3 | 0.18 | 1 | 600 | 300 | 200 | 30 |
+| Decontamination Limpet Controller | 3 | E | 16,200 | 2.0 | 0.20 | 2 | 880 | 300 | 200 | 70 |
+| Decontamination Limpet Controller | 5 | E | 145,800 | 20.0 | 0.50 | 3 | 1,300 | 300 | 200 | 120 |
+| Decontamination Limpet Controller | 7 | E | 1,312,200 | 128.0 | 0.97 | 4 | 2,040 | 300 | 200 | 180 |
+
+## Recon Limpet Controller（inlc）— 4 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 最大速度 (m/s) | 破解时间 (s) |
+|------|------|------|------|------|------|------|------|------|------|
+| Recon Limpet Controller | 1 | E | 2,600 | 1.3 | 0.18 | 1 | 1,200 | 100 | 22 |
+| Recon Limpet Controller | 3 | E | 8,200 | 2.0 | 0.20 | 1 | 1,400 | 100 | 17 |
+| Recon Limpet Controller | 5 | E | 75,800 | 20.0 | 0.50 | 1 | 1,700 | 100 | 13 |
+| Recon Limpet Controller | 7 | E | 612,200 | 128.0 | 0.97 | 1 | 2,000 | 100 | 10 |
+
+## Research Limpet Controller（islc）— 1 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) |
+|------|------|------|------|------|------|------|------|------|------|
+| Research Limpet Controller | 1 | E | 1,749,600 | 1.3 | 0.40 | 1 | 5,000 | 300 | 200 |
+
+## Multi Limpet Controller（imlc）— 11 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 多目标速度 (m/s) | 维修容量 | 燃料传输 (t) | 破解时间 (s) | 多用途类型 |
+|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
+| Mining Multi-Limpet Controller | 3 | E | 15,000 | 12.0 | 0.50 | 4 | 3,300 | — | 200 | 60 | — | — | — | 采矿 |
+| Rescue Limpet Controller | 3 | D | 30,000 | 8.0 | 0.40 | 4 | 2,100 | 300 | 500 | — | 60 | 1 | 19 | 救援 |
+| Mining Multi-Limpet Controller | 3 | C | 50,000 | 10.0 | 0.35 | 4 | 5,000 | — | 200 | 60 | — | — | — | 采矿 |
+| Operations Limpet Controller | 3 | C | 50,000 | 10.0 | 0.35 | 4 | 2,600 | 510 | 500 | 60 | — | — | 16 | 行动 |
+| Rescue Limpet Controller | 3 | C | 50,000 | 10.0 | 0.35 | 4 | 2,600 | 300 | 500 | — | 60 | 1 | 16 | 救援 |
+| Xeno Limpet Controller | 3 | C | 50,000 | 10.0 | 0.35 | 4 | 5,000 | 300 | 200 | — | 70 | — | — | 异形 |
+| Operations Limpet Controller | 3 | B | 80,000 | 15.0 | 0.30 | 4 | 3,100 | 420 | 500 | 60 | — | — | 22 | 行动 |
+| Xeno Limpet Controller | 3 | B | 80,000 | 15.0 | 0.30 | 4 | 5,000 | 300 | 200 | — | 70 | — | — | 异形 |
+| Mk II Mining Multi-Limpet Controller | 5 | A | 2,332,800 | 64.0 | 1.40 | 14 | 9,100 | — | 200 | 176 | — | — | — | 采矿 |
+| Universal Multi-Limpet Controller | 7 | C | 4,000,000 | 125.0 | 0.80 | 8 | 6,500 | — | 500 | 60 | 310 | 1 | 8 | 通用 |
+| Universal Multi-Limpet Controller | 7 | A | 8,000,000 | 140.0 | 1.10 | 8 | 9,100 | — | 500 | 60 | 310 | 1 | 5 | 通用 |
+
+## Passenger Cabin（ipc）— 23 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 客舱容量 | 客舱等级 |
+|------|------|------|------|------|------|------|
+| Economy Class Passenger Cabin | 2 | E | 4,320 | 2.5 | 2 | E |
+| Mk II Economy Class Passenger Cabin | 2 | D | 5,750 | 2.5 | 3 | E |
+| Economy Class Passenger Cabin | 3 | E | 8,670 | 5.0 | 4 | E |
+| Mk II Economy Class Passenger Cabin | 3 | D | 11,540 | 5.0 | 6 | E |
+| Business Class Passenger Cabin | 3 | D | 26,720 | 5.0 | 3 | B |
+| Mk II Business Class Passenger Cabin | 3 | C | 35,610 | 5.0 | 4 | B |
+| Economy Class Passenger Cabin | 4 | E | 18,960 | 10.0 | 8 | E |
+| Mk II Economy Class Passenger Cabin | 4 | D | 25,270 | 10.0 | 12 | E |
+| Business Class Passenger Cabin | 4 | D | 56,870 | 10.0 | 6 | B |
+| Mk II Business Class Passenger Cabin | 4 | C | 75,820 | 10.0 | 9 | B |
+| First Class Passenger Cabin | 4 | C | 170,600 | 10.0 | 3 | F |
+| Economy Class Passenger Cabin | 5 | E | 34,960 | 20.0 | 16 | E |
+| Mk II Economy Class Passenger Cabin | 5 | D | 46,610 | 20.0 | 24 | E |
+| Business Class Passenger Cabin | 5 | D | 92,370 | 20.0 | 10 | B |
+| Mk II Business Class Passenger Cabin | 5 | C | 123,150 | 20.0 | 15 | B |
+| First Class Passenger Cabin | 5 | C | 340,540 | 20.0 | 6 | F |
+| Luxury Class Passenger Cabin | 5 | B | 1,658,100 | 20.0 | 4 | L |
+| Economy Class Passenger Cabin | 6 | E | 61,420 | 40.0 | 32 | E |
+| Mk II Economy Class Passenger Cabin | 6 | D | 81,880 | 40.0 | 48 | E |
+| Business Class Passenger Cabin | 6 | D | 184,240 | 40.0 | 16 | B |
+| Mk II Business Class Passenger Cabin | 6 | C | 245,640 | 40.0 | 24 | B |
+| First Class Passenger Cabin | 6 | C | 552,700 | 40.0 | 12 | F |
+| Luxury Class Passenger Cabin | 6 | B | 4,974,300 | 40.0 | 8 | L |
+
+## Planetary Vehicle Hangar（ipvh）— 18 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 车库数 |
+|------|------|------|------|------|------|------|
+| Large Planetary Vehicle Hangar | 2 | F | 0 | 12.0 | 0.75 | 1 |
+| Mk II Large Planetary Vehicle Hangar | 2 | F | 0 | 9.0 | 0.50 | 1 |
+| Large Planetary Vehicle Hangar | 2 | F | 32,400 | 12.0 | 0.75 | 1 |
+| Mk II Large Planetary Vehicle Hangar | 2 | F | 32,400 | 9.0 | 0.50 | 1 |
+| Planetary Vehicle Hangar | 2 | G | 21,600 | 6.0 | 0.75 | 1 |
+| Planetary Vehicle Hangar | 2 | H | 18,000 | 12.0 | 0.25 | 1 |
+| Large Planetary Vehicle Hangar | 4 | F | 0 | 20.0 | 1.20 | 1 |
+| Mk II Large Planetary Vehicle Hangar | 4 | F | 0 | 15.0 | 0.80 | 1 |
+| Large Planetary Vehicle Hangar | 4 | F | 129,600 | 20.0 | 1.20 | 1 |
+| Mk II Large Planetary Vehicle Hangar | 4 | F | 129,600 | 15.0 | 0.80 | 1 |
+| Planetary Vehicle Hangar | 4 | G | 86,400 | 10.0 | 1.20 | 1 |
+| Planetary Vehicle Hangar | 4 | H | 72,000 | 20.0 | 0.40 | 1 |
+| Large Planetary Vehicle Hangar | 6 | F | 0 | 34.0 | 1.80 | 1 |
+| Mk II Large Planetary Vehicle Hangar | 6 | F | 0 | 25.5 | 1.20 | 1 |
+| Large Planetary Vehicle Hangar | 6 | F | 1,036,800 | 34.0 | 1.80 | 1 |
+| Mk II Large Planetary Vehicle Hangar | 6 | F | 1,036,800 | 25.5 | 1.20 | 1 |
+| Planetary Vehicle Hangar | 6 | G | 691,200 | 17.0 | 1.80 | 1 |
+| Planetary Vehicle Hangar | 6 | H | 576,000 | 34.0 | 0.60 | 1 |
+
+## Vessel Hangar（ifh）— 12 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 机库数 |
+|------|------|------|------|------|------|------|
+| Vessel Hangar | 5 | D | 0 | 20.0 | 0.25 | 6 |
+| Mk II Vessel Hangar | 5 | D | 0 | 10.0 | 0.25 | 6 |
+| Vessel Hangar | 5 | D | 575,650 | 20.0 | 0.25 | 6 |
+| Mk II Vessel Hangar | 5 | D | 794,390 | 10.0 | 0.25 | 6 |
+| Vessel Hangar | 6 | D | 0 | 40.0 | 0.35 | 8 |
+| Mk II Vessel Hangar | 6 | D | 0 | 20.0 | 0.35 | 8 |
+| Vessel Hangar | 6 | D | 1,869,340 | 40.0 | 0.35 | 8 |
+| Mk II Vessel Hangar | 6 | D | 2,579,690 | 20.0 | 0.35 | 8 |
+| Vessel Hangar | 7 | D | 0 | 60.0 | 0.35 | 30 |
+| Mk II Vessel Hangar | 7 | D | 0 | 30.0 | 0.35 | 30 |
+| Vessel Hangar | 7 | D | 2,369,320 | 60.0 | 0.35 | 30 |
+| Mk II Vessel Hangar | 7 | D | 3,269,660 | 30.0 | 0.35 | 30 |
+
+## Docking Computer / Supercruise Assist（ifa）— 3 个变体
+
+| 名称 | 级别 | 评级 | 价格 (Cr) | 功耗 (MW) |
+|------|------|------|------|------|
+| Standard Docking Computer | 1 | E | 4,500 | 0.39 |
+| Supercruise Assist | 1 | E | 9,120 | 0.30 |
+| Advanced Docking Computer | 1 | E | 13,510 | 0.45 |
+
+## 数据说明
+
+- 本页只列 stock 数值；工程改造、实验效果与材料见 [[engineering]]。
+- 名称保留游戏内英文；类型名提供中英对照。
+- 原始数据：`raw/module/`；字段说明见 `raw/module/README.md`。
+- 与游戏内当前版本冲突时，以游戏内 outfitting 界面为准。
+
+## 相关页面
+
+- [[modules]] — 模块目录总览
+- [[ships]] — 飞船属性与槽位
+- [[engineering]] — 工程改造

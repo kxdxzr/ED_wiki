@@ -1,0 +1,27 @@
+[
+  {
+    "id": 50090,
+    "mtype": "ucl",
+    "cost": 8500,
+    "name": "Chaff Launcher",
+    "class": 0,
+    "rating": "I",
+    "mass": 1.3,
+    "integ": 20,
+    "pwrdraw": 0.2,
+    "passive": 1,
+    "boottime": 0,
+    "distdraw": 4,
+    "thmload": 4,
+    "rof": 1,
+    "bstint": 1,
+    "ammoclip": 1,
+    "ammomax": 10,
+    "rldtime": 10,
+    "jamdur": 20,
+    "ammocost": 100,
+    "fdid": 128049513,
+    "fdname": "Hpt_ChaffLauncher_Tiny",
+    "eddbid": 884
+  }
+]

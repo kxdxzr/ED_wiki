@@ -1,0 +1,501 @@
+---
+tags: [log]
+type: log
+---
+
+# 操作日志
+
+## [2026-11-10] engineering-odyssey-image | Odyssey 改装推荐改为整张图
+
+**操作类型**: wiki 页面补充 + bot 工具规则
+
+**数据来源**: `关键词图片/地面装备.jpg`（用户指定，由 bot 整张发送）
+
+**修改文件**:
+- `wiki/engineering.md` — 「Odyssey 地面工程改造」开头注明：套装与武器的改装搭配见整张图 `关键词图片/地面装备.jpg`（图片关键词：地面装备）
+- `wiki/odyssey.md` — 武器段补充同一图片指引
+- `wiki/index.md` — engineering / odyssey 摘要补充推荐图关键词
+- `plugins/astrbot_plugin_smtf_materials/main.py` — COMMAND_TOOLS_RULE 增加：询问 Odyssey 套装/武器改装推荐时调用 send_keyword_image 发送关键词「地面装备」整张图，不自行列推荐
+- `wiki/log.md` — 本条目
+
+**说明**: 不在 wiki 中逐条转录图片里的配装，避免 bot 把推荐当成正文数据；图片本身即推荐内容
+
+## [2026-11-10] engineering-rec-heatsink-pre | 补充 Heat Sink 预改版本
+
+**操作类型**: wiki 页面补充
+
+**数据来源**: 用户提供（中队口径），非 EDSY 数据
+
+**修改文件**:
+- `wiki/engineering.md` — Utility 表 Heat Sink 行补充“也可用预改版本”，表下注明：预改版本来自天狼星科技商（Sirius Tech Broker），弹药量比自行改造多一发
+- `wiki/log.md` — 本条目
+
+**口径说明**: 该说明为中队口径，不是 EDSY 数值
+
+## [2026-11-10] engineering-rec-optional | 录入 Optional 内部模块的用户口径推荐
+
+**操作类型**: wiki 页面补充
+
+**数据来源**: 用户提供（中队口径），非 EDSY 数据
+
+**修改文件**:
+- `wiki/engineering.md` — 新增**其他 Optional 内部模块（用户口径，2026-11-10）**表：DSS 用预改版本（Long Range DSS，人类科技商，探针半径更大）；红币（Merc）版本无意义——过于昂贵且效果与预改版本一致，不要买；Fuel Scoop 可选加油速度（Scoop Rate Enhanced）；HRP 用 Heavy Duty + Deep Plating，特定抗性配 Deep Plating 且通常用最小 HRP 平衡装甲抗性；Limpet Controllers 可点 Lightweight；FSD 拦截器/AFMU/精炼厂/MRP 不必魔改。表下注明 EDSY 中相关蓝图的 Merc/预改造标注
+- `wiki/index.md` — engineering 摘要补充 Optional 内部模块推荐
+- `wiki/log.md` — 本条目
+
+**口径说明**: 该表为中队口径推荐，不是 EDSY 数值
+
+## [2026-11-10] engineering-rec-utility | 录入 Utility 槽位的用户口径推荐
+
+**操作类型**: wiki 页面补充
+
+**数据来源**: 用户提供（中队口径），非 EDSY 数据
+
+**修改文件**:
+- `wiki/engineering.md` — 「常见改造目标」新增**功能模块 (Utility)（用户口径，2026-11-10）**表：Chaff / Heat Sink / Point Defence 通常点 Ammo Capacity；ECM、KWS、Manifest、Wake Scanner 暂无推荐口径
+- `wiki/index.md` — engineering 摘要补充 Utility 推荐
+- `wiki/log.md` — 本条目
+
+**口径说明**: 该表为中队口径推荐，不是 EDSY 数值
+
+## [2026-11-10] engineering-rec-shield | 录入护盾电池与护盾增强器的用户口径推荐
+
+**操作类型**: wiki 页面补充
+
+**数据来源**: 用户提供（中队口径），非 EDSY 数据
+
+**修改文件**:
+- `wiki/engineering.md` — 护盾段新增**护盾电池与护盾增强器（用户口径，2026-11-10）**表：SCB PvE = Specialised + Boss Cells（提升回盾量）；SCB PvP = Rapid Charge + Recycling Cell（缩短启动、降低被 Feedback Cascade 命中概率）；Shield Booster = Heavy Duty / Resistance Augmented + Super Capacitors，热抗 = Thermal Resistant + Thermo Block；护盾场景表更新：采矿 = Bi-Weave（双编盾）+ Reinforced + Fast Charge，探索 = D 级 Standard，大船 PvE = Prismatic + Reinforced + Hi-Cap
+- `wiki/index.md` — engineering 摘要补充护盾电池/增强器推荐
+- `wiki/log.md` — 本条目
+
+**口径说明**: 该表为中队口径推荐，不是 EDSY 数值
+
+## [2026-11-10] engineering-fsd-exp | 补充 FSD 实验效果选择
+
+**操作类型**: wiki 页面补充
+
+**数据来源**: `raw/engineering-manifest-1-core-internal.md`（原文 `[Exp]` 标注）
+
+**修改文件**:
+- `wiki/engineering.md` — FSD 段补充：G4 及以上 FSD 推荐 Mass Manager；G3 及以下推荐 Deep Charge
+- `wiki/log.md` — 本条目
+
+## [2026-11-10] engineering-rec-core | 录入核心组件与装甲的用户口径推荐
+
+**操作类型**: wiki 页面补充
+
+**数据来源**: 用户提供（中队口径），非 EDSY 数据
+
+**修改文件**:
+- `wiki/engineering.md` — 「常见改造目标」新增**其他核心与装甲推荐（用户口径，2026-11-10）**表：发电厂（Overcharged；压热 Armoured；低温船 Low Emissions；实验 Thermal Spread / Stripped Down，缺电 Monstered）、传感器（战斗船 D 级 + Long Range；探索船 D 级 + Lightweight）、生命维持（探索船 Lightweight；战斗船 Lightweight 或不改造）、装甲（Heavy Duty + Deep Plating）
+- `wiki/index.md` — engineering 摘要补充核心组件/装甲推荐
+- `wiki/log.md` — 本条目
+
+**口径说明**: 该表为中队口径推荐，不是 EDSY 数值；与 EDSY 冲突时以游戏内为准
+
+## [2026-11-10] engineering-rec-user | 录入用户口径的各武器魔改推荐
+
+**操作类型**: wiki 页面补充
+
+**数据来源**: 用户提供（中队口径），非 EDSY 数据
+
+**修改文件**:
+- `wiki/engineering.md` — 「武器」段新增**各武器魔改推荐（用户口径，2026-11-10）**表，覆盖 Beam/Burst/Pulse Laser、Cannon、Fragment Cannon、Multi-Cannon、Plasma Accelerator、Rail Gun、Missile Rack、Torpedo Pylon、Mine Launcher；包含主改造、实验效果与场景说明（激光 600 m 衰减、SRB 与 OC 的射程差、MC 按尺寸分配 Auto Loader/Incendiary/Corrosive/Emissive 等）
+- `wiki/index.md` — engineering 摘要补充“各武器魔改推荐（用户口径）”
+- `wiki/log.md` — 本条目
+
+**口径说明**: 该表为中队口径推荐，不是 EDSY 数值；Fragment Cannon 为 OC + Screening Shell；Pack-Hound 不能对地，其可选实验性包括 Drag、Overload（转热伤）、Thermal Cascade（提升热量）、Oversized（加伤害）；鱼雷主改造无所谓（G5 可选 Sturdy 降产热或 Lightweight 减重），地雷 Rapid Fire 点满；Plasma Accelerator 热量不足以触发 TC 时可带少量 SRB 补热。与 EDSY 冲突时以游戏内为准
+
+## [2026-11-09] engineering-edsy | 从 EDSY 补全 87 条蓝图与 86 条实验效果
+
+**操作类型**: wiki 新增页面 + 数据修正
+
+**数据来源**: EDSY `eddb.js`（https://edsy.org/eddb.js，HTTP `Last-Modified: 2026-10-21`，抓取于 2026-11-09）；Inara/Fandom/EDSM 交叉验证
+
+**新增文件**:
+- `wiki/engineering-blueprints.md` — 87 条蓝图全表（62 常规 + 6 Merc + 14 预改造 + 4 装饰 + 1 不完整），按武器/核心/通用/可选/功能/装甲/Merc/预改造分组，含 G1-G5 属性修正与每次 roll 材料
+- `wiki/engineering-experimental.md` — 86 条实验效果全表，按适用模块分组，含属性修正、安装材料与适用武器
+- `raw/engineering/edsy-engineering.json` — 机器可读提取（ID、英文名、中译、属性、材料、适用模块）
+
+**修改文件**:
+- `wiki/engineering.md` — 修正 Multi-Cannon Overcharged 段（原 +15%→+55% / Mechanical Scrap 系材料，改为 EDSY 的 +30%→+70% / Nickel→Zirconium 系材料）；MC 蓝图由 4 条补为 8 条；修正 Corrosive Shell/Incendiary Rounds 描述；manifest 表与来源新增 EDSY 条目
+- `wiki/index.md` — 新增 2 个实体页摘要与 `raw/engineering/edsy-engineering.json` 参考行
+- `wiki/log.md` — 本条目
+
+**口径说明**:
+- 表中数值为**高 roll（最大）百分比**，相对模块 stock 基础值；材料为**每次 roll**消耗，升级 G1→G5 需多次 roll
+- 常规蓝图按类别共享（如 Overcharged 适用 7 种常规模块，另有 AX 多管炮/守护者等离子炮预改造变体），不是逐武器复制
+- Merc 蓝图需 Merc Coins，且只能用于对应的 MercGear 模块；预改造蓝图用于预改造模块的 G2-G5 升级路径，G1 通常为模块自带等级
+- 修正适用范围：EDSY 的 mtype 会把预改造/Merc 变体附在常规模块类型上，新页已排除这些变体并单独标注；MC 的 Merc 升级为 Rapid Phase（`wpn_rp`），Plasma Conversion 仅适用于激光的 Merc 变体；已在 MC 专段、武器蓝图段、Merc 段与 ship-operations 交叉引用
+- 旧 `raw/engineering-manifest-3-weapons.md` 的 MC 数据被证实错误，保留作历史存档，冲突时以新页为准
+- `iss_lrd` G5 `proberad=1`、`wpn_lrml` 热负荷与 Inara 不一致，均照录 EDSY 并加注
+- 与游戏内工程师界面冲突时，以游戏内为准
+
+## [2026-11-09] engineering-mc | 补充 Multi-Cannon 工程改造完整数据
+
+**操作类型**: wiki 页面补充
+
+**数据来源**: `raw/engineering-manifest-3-weapons.md`（武器卷，Multi-Cannon 段与实验效果速查表）
+
+**修改文件**: `wiki/engineering.md`
+- “武器”章节新增通用武器蓝图表（Overcharged / Efficient / Long Range / Short Range / Sturdy / Focused / Lightweight）
+- 新增 Multi-Cannon 专段：Tod McQuinn（Wolf 397 / Trophy Camp，G5）
+- 收录 MC 四条改造路径与 Overcharged G1-G5 的伤害/功耗数值、逐级材料
+- 收录 MC 实验效果：Autoloader、Corrosive Shell、Incendiary Rounds、Oversized，并列出 raw 未给描述的 Emissive Munitions、Thermal Shock、Smart Rounds
+- `wiki/index.md` 工程改造摘要同步补充 MC Overcharged 完整材料表
+
+**口径说明**:
+- raw 的 MC 段只给 Overcharged 的逐级数值；High Capacity / Long Range / Short Range 只有方向性描述
+- Efficient 不在 raw 的 MC 蓝图列表中，主要用于能量武器
+- 表中为蓝图主效果，游戏内改造会附加随机次要属性
+
+## [2026-11-09] abbreviations | 补充“突击炮”与“魔改”社区叫法
+
+**操作类型**: wiki 页面补充
+
+**修改文件**: `wiki/abbreviations.md`
+- 武器表新增“突击炮 = Shock Cannon（震荡炮）”
+- 新增“通用术语”表，加入“魔改 = Engineering Modification（工程师改造）”
+- frontmatter 日期更新为 2026-11-09
+- `wiki/index.md` 缩写摘要同步补充“魔改”“突击炮”
+
+## [2026-11-09] module-wiki | 将 raw/module 模块数据库整理进 wiki
+
+**操作类型**: wiki 新页面（本地原始数据整理）
+
+**数据来源**: EDSY `eddb.js`（Last-Modified 2026-10-21，提取日期 2026-11-07），本地文件 `raw/module/`
+
+**新增 wiki 页面**:
+- `wiki/modules.md` — 模块目录总览；965 个变体 / 68 个类型的分类统计、类型索引、读表方法与数据口径
+- `wiki/modules-core.md` — 核心内部模块（Core Internals），10 类 / 294 个变体
+- `wiki/modules-optional.md` — 可选内部模块（Optional Internals），27 类 / 477 个变体
+- `wiki/modules-weapons.md` — 武器挂载（Hardpoints），21 类 / 159 个变体
+- `wiki/modules-utility.md` — 功能挂载（Utility Mounts），10 类 / 35 个变体
+
+**同步更新**:
+- `wiki/index.md` — 增加 [[modules]] 摘要行与 `raw/module/` 参考资料行
+- `wiki/ships.md` — 增加模块目录入口与相关页面链接
+- `wiki/engineering.md` — 蓝图清单与相关页面增加 [[modules]] 链接
+- `wiki/ship-operations.md` — 模块评级系统增加 [[modules]] 链接；按 EDSY 模块数据修正功能部件的 Class/质量描述（多数为 Class 0，Shield Booster 有 E-A 评级）
+- `wiki/mining.md`、`wiki/anti-xeno.md` — 相关页面增加 [[modules]] 链接
+- `wiki/log.md` — 本日志
+
+**数据口径**:
+- 表内数值为 EDSY **stock（未工程改造）** 数据；工程改造后的属性、实验效果与材料消耗仍以 `raw/engineering-manifest-{1-5}.md` 为准
+- 模块名称保留游戏内英文，类型名提供中英对照；价格为基础价格，不含势力折扣
+- `raw/module/isbs.json` 的 3 个 Discovery Scanner 旧变体不计入 965/68，保留用于历史配船解析
+- 与游戏内当前版本冲突时，以游戏内 outfitting 界面为准
+
+**验证**:
+- 分类计数：核心 294 + 可选 477 + 武器 159 + 功能 35 = 965；类型数 10 + 27 + 21 + 10 = 68，与 `raw/module/_index.json` 一致
+- 四页共 965 行表格数据，逐类型与 `_index.json` 计数一致
+- 各页表格由 `_index.json` 直接生成，未手工转录数值
+- wiki 全库 `[[wikilink]]` 检查：42 个页面、0 断链
+
+## [2026-11-08] fandom-supplement | 从 Fandom ED Wiki 补充商品、材料与飞船描述数据
+
+**操作类型**: 原始数据补充 + wiki 新页面
+
+**数据来源**: Fandom ED Wiki（elite-dangerous.fandom.com），快照 2026-11-08
+
+**新增数据**:
+- `raw/commodities/` — 404 种商品（261 标准 + 143 稀有），15 种类型；含 GAP、生产/消费经济、稀有商品销售点、游戏内描述
+- `raw/materials/` — 146 种材料（28 原始 + 71 制造 + 47 编码）；含等级、工程用途、飞船合成用途、SRV 用途、来源分组、游戏内描述
+- `raw/ship/_fandom_supplement.json` — 49 艘飞船的制造商、生产年份、船型标签、尺寸、座位数、多乘员（multicrew）、舰载机、资料片要求、着陆坪、SCO 优化、游戏内描述
+- `raw/ship/FANDOM-SUPPLEMENT.md` — 飞船补充的字段说明、覆盖缺口与权威性规则
+- `raw/commodities/README.md`、`raw/materials/README.md` — 商品/材料目录的字段、计数与使用说明
+
+**新增 wiki 页面**:
+- `wiki/commodities-and-materials.md` — 商品与材料总览；含 15 类商品计数、常用商品速查、稀有商品示例、材料等级/用途/来源、JSON 查询示例、与 BGS/贸易/采矿/工程的交叉链接
+- `wiki/commodities.md` — 261 种标准商品完整目录，按 15 个类型分组，含 GAP、生产/消费经济与游戏内描述
+- `wiki/rare-commodities.md` — 143 种稀有商品完整目录，含类型、GAP、已知销售点和描述
+- `wiki/materials.md` — 146 种工程材料完整目录，按 Raw/Manufactured/Encoded 分组，含等级、工程/合成/SRV 用途、来源与描述
+
+**同步更新**:
+- `wiki/engineering.md` — 材料系统改为指向 [[materials]] 完整目录
+- `wiki/mining.md` — 商品入口改为指向 [[commodities]] / [[rare-commodities]]
+- `wiki/trade-optimization.md` — 商品入口改为指向 [[commodities]] / [[rare-commodities]]
+- `wiki/ships.md` — 增加 Fandom 描述性补充说明与相关页面链接
+- `wiki/index.md`、`wiki/log.md` — 同步索引与日志
+- `raw/ship/README.md` — 增加 Fandom 描述性补充章节
+
+**数据口径与冲突处理**:
+- Fandom 仅用于补充本地缺失的结构化目录和描述性字段；飞船速度、护盾、装甲、质量、跳跃、货舱等数值不导入，仍以 `raw/ship/` 的 EDSY 数据为准
+- 工程改造数值、配方和工程师条件仍以 `raw/engineering-manifest-{1-5}.md`、`raw/engineers-database.md` 为准
+- Type-7 仍以 EDSY 内部槽位/最大货舱为准；Fandom 和官方商店页的部分旧补丁数值不覆盖本地数据
+- Fandom 缺失字段保留 `null` 或空数组，不反推、不猜测；`seats` 与 EDSY `crew`、`landingPad` 与 EDSY `class` 已逐船对照，本次 49 艘无冲突
+
+**验证**:
+- 商品 404 条、稀有商品 143 条、材料 146 条、飞船补充 49 条，全部 JSON 可解析
+- 商品类型计数合计 404；材料类别计数 28+71+47=146；等级计数 27+29+37+30+23=146
+- 关键值抽查：Gold GAP 47,610；Painite 53,016；Void Opals 135,214；Tritium 51,707；Meta-Alloys 195,453
+- 飞船补充：49/49 找到 Fandom 页面；2 艘缺尺寸（Alliance Challenger、Caspian Explorer）；7 艘缺 Fandom 座位数（EDSY `crew` 可用）
+
+## [2026-11-07] edsy-update | EDSY 数据刷新与飞船属性表全量重算
+
+**操作类型**: 原始数据更新 + wiki 数据表重算
+
+**数据来源**: EDSY `eddb.js`（Last-Modified 2026-10-21；旧存档 2026-04-28）
+
+**修改文件**:
+- `raw/ship/` — 48 → 49 艘；新增 **Anaconda Mk II**；同步 `_index.json`、`_by_class.json`、`_by_size.json`（兼容别名）、49 个单船 JSON、README
+- `raw/module/` — 785 → 965 个变体，59 → 68 类；新增 AFMU、货架、客舱、精炼机、装甲包、模块包、行星车库、战机库、飞行辅助等 10 类；单文件改为保留完整 EDSY 字段
+- `wiki/ships.md` — “完整飞船属性参考”由 28 艘扩至 49 艘，按 EDSY stock 配置重算护盾/装甲/默认货舱/最大货舱/最远-满载跳跃；新增“定位”“FSD”列
+- `wiki/index.md`、`wiki/log.md` — 同步摘要与日志
+
+**主要修正**:
+- Panther Clipper Mk II 护盾 2245 → 245（旧表数量级错误）
+- Panther Clipper Mk II 最大货舱按专用货舱 + Mk II 优化货架计为 1,238 t；Anaconda Mk II 按 6D Mk II 货架计为 750 t，与官方游戏口径一致
+- 速度/助推改按默认推进器质量曲线计算（如 Anaconda Mk II 185/243、Panther 182/252）；跳跃改为“最远（仅 FSD 最大燃料）/满载（默认货舱装满+满油）”口径
+- Type-7 最大货舱 502 t，已按官方 4.4.2.0 补丁的 +1 Size 7、+1 Size 6 内部槽核对；EDSY 的 `slotnames` 标签对少数再平衡船滞后，不影响以 `slots.internal` 为准的计算
+- Python Mk II 货舱 96 → 8/96（旧表把最大货舱当成默认货舱；新表同时列出两者）
+- Sidewinder/Eagle/Hauler 等小型船护盾、跳跃按最新 stock 数据更新
+- 新增 Anaconda Mk II、Lynx Highliner 两艘新船；Caspian Explorer 等新船数据同步
+
+**备份**: 旧版 raw 数据保存在 `raw/_archive/edsy-2026-04-28/`
+
+**验证**: 49 个飞船 JSON、69 个模块类型文件（含 legacy `isbs`）全部可解析；wiki 属性表 49 行；模块总变体 965。
+
+## [2026-08-03] glossary-fix | 基于审计报告修正术语表
+
+**操作类型**: 术语表修正（依据 `audit/glossary-audit-2026-07-31.md`）
+
+**修改文件**: `raw/glossary-zh-en.md`（515 → ~574 条术语；980 行）
+
+**修正内容**:
+- **🔴 15 项英文释义修正**: 材料交易比率 5:1→6:1/1:3、Jameson Base→Jameson Memorial、航母退役退款规则、Pulse Disruptor 归属 Felicia Winters、Guardian Hybrid PP/PD 性能方向、Volcanism 分类、PP 1.0 旧机制标注（CC/动乱/叛乱）等
+- **🟡 90 项英文释义修正**: 冲突胜差旧机制、状态优先级、Boom/Bust 无上限时长、PMF 关闭时间口径、PP 六状态 Unoccupied 术语、Bi-Weave 充能速率、SCO 优化船清单补全、军衔序列补全、CG 非每周、Lakon/Zorgon 清单补 Mandalay/Corsair 等
+- **重复条目清理（8 行删除）**: 表内 5 处（Shock Cannon/Remote Release Flechette/Enzyme Missile/Mining Lance/Mining Volley 重复行）+ §16 Cordial Cannon（与 §11 Concord Cannon 重复，官方拼写确认为 Concord Cannon）+ §31 Material Trader（与 §14 重复）；跨章节 8 组重复改为交叉引用标注（§8 FSD/§9 GFSD Booster/§10 SFN/§30 Achilles/§1 航母/§19 合成/§32 FSD注入/§28 AXCZ）
+- **§13 飞船章节英文化**: 全 48 行英文释义列由中文改为英文（Small/Medium/Large combat/explorer/freighter...），MNV:? → MNV:0（Type-9/Type-10/Cutter），MLF:0 → MLF:—（Kestrel/Type-11/Lynx，EDSY 无数据）
+- **增添缺失专有名词 67 条**（按分类插入）: 扩张/入侵/CZ/战斗债券/黑市/已失效状态、政府理念、殖民宣称费/殖民巨舰/搭桥/支援设施/前置条件/本地天体/专用港口、6 类天体、燃料罐/SCO FSD、探索扫描仪三档、增强/脉冲波异种扫描仪、进阶多管炮/制导导弹挂架/冲击水雷/Mk II 等离子冲击炮/拘束火箭/改良型采矿激光/改良版AX武器、深度充能/超导线圈/热扩散/轻量化/科技经纪商、消音器/音频掩蔽/Vista Genomics/能量连接工具、忠诚等级/无主星系/扩张中星系/势力专属模块/控制半径、侵入停机坪/全能警探/SAS/拘留中心、重叠热区、首次发现、航母维护费/航母跳跃、Thargoid 侦察机/泰坦级母舰/Orthrus、银河合作社/误跳、守护者战机/守护者材料/方尖碑/巨石网络、反异形损伤、联合作战/走私/掠夺任务、4 类信号源、资本舰、晶体碎屑/树皮堆、扩容弹药/地面合成、CQC 军衔
+
+**约束遵守**: 中文术语列与中文释义列**未修改**（3 处中文列残留错误——材料交易 5:1、"心跳(Hear)"×2——按用户指示保留，修改意见在审计报告中）
+
+**验证**: 表格结构完整（无列数异常行）、33 章编号连续、英文列无旧错误残留、重复条目复检通过
+
+## [2026-07-31] glossary-audit | 术语表全量独立审核（33章 515条）
+
+**操作类型**: 术语表专项审核（只读，按用户指示暂不修改术语表）
+
+**审核报告**: `audit/glossary-audit-2026-07-31.md`
+
+**方式**: 9 个并行审核 agent 分章逐条审核（A1-A9，全部只读）。信源优先级：本地 raw 英文资料（EDSY 模块库 785 变体 / EDSY 52 艘飞船 JSON / 官方英文补丁说明 / 殖民手册 / BGS 指南 / game_lore / engineers-database / steam-guide）→ ED Fandom → 官方 → Inara → EDSY/Coriolis
+
+**审核结果**: 515 条中 ✅408（79%）/ 🟡90 / 🔴15
+
+**🔴 主要发现**:
+- **PP 1.0 旧机制残留（3处）**: Command Capital/动乱/叛乱 在 PP 2.0 已移除（行566/578/579）
+- **重复条目（15组）**: 表内 5 处（Shock Cannon/Flechette/Enzyme/Mining Lance×2）+ 跨章节 10 组（FSD/守护者FSD助推器/SFN/Achilles Aerospace/Concord Cannon/材料交易商等）
+- **事实错误**: 材料交易比率 5:1→实际 6:1/1:3（行526/845）、Jameson Base→Jameson Memorial（行878）、航母退役服务费不退→实为全退（行663）、Pulse Disruptor 归属 Yuri Grom→Felicia Winters（行430）、Guardian Hybrid PP/PD 三项对比方向颠倒（行300/301）、Outpost "Criminal"→Pirate（行190）、Volcanism 分类错误（行251）
+- **过时数据**: Security -10%→-20%（Patch 4.2.2.0）、冲突胜差 5%/3% 为 3.3 前旧机制、航母关税固定 25% 已废止（U11）
+- **拼写核实**: Concord Cannon 官方拼写确认（EDSY + 官方繁中"協和砲"）；"心跳(Hear)"→"Heart"（行360/679）
+- **结构问题**: §8 核心模块缺 Fuel Tank、§13 大型缺 Panther Clipper Mk II、§13 英文释义列未英文化（47行）、行422-435 分类错误、事件状态分节错误
+
+**建议新增 ~60 条**（含 Expansion/Invasion/CZ/Combat Bond、Loyalty Rank/Unoccupied System、Thargoid Scout/Titan、Trespassing、Vista Genomics、Wing Mission、Panther Clipper Mk II 等），全部草案见审计报告
+
+**中文释义**: 约 70 条修改意见已全量记录于报告（未改动原文）
+
+**后续联动项**: wiki/fsd-technology.md 世代计数矛盾、engineers-database.md Jameson 站名、CLAUDE.md 建材比例三处数值统一
+
+## [2026-07-31] lint | 健康度检查 R3
+
+**操作类型**: Lint（健康度检查）
+
+**审计报告**: `audit/health-check-2026-07-31.md`
+
+**修正项 (10项)**:
+- **锚点精确化 (6处)**: engineering#odyssey-地面工程改造→#地面套装与武器-Odyssey(2处)、#合成系统→#合成系统-Synthesis、engineering#mercgear--merc-coins-改造项目→#地面套装与武器-Odyssey、factions#海军军衔→#海军军衔-Naval-Rank、colonization#殖民地与-powerplay-整合→#殖民地与-PowerPlay-整合
+- **孤立页面修复**: [[fsd-technology]] 入站 0→3（ship-operations/engineering/ships 补交叉引用）
+- **低入站修复**: [[mining]] 入站 2→4（trade-optimization/engineering 补链接）
+- **编码修复**: log.md "公��"→"公式"
+
+**验证结果**: 0 断裂链接、0 断裂锚点、0 孤立页面、0 编码错误、0 内容矛盾；术语表 621 行覆盖 R2 全部 8 条建议术语，抽查 10 条翻译全部准确；R2 遗留 3 项修正全部确认。
+
+**待改进**: new-player-guide.md 独立来源章节（🟡 P2）
+
+## [2026-07-24] restructure | 术语表全面重构：四列格式+全量舰船模块扩充
+
+**操作类型**: 术语表完全重构
+
+**更新文件**: `raw/glossary-zh-en.md`
+**关联更新**: [[index]]
+
+**重构内容**:
+- **格式变更**: `|中文|English|游戏内释义|审核|` → `|中文|英文|中文释义|英文释义|`，移除审核追踪列
+- **章节重编**: 25个连续编号章节（一→廿五），消除原有编号跳跃（原十六→十八→二十→二十二→二十四→二十五）
+- **消除重复**: 整合碎片化内容——AX（原§二十+§二十四）、航母（原§一+§二十二）、守护者科技（原§八+§十五）、高跳/低跳（原§八+§十六）
+- **FTL技术独立**: 超光速引擎技术演进（§廿二）从原"飞船系统"分离为独立章节
+- **舰船模块全量扩充**: 
+  - §八 核心内部模块 8条（动力装置/推进器/FSD/生命维持/动力分配器/传感器/燃料箱/船体装甲）
+  - §九 可选内部模块 40+条（护盾与防护7条/守护者模块4条/功能设备12条/无人机控制器13条）
+  - §十 功能模块(Utility) 14条（含AX功能模块4条）
+  - §十一 武器与采矿工具 28条（激光3/动能5/爆炸7/采矿6/AX武器6）
+  - §十二 舰载战斗机 4条
+- **飞船型号填充**: §十三 45艘可玩飞船（小型15/中型20/大型10），含SCO优化标注
+- **新章节**: §廿三 守护者科技 / §廿四 军衔与声望 / §廿五 工具与社区
+
+**术语表条目**: ~400+条（重构前~340条），全量英文释义与中文翻译
+**验证**: 消除7+重复条目、修复~10分类错误、全章节编号连续
+
+## [2026-07-24] ingest | FSD超光速引擎技术演进史 + High/Low Wake翻译方案
+
+**操作类型**: Wiki扩充 + 背景资料更新
+
+**创建页面**: [[fsd-technology]]
+**更新页面**: [[index]], `raw/game_lore.md`
+**暂存方案**: `.stashed_ideas/translation-high-low-wake.md`
+
+**FSD技术演进史**:
+- lore文件新增第十三章——完整五代超光速引擎演进（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）
+- 新建 wiki 实体页 `fsd-technology.md`：FSD双模式、跳跃距离加成、SCO过充、恒星禁区逃生、全世代对比表
+- 核心技术细节：Quirium配方3174年丢失、Type 2b云尾追踪问题、FSD逆向工程自Thargoid捕获船舰、SCO逆向工程自Titan Taranis残骸（3310年Achilles Aerospace）
+- 新增术语：Quirium、Faraway Jump、Type 2b、SCO FSD、Achilles Aerospace、Witch-space等
+
+**High/Low Wake翻译方案（暂存）**:
+- 推荐动作译法：高跳（High Wake）/ 低跳（Low Wake）
+- 推荐信号译法：高跳尾流（High Wake Signature）/ 低跳尾流（Low Wake Signature）
+- Wake Scanner → 尾流扫描仪
+- 待后续统一实施，详见 `.stashed_ideas/translation-high-low-wake.md`
+
+**关键要点**: 超光速引擎的两次真正革命均源于Thargoid逆向工程；FSD最被低估的突破是超巡航（系内FTL）；SCO开启了第二次异形逆向工程时代。
+
+## [2026-07-23] audit-fix | 根据 /comp 审计结果修正 wiki 页面
+
+**操作类型**: 审计驱动的批量修正
+
+**审计报告数**: 24份独立审计 (详见 `raw/audit20260723/`)
+
+**修正概要**:
+- **关键修正 (8项)**: 添加Cordial声望层级(bgs/factions/influence-management)、殖民派系分布6%→7%(colonization/factions)、T1行星港口停机坪Large→Medium(facilities/colonization)、犯罪前哨站经济类型(facilities)、经济"保护"规则重写(economy-types/strong-weak-links/colonization-planning)、修正值叠加规则(economy-types)、航母快速装载法移除(trade-optimization)、蚕食配对标记(colonization-planning)
+- **重要修正**: BGS公式社区推导声明、扩张税3.2%/天、人口6x→4.2x澄清、SCO引擎缺点、势力玩法2.0模块非专属、系统状态政府分类(邦联→社会类)、戒严对策(债券→赏金券)、政变为社区术语、探索数据非"无法反制"、承包商利润率修正
+- **工具/URL修正**: Novaforce→sinc.science、Coriolis→coriolis.edcd.io、EliteBGS休眠警告、Remlok过时警告
+- **CLAUDE.md更新**: 核心数据速查修正
+
+**创建页面**: 无
+**更新页面**: bgs, factions, influence-management, colonization, facilities, economy-types, strong-weak-links, colonization-planning, trade-optimization, powerplay, system-states, ship-operations, population, tools-and-resources, bgs-manipulation, CLAUDE.md
+**关键要点**: 24份独立审计报告82%确认率，8项需立即修正，5项细微偏差。主要问题集中在社区反推公式的确定性陈述、经济系统"自动保护"的误解、以及少量硬编码数值错误。
+
+## [2026-07-20] ingest | Steam 新手图文教学 2026 版
+
+- 创建页面: [[source-ed-steam-beginner-guide]], [[new-player-guide]], [[ship-operations]], [[odyssey]], [[engineering]], [[mining]], [[tools-and-resources]]
+- 更新页面: [[index]], [[ships]]
+- 关键要点: 导入零基础新手教学（60+章、511张图），填补 wiki 的基础操作层空白。与现有的殖民/BGS 深度内容形成入门→进阶→专业三级知识结构。
+- 与已有知识的关联: **补充**——现有wiki无基础操作/工程/采矿/地面玩法/工具汇总页面
+- 归档位置: `raw/steam-guide-2026/` (HTML + 511 images + IMAGE-MAP)
+- 流程改进: 将 Ingest 流程细化为五阶段（归档→分析→摘要→创建实体→索引与日志），已固化到 CLAUDE.md
+
+---
+
+## [2026-07-20] lint-compare | raw 源文件 vs wiki 内容全面对比
+
+**操作类型**: Lint（深度对比检查）
+
+**对比范围**: 
+- `raw/精英：危险殖民手册V1.0.md` (2225行) vs wiki 殖民相关 12 页
+- `raw/ED-BGS指南.md` (2091行) vs wiki BGS 相关 10 页
+
+**对比方法**: 逐章对照 raw 源文件查询 wiki 对应页面，记录缺失、简化、矛盾之处
+
+### 发现概要
+
+**严重缺失 (源文件完整章节未覆盖)**:
+1. 殖民手册第5章完整服务启用条件表 → `facilities.md` 高度简化
+2. 殖民手册第8章星系统计数据六大属性详述 → wiki 仅覆盖安全值，缺财富值/生活质量/发展值/科技值/幸福度
+3. 殖民手册第13章星系得分与CR奖励 → wiki 无覆盖
+4. BGS指南"快速赚取信用币"章节 → wiki 无覆盖
+5. BGS指南"犯罪与惩罚"全章 → wiki/security.md 覆盖不完整（缺ATR系统、恶名度机制详述）
+6. BGS指南"活动状态详解"25+状态 → wiki/system-states.md 仅简短描述
+7. BGS指南"势力玩法2.0"战略分析 → wiki/powerplay.md 仅89行
+8. BGS指南"撤退关键日"全天倒计时 → wiki/expansion-strategy.md 缺撤退详述
+
+**中等缺失 (重要细节未纳入)**:
+9. 殖民手册独占期精确计时 → wiki 已覆盖
+10. 殖民手册命名/自定义/内饰/拆除规则 → wiki 简化
+11. 殖民手册FAQ → wiki 无
+12. BGS指南"大宗交易惩罚/卡特级税" → wiki/trade-optimization.md 无
+13. BGS指南"航母快速装载法" → wiki 无
+14. BGS指南"无政府主义派系特殊维护" → wiki 无
+15. BGS指南"入侵规则" → wiki/expansion-strategy.md 缺
+16. BGS指南"政变机制" → wiki/conflict-management.md 简略
+17. BGS指南"探测停运派系五步法" → wiki/diplomacy.md 无
+18. BGS指南"扩张立方体√3公式" → wiki/expansion-strategy.md 缺
+19. BGS指南详细飞船配置(采矿船、SCO引擎等) → wiki/ships.md 简略
+20. BGS指南"BGS必备工具"完整列表 → wiki 无专门页面
+
+**轻微简化 (精华内容丢失)**:
+21. 殖民手册案例研究1&2（理想精炼/农业星系）→ wiki/colonization-planning.md 仅总结
+22. BGS指南"阴阳模型"深度解析 → wiki/bgs-manipulation.md 仅提及
+23. BGS指南Inara隐私设置步骤 → wiki 无
+24. BGS指南"开放/私密组/单机"社区规范 → wiki 无
+25. 殖民手册附录A高级策略(翻转经济、刷T3 CP、嵌套港口) → wiki 部分覆盖
+
+**内容矛盾**: 0处（所有数据点均一致）
+
+**断链**: 0个（所有 wikilink 均有对应页面）
+
+**孤立/低入站页面**: 
+- `trade-optimization.md` (6入站)
+- `ships.md` (5入站)
+- `powerplay.md` (7入站)
+- `system-states.md` (7入站)
+
+### 建议补充的新页面
+- [[fleet-carriers]] — 12页提及
+- `conflict-zones` — 3页提及（未建页）
+- `crime-and-punishment` — 多页提及但分散（未建页）
+- [[tools-and-resources]] — 第三方工具汇总
+- [[engineering]] — 飞船改造系统
+- [[mining]] — 采矿作为BGS活动
+- `anarchy-factions` — 无政府主义派系特殊机制（未建页）
+
+### 待补充到已有页面的关键数据
+详见对比报告中的 ~40 项缺失条目
+
+---
+
+## [2026-06-09] lint | 知识库健康检查与修复
+
+**操作类型**: Lint（维护检查）
+
+**发现的问题**:
+1. **1个断链**: `log.md` 中 `[[双向链接]]` 被误解析为 wikilink → 已修复为纯文本
+2. **4个入站链接稀疏页面**: population(1)、ships(1)、powerplay(2)、security(3) → 已补充
+3. **11处缺失交叉引用**: 分布在9个文件中 → 已全部补充
+
+**修复详情**:
+- `log.md`: 断链修复
+- `economy-types.md`: +[[population]]
+- `facilities.md`: +[[population]]
+- `colonization-planning.md`: +[[population]], +[[ships]]
+- `bgs-manipulation.md`: +[[population]], +[[security]]
+- `colonization.md`: +[[ships]], +[[bgs-manipulation]]
+- `conflict-management.md`: +[[security]]
+- `diplomacy.md`: +[[security]], +[[powerplay]]
+- `expansion-strategy.md`: +[[powerplay]]
+
+**验证结果**: 无断链，所有页面入站链接数显著改善。无内容矛盾。
+
+**可考虑的后续改进**: 创建 [[fleet-carriers]] 舰队航母专属页面（8个页面提及）；创建 `conflict-zones` 冲突区域页面（2个页面提及，未建页）。
+
+---
+
+## [2026-06-09] init | LLM-WIKI 初始化
+
+**操作类型**: 初始化
+
+**描述**: 基于 `raw/` 目录中的两份精英：危险指南资料，从零构建新的 LLM-WIKI 知识库。
+
+**原始资料**:
+- `raw/ED-BGS指南.md` — 精英：危险全面背景模拟指南（2025版 V3.0），338KB
+- `raw/精英：危险殖民手册V1.0.md` — 精英：危险殖民手册中文翻译版，2226行
+
+**创建的页面**:
+- 资料摘要页: [[source-ed-colonization-guide]], [[source-ed-bgs-guide]]
+- 实体页: [[colonization]], [[bgs]], [[economy-types]], [[facilities]], [[strong-weak-links]], [[system-states]], [[factions]], [[ships]], [[population]], [[security]], [[powerplay]]
+- 概念页: [[colonization-planning]], [[bgs-manipulation]], [[influence-management]], [[conflict-management]], [[expansion-strategy]], [[trade-optimization]], [[diplomacy]]
+- 基础设施: [[index]], log.md, CLAUDE.md
+
+**总计**: 20个wiki页面 + 1个CLAUDE.md schema文件
+
+**备注**: 旧有 wiki（机械工程/CAD 主题）已清除。新 wiki 聚焦于精英：危险游戏的殖民与 BGS 两大核心系统。所有页面间已建立双向链接交叉引用网络。

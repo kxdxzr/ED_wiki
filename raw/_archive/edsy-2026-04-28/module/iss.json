@@ -1,0 +1,12 @@
+[
+  {
+    "id": 11130,
+    "mtype": "iss",
+    "name": "Detailed Surface Scanner",
+    "fdname": "Int_DetailedSurfaceScanner_Tiny",
+    "class": 1,
+    "cost": 250000,
+    "integ": 20,
+    "ammoclip": 3
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": 57050,
+    "mtype": "ukws",
+    "name": "Kill Warrant Scanner",
+    "fdname": "Hpt_CrimeScanner_Size0_Class1",
+    "rating": "E",
+    "class": 0,
+    "cost": 13540,
+    "mass": 1.3,
+    "integ": 32,
+    "pwrdraw": 0.2,
+    "boottime": 2
+  },
+  {
+    "id": 57040,
+    "mtype": "ukws",
+    "name": "Kill Warrant Scanner",
+    "fdname": "Hpt_CrimeScanner_Size0_Class2",
+    "rating": "D",
+    "class": 0,
+    "cost": 40630,
+    "mass": 1.3,
+    "integ": 24,
+    "pwrdraw": 0.4,
+    "boottime": 2
+  },
+  {
+    "id": 57030,
+    "mtype": "ukws",
+    "name": "Kill Warrant Scanner",
+    "fdname": "Hpt_CrimeScanner_Size0_Class3",
+    "rating": "C",
+    "class": 0,
+    "cost": 121900,
+    "mass": 1.3,
+    "integ": 40,
+    "pwrdraw": 0.8,
+    "boottime": 2
+  },
+  {
+    "id": 57020,
+    "mtype": "ukws",
+    "name": "Kill Warrant Scanner",
+    "fdname": "Hpt_CrimeScanner_Size0_Class4",
+    "rating": "B",
+    "class": 0,
+    "cost": 365700,
+    "mass": 1.3,
+    "integ": 56,
+    "pwrdraw": 1.6,
+    "boottime": 2
+  },
+  {
+    "id": 57010,
+    "mtype": "ukws",
+    "name": "Kill Warrant Scanner",
+    "fdname": "Hpt_CrimeScanner_Size0_Class5",
+    "rating": "A",
+    "class": 0,
+    "cost": 1097100,
+    "mass": 1.3,
+    "integ": 48,
+    "pwrdraw": 3.2,
+    "boottime": 2
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "source": "Fandom ED Wiki (elite-dangerous.fandom.com)",
+  "sourceSnapshot": "2026-11-08",
+  "generatedAt": "2026-11-08",
+  "authority": "补充目录；价格与描述的最终判断仍以本地当前数据库/游戏内数据为准",
+  "total": 404,
+  "standard": 261,
+  "rare": 143,
+  "typeCounts": {
+    "Chemicals": 19,
+    "Consumer Items": 34,
+    "Foods": 51,
+    "Industrial Materials": 9,
+    "Legal Drugs": 36,
+    "Machinery": 28,
+    "Medicines": 16,
+    "Metals": 28,
+    "Minerals": 40,
+    "Salvage": 92,
+    "Slavery": 3,
+    "Textiles": 13,
+    "Waste": 4,
+    "Weapons": 10,
+    "Technology": 21
+  },
+  "priceAvailable": 401,
+  "priceMissing": 3,
+  "missingDescription": 2,
+  "missingProducer": 194,
+  "missingConsumer": 240,
+  "notes": [
+    "galacticAveragePrice 是 Fandom 记录的银河平均价（GAP），不是实时市场价。",
+    "稀有商品（Rare Commodity）只在特定站点出售，location 字段记录已知销售点。",
+    "Fandom 的描述/价格可能滞后；与本地 EDSY、游戏内数据或当前 wiki 冲突时，以本地/当前数据为准。"
+  ]
+}

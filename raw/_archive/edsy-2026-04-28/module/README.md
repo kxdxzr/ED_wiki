@@ -1,0 +1,87 @@
+# /raw/module/ — Elite Dangerous Module Database
+
+**Source**: EDSY (edsy.org) eddb.js — last modified 2026-04-28
+**Extraction date**: 2026-07-24
+**Total module variants**: 785 across 59 module types
+
+## File Structure
+
+- `_index.json` — All modules grouped by type (mtype)
+- `{mtype}.json` — Individual module type files with A-E rated variants
+
+## Module Type Codes (mtype)
+
+### Core Internals
+| mtype | Name | Variants |
+|-------|------|----------|
+| cpp | Power Plant / Guardian Hybrid Power Plant | 42 |
+| ct | Thrusters / Enhanced Performance Thrusters / Mk II variants | 39 |
+| cfsd | Frame Shift Drive | 30 |
+| cfsdo | Frame Shift Drive (SCO) / Mk II SCO FSD | 36 |
+| cls | Life Support | 40 |
+| cpd | Power Distributor / Guardian Hybrid Power Distributor | 48 |
+| cs | Sensors | 40 |
+| cft | Fuel Tank | 8 |
+| cbh | Bulkheads / Armour | 10 |
+| cch | Cargo Hatch | 1 |
+
+### Optional Internals
+| mtype | Name | Variants |
+|-------|------|----------|
+| isg | Shield Generator / Bi-Weave / Prismatic | 55 |
+| iscb | Shield Cell Bank | 40 |
+| usb | Shield Booster | 5 |
+| isrp | Guardian Shield Reinforcement | 10 |
+| ifs | Fuel Scoop | 40 |
+| ifsdb | Guardian FSD Booster | 5 |
+| iss | Detailed Surface Scanner | 1 |
+| isbs | Discovery Scanner (Basic/Intermediate/Advanced) | 3 |
+| ifsdi | Frame Shift Drive Interdictor | 20 |
+| iex | Experimental Weapon Stabiliser | 2 |
+| iclc | Collector Limpet Controller | 20 |
+| iplc | Prospector Limpet Controller | 20 |
+| irlc | Repair Limpet Controller | 20 |
+| iftlc | Fuel Transfer Limpet Controller | 20 |
+| ihblc | Hatch Breaker Limpet Controller | 21 |
+| idlc | Decontamination Limpet Controller | 4 |
+| inlc | Recon Limpet Controller | 4 |
+| islc | Research Limpet Controller | 1 |
+| imlc | Multi Limpet Controllers (6 types) | 11 |
+
+### Utility Mounts
+| mtype | Name | Variants |
+|-------|------|----------|
+| ukws | Kill Warrant Scanner | 5 |
+| ufsws | Frame Shift Wake Scanner | 5 |
+| ucs | Manifest Scanner | 5 |
+| upwa | Pulse Wave Analyser | 5 |
+| ucl | Chaff Launcher | 1 |
+| uec | Electronic Countermeasure | 1 |
+| upd | Point Defence | 1 |
+| uhsl | Heat Sink Launcher / Caustic Sink | 2 |
+| uex | Xeno Scanner / SFN / Pulse Neutraliser / Enhanced Xeno | 5 |
+
+### Weapons (Hardpoints)
+| mtype | Name |
+|-------|------|
+| hpl | Pulse Laser / Pulse Disruptor |
+| hul | Burst Laser / Cytoscrambler |
+| hel | Beam Laser / Retributor |
+| hmc | Multi-cannon / Advanced MC / Enforcer |
+| hc | Cannon / Concord Cannon |
+| hfc | Fragment Cannon / Pacifier |
+| hrg | Rail Gun / Imperial Hammer |
+| hpa | Plasma Accelerator / Advanced PA / Mk II |
+| hmr | Missile Rack / Seeker / Advanced / Pack-Hound / FSD Disrupter |
+| htp | Torpedo Pylon |
+| hm | Mine Launcher / Shock Mine |
+| hmtl | Mining Laser / Mining Lance / Abrasion Blaster |
+| hmtm | Seismic Charge / Sub-surface Missile / Extraction Missile / Mining Volley Repeater |
+| hexgg | Guardian Gauss Cannon |
+| hexgp | Guardian Plasma Charger |
+| hexgs | Guardian Shard Cannon |
+| hextp | Guardian Nanite Torpedo |
+| hexxc | AX Multi-Cannon / Enhanced AX MC |
+| hexxm | AX Missile Rack / Enhanced AX MR |
+| hex | Remote Release Flak / Flechette / Enzyme Missile |
+| hexsc | Shock Cannon |

@@ -1,0 +1,73 @@
+{
+  "id": 7,
+  "fdname": "Empire_Courier",
+  "name": "Imperial Courier",
+  "stype": "mp",
+  "cost": 2462010,
+  "retail": 2542930,
+  "class": 1,
+  "topspd": 280,
+  "bstspd": 380,
+  "mnv": 4,
+  "shields": 200,
+  "armour": 80,
+  "mass": 35,
+  "fwdacc": 57.53,
+  "revacc": 30.02,
+  "latacc": 24.88,
+  "minthrust": 78.571,
+  "boostcost": 10,
+  "boostint": 4,
+  "pitch": 38,
+  "yaw": 16,
+  "roll": 90,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 220,
+  "minpitch": 32,
+  "heatcap": 230,
+  "heatdismin": 1.62,
+  "heatdismax": 25.05,
+  "fuelcost": 50,
+  "fuelreserve": 0.41,
+  "hardness": 30,
+  "masslock": 7,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      2,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      4,
+      3,
+      3,
+      1,
+      3,
+      2,
+      3
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      3,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  "type": "Multipurpose"
+}

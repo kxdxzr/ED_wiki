@@ -1,0 +1,66 @@
+[
+  {
+    "id": 58061,
+    "mtype": "uex",
+    "name": "Shutdown Field Neutraliser",
+    "fdname": "Hpt_AntiUnknownShutdown_Tiny",
+    "class": 0,
+    "cost": 63000,
+    "mass": 1.3,
+    "integ": 35,
+    "pwrdraw": 0.2,
+    "boottime": 0
+  },
+  {
+    "id": 58052,
+    "mtype": "uex",
+    "name": "Thargoid Pulse Neutraliser",
+    "fdname": "Hpt_AntiUnknownShutdown_Tiny_V2",
+    "rating": "E",
+    "class": 0,
+    "cost": 0,
+    "mass": 3,
+    "integ": 70,
+    "pwrdraw": 0.4,
+    "boottime": 0
+  },
+  {
+    "id": 58050,
+    "mtype": "uex",
+    "name": "Xeno Scanner",
+    "fdname": "Hpt_XenoScanner_Basic_Tiny",
+    "rating": "E",
+    "class": 0,
+    "cost": 365700,
+    "mass": 1.3,
+    "integ": 56,
+    "pwrdraw": 0.2,
+    "boottime": 2
+  },
+  {
+    "id": 58030,
+    "mtype": "uex",
+    "name": "Enhanced Xeno Scanner",
+    "fdname": "Hpt_XenoScannerMk2_Basic_Tiny",
+    "rating": "C",
+    "class": 0,
+    "cost": 745950,
+    "mass": 1.3,
+    "integ": 56,
+    "pwrdraw": 0.8,
+    "boottime": 2
+  },
+  {
+    "id": 58031,
+    "mtype": "uex",
+    "name": "Pulse Wave Xeno Scanner",
+    "fdname": "Hpt_XenoScanner_Advanced_Tiny",
+    "rating": "C",
+    "class": 0,
+    "cost": 850000,
+    "mass": 3,
+    "integ": 100,
+    "pwrdraw": 1,
+    "boottime": 2
+  }
+]

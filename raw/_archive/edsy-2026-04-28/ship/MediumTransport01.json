@@ -1,0 +1,67 @@
+{
+  "id": 54,
+  "fdname": "MediumTransport01",
+  "name": "Lynx Highliner",
+  "stype": "pa",
+  "cost": 67992080,
+  "retail": 69289470,
+  "class": 2,
+  "topspd": 285,
+  "bstspd": 350,
+  "mnv": 3,
+  "shields": 200,
+  "armour": 350,
+  "mass": 260,
+  "minthrust": 73.75,
+  "boostcost": 14,
+  "boostint": 5,
+  "pitch": 26,
+  "yaw": 19,
+  "roll": 60,
+  "minpitch": 23,
+  "fuelcost": 50,
+  "fuelreserve": 0.75,
+  "hardness": 55,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      5,
+      6,
+      5,
+      6,
+      5,
+      3,
+      5
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      6,
+      6,
+      6,
+      5,
+      5,
+      4,
+      4,
+      3,
+      2,
+      1
+    ]
+  },
+  "type": "Passenger"
+}

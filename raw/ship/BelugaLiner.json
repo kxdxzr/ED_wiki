@@ -1,0 +1,121 @@
+{
+  "id": 52,
+  "fdname": "BelugaLiner",
+  "name": "Beluga Liner",
+  "stype": "pa",
+  "cost": 79686090,
+  "retail": 84532760,
+  "class": 3,
+  "topspd": 200,
+  "bstspd": 280,
+  "mnv": 2,
+  "shields": 280,
+  "armour": 280,
+  "mass": 950,
+  "fwdacc": 20.01,
+  "revacc": 17.12,
+  "latacc": 15.03,
+  "minthrust": 55,
+  "boostcost": 19,
+  "boostint": 6,
+  "pitch": 25,
+  "yaw": 17,
+  "roll": 60,
+  "pitchacc": 100,
+  "yawacc": 50,
+  "rollacc": 80,
+  "minpitch": 20,
+  "heatcap": 283,
+  "heatdismin": 2.6,
+  "heatdismax": 50.85,
+  "fuelcost": 50,
+  "fuelreserve": 0.81,
+  "hardness": 60,
+  "masslock": 18,
+  "crew": 4,
+  "slots": {
+    "hardpoint": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      7,
+      7,
+      8,
+      6,
+      5,
+      7
+    ],
+    "military": [],
+    "internal": [
+      6,
+      6,
+      6,
+      6,
+      5,
+      5,
+      4,
+      3,
+      3,
+      3,
+      3,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      62160,
+      62160,
+      0,
+      0,
+      0
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41650,
+      42750,
+      43750,
+      44850,
+      45650,
+      46550,
+      47730
+    ],
+    "military": [],
+    "internal": [
+      30650,
+      550,
+      6640,
+      6640,
+      6440,
+      6440,
+      350,
+      250,
+      0,
+      0,
+      0,
+      3152
+    ]
+  },
+  "type": "Passenger"
+}

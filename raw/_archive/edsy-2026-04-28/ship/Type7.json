@@ -1,0 +1,76 @@
+{
+  "id": 33,
+  "fdname": "Type7",
+  "name": "Type-7 Transporter",
+  "stype": "fr",
+  "cost": 16774470,
+  "retail": 17472250,
+  "class": 3,
+  "topspd": 180,
+  "bstspd": 300,
+  "mnv": 1,
+  "shields": 156,
+  "armour": 340,
+  "mass": 350,
+  "fwdacc": 20.11,
+  "revacc": 15.02,
+  "latacc": 15.13,
+  "minthrust": 33.333,
+  "boostcost": 10,
+  "boostint": 6,
+  "pitch": 22,
+  "yaw": 22,
+  "roll": 60,
+  "pitchacc": 200,
+  "yawacc": 50,
+  "rollacc": 200,
+  "minpitch": 16,
+  "heatcap": 226,
+  "heatdismin": 2.17,
+  "heatdismax": 32.45,
+  "fuelcost": 50,
+  "fuelreserve": 0.52,
+  "hardness": 54,
+  "masslock": 10,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      5,
+      5,
+      5,
+      4,
+      4,
+      3,
+      5
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      6,
+      6,
+      6,
+      5,
+      5,
+      5,
+      3,
+      3,
+      2,
+      1
+    ]
+  },
+  "type": "Freighter"
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": 47130,
+    "mtype": "cft",
+    "name": "Fuel Tank (Cap: 2)",
+    "fdname": "Int_FuelTank_Size1_Class3",
+    "rating": "C",
+    "class": 1,
+    "cost": 1000
+  },
+  {
+    "id": 47230,
+    "mtype": "cft",
+    "name": "Fuel Tank (Cap: 4)",
+    "fdname": "Int_FuelTank_Size2_Class3",
+    "rating": "C",
+    "class": 2,
+    "cost": 3750
+  },
+  {
+    "id": 47330,
+    "mtype": "cft",
+    "name": "Fuel Tank (Cap: 8)",
+    "fdname": "Int_FuelTank_Size3_Class3",
+    "rating": "C",
+    "class": 3,
+    "cost": 7060
+  },
+  {
+    "id": 47430,
+    "mtype": "cft",
+    "name": "Fuel Tank (Cap: 16)",
+    "fdname": "Int_FuelTank_Size4_Class3",
+    "rating": "C",
+    "class": 4,
+    "cost": 24730
+  },
+  {
+    "id": 47530,
+    "mtype": "cft",
+    "name": "Fuel Tank (Cap: 32)",
+    "fdname": "Int_FuelTank_Size5_Class3",
+    "rating": "C",
+    "class": 5,
+    "cost": 97750
+  },
+  {
+    "id": 47630,
+    "mtype": "cft",
+    "name": "Fuel Tank (Cap: 64)",
+    "fdname": "Int_FuelTank_Size6_Class3",
+    "rating": "C",
+    "class": 6,
+    "cost": 341580
+  },
+  {
+    "id": 47730,
+    "mtype": "cft",
+    "name": "Fuel Tank (Cap: 128)",
+    "fdname": "Int_FuelTank_Size7_Class3",
+    "rating": "C",
+    "class": 7,
+    "cost": 1780910
+  },
+  {
+    "id": 47830,
+    "mtype": "cft",
+    "name": "Fuel Tank (Cap: 256)",
+    "fdname": "Int_FuelTank_Size8_Class3",
+    "rating": "C",
+    "class": 8,
+    "cost": 5428430
+  }
+]

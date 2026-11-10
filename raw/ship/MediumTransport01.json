@@ -1,0 +1,135 @@
+{
+  "id": 54,
+  "fdname": "MediumTransport01",
+  "name": "Lynx Highliner",
+  "stype": "pa",
+  "cost": 67992080,
+  "retail": 69289470,
+  "class": 2,
+  "topspd": 285,
+  "bstspd": 350,
+  "mnv": 3,
+  "shields": 200,
+  "armour": 350,
+  "mass": 260,
+  "minthrust": 73.75,
+  "boostcost": 14,
+  "boostint": 5,
+  "pitch": 26,
+  "yaw": 19,
+  "roll": 60,
+  "minpitch": 23,
+  "heatcap": 279,
+  "heatdismin": 1.67,
+  "heatdismax": 49.35,
+  "fuelcost": 50,
+  "fuelreserve": 0.75,
+  "hardness": 55,
+  "masslock": 16,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      5,
+      6,
+      5,
+      6,
+      5,
+      3,
+      5
+    ],
+    "military": [],
+    "internal": [
+      6,
+      6,
+      6,
+      5,
+      5,
+      4,
+      4,
+      3,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      62160,
+      62160,
+      0,
+      0
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41550,
+      42650,
+      43551,
+      44650,
+      45550,
+      46350,
+      47530
+    ],
+    "military": [],
+    "internal": [
+      30550,
+      6550,
+      6550,
+      6450,
+      6450,
+      0,
+      0,
+      0,
+      3152,
+      3151
+    ]
+  },
+  "slotnames": {
+    "internal": [
+      "Slot01_Size6",
+      "Passenger01",
+      "Passenger02",
+      "Passenger03",
+      "Slot02_Size5",
+      "Slot03_Size4",
+      "Slot04_Size4",
+      "Slot05_Size3",
+      "Slot06_Size2",
+      "Slot07_Size1"
+    ]
+  },
+  "reserved": {
+    "internal": [
+      null,
+      {
+        "ipc": 1
+      },
+      {
+        "ipc": 1
+      },
+      {
+        "ipc": 1
+      }
+    ]
+  },
+  "type": "Passenger"
+}

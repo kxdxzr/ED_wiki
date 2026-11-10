@@ -1,0 +1,44 @@
+[
+  {
+    "id": 85193,
+    "mtype": "htp",
+    "name": "Torpedo Pylon",
+    "fdname": "Hpt_AdvancedTorpPylon_Fixed_Small",
+    "class": 1,
+    "cost": 11200,
+    "mass": 2,
+    "integ": 40,
+    "pwrdraw": 0.4,
+    "boottime": 0,
+    "ammoclip": 1,
+    "ammocost": 15000
+  },
+  {
+    "id": 85293,
+    "mtype": "htp",
+    "name": "Torpedo Pylon",
+    "fdname": "Hpt_AdvancedTorpPylon_Fixed_Medium",
+    "class": 2,
+    "cost": 44800,
+    "mass": 4,
+    "integ": 51,
+    "pwrdraw": 0.4,
+    "boottime": 0,
+    "ammoclip": 2,
+    "ammocost": 15000
+  },
+  {
+    "id": 85393,
+    "mtype": "htp",
+    "name": "Torpedo Pylon",
+    "fdname": "Hpt_AdvancedTorpPylon_Fixed_Large",
+    "class": 3,
+    "cost": 157960,
+    "mass": 8,
+    "integ": 64,
+    "pwrdraw": 0.6,
+    "boottime": 0,
+    "ammoclip": 4,
+    "ammocost": 15000
+  }
+]

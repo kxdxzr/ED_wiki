@@ -1,0 +1,149 @@
+{
+  "id": 36,
+  "fdname": "Type9_Military",
+  "name": "Type-10 Defender",
+  "stype": "fr",
+  "cost": 121486140,
+  "retail": 124755340,
+  "class": 3,
+  "topspd": 180,
+  "bstspd": 220,
+  "mnv": 0,
+  "shields": 320,
+  "armour": 580,
+  "mass": 1200,
+  "fwdacc": 17.96,
+  "revacc": 10.04,
+  "latacc": 10.09,
+  "minthrust": 83.333,
+  "boostcost": 19,
+  "boostint": 6,
+  "pitch": 22,
+  "yaw": 8,
+  "roll": 40,
+  "pitchacc": 100,
+  "yawacc": 35,
+  "rollacc": 80,
+  "minpitch": 18,
+  "heatcap": 335,
+  "heatdismin": 3.16,
+  "heatdismax": 67.15,
+  "fuelcost": 50,
+  "fuelreserve": 0.77,
+  "hardness": 75,
+  "masslock": 26,
+  "crew": 4,
+  "slots": {
+    "hardpoint": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      8,
+      7,
+      7,
+      5,
+      7,
+      4,
+      6
+    ],
+    "military": [
+      5,
+      5
+    ],
+    "internal": [
+      8,
+      7,
+      6,
+      5,
+      4,
+      4,
+      3,
+      3,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      0,
+      0,
+      62160,
+      62160,
+      0,
+      0,
+      0
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41650,
+      42750,
+      43650,
+      44550,
+      45650,
+      46450,
+      47630
+    ],
+    "military": [
+      0,
+      0
+    ],
+    "internal": [
+      750,
+      650,
+      30650,
+      450,
+      350,
+      0,
+      250,
+      0,
+      0,
+      3152
+    ]
+  },
+  "slotnames": {
+    "internal": [
+      "Slot01_Size8",
+      "Slot02_Size7",
+      "Slot03_Size6",
+      "Slot04_Size5",
+      "Slot05_Size4",
+      "Slot06_Size4",
+      "Slot07_Size3",
+      "Slot08_Size3",
+      "Slot11_Size2",
+      "Slot12_Size1"
+    ]
+  },
+  "type": "Freighter"
+}

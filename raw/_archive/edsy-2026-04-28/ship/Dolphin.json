@@ -1,0 +1,72 @@
+{
+  "id": 53,
+  "fdname": "Dolphin",
+  "name": "Dolphin",
+  "stype": "pa",
+  "cost": 1095780,
+  "retail": 1337320,
+  "class": 1,
+  "topspd": 250,
+  "bstspd": 350,
+  "mnv": 3,
+  "shields": 110,
+  "armour": 110,
+  "mass": 140,
+  "fwdacc": 39.63,
+  "revacc": 30.01,
+  "latacc": 14.97,
+  "minthrust": 48,
+  "boostcost": 10,
+  "boostint": 4,
+  "pitch": 30,
+  "yaw": 20,
+  "roll": 100,
+  "pitchacc": 220,
+  "yawacc": 110,
+  "rollacc": 240,
+  "minpitch": 23,
+  "heatcap": 245,
+  "heatdismin": 1.91,
+  "heatdismax": 56,
+  "fuelcost": 50,
+  "fuelreserve": 0.5,
+  "hardness": 35,
+  "masslock": 9,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      4,
+      5,
+      4,
+      4,
+      3,
+      3,
+      4
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      5,
+      4,
+      4,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  "type": "Passenger"
+}

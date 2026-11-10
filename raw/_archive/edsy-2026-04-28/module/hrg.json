@@ -1,0 +1,50 @@
+[
+  {
+    "id": 84140,
+    "mtype": "hrg",
+    "name": "Rail Gun",
+    "fdname": "Hpt_Railgun_Fixed_Small",
+    "rating": "D",
+    "class": 1,
+    "cost": 51600,
+    "mass": 2,
+    "integ": 40,
+    "pwrdraw": 1.15,
+    "boottime": 0,
+    "ammoclip": 1,
+    "ammomax": 80,
+    "ammocost": 75
+  },
+  {
+    "id": 84220,
+    "mtype": "hrg",
+    "name": "Rail Gun",
+    "fdname": "Hpt_Railgun_Fixed_Medium",
+    "rating": "B",
+    "class": 2,
+    "cost": 412800,
+    "mass": 4,
+    "integ": 51,
+    "pwrdraw": 1.63,
+    "boottime": 0,
+    "ammoclip": 1,
+    "ammomax": 80,
+    "ammocost": 75
+  },
+  {
+    "id": 84224,
+    "mtype": "hrg",
+    "name": "Imperial Hammer Rail Gun",
+    "fdname": "Hpt_Railgun_Fixed_Medium_Burst",
+    "rating": "B",
+    "class": 2,
+    "cost": 619200,
+    "mass": 4,
+    "integ": 51,
+    "pwrdraw": 1.63,
+    "boottime": 0,
+    "ammoclip": 3,
+    "ammomax": 240,
+    "ammocost": 75
+  }
+]

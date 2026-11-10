@@ -1,0 +1,105 @@
+{
+  "id": 44,
+  "fdname": "DiamondBackXL",
+  "name": "Diamondback Explorer",
+  "stype": "ex",
+  "cost": 1616160,
+  "retail": 1894760,
+  "class": 1,
+  "topspd": 260,
+  "bstspd": 340,
+  "mnv": 4,
+  "shields": 150,
+  "armour": 150,
+  "mass": 260,
+  "fwdacc": 34.63,
+  "revacc": 25.06,
+  "latacc": 19.89,
+  "minthrust": 61.538,
+  "boostcost": 13,
+  "boostint": 4,
+  "pitch": 35,
+  "yaw": 13,
+  "roll": 90,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 220,
+  "minpitch": 28,
+  "heatcap": 351,
+  "heatdismin": 2.46,
+  "heatdismax": 50.55,
+  "fuelcost": 50,
+  "fuelreserve": 0.52,
+  "hardness": 42,
+  "masslock": 10,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      3,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      4,
+      4,
+      5,
+      3,
+      4,
+      3,
+      5
+    ],
+    "military": [],
+    "internal": [
+      4,
+      4,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41450,
+      42450,
+      43550,
+      44350,
+      45450,
+      46350,
+      47530
+    ],
+    "military": [],
+    "internal": [
+      30450,
+      350,
+      250,
+      0,
+      0,
+      0,
+      3152,
+      3151
+    ]
+  },
+  "type": "Explorer"
+}

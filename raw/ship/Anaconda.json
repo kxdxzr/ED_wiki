@@ -1,0 +1,151 @@
+{
+  "id": 6,
+  "fdname": "Anaconda",
+  "name": "Anaconda",
+  "stype": "sh",
+  "cost": 142447820,
+  "retail": 146969450,
+  "class": 3,
+  "topspd": 180,
+  "bstspd": 240,
+  "mnv": 1,
+  "shields": 350,
+  "armour": 525,
+  "mass": 400,
+  "fwdacc": 19.85,
+  "revacc": 10.03,
+  "latacc": 10.05,
+  "minthrust": 44.444,
+  "boostcost": 27,
+  "boostint": 6,
+  "pitch": 25,
+  "yaw": 10,
+  "roll": 60,
+  "pitchacc": 100,
+  "yawacc": 50,
+  "rollacc": 80,
+  "minpitch": 20,
+  "heatcap": 334,
+  "heatdismin": 3.16,
+  "heatdismax": 67.15,
+  "fuelcost": 50,
+  "fuelreserve": 1.07,
+  "hardness": 65,
+  "masslock": 23,
+  "crew": 4,
+  "slots": {
+    "hardpoint": [
+      4,
+      3,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      8,
+      7,
+      6,
+      5,
+      8,
+      8,
+      5
+    ],
+    "military": [
+      5
+    ],
+    "internal": [
+      7,
+      6,
+      6,
+      6,
+      5,
+      5,
+      5,
+      4,
+      4,
+      4,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41850,
+      42750,
+      43650,
+      44550,
+      45850,
+      46850,
+      47530
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      650,
+      550,
+      30650,
+      0,
+      450,
+      0,
+      0,
+      0,
+      0,
+      0,
+      150,
+      3152
+    ]
+  },
+  "slotnames": {
+    "internal": [
+      "Slot01_Size7",
+      "Slot02_Size6",
+      "Slot03_Size6",
+      "Slot04_Size6",
+      "Slot05_Size5",
+      "Slot06_Size5",
+      "Slot07_Size5",
+      "Slot08_Size4",
+      "Slot09_Size4",
+      "Slot10_Size4",
+      "Slot13_Size2",
+      "Slot14_Size1"
+    ]
+  },
+  "type": "Capital"
+}

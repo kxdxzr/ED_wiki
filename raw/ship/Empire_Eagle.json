@@ -1,0 +1,99 @@
+{
+  "id": 25,
+  "fdname": "Empire_Eagle",
+  "name": "Imperial Eagle",
+  "stype": "co",
+  "cost": 50890,
+  "retail": 110830,
+  "class": 1,
+  "topspd": 300,
+  "bstspd": 400,
+  "mnv": 5,
+  "shields": 80,
+  "armour": 60,
+  "mass": 50,
+  "fwdacc": 34.54,
+  "revacc": 27.84,
+  "latacc": 27.84,
+  "minthrust": 70,
+  "boostcost": 8,
+  "boostint": 4.5,
+  "pitch": 40,
+  "yaw": 15,
+  "roll": 100,
+  "pitchacc": 220,
+  "yawacc": 110,
+  "rollacc": 240,
+  "minpitch": 30,
+  "heatcap": 163,
+  "heatdismin": 1.5,
+  "heatdismax": 21.2,
+  "fuelcost": 50,
+  "fuelreserve": 0.37,
+  "hardness": 28,
+  "masslock": 6,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      2,
+      1,
+      1
+    ],
+    "utility": [
+      0
+    ],
+    "component": [
+      1,
+      3,
+      3,
+      3,
+      1,
+      2,
+      2,
+      2
+    ],
+    "military": [
+      2
+    ],
+    "internal": [
+      3,
+      2,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0
+    ],
+    "component": [
+      40131,
+      41350,
+      42350,
+      43350,
+      44150,
+      45250,
+      46250,
+      47230
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      30350,
+      150,
+      0,
+      0,
+      3152,
+      3151
+    ]
+  },
+  "type": "Combat"
+}

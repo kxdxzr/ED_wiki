@@ -1,0 +1,72 @@
+{
+  "id": 11,
+  "fdname": "Krait_Light",
+  "name": "Krait Phantom",
+  "stype": "mp",
+  "cost": 35810120,
+  "retail": 37472250,
+  "class": 2,
+  "topspd": 250,
+  "bstspd": 350,
+  "mnv": 3,
+  "shields": 200,
+  "armour": 180,
+  "mass": 270,
+  "minthrust": 64,
+  "boostcost": 13,
+  "boostint": 4.5,
+  "pitch": 31,
+  "yaw": 10,
+  "roll": 90,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 200,
+  "minpitch": 26,
+  "heatcap": 300,
+  "heatdismin": 2.68,
+  "heatdismax": 52.05,
+  "fuelcost": 50,
+  "fuelreserve": 0.63,
+  "hardness": 55,
+  "masslock": 14,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      3,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      7,
+      6,
+      5,
+      4,
+      7,
+      6,
+      5
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      6,
+      5,
+      5,
+      5,
+      3,
+      3,
+      3,
+      2,
+      1
+    ]
+  },
+  "type": "Multipurpose"
+}

@@ -1,0 +1,111 @@
+{
+  "id": 26,
+  "fdname": "Federation_Dropship_MkII",
+  "name": "Federal Assault Ship",
+  "stype": "co",
+  "cost": 19102490,
+  "retail": 19814210,
+  "class": 2,
+  "topspd": 210,
+  "bstspd": 350,
+  "mnv": 4,
+  "shields": 200,
+  "armour": 300,
+  "mass": 480,
+  "fwdacc": 39.81,
+  "revacc": 20.04,
+  "latacc": 15.07,
+  "minthrust": 71.429,
+  "boostcost": 19,
+  "boostint": 6,
+  "pitch": 38,
+  "yaw": 19,
+  "roll": 90,
+  "pitchacc": 170,
+  "yawacc": 80,
+  "rollacc": 200,
+  "minpitch": 30,
+  "heatcap": 286,
+  "heatdismin": 2.53,
+  "heatdismax": 45.23,
+  "fuelcost": 50,
+  "fuelreserve": 0.72,
+  "hardness": 60,
+  "masslock": 14,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      3,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      6,
+      5,
+      5,
+      6,
+      4,
+      4
+    ],
+    "military": [
+      4,
+      4
+    ],
+    "internal": [
+      5,
+      5,
+      4,
+      3,
+      2,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41650,
+      42650,
+      43550,
+      44550,
+      45650,
+      46450,
+      47430
+    ],
+    "military": [
+      0,
+      0
+    ],
+    "internal": [
+      30550,
+      450,
+      350,
+      350,
+      0,
+      0,
+      3152
+    ]
+  },
+  "type": "Combat"
+}

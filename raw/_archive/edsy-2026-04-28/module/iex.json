@@ -1,0 +1,22 @@
+[
+  {
+    "id": 13360,
+    "mtype": "iex",
+    "name": "Experimental Weapon Stabiliser",
+    "fdname": "Int_ExpModuleStabiliser_Size3_Class3",
+    "class": 3,
+    "cost": 2000000,
+    "mass": 8,
+    "pwrdraw": 0
+  },
+  {
+    "id": 13560,
+    "mtype": "iex",
+    "name": "Experimental Weapon Stabiliser",
+    "fdname": "Int_ExpModuleStabiliser_Size5_Class3",
+    "class": 5,
+    "cost": 4000000,
+    "mass": 20,
+    "pwrdraw": 0
+  }
+]

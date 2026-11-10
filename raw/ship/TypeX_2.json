@@ -1,0 +1,117 @@
+{
+  "id": 10,
+  "fdname": "TypeX_2",
+  "name": "Alliance Crusader",
+  "stype": "co",
+  "cost": 22092000,
+  "retail": 22866340,
+  "class": 2,
+  "topspd": 180,
+  "bstspd": 300,
+  "mnv": 3,
+  "shields": 200,
+  "armour": 300,
+  "mass": 500,
+  "fwdacc": 29.78,
+  "revacc": 24.78,
+  "latacc": 18.96,
+  "minthrust": 61.11,
+  "boostcost": 19,
+  "boostint": 6,
+  "pitch": 32,
+  "yaw": 16,
+  "roll": 80,
+  "pitchacc": 150,
+  "yawacc": 50,
+  "rollacc": 150,
+  "minpitch": 30,
+  "heatcap": 316,
+  "heatdismin": 2.53,
+  "heatdismax": 45.23,
+  "fuelcost": 50,
+  "fuelreserve": 0.77,
+  "hardness": 65,
+  "masslock": 13,
+  "crew": 4,
+  "slots": {
+    "hardpoint": [
+      3,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      6,
+      5,
+      5,
+      6,
+      4,
+      4
+    ],
+    "military": [
+      4,
+      4,
+      4
+    ],
+    "internal": [
+      6,
+      5,
+      3,
+      3,
+      2,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      62160,
+      62160,
+      0,
+      0,
+      0
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41650,
+      42650,
+      43550,
+      44550,
+      45650,
+      46450,
+      47430
+    ],
+    "military": [
+      0,
+      0,
+      0
+    ],
+    "internal": [
+      550,
+      30550,
+      250,
+      250,
+      0,
+      0,
+      3152
+    ]
+  },
+  "type": "Combat"
+}

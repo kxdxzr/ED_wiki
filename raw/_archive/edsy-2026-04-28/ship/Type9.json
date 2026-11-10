@@ -1,0 +1,78 @@
+{
+  "id": 34,
+  "fdname": "Type9",
+  "name": "Type-9 Heavy",
+  "stype": "fr",
+  "cost": 72108220,
+  "retail": 76555840,
+  "class": 3,
+  "topspd": 130,
+  "bstspd": 200,
+  "mnv": 0,
+  "shields": 240,
+  "armour": 480,
+  "mass": 850,
+  "fwdacc": 20.03,
+  "revacc": 10.11,
+  "latacc": 10.03,
+  "minthrust": 30.769,
+  "boostcost": 19,
+  "boostint": 6,
+  "pitch": 20,
+  "yaw": 8,
+  "roll": 20,
+  "pitchacc": 100,
+  "yawacc": 50,
+  "rollacc": 80,
+  "minpitch": 15,
+  "heatcap": 289,
+  "heatdismin": 3.1,
+  "heatdismax": 48.35,
+  "fuelcost": 50,
+  "fuelreserve": 0.77,
+  "hardness": 65,
+  "masslock": 16,
+  "crew": 3,
+  "slots": {
+    "hardpoint": [
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      7,
+      6,
+      5,
+      6,
+      4,
+      6
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      8,
+      8,
+      7,
+      6,
+      5,
+      4,
+      4,
+      3,
+      3,
+      2,
+      1
+    ]
+  },
+  "type": "Freighter"
+}

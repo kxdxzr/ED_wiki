@@ -1,0 +1,69 @@
+{
+  "id": 15,
+  "fdname": "Python_NX",
+  "name": "Python Mk II",
+  "stype": "mp",
+  "cost": 66161981,
+  "retail": 67527361,
+  "class": 2,
+  "topspd": 256,
+  "bstspd": 345,
+  "mnv": 4,
+  "shields": 335,
+  "armour": 280,
+  "mass": 450,
+  "minthrust": 85.75,
+  "boostcost": 20,
+  "boostint": 5,
+  "pitch": 37,
+  "yaw": 12.5,
+  "roll": 91,
+  "minpitch": 30,
+  "heatcap": 260,
+  "heatdismax": 52,
+  "fuelcost": 50,
+  "fuelreserve": 0.83,
+  "hardness": 70,
+  "masslock": 17,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      6,
+      6,
+      5,
+      4,
+      6,
+      5,
+      4
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      6,
+      4,
+      3,
+      2,
+      1,
+      1
+    ]
+  },
+  "type": "Multipurpose"
+}

@@ -1,0 +1,154 @@
+{
+  "id": 63,
+  "fdname": "PantherMkII",
+  "name": "Panther Clipper Mk II",
+  "stype": "sh",
+  "cost": 286906165,
+  "retail": 301348585,
+  "class": 3,
+  "topspd": 180,
+  "bstspd": 250,
+  "mnv": 0,
+  "shields": 350,
+  "armour": 620,
+  "mass": 1200,
+  "minthrust": 33.3,
+  "boostcost": 19,
+  "boostint": 6.5,
+  "pitch": 18,
+  "yaw": 10,
+  "roll": 20,
+  "minpitch": 14,
+  "heatcap": 329,
+  "heatdismin": 3.21,
+  "heatdismax": 62.5,
+  "fuelcost": 50,
+  "fuelreserve": 1.11,
+  "hardness": 70,
+  "masslock": 25,
+  "crew": 4,
+  "slots": {
+    "hardpoint": [
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      8,
+      8,
+      7,
+      5,
+      7,
+      5,
+      7
+    ],
+    "military": [],
+    "internal": [
+      8,
+      8,
+      7,
+      7,
+      6,
+      6,
+      6,
+      5,
+      5,
+      4,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      0,
+      62160,
+      62160,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41850,
+      42850,
+      43751,
+      44550,
+      45750,
+      46550,
+      47730
+    ],
+    "military": [],
+    "internal": [
+      750,
+      30750,
+      0,
+      0,
+      0,
+      550,
+      550,
+      0,
+      0,
+      0,
+      3151,
+      3152
+    ]
+  },
+  "slotnames": {
+    "internal": [
+      "Cargo01",
+      "Slot01_Size8",
+      "Cargo02",
+      "Slot02_Size7",
+      "Slot03_Size6",
+      "Slot04_Size6",
+      "Slot05_Size6",
+      "Slot06_Size5",
+      "Slot07_Size5",
+      "Slot08_Size4",
+      "Slot09_Size2",
+      "Slot10_Size1"
+    ]
+  },
+  "reserved": {
+    "internal": [
+      {
+        "cft": 1,
+        "icr": 1
+      },
+      null,
+      {
+        "cft": 1,
+        "icr": 1
+      }
+    ]
+  },
+  "type": "Capital"
+}

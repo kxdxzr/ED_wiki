@@ -1,0 +1,117 @@
+{
+  "id": 37,
+  "fdname": "Type8",
+  "name": "Type-8 Transporter",
+  "stype": "fr",
+  "cost": 36238840,
+  "retail": 38453970,
+  "class": 2,
+  "topspd": 200,
+  "bstspd": 340,
+  "mnv": 1,
+  "shields": 228,
+  "armour": 440,
+  "mass": 400,
+  "minthrust": 45,
+  "boostcost": 10,
+  "boostint": 6,
+  "pitch": 28,
+  "yaw": 18,
+  "roll": 60,
+  "minpitch": 17,
+  "heatcap": 236,
+  "heatdismin": 2.27,
+  "heatdismax": 36.5,
+  "fuelcost": 50,
+  "fuelreserve": 0.52,
+  "hardness": 58,
+  "masslock": 18,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      5,
+      5,
+      5,
+      3,
+      4,
+      3,
+      5
+    ],
+    "military": [],
+    "internal": [
+      7,
+      6,
+      6,
+      6,
+      5,
+      5,
+      4,
+      2,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      62160,
+      62160,
+      0,
+      0,
+      0
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41550,
+      42550,
+      43531,
+      44350,
+      45450,
+      46350,
+      47530
+    ],
+    "military": [],
+    "internal": [
+      750,
+      550,
+      0,
+      0,
+      450,
+      30450,
+      0,
+      0,
+      3152
+    ]
+  },
+  "slotnames": {
+    "hardpoint": [
+      "MediumHardpoint1",
+      "SmallHardpoint1",
+      "SmallHardpoint2",
+      "SmallHardpoint4",
+      "SmallHardpoint5",
+      "SmallHardpoint6"
+    ]
+  },
+  "type": "Freighter"
+}

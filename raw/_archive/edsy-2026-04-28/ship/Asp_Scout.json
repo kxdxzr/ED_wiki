@@ -1,0 +1,71 @@
+{
+  "id": 45,
+  "fdname": "Asp_Scout",
+  "name": "Asp Scout",
+  "stype": "ex",
+  "cost": 3811220,
+  "retail": 3961160,
+  "class": 2,
+  "topspd": 220,
+  "bstspd": 300,
+  "mnv": 5,
+  "shields": 120,
+  "armour": 180,
+  "mass": 150,
+  "fwdacc": 35.02,
+  "revacc": 20.1,
+  "latacc": 20.03,
+  "minthrust": 50,
+  "boostcost": 13,
+  "boostint": 4.5,
+  "pitch": 40,
+  "yaw": 15,
+  "roll": 110,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 220,
+  "minpitch": 35,
+  "heatcap": 210,
+  "heatdismin": 1.8,
+  "heatdismax": 29.65,
+  "fuelcost": 50,
+  "fuelreserve": 0.47,
+  "hardness": 52,
+  "masslock": 8,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0
+    ],
+    "component": [
+      1,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      5,
+      4,
+      3,
+      3,
+      2,
+      2,
+      1
+    ]
+  },
+  "type": "Exploration"
+}

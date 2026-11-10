@@ -1,0 +1,67 @@
+{
+  "id": 31,
+  "fdname": "Hauler",
+  "name": "Hauler",
+  "stype": "fr",
+  "cost": 8160,
+  "retail": 52720,
+  "class": 1,
+  "topspd": 200,
+  "bstspd": 300,
+  "mnv": 4,
+  "shields": 50,
+  "armour": 100,
+  "mass": 14,
+  "fwdacc": 39.87,
+  "revacc": 29.95,
+  "latacc": 29.95,
+  "minthrust": 35,
+  "boostcost": 7,
+  "boostint": 4,
+  "pitch": 36,
+  "yaw": 14,
+  "roll": 100,
+  "pitchacc": 220,
+  "yawacc": 110,
+  "rollacc": 240,
+  "minpitch": 30,
+  "heatcap": 123,
+  "heatdismin": 1.06,
+  "heatdismax": 16.2,
+  "fuelcost": 50,
+  "fuelreserve": 0.25,
+  "hardness": 20,
+  "masslock": 6,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      1
+    ],
+    "utility": [
+      0,
+      0
+    ],
+    "component": [
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  "type": "Freighter"
+}

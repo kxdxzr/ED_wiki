@@ -1,0 +1,71 @@
+{
+  "id": 46,
+  "fdname": "Mandalay",
+  "name": "Mandalay",
+  "stype": "ex",
+  "cost": 16527690,
+  "retail": 17639220,
+  "class": 2,
+  "topspd": 280,
+  "bstspd": 350,
+  "mnv": 5,
+  "shields": 220,
+  "armour": 230,
+  "mass": 230,
+  "minthrust": 71.5,
+  "boostcost": 14,
+  "boostint": 5,
+  "pitch": 35,
+  "yaw": 28,
+  "roll": 96,
+  "minpitch": 24.5,
+  "heatcap": 245,
+  "heatdismax": 51,
+  "fuelcost": 50,
+  "fuelreserve": 0.5,
+  "hardness": 55,
+  "masslock": 11,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      5,
+      5,
+      5,
+      4,
+      5,
+      5,
+      5
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      6,
+      5,
+      4,
+      4,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  "type": "Exploration"
+}

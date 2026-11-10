@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "source": "Fandom ED Wiki (elite-dangerous.fandom.com)",
+  "sourceSnapshot": "2026-11-08",
+  "generatedAt": "2026-11-08",
+  "authority": "补充目录；材料来源/用途以 Fandom 记录为参考，工程改造数值仍以本地工程资料为准",
+  "total": 146,
+  "categoryCounts": {
+    "Raw": 28,
+    "Manufactured": 71,
+    "Encoded": 47
+  },
+  "gradeCounts": {
+    "Rare": 30,
+    "Standard": 37,
+    "Common": 29,
+    "Very Common": 27,
+    "Very Rare": 23
+  },
+  "withEngineeringUses": 104,
+  "withSynthesisUses": 64,
+  "withKnownUses": 136,
+  "withoutKnownUses": 10,
+  "withSources": 128,
+  "withoutSources": 18,
+  "notes": [
+    "category 分为 Raw（原始）、Manufactured（制造）、Encoded（编码）。",
+    "gradeRank: 1=Very Common, 2=Common, 3=Standard, 4=Rare, 5=Very Rare。",
+    "knownUses 同时包含工程改造（engineeringUses）、飞船合成（synthesisUses）和 SRV 用途（srvUses）。",
+    "部分 Thargoid/Guardian 材料没有已知工程用途，属正常情况。",
+    "Fandom 的材料来源可能随版本变化；与本地工程资料冲突时，以本地当前资料为准。"
+  ]
+}

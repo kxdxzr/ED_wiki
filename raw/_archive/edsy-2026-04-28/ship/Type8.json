@@ -1,0 +1,70 @@
+{
+  "id": 37,
+  "fdname": "Type8",
+  "name": "Type-8 Transporter",
+  "stype": "fr",
+  "cost": 36238840,
+  "retail": 38453970,
+  "class": 2,
+  "topspd": 200,
+  "bstspd": 340,
+  "mnv": 1,
+  "shields": 228,
+  "armour": 440,
+  "mass": 400,
+  "minthrust": 45,
+  "boostcost": 10,
+  "boostint": 6,
+  "pitch": 28,
+  "yaw": 18,
+  "roll": 60,
+  "minpitch": 17,
+  "heatcap": 236,
+  "heatdismax": 36.5,
+  "fuelcost": 50,
+  "fuelreserve": 0.52,
+  "hardness": 58,
+  "masslock": 18,
+  "crew": 1,
+  "slots": {
+    "hardpoint": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "component": [
+      1,
+      5,
+      5,
+      5,
+      3,
+      4,
+      3,
+      5
+    ],
+    "military": [
+      0
+    ],
+    "internal": [
+      7,
+      6,
+      6,
+      6,
+      5,
+      5,
+      4,
+      2,
+      1
+    ]
+  },
+  "type": "Freighter"
+}

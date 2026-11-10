@@ -1,0 +1,99 @@
+{
+  "id": 41,
+  "fdname": "Adder",
+  "name": "Adder",
+  "stype": "ex",
+  "cost": 18710,
+  "retail": 87810,
+  "class": 1,
+  "topspd": 220,
+  "bstspd": 320,
+  "mnv": 4,
+  "shields": 60,
+  "armour": 90,
+  "mass": 35,
+  "fwdacc": 39.41,
+  "revacc": 27.73,
+  "latacc": 27.86,
+  "minthrust": 45.454,
+  "boostcost": 8,
+  "boostint": 4,
+  "pitch": 38,
+  "yaw": 14,
+  "roll": 100,
+  "pitchacc": 200,
+  "yawacc": 100,
+  "rollacc": 220,
+  "minpitch": 30,
+  "heatcap": 170,
+  "heatdismin": 1.45,
+  "heatdismax": 22.6,
+  "fuelcost": 50,
+  "fuelreserve": 0.36,
+  "hardness": 35,
+  "masslock": 7,
+  "crew": 2,
+  "slots": {
+    "hardpoint": [
+      2,
+      1,
+      1
+    ],
+    "utility": [
+      0,
+      0
+    ],
+    "component": [
+      1,
+      3,
+      3,
+      3,
+      1,
+      2,
+      3,
+      3
+    ],
+    "military": [],
+    "internal": [
+      3,
+      3,
+      2,
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  "stock": {
+    "hardpoint": [
+      0,
+      62160,
+      62160
+    ],
+    "utility": [
+      0,
+      0
+    ],
+    "component": [
+      40131,
+      41350,
+      42350,
+      43350,
+      44150,
+      45250,
+      46350,
+      47330
+    ],
+    "military": [],
+    "internal": [
+      250,
+      30350,
+      150,
+      0,
+      0,
+      3152,
+      3151
+    ]
+  },
+  "type": "Explorer"
+}
