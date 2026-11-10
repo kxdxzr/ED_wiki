@@ -64,6 +64,7 @@ date: 2026-11-09
 |------|----------|------|----------|
 | 可儿 | Federal Corvette | 联邦海军重型战斗船，需联邦海军军衔 **Rear Admiral** 解锁；社区简称“可儿”。 | [[ships]]、[[ranks]] |
 | 安娜 | Anaconda | Faulcon DeLacy 的大型多用途船，可兼顾战斗、贸易与探索；社区简称“安娜”。 | [[ships]] |
+| 卡特 | Imperial Cutter | 帝国重型多用途船，需帝国海军军衔 **Duke** 解锁；社区简称“卡特”。 | [[ships]]、[[ranks]] |
 
 ## 来源与维护
 

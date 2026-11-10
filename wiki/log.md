@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] abbreviations-ships-cutter | 新增飞船昵称“卡特”
+
+**操作类型**: wiki 别名补充
+
+**数据来源**:
+- 用户口径（2026-11-11）：卡特 = Cutter
+- 交叉核对：`wiki/ships.md`（Imperial Cutter 定位）、`wiki/ranks.md`（Imperial Cutter 需帝国海军 Duke）
+
+**修改文件**:
+- `wiki/abbreviations.md` — 「飞船（Ship）」小节新增：卡特 = Imperial Cutter
+- `wiki/index.md` — abbreviations 摘要补充该昵称
+- `wiki/log.md` — 本条目
+
+**说明**: “卡特”指游戏内的 **Imperial Cutter**，不是泛指所有 Cutter；该船需帝国海军军衔 **Duke** 解锁。`check_wiki_links.js` 校验 51 个 md 文件、0 断链；表格列数校验通过。
+
 ## [2026-11-11] abbreviations-ships | 新增飞船昵称“可儿”“安娜”
 
 **操作类型**: wiki 别名补充
