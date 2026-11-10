@@ -33,7 +33,8 @@ date: 2026-11-10
 | [[new-player-guide]] | 新玩家入门指南——游戏版本、货币系统、核心游戏循环、基本工具推荐 |
 | [[missions]] | 任务系统——任务板、8 类任务、威胁等级、非法/走私、队伍任务、VIP/散客客运、搜索救援、地面任务与 BGS 关系 |
 | [[ranks]] | 军衔系统——Pilots Federation 六类军衔（Combat/Trade/Explorer/CQC/Mercenary/Exobiologist）与 Elite I-V、Triple Elite、Elite 特权；联邦/帝国海军各 14 级军衔与飞船/许可解锁 |
-| [[ship-operations]] | 飞船基本操作——起飞停靠、超巡航/超空间跃迁、SCO引擎、油勺、行星登陆、热管理、空间站服务与规则、模块评级、武器瞄准方式、合成系统、SRV 入门、Mass Lock 与 Low/High Wake 逃生、FSS/DSS 探索、Thargoid Hyperdiction、小队 Operations |
+| [[operations]] | 小队行动（Operations）——Odyssey 1–4 人 PvE 多阶段副本；入口与匹配、Operation Runner 部署/重生/补给、8 种行动与各行动装备要求、Mercenary/Powerplay 模式、Merc Coins 奖励与每周软上限 |
+| [[ship-operations]] | 飞船基本操作——起飞停靠、超巡航/超空间跃迁、SCO引擎、油勺、行星登陆、热管理、空间站服务与规则、模块评级、武器瞄准方式、合成系统、SRV 入门、Mass Lock 与 Low/High Wake 逃生、FSS/DSS 探索、Thargoid Hyperdiction、小队 Operations 摘要 |
 | [[galaxy-map]] | 星系图——Info/Navigation/View 标签页、Economical/Fastest 路线规划、KGBFOAM 恒星过滤器、中子星 Jet Cone Boost、200 个人书签 + 100 中队书签、任务路线与数据购买 |
 | [[galaxy]] | 银河结构与著名星系——4000 亿恒星系、42 个 Galactic Regions、Bubble 与旧世界、Colonia/Pleiades/煤袋/女巫头星云；Sol、Achenar、Alioth、Shinrarta Dezhra、Lave、Maia、HIP 22460、Sgr A*、Beagle Point、Hutton Orbital 等 |
 | [[squadrons]] | 中队系统——创建/加入、600 人上限、军衔与权限、排行榜、Vanguards 2.0、中队银行、Javelin 中队航母、17 项中队特长 |
@@ -68,7 +69,7 @@ date: 2026-11-10
 
 | 页面 | 摘要 |
 |------|------|
-| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面 |
+| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面 |
 
 ## 参考资料
 

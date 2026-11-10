@@ -320,6 +320,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 - [[factions]] — 派系与势力的关系
 - [[colonization]] — 殖民星系的势力整合
 - [[system-states]] — 星系状态对势力操作的影响
+- [[operations]] — Powerplay 模式行动（削弱指定势力，未宣誓者无 Merits）
 - [[diplomacy]] — 势力外交与联盟
 
 ## Stronghold 系统与 Stronghold Carrier

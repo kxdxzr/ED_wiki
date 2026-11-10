@@ -572,39 +572,14 @@ Thargoid Interceptor 在超空间跳跃中强行将你的飞船拉出。拉出�
 
 ## 小队行动 (Operations)
 
-> Odyssey 必需。Patch 4.4.0.0 (2026-06-30) 推出。可通过飞船面板在停靠时进入。
+> Odyssey 必需。Patch 4.4.0.0 (2026-06-30) 推出。完整机制、8 种行动与各行动装备要求见 [[operations]]。
 
-Operations 是**最多 4 人**的小队合作 PvE 副本系统——结合步行和太空战斗的多阶段高风险场景。
+Operations 是**最多 4 人**（可单人，但更难）的多阶段 PvE 副本，混合步行与太空战斗。停靠时从飞船右面板 **Operations** 进入，可选 **Mercenary** 或 **Powerplay** 模式；匹配系统会补满队伍。
 
-### Operation Runner（行动母舰）
-不可驾驶的主力舰——小队的**部署点 + 重生点（太空场景无惩罚重生）+ 撤离点**。步行任务中直接在飞船上重生。
-
-### 模式
-
-| 模式                    | 说明                                                                   |
-| ----------------------- | ---------------------------------------------------------------------- |
-| **Mercenary（雇佣兵）** | 默认模式。无 PowerPlay 效果/后果。满足场景要求的所有 Commander 可用    |
-| **Powerplay**           | 小队可**削弱指定势力**。无法锁定自己的势力。未pledge的参与者不获得功勋 |
-
-### 六种任务
-
-| 任务                     | 推荐人数 | 场景                                         |
-| ------------------------ | -------- | -------------------------------------------- |
-| **Tactical Takedown**    | 3-4      | 步行+太空——登船夺取情报→突击将军基地         |
-| **Firestorm Rescue**     | 3-4      | 太空——从燃烧空间站撤离人质                   |
-| **Rapid Response**       | 3-4      | 太空——在敌方舰队抵达前撤离行星港口人员       |
-| **Reclamation Point**    | 2-4      | 步行+太空——清除被劫巨型飞船的敌方力量        |
-| **Biohazard Takedown**   | 2-4      | 步行或太空(两个变体)——突击研制生物武器的飞船 |
-| **Terminal Prosecution** | 2-4      | 步行+太空——清除海盗舰队→引出并击败Boss       |
-
-**难度**: Easy (G1-2装备/A级非改造船) / Hard (G4-5全套G5改造)。奖励随难度提升。
-
-### 奖励: Merc Coins 与 MercGear
-
-- Cr + Materials + **Merc Coins** (Operations 专属货币)
-- Merc Coins 在 **Outfitting**（买预改造模块）和 **Engineers**（买蓝图）消费
-- 所有装备为基础级——需拜访对应工程师升级
-- **MercGear** 共 15 件物品可用 Merc Coins 购买，包括 Multi-Cannon **Rapid Phase** 预改造变体。详见 [[engineering#MercGear — Merc Coins 改造项目]]
+- **Operation Runner（行动母舰）**：不可驾驶的资本舰——小队的部署点、重生点与撤离点；免费维修/补弹/加油，死亡无惩罚
+- **奖励**：Cr + 飞船/地面工程材料 + **Merc Coins**（红币）；可兑换 MercGear 预改造装备、蓝图与地面装备改装
+- **八种行动**：生物危害清除、火场救援、漂泊寻获、快速反应、收复地点、战术肃清、最终清剿、围城解困
+- **MercGear**：共 15 件，详见 [[engineering#MercGear — Merc Coins 改造项目]]
 
 ## 来源
 

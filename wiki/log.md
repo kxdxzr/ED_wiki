@@ -5,6 +5,31 @@ type: log
 
 # 操作日志
 
+## [2026-11-10] operations | 新增小队行动（Operations）词条
+
+**操作类型**: wiki 新页面 + 交叉索引
+
+**数据来源**:
+- Fandom ED Wiki：Operations、Operation Runner（抓取于 2026-11-10）
+- Fandom 中文维基：Operations（行动名称与界面术语中译参考）
+- Frontier：Elite Dangerous: Operations Update 4.4.0.0（2026-06-30）、4.4.0.2 Hotfix（2026-07-01）
+- Frontier 开发者日志：2026-07-30（统计）、2026-08-27（Under Siege）、2026-10-14（Found Adrift）
+
+**修改文件**:
+- `wiki/operations.md` — **新建**：1–4 人 PvE 多阶段行动概述、右面板入口与匹配、Operation Runner 部署/重生/免费补给、材料快照与合成免费、Mercenary/Powerplay 模式、8 种行动与各行动装备要求、Merc Coins 奖励与 9,999 持有上限/每周 1,000 软上限、官方统计、版本沿革
+- `wiki/ship-operations.md` — Operations 段改为摘要并链接新页；原“六种任务”表由新页的八种行动取代
+- `wiki/engineering.md` — MercGear 段补充 operations 链接，移除旧 ship-operations 锚点
+- `wiki/index.md` — 新增 operations 摘要；ship-operations 与 abbreviations 摘要同步
+- `wiki/missions.md` — 概述注明 Operations 独立于任务板；相关页面新增 operations
+- `wiki/odyssey.md` — 相关页面新增 operations
+- `wiki/powerplay.md` — 相关页面新增 operations
+- `wiki/ranks.md` — 相关页面新增 operations，注明 Merc Coins 与 Mercenary 军衔分开
+- `wiki/squadrons.md` — 相关页面新增 operations，注明 squad ≠ squadron
+- `wiki/abbreviations.md` — 通用术语新增“红币 = Merc Coins”“Ops / 行动 = Operations”
+- `wiki/log.md` — 本条目
+
+**说明**: Fandom 英文页表格已列 8 种行动，但正文仍写“7 operations”；本页按表格与版本沿革记为 8 种。中文维基把 Rapid Response 标为步战、Terminal Prosecution 标为步战/太空，与英文页及其行动指南冲突，已按英文页修正为太空/仅太空。首发 6 种；Under Siege 于 2026-09-02 加入，Found Adrift 于 2026-10-20 加入。`check_wiki_links.js` 校验 51 个 md 文件、0 断链；表格列数校验通过。
+
 ## [2026-11-10] missions-ranks | 新增任务系统与军衔词条
 
 **操作类型**: wiki 新页面 + 交叉索引

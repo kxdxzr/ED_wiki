@@ -20,6 +20,8 @@ date: 2026-11-09
 | 简写 | 英文全称 | 含义 | 相关页面 |
 |------|----------|------|----------|
 | 魔改 | Engineering Modification | 指通过工程师（Engineers）对模块进行 G1-G5 改造并附加实验效果；也泛指工程改造后的配置。 | [[engineering]]、[[modules]] |
+| 红币 | Merc Coins | Operations 专属货币，用于兑换 MercGear 预改造装备、蓝图与地面装备改装；最多持有 9,999，每周获取软上限 1,000。 | [[operations]]、[[engineering]] |
+| Ops / 行动 | Operations | Odyssey 的 1–4 人多阶段 PvE 行动，混合步行与太空战斗；这里的 squad 是临时小队，不是 Squadron（中队）。 | [[operations]]、[[ship-operations]] |
 
 ## 模组（Module）
 

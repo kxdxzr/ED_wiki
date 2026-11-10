@@ -535,7 +535,7 @@ Artemis 专属：**Improved Genetic Sampler**（更快基因采样）
 
 ## MercGear — Merc Coins 改造项目
 
-> Operations 系统 (Patch 4.4.0.0, 2026-06-30) 引入。Merc Coins 为 Operations 专属货币——通过完成 Operations 获取，在 **Outfitting** 和 **Engineers** 处消费。共 **15 件**物品。
+> Operations 系统 (Patch 4.4.0.0, 2026-06-30) 引入。Merc Coins 为 Operations 专属货币——通过完成 Operations 获取，在 **Outfitting** 和 **Engineers** 处消费。共 **15 件**物品。行动机制与 Merc Coins 上限见 [[operations]]。
 
 ### 蓝图 (Blueprints) — 从 Engineers 购买
 
@@ -578,7 +578,7 @@ Artemis 专属：**Improved Genetic Sampler**（更快基因采样）
 | **Long Range Detailed Surface Scanner** | +质量/功耗=更大的探针半径。比常规工程改造 DSS (+30%) 更强——**+40%** 探针半径 |
 | **Heavy Duty Module Reinforcement Package** | +模块保护/−质量惩罚。保护关键内部模块 |
 
-> ⚠️ 所有 MercGear 装备为**基础级**——需拜访对应工程师进行进一步升级。Merc Coins 不可交易——仅通过完成 Operations 获取。Hard 难度奖励远高于 Easy。另见 [[ship-operations#小队行动-operations]]。
+> ⚠️ 所有 MercGear 装备为**基础级**——需拜访对应工程师进行进一步升级。Merc Coins 不可交易——仅通过完成 Operations 获取。Hard 难度奖励远高于 Easy。另见 [[operations]]。
 
 ## 工程改造对BGS的影响
 

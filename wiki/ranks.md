@@ -213,6 +213,7 @@ Fandom 列出的常见方式：
 - [[galaxy]] — Sol、Achenar、Shinrarta Dezhra 等许可星系
 - [[engineering]] — 工程师邀请与解锁条件
 - [[odyssey]] — Mercenary/Exobiologist 的地面活动
+- [[operations]] — Merc Coins 与 Mercenary 军衔是两套独立进度
 - [[powerplay]] — 势力军衔（与 Pilots Federation 军衔不同）
 - [[security]] — 犯罪与恶名度对进度的影响
 

@@ -19,6 +19,8 @@ type: entity
 - 飞船被毁时任务通常失败：任务数据会丢失，任务物品无法替代；商品快递任务若已交付至少 **50%**，可部分完成
 - 任务计时按现实时间流逝，不会暂停；失败会被罚款并降低派系声望
 
+> 任务板之外，Odyssey 的 **Operations（小队行动）** 是独立入口的 1–4 人 PvE 副本系统，奖励与流程均不同于任务板任务，见 [[operations]]。
+
 ### 版本沿革
 
 - 2.1 更新前，任务板叫 **Bulletin Board**
@@ -284,6 +286,7 @@ BGS 的完整运作见 [[bgs]]、[[bgs-manipulation]] 和 [[influence-management
 - [[system-states]] — 饥荒、内战、战争等状态与任务的关系
 - [[ranks]] — 任务与六类飞行员军衔、海军军衔
 - [[odyssey]] — 地面任务、定居点与潜行
+- [[operations]] — Odyssey 1–4 人 PvE 行动（独立于任务板）
 - [[ships]] — 客运船与任务用船数值
 - [[modules-optional]] — 客舱、货舱、无人机控制器
 - [[security]] — 非法任务、罚款、通缉与恶名度
