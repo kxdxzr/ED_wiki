@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] abbreviations-ships-gunship | 新增飞船昵称“滚船”
+
+**操作类型**: wiki 别名补充
+
+**数据来源**:
+- 用户口径（2026-11-11）：滚船 = Federal Gunship
+- 交叉核对：`wiki/ships.md`（Federal Gunship 联邦战斗船定位）、`wiki/ranks.md`（需联邦海军 Ensign）
+
+**修改文件**:
+- `wiki/abbreviations.md` — 「飞船（Ship）」小节新增：滚船 = Federal Gunship
+- `wiki/index.md` — abbreviations 摘要补充该昵称
+- `wiki/log.md` — 本条目
+
+**说明**: “滚船”指 **Federal Gunship**，该船需联邦海军军衔 **Ensign** 解锁。`check_wiki_links.js` 校验 51 个 md 文件、0 断链；表格列数校验通过。
+
 ## [2026-11-11] abbreviations-ships-batch2 | 新增飞船昵称“卡卡鲸”“里海”“帝国鹰/地锅鸡”“隼/红隼”
 
 **操作类型**: wiki 别名补充

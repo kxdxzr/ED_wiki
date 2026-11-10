@@ -69,6 +69,7 @@ date: 2026-11-09
 | 里海 | Caspian Explorer | 大型探索船，中子星跳跃距离比其他飞船远约 50%；社区昵称“里海”。 | [[ships]]、[[fsd-technology]] |
 | 帝国鹰 / 地锅鸡 | Imperial Eagle | 帝国小型战斗船，速度快、护盾强；“地锅鸡”为“帝国鹰”的谐音昵称。 | [[ships]] |
 | 隼 / 红隼 | Kestrel Mk II | 小型战斗船，SCO 优化，可装专属 Mk II Agile Boost Thrusters 与 Mk II Plasma Shock Accelerator；社区昵称“隼”“红隼”。 | [[ships]]、[[modules]] |
+| 滚船 | Federal Gunship | 联邦重型战斗船，需联邦海军军衔 **Ensign** 解锁；装甲厚重、火力强但机动性低，社区戏称“滚船”。 | [[ships]]、[[ranks]] |
 
 ## 来源与维护
 
