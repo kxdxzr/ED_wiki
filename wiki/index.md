@@ -1,7 +1,7 @@
 ---
 tags: [index]
 type: index
-date: 2026-11-09
+date: 2026-11-10
 ---
 
 # LLM-WIKI 索引：精英：危险 知识库
@@ -29,9 +29,11 @@ date: 2026-11-09
 | [[modules]] | 飞船模块目录——965 个变体 / 68 个类型；核心内部、可选内部、功能挂载、武器四类，含价格/质量/功耗/关键数值 |
 | [[population]] | 人口系统——人口增长公式、渐近人口、生产系数的影响 |
 | [[security]] | 治安系统——安全值、治安滑块、星系安全等级、ATR先进战术反应部队、恶名度机制、无政府主义派系特殊治安 |
-| [[powerplay]] | 势力玩法 2.0——十二大势力、强化与削弱、与 BGS 的战略交互、势力专属模块 |
+| [[powerplay]] | 势力玩法 2.0——十二大势力、新手宣誓与军衔门槛、Power Contact、星系图筛选、强化与削弱、与 BGS 的战略交互、势力模块解锁顺序 |
 | [[new-player-guide]] | 新玩家入门指南——游戏版本、货币系统、核心游戏循环、基本工具推荐 |
-| [[ship-operations]] | 飞船基本操作——起飞停靠、超巡航/超空间跃迁、SCO引擎、油勺、行星登陆、热管理 |
+| [[ship-operations]] | 飞船基本操作——起飞停靠、超巡航/超空间跃迁、SCO引擎、油勺、行星登陆、热管理、空间站服务与规则、模块评级、武器瞄准方式、合成系统、SRV 入门、Mass Lock 与 Low/High Wake 逃生、FSS/DSS 探索、Thargoid Hyperdiction、小队 Operations |
+| [[galaxy-map]] | 星系图——Info/Navigation/View 标签页、Economical/Fastest 路线规划、KGBFOAM 恒星过滤器、中子星 Jet Cone Boost、200 个人书签 + 100 中队书签、任务路线与数据购买 |
+| [[squadrons]] | 中队系统——创建/加入、600 人上限、军衔与权限、排行榜、Vanguards 2.0、中队银行、Javelin 中队航母、17 项中队特长 |
 | [[odyssey]] | 奥德赛地面玩法——站点大厅、个人装备、外星生物学、地面冲突区域、定居点；套装/武器改装推荐图（关键词：地面装备） |
 | [[engineering]] | 工程改造——25位飞船工程师+13位地面工程师、材料系统、G1-G5改造等级、实验效果、各武器魔改推荐（用户口径 2026-11-10）、核心组件/装甲推荐（发电厂、传感器、生命维持、装甲，用户口径）、护盾电池/增强器推荐（用户口径）、Optional 内部模块推荐（DSS/燃料勺/HRP/无人机控制器，用户口径）、Utility 推荐（Chaff/Heat Sink/Point Defence，用户口径）、Odyssey 套装/武器改装推荐图（关键词：地面装备）、Multi-Cannon Overcharged G1-G5（EDSY 2026-10-21 修正）；完整蓝图见 [[engineering-blueprints]]、实验效果见 [[engineering-experimental]] |
 | [[engineering-blueprints]] | 工程蓝图全表——87 条蓝图（62 常规 + 6 Merc + 14 预改造 + 4 装饰 + 1 不完整）的 G1-G5 属性修正与每次 roll 材料；含 MC Rapid Phase Merc 预改造与 MC 旧数据差异说明 |

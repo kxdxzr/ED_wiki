@@ -188,6 +188,56 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | 最快拿 Prismatic | **Aisling Duval** (Rank 34 解锁) |
 | 飞船和模块一直打折 | **Li Yong-Rui** (LYR 空间站所有飞船模块永久 15% 折扣) |
 
+## 新手入门 (Getting Started)
+
+### 1. 宣誓 (Pledge)
+
+- 打开**右面板 → Powerplay** 标签页
+- 选择目标势力 → **Pledge**（宣誓）
+- 未加入任何势力时可随时宣誓；退出在 **Your Power → Leave Power**
+- **转投其他势力会重置功勋进度**；已购买的势力模块永久保留
+
+### 2. 初始任务与军衔
+
+宣誓后完成该势力的 **5 个初始每周任务**即可达到 **Rank 1**。功勋 (Merits) **立即获得**，并影响该星系中势力的地位。
+
+所有势力的军衔门槛相同：
+
+| 军衔 | 所需功勋 |
+|------|----------|
+| 1 | 完成 5 个初始每周任务 |
+| 2 | 2,000 |
+| 3 | 5,000 |
+| 4 | 9,000 |
+| 5 | 15,000 |
+| 6+ | 每级 +8,000（例：Rank 8 = 39,000） |
+| 10 | 55,000 |
+| 20 | 135,000 |
+| 30 | 215,000 |
+| 40 | 295,000 |
+| 50 | 375,000 |
+| 100 | 775,000 |
+| 100+ | 每级 +8,000 |
+
+### 3. 去哪干活
+
+- **星系图 → Powerplay 模式**：按势力与星系状态过滤
+- **Powerplay activity filter**：按势力 → 活动类型 → 最低活动等级筛选
+- 选中星系后可开启 **Strategic view**：显示控制范围、受支援星系、非势力星系与前线星系
+- **Power Contact**（几乎每个空间站/地面港都有）：
+  - 领取/交付势力商品（数量取决于军衔）
+  - 上交打捞物、逃生舱、个人物品
+  - 领取已获得的 **care package（军衔奖励包）**
+  - 以 **+25%** 加成兑现赏金
+
+### 4. 新手路线建议
+
+1. 先按上面的「势力速选指南」选与主要玩法匹配的势力
+2. 用每周任务熟悉机制，前期不必追求高军衔
+3. 想最快拿 **Prismatic 护盾** → **Aisling Duval（Rank 34）**
+4. 所有势力最终都能解锁全部 PP 模块，只是顺序不同
+5. 不要频繁跳槽——转投会清空功勋进度
+
 ## 与BGS的交互
 
 ### 强化 (Reinforcing)
@@ -347,3 +397,6 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 ## 来源
 
 - [[source-ed-bgs-guide]] — 势力玩法 2.0 章节
+- Elite Dangerous Wiki (Fandom): Powerplay — https://elite-dangerous.fandom.com/wiki/Powerplay
+- Inara Logbook: A comprehensive Odyssey guide about Powerplay 2.0 — https://inara.cz/elite/logbook/84502
+- Frontier: Ascendancy Update 4.0.19.0 Notes — https://www.elitedangerous.com/update-notes/4-0-19-0

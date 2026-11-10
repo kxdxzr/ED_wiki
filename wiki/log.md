@@ -5,6 +5,27 @@ type: log
 
 # 操作日志
 
+## [2026-11-10] new-pages-galaxy-map-squadrons | 新建星系图与中队词条
+
+**操作类型**: wiki 新页面 + 内容重组
+
+**数据来源**:
+- Elite Dangerous Wiki (Fandom): Galaxy Map — https://elite-dangerous.fandom.com/wiki/Galaxy_Map
+- Elite Dangerous Wiki (Fandom): Squadrons — https://elite-dangerous.fandom.com/wiki/Squadrons
+- Elite Dangerous Wiki (Fandom): Javelin-Class Carrier — https://elite-dangerous.fandom.com/wiki/Javelin-Class_Carrier
+- Frontier Forums: Squadron Perks quick reference / Vanguards Update（2025-08-19）
+
+**修改文件**:
+- `wiki/galaxy-map.md` — **新建**：Info/Navigation/View 三标签页、悬停菜单与约 20ly 数据购买限制、Economical vs Fastest、KGBFOAM 过滤器、Jet Cone Boost、200 个人书签 + 100 中队书签、任务路线、数据购买、Powerplay/Colonisation 视图
+- `wiki/squadrons.md` — **新建**：创建费用与不可改名称/ID、600 人上限、军衔与权限、通讯与公告、7 项排行榜、Vanguards 2.0、中队银行、Javelin 中队航母规格、17 项中队特长表、新手选队建议
+- `wiki/ship-operations.md` — 原「星系图路线规划」详细内容移入 `galaxy-map.md`，原位改为指引链接；油勺段补充燃料表、跳跃耗油与燃料耗尽自救/救援说明；相关页面补充 galaxy-map / squadrons
+- `wiki/new-player-guide.md` — 新增「Rebuy 与死亡处理」：Incident Report、95% 保险、三种重生选项、Bank of Zaonce 贷款额度、恶名度影响、重生地点
+- `wiki/powerplay.md` — 新增「新手入门」：右面板 Powerplay 宣誓、5 个初始任务、Rank 1-100+ 功勋门槛、星系图 Powerplay/activity filter、Strategic view、Power Contact 功能与 +25% 赏金兑现
+- `wiki/index.md` — 新增 galaxy-map / squadrons 摘要；ship-operations / powerplay 摘要更新
+- `wiki/log.md` — 本条目
+
+**说明**: 路线规划与星系图书签统一放在 `galaxy-map.md`，避免与 `ship-operations.md` 重复。中队航母基础参数与个人航母区分：Javelin 250 亿 Cr、32 停机坪、60,000 t、周维护 1,000 万 Cr。Rebuy 数据来自 Fandom Redeployment 页（含贷款上限表）。
+
 ## [2026-11-10] engineering-odyssey-image | Odyssey 改装推荐改为整张图
 
 **操作类型**: wiki 页面补充 + bot 工具规则

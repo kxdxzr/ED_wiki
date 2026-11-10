@@ -82,11 +82,26 @@ type: entity
 
 ## 油勺 (Fuel Scoop)
 
-在 **KGBFOAM** 类型恒星（按热度降序）附近使用油勺采集燃料：
-- K, G, B, F, O, A, M
-- 口诀: "KGB-FOAM" 或 "Oh Be A Fine Girl Kiss Me" (倒序)
+在 **KGBFOAM** 类型恒星附近使用油勺采集燃料：
+- 可油勺类型：**K、G、B、F、O、A、M**（口诀 "KGB-FOAM"）
+- 按表面温度从高到低：**O、B、A、F、G、K、M**
 
-燃料耗尽的紧急情况：联系 **Fuel Rats** 玩家救援组织。
+### 燃料表与消耗
+
+- HUD 燃料表上的数字是**当前每小时消耗（吨）**
+- **细条** = 燃料储备 (reserve)，为模块供电；耗尽后自动从油箱补充
+- **粗条** = 油箱 (Fuel Tank) 剩余燃料；**FSD 跳跃直接抽油箱**，不经过储备
+- 跳跃耗油由**飞船总质量、FSD 等级/型号、跳跃距离**共同决定
+- 同样总距离下，**多次短跳比一次长跳更省油**——这是 Economical 路线省油的原理
+
+### 燃料耗尽
+
+燃料完全耗尽 → Power Plant 停机 → 飞船失去动力，只能依靠：
+
+- **Fuel Transfer Limpet Controller**：其他玩家用无人机为你输油
+- **Fuel Rats**：玩家救援组织，https://fuelrats.com/
+
+> 燃料耗尽后**无法自救**。预防：长途前装油勺、路线用 KGBFOAM 过滤器、随时保留一次跳跃的余量，并记住最后一个可油勺恒星。
 
 ## 行星登陆
 
@@ -485,36 +500,9 @@ type: entity
 4. **High Wake 至任意其他星系** — 15秒充能，不受攻击者 MLF 影响
 5. 边充能边**Chaff + Heat Sink** + 不规则飞行
 
-## 星系图路线规划 (Galaxy Map Route Plotting)
+## 星系图与路线规划
 
-### Economical vs Fastest
-
-| 模式                   | 跳跃方式                           | 燃料        | 用途                                   |
-| ---------------------- | ---------------------------------- | ----------- | -------------------------------------- |
-| **Fastest（最快）**    | 每次使用**最大跳跃距离**——最少跳数 | 耗油更多/跳 | 长途旅行+油勺（**始终用这个做长途**）  |
-| **Economical（经济）** | 最短跳——最多跳数                   | 极度省油    | 燃料不足、密集探索、穿越非勺燃料恒星区 |
-
-> 直观理解：Fastest = 少跳多耗油。Economical = 多跳少耗油。
-
-### KGBFOAM 恒星过滤器
-
-只显示**可油勺恒星**（K-G-B-F-O-A-M），确保路线永不断油：
-
-1. 星系图 → 第4个标签页（恒星图标）→ 选择 **"MAP"** 视图
-2. "Show By Colour" → **"Star Class"**
-3. **勾选仅前七项** (O, B, A, F, G, K, M——即KGBFOAM)
-4. 勾选 **"Apply Filter To Route"**——路线仅走可勺取恒星
-
-> 快速旅行=启用 Fastest+Jet Cone Boost+KGBFOAM+Non Sequence Stars。探索=关闭过滤器+Economical。
-
-### Jet Cone Boost（中子星跳跃）
-
-在路线设置中勾选 **"Use Jet Cone Boost"**——路线规划器自动加入中子星/白矮星超充。
-- **中子星**: +300%范围(~×4)。浅角度飞入喷流锥→充能→跳出
-- **白矮星**: +50%。禁区大、风险极高——大多数玩家排除
-- 每次消耗 **~1% FSD 耐久**——长途携 AFMU 维修。记得定期绕行主序星加油
-
-> ⚠️ Odyssey 更新后即使有过滤器，路线偶尔会混入非勺燃料星。**虚线**段=燃料不足。
+星系图的标签页、书签、Economical/Fastest 路线模式、KGBFOAM 过滤器与中子星 Jet Cone Boost 设置，详见 [[galaxy-map]]。
 
 ## FSS 与 DSS 探索工具
 
@@ -572,6 +560,8 @@ Thargoid Interceptor 在超空间跳跃中强行将你的飞船拉出。拉出�
 > 不战斗也能生存。核心=速度+2 ECM+2 Heatsink+FA OFF 漂移+High Wake。完整反异形战斗指南参见 [[anti-xeno]]。
 
 - [[ships]] — 飞船型号与配置推荐
+- [[galaxy-map]] — 星系图标签页、书签与路线规划
+- [[squadrons]] — 中队、共享银行与中队航母
 - [[new-player-guide]] — 新玩家完整入门路径
 - [[trade-optimization]] — 运输效率与航母优化
 - [[engineering]] — FSD与其它部件的工程改造
