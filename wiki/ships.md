@@ -77,7 +77,7 @@ type: entity
 | Mandalay      | 87.7 ly          | 最长跳跃     |
 | Anaconda      | 80.6 ly          | 最快但机动差 |
 
-> 所有推荐配置均使用**SCO引擎**（超巡过充）。SCO FSD 的跳跃距离比旧 FSD ~8%更远，但**超充能功能有显著代价**：极端油耗（非优化船 1,800-3,700 t/h）、极端发热、老船失控晃动。SCO 优化船（Mandalay/Cobra Mk V/Python Mk II/Type-8）大幅减少这些缺点。日常不激活超充能时则为净正面升级。
+> 所有推荐配置均使用**SCO引擎**（超巡过充）。SCO FSD 的跳跃距离比旧 FSD ~8%更远，但**超充能功能有显著代价**：极端油耗（非优化船 1,800-3,700 t/h）、极端发热、老船失控晃动。SCO 优化船（Python Mk II、Type-8、Mandalay、Cobra Mk V、Corsair、Type-11 Prospector、Lynx Highliner、Caspian Explorer、Panther Clipper Mk II、Anaconda Mk II、Kestrel Mk II）大幅减少这些缺点。日常不激活超充能时则为净正面升级。
 
 ## "超速制动"技巧
 
@@ -121,6 +121,8 @@ type: entity
 | **Anaconda Mk II**        | 大型旗舰               | 大     | SCO优化、战机库、208T默认货舱、1341装甲       |
 
 ## 完整飞船属性参考
+
+> **SCO 优化船（Odyssey 新船）**：Anaconda Mk II、Caspian Explorer、Cobra Mk V、Corsair、Kestrel Mk II、Lynx Highliner、Mandalay、Panther Clipper Mk II、Python Mk II、Type-8 Transporter、Type-11 Prospector。表中 FSD 列为 **SCO** 的即这 11 艘。它们在使用 SCO 时操控更稳、发热更低、油耗更低、加减速更快；其余旧船（包括 Odyssey 前的老船）也能安装 SCO FSD，但没有这些增益，发热、油耗和失控明显更严重。
 
 | 飞船 | 定位 | 战斗舱 | 多人 | 停机坪 | 速度 | 助推 | 机动 | 护盾 | 装甲 | 质量 | 货舱(默认/最大) | 跳跃(最远/满载) | FSD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -174,7 +176,7 @@ type: entity
 | Panther Clipper Mk II | 旗舰 | 有 | +3 | 大 | 182 | 252 | 0 | 245 | 1116 | 1200 | 192/1238 | 12.5/10.7 | SCO |
 | Anaconda Mk II | 旗舰 | 有 | +3 | 大 | 185 | 243 | 2 | 403 | 1341 | 940 | 208/750 | 20.5/17.9 | SCO |
 
-> 数据来源：EDSY `eddb.js`（Last-Modified 2026-10-21），按默认（stock）配置计算。护盾/装甲含默认护盾发生器与轻质合金；速度/助推按默认推进器的质量曲线计算；跳跃为无货最大单跳（仅携带 FSD 最大燃料）/满载满油值（满载指默认货舱装满，非最大货舱）；货舱为默认货架/理论最大（全内部槽装配货架；Panther Clipper Mk II 与 Anaconda Mk II 的专用货舱按 Mk II 优化货架计算）；质量为船体质量（不含模块与燃料），机动为 EDSY 机动评级（0-10）；SCO = 超巡过充引擎；“—”表示 EDSY 无数据。旧表（Frontier 官方数据库口径）已由本表全量替换。
+> 数据来源：EDSY `eddb.js`（Last-Modified 2026-10-21），按默认（stock）配置计算。护盾/装甲含默认护盾发生器与轻质合金；速度/助推按默认推进器的质量曲线计算；跳跃为无货最大单跳（仅携带 FSD 最大燃料）/满载满油值（满载指默认货舱装满，非最大货舱）；货舱为默认货架/理论最大（全内部槽装配货架；Panther Clipper Mk II 与 Anaconda Mk II 的专用货舱按 Mk II 优化货架计算）；质量为船体质量（不含模块与燃料），机动为 EDSY 机动评级（0-10）；**SCO = 该船出厂默认配 SCO FSD，且属于 SCO 优化船**（不等于只有这些船能装 SCO FSD）；“—”表示 EDSY 无数据。旧表（Frontier 官方数据库口径）已由本表全量替换。
 
 > 注：EDSY 已采用 2026-10-20 平衡调整后的船体质量；Frontier 商店页的部分派生数值（如 Type-7 的护盾/跳跃）可能仍按调整前质量显示。
 

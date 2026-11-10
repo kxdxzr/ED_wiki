@@ -5,6 +5,24 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] ships-sco | 补充 SCO 优化船标注与说明
+
+**操作类型**: wiki 内容修正
+
+**数据来源**:
+- EDSY `eddb.js`（Last-Modified 2026-10-21）— `raw/ship/*.json` 出厂 FSD 类型（`cfsdo` = SCO FSD）
+- Fandom ED Wiki `Frame Shift Drive (SCO)`（2026-11-11 抓取）— “Ships designed for SCO” 列表与 SCO 增益/代价说明
+- `raw/ship/_fandom_supplement.json` — 部分船 `scoOptimised` 字段（Mandalay、Type-11 等为空，以 Fandom 正文为准）
+
+**修改文件**:
+- `wiki/ships.md` — 「完整飞船属性参考」表前新增 SCO 优化船说明：11 艘（Anaconda Mk II、Caspian Explorer、Cobra Mk V、Corsair、Kestrel Mk II、Lynx Highliner、Mandalay、Panther Clipper Mk II、Python Mk II、Type-8 Transporter、Type-11 Prospector），并说明其余旧船也能装 SCO FSD 但无优化增益
+- `wiki/ships.md` — 探索船配置注由原来只列 4 艘 SCO 优化船，补全为 11 艘
+- `wiki/ships.md` — 表脚注明确 FSD 列 `SCO` = 出厂默认 SCO FSD 且属于 SCO 优化船，不等于只有这些船能装 SCO FSD
+- `wiki/index.md` — ships 摘要补充 11 艘 SCO 优化船说明
+- `wiki/log.md` — 本条目
+
+**说明**: 此前的 FSD 列已经用 `SCO` 标出这 11 艘，但正文只列了 Mandalay/Cobra Mk V/Python Mk II/Type-8 四艘，容易被误读为其余新船没有 SCO 增益。`check_wiki_links.js` 校验 51 个 md 文件、0 断链；表格列数校验通过。
+
 ## [2026-11-11] abbreviations-ships-gunship | 新增飞船昵称“滚船”
 
 **操作类型**: wiki 别名补充
