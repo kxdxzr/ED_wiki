@@ -147,6 +147,7 @@ type: entity
 ## 相关页面
 
 - [[new-player-guide]] — 新玩家入门（含奥德赛教程开局）
+- [[missions]] — 地面任务、隐蔽抢劫与 Mercenary 进度
 - [[facilities]] — 殖民中的奥德赛地面设施
 - [[bgs-manipulation]] — 地面战斗与定居点破坏的BGS应用
 - [[factions]] — 派系声望（含外星生物学恢复声望）

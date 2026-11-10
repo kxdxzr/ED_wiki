@@ -185,6 +185,7 @@ type: entity
 ## 相关页面
 
 - [[ship-operations]] — 飞船基本操作（起飞、导航、跃迁、停靠）
+- [[ranks]] — 海军军衔与 Corvette/Cutter 解锁
 - [[colonization]] — 运输在殖民中的角色
 - [[trade-optimization]] — 航母使用与运输效率
 - [[bgs-manipulation]] — 不同飞船在BGS中的运用

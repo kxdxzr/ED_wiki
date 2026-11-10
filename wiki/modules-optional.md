@@ -551,6 +551,8 @@ type: entity
 
 ## Passenger Cabin（ipc）— 23 个变体
 
+> 客舱用于 [[missions#客运合同 (Passenger Contracts)]] 的 VIP/散客合同；Luxury 客舱只能装在 Beluga Liner、Dolphin、Orca 上。
+
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 客舱容量 | 客舱等级 |
 |------|------|------|------|------|------|------|
 | Economy Class Passenger Cabin | 2 | E | 4,320 | 2.5 | 2 | E |

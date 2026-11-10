@@ -216,7 +216,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 | 类型 | 获取方式 | 用途 |
 |:---|:---|:---|
-| **原始 (Raw)** | 行星表面SRV采集、[[mining|采矿]] | 基础改造材料 |
+| **原始 (Raw)** | 行星表面SRV采集、采矿（见 [[mining]]） | 基础改造材料 |
 | **制造 (Manufactured)** | 击毁飞船残骸、信号源 | 中级改造材料 |
 | **编码 (Encoded)** | 扫描飞船/信标/定居点数据点 | 高级改造材料 |
 

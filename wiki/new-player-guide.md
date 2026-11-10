@@ -73,7 +73,7 @@ type: entity
 
 资金不足时：
 
-- 可向 **Bank of Zaonce** 贷款；额度取决于最高的 Pilots Federation 军衔（Harmless/Penniless 等最低档 **10 万 Cr** → Elite **1,000 万 Cr**）
+- 可向 **Bank of Zaonce** 贷款；额度取决于最高的 [[ranks|Pilots Federation 军衔]]（Harmless/Penniless 等最低档 **10 万 Cr** → Elite **1,000 万 Cr**）
 - 贷款从后续收入中**自动扣除 10%** 偿还；未还贷款占用下一次贷款额度
 - 仍付不起时，可选择一艘**已存储的飞船**；否则只能接受免费 Sidewinder
 
@@ -87,14 +87,14 @@ type: entity
 
 | 活动 | 入门难度 | 信用币效率 | 关联机制 |
 |:---|:---|:---|:---|
-| 任务 (Missions) | ★☆☆ | 中 | BGS影响力、声望、材料 |
+| 任务 (Missions) | ★☆☆ | 中 | BGS影响力、声望、材料；见 [[missions]] |
 | 贸易 (Trade) | ★★☆ | 中-高 | BGS贸易桶、经济滑块 |
 | 战斗赏金 (Bounty Hunting) | ★★☆ | 中-高 | BGS战斗桶、治安滑块 |
 | 探索 (Exploration) | ★☆☆ | 低-中 | BGS探索桶、声望快速恢复 |
 | 采矿 (Mining) | ★★☆ | 中-高 | BGS贸易桶 |
 | 外星生物学 (Exobiology) | ★☆☆ | 极高 | 声望恢复(不影响影响力) |
 | 地面战斗 (Ground CZ) | ★★★ | 中 | 影响力、佣兵等级 |
-| AX反异形战斗 | ★★★ | 极高 | [[anti-xeno|反异形战斗]] |
+| AX反异形战斗 | ★★★ | 极高 | 见 [[anti-xeno]] |
 
 ## 最重要的工具
 

@@ -5,6 +5,28 @@ type: log
 
 # 操作日志
 
+## [2026-11-10] missions-ranks | 新增任务系统与军衔词条
+
+**操作类型**: wiki 新页面 + 交叉索引
+
+**数据来源**:
+- Fandom ED Wiki：Mission Board、Mission Board/Types、Team Missions、Passenger Liner、Search and Rescue、Mercenary、Ranks、Pilots Federation、Federation/Ranks、Empire/Ranks、Combat、Trader、Explorer、Exobiologist、CQC Championship（抓取于 2026-11-10）
+- Fandom 中文维基：Federation/Ranks、Empire/Ranks（军衔中译参考）
+
+**修改文件**:
+- `wiki/missions.md` — **新建**：任务板接入、8 类任务（Courier/Supply/Assassination/Massacre/Theft-Liberation/Recovery/Data Recovery/Generator Sabotage）、威胁等级速查、非法与走私风险、队伍任务、VIP/Bulk 客运合同、搜索与救援、Odyssey 地面任务、任务与 BGS 的关系
+- `wiki/ranks.md` — **新建**：Pilots Federation 六类军衔对照、Trade/Explorer/CQC/Exobiologist/Mercenary 晋升门槛、Elite 特权（Shinrarta Dezhra、2.5% 舾装折扣、Jameson Memorial 10%）、Triple Elite、CQC Prestige、联邦/帝国各 14 级海军军衔与飞船/许可解锁
+- `wiki/index.md` — 新增 missions / ranks 摘要
+- `wiki/new-player-guide.md` — 核心循环“任务”链接 missions；贷款段落链接 ranks
+- `wiki/factions.md` — 海军军衔章节链接 ranks
+- `wiki/odyssey.md` — 相关页面新增 missions
+- `wiki/ships.md` — 相关页面新增 ranks
+- `wiki/ship-operations.md` — Wing 标题补充 Team 命名，并链接队伍任务
+- `wiki/modules-optional.md` — Passenger Cabin 章节链接客运合同，注明 Luxury 客舱限制
+- `wiki/log.md` — 本条目
+
+**说明**: 任务奖励、可用任务与威胁等级是动态数据，EDSY 无对应数据；军衔门槛多为 Fandom 估算或玩家报告值。`check_wiki_links.js` 校验 50 个 md 文件、0 断链。
+
 ## [2026-11-10] double-screaming-alias | “尖叫喷”别名入库
 
 **操作类型**: wiki 别名补充（便于检索）

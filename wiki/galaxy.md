@@ -64,7 +64,7 @@ Bubble 之外的人类聚居点很少，主要是星云中的几十个孤立小�
 | **Sol** | Bubble 中心 (0,0,0) | 人类起源地、**联邦首都**；Mars 的 Olympus Village 是政治与金融中心；Earth 是旅游圣地 | 联邦海军军衔 **Petty Officer** 许可 |
 | **Achenar** | Core Systems | **帝国首都**；Capitol 有皇宫与元老院 | 帝国海军军衔 **Squire** 许可 |
 | **Alioth** | Core Systems | **联盟首都**；Turner's World 的 Garden City 是联盟议会所在地；Lakon Spaceways 总部在此，全系飞船 5% 折扣 | 与 Alioth Independents 结盟后接邀请任务 |
-| **Shinrarta Dezhra** | Core Systems | **Pilots Federation 总部**；Jameson Memorial 出售全部飞船与模块并打 9 折；The Dark Wheel 在此活动 | **Founders World Permit**：任一领域达到 Elite |
+| **Shinrarta Dezhra** | Core Systems | **Pilots Federation 总部**；Jameson Memorial 出售全部飞船与模块并打 9 折；The Dark Wheel 在此活动 | **Founders World Permit**：任一领域达到 Elite（见 [[ranks]]） |
 | **Lave** | Old Worlds | 旧世界代表、前 GalCop 首都、Lavian Brandy 产地；独立星系中人口最多 | 无 |
 | **Leesti** | Old Worlds | George Lucas 站；Leestian Evil Juice、Azure Milk | 无 |
 | **Maia** | Pleiades，距 Sol 384 ly | Obsidian Orbital；反 Thargoid 前线；Palin 教授原驻地（3305 年遭袭后迁往 Arque） | 无 |

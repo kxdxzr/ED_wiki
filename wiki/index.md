@@ -31,6 +31,8 @@ date: 2026-11-10
 | [[security]] | 治安系统——安全值、治安滑块、星系安全等级、ATR先进战术反应部队、恶名度机制、无政府主义派系特殊治安 |
 | [[powerplay]] | 势力玩法 2.0——十二大势力、新手宣誓与军衔门槛、Power Contact、星系图筛选、强化与削弱、与 BGS 的战略交互、势力模块解锁顺序 |
 | [[new-player-guide]] | 新玩家入门指南——游戏版本、货币系统、核心游戏循环、基本工具推荐 |
+| [[missions]] | 任务系统——任务板、8 类任务、威胁等级、非法/走私、队伍任务、VIP/散客客运、搜索救援、地面任务与 BGS 关系 |
+| [[ranks]] | 军衔系统——Pilots Federation 六类军衔（Combat/Trade/Explorer/CQC/Mercenary/Exobiologist）与 Elite I-V、Triple Elite、Elite 特权；联邦/帝国海军各 14 级军衔与飞船/许可解锁 |
 | [[ship-operations]] | 飞船基本操作——起飞停靠、超巡航/超空间跃迁、SCO引擎、油勺、行星登陆、热管理、空间站服务与规则、模块评级、武器瞄准方式、合成系统、SRV 入门、Mass Lock 与 Low/High Wake 逃生、FSS/DSS 探索、Thargoid Hyperdiction、小队 Operations |
 | [[galaxy-map]] | 星系图——Info/Navigation/View 标签页、Economical/Fastest 路线规划、KGBFOAM 恒星过滤器、中子星 Jet Cone Boost、200 个人书签 + 100 中队书签、任务路线与数据购买 |
 | [[galaxy]] | 银河结构与著名星系——4000 亿恒星系、42 个 Galactic Regions、Bubble 与旧世界、Colonia/Pleiades/煤袋/女巫头星云；Sol、Achenar、Alioth、Shinrarta Dezhra、Lave、Maia、HIP 22460、Sgr A*、Beagle Point、Hutton Orbital 等 |

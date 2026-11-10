@@ -379,7 +379,9 @@ type: entity
 
 ## 组队、共乘与舰载机
 
-### Wing（编队）— 最多 4 人
+### Wing / Team（编队）— 最多 4 人
+
+> Odyssey 后 Wing 改称 **Team**；组队任务见 [[missions#队伍任务 (Team Missions)]]。
 
 - 通讯面板 → Social → Invite to Wing
 - Wing 成员共享**贸易利润的 5%**（自动分红）
