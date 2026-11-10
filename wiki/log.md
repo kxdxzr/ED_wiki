@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-10] double-screaming-alias | “尖叫喷”别名入库
+
+**操作类型**: wiki 别名补充（便于检索）
+
+**修改文件**:
+- `wiki/abbreviations.md` — 武器简写表新增「尖叫喷 = Double Screaming（Fragment Cannon 红币预改造，正式名双啸）」
+- `wiki/engineering.md` — Fragment Cannon 推荐行与 MercGear 段落补充“社区称尖叫喷”
+- `wiki/engineering-blueprints.md` — Double Screaming 节新增「社区别名：尖叫喷」；用户口径说明同步
+- `wiki/index.md` — engineering / abbreviations 摘要补充“尖叫喷”
+- `wiki/log.md` — 本条目
+
+**说明**: 保留 `### Double Screaming（双啸）` 原标题，避免已有 `#Double Screaming（双啸）` 锚点失效；别名同时写入简写表，检索“尖叫喷”可命中。`check_wiki_links.js` 校验 48 个 md 文件、0 断链。
+
 ## [2026-11-10] frag-double-screaming | 喷子新增红币预改造推荐
 
 **操作类型**: wiki 武器推荐补充（用户口径）

@@ -49,6 +49,7 @@ date: 2026-11-09
 | 瓜PA | Guardian Plasma Charger | 守护者装备。 | [[anti-xeno]]、[[engineering]] |
 | RG | Rail Gun | 轨道炮，穿甲值 100，66.6% 热能伤害和 33.3% 动能伤害，只有直瞄支架。 | [[engineering]] |
 | 喷子 | Fragment Cannon | 低能耗的动能武器。 | [[engineering]] |
+| 尖叫喷 | Double Screaming | Fragment Cannon 的 Merc Coins（红币）预改造变体，近距离爆发输出非常高；正式名 Double Screaming（双啸）。 | [[engineering]]、[[engineering-blueprints]] |
 | 总统喷 | Pacifier Frag-Cannon | Powerplay 变体，弹速 150%、射程 150%、散布更小；理论伤害 87%。 | [[powerplay]]、[[engineering]] |
 | 瓜喷 | Guardian Shard Cannon | 守护者装备。 | [[anti-xeno]]、[[engineering]] |
 | 李狗蛋 | Pack-Hound Missile Rack | Powerplay 变体，李永瑞特色的追踪导弹发射器；相对非 PP 版本一次射出 3 发而非 1 发，突防率更好。 | [[powerplay]]、[[engineering]] |

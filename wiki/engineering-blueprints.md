@@ -913,6 +913,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 
 ### Double Screaming（双啸）
 
+**社区别名**：**尖叫喷**（常见于中文社区检索）
+
 **蓝图 ID**：`wpn_dscr` ｜ **适用**：仅预改造变体（破片炮）
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
@@ -926,7 +928,7 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 | Ammo Maximum（最大弹药量） | +6.66% | +22.2% | +33.9% | +51.1% | +67.8% |
 | **材料（每次 roll）** | — | 1× Carbon、1× Mechanical Scrap、1× Mechanical Equipment | 1× Carbon、1× Mechanical Equipment、1× Tin | 1× Vanadium、1× Cracked Industrial Firmware、1× Mechanical Components、1× Security Firmware Patch | 1× High Density Composites、1× Mechanical Components、1× Configurable Components、1× Modified Embedded Firmware |
 
-> 用户口径（2026-11-10）：这是 Fragment Cannon（喷子）的高爆发选择，近距离一轮爆发输出非常高；配合 Merc Coins（红币）升级。与 OC + Screening Shell 是两种不同取向。
+> 用户口径（2026-11-10）：这是 Fragment Cannon（喷子）的高爆发选择，社区也称 **“尖叫喷”**，近距离一轮爆发输出非常高；配合 Merc Coins（红币）升级。与 OC + Screening Shell 是两种不同取向。
 
 ### Long Range Mining Laser（远距采矿激光）
 
