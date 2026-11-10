@@ -58,6 +58,13 @@ date: 2026-11-09
 | 和谐炮 | Concord Cannon | Powerplay 变体，牺牲单发伤害、穿甲值和船体破损伤害，换取更高射速和整体每秒伤害。 | [[powerplay]]、[[engineering]] |
 | 突击炮 | Shock Cannon | 动能武器，高射速、弹速快、弹药多；有固定/万向/炮塔，Class 1-3。游戏内中文亦作“震荡炮”。 | [[engineering]]、[[modules-weapons]] |
 
+## 飞船（Ship）
+
+| 简写 | 英文全称 | 含义 | 相关页面 |
+|------|----------|------|----------|
+| 可儿 | Federal Corvette | 联邦海军重型战斗船，需联邦海军军衔 **Rear Admiral** 解锁；社区简称“可儿”。 | [[ships]]、[[ranks]] |
+| 安娜 | Anaconda | Faulcon DeLacy 的大型多用途船，可兼顾战斗、贸易与探索；社区简称“安娜”。 | [[ships]] |
+
 ## 来源与维护
 
 - 本页由管理员整理，术语以中文玩家社区通用叫法和 Wiki 页面写法为准。

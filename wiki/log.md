@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] abbreviations-ships | 新增飞船昵称“可儿”“安娜”
+
+**操作类型**: wiki 别名补充
+
+**数据来源**:
+- 用户口径（2026-11-11）：可儿 = Corvette，安娜 = Anaconda
+- 交叉核对：`wiki/ships.md`（Federal Corvette / Anaconda 定位）、`wiki/ranks.md`（Federal Corvette 需联邦海军 Rear Admiral）
+
+**修改文件**:
+- `wiki/abbreviations.md` — 新增「飞船（Ship）」小节：可儿 = Federal Corvette、安娜 = Anaconda
+- `wiki/index.md` — abbreviations 摘要补充两个飞船昵称
+- `wiki/log.md` — 本条目
+
+**说明**: “可儿”指游戏内的 **Federal Corvette**，不是泛指所有 Corvette；该船需联邦海军军衔 **Rear Admiral** 解锁。“安娜”指 Faulcon DeLacy 的 **Anaconda**。`check_wiki_links.js` 校验 51 个 md 文件、0 断链；表格列数校验通过。
+
 ## [2026-11-11] modules-mkii | 新增 Mk II 变体索引
 
 **操作类型**: wiki 索引补充
