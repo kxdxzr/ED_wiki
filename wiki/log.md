@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-11-10] frag-double-screaming | 喷子新增红币预改造推荐
+
+**操作类型**: wiki 武器推荐补充（用户口径）
+
+**数据来源**:
+- 用户口径（2026-11-10）：Fragment Cannon 另一个推荐是红币（Merc Coins）预改造 Double Screaming，爆发输出非常高
+- EDSY/蓝图数据：Double Screaming `wpn_dscr` G5 连发速率 18 发/秒、连发弹数 2、弹匣 +166.6%、总弹量 +67.8%、最大射程 −7.5%、质量 +60%（`raw/engineering/edsy-engineering.json`）
+
+**修改文件**:
+- `wiki/engineering.md` — 武器推荐表 Fragment Cannon 行加入 **Double Screaming（红币）**；MercGear 预改造武器表后新增「喷子：Double Screaming」说明（用户口径高爆发 + G5 关键数值 + 蓝图链接）
+- `wiki/engineering-blueprints.md` — Double Screaming 蓝图节补充用户口径与 OC + Screening Shell 的取向差异
+- `wiki/index.md` — engineering / engineering-blueprints 摘要补充 Double Screaming
+- `wiki/log.md` — 本条目
+
+**说明**: “红币”是 Merc Coins 的社区叫法；Double Screaming 属于 MercGear 预改造破片炮，不能套用普通工程师蓝图。`check_wiki_links.js` 校验 48 个 md 文件、0 断链。
+
 ## [2026-11-10] player-groups | 新增知名玩家组织词条
 
 **操作类型**: wiki 新页面 + 交叉索引

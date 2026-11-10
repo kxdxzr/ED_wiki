@@ -145,7 +145,7 @@ type: entity
 | Burst Laser | Long Range / Efficient | Oversized；PvE 可 Thermal Shock（CZ 迫使 NPC 停机）；另有 SRB + Inertial Impact 近身爆发（邪道玩法） | 同上 |
 | Pulse Laser | Long Range / Efficient | Oversized；PvE 可 Thermal Shock（CZ 迫使 NPC 停机） | 同上 |
 | Cannon | Short Range（SRB） | Oversized / Auto Loader | — |
-| Fragment Cannon | Overcharged（OC） | 装填（Screening Shell） | 用户口径：OC 配装填 |
+| Fragment Cannon | Overcharged（OC）；或 Merc 预改造 **Double Screaming**（红币） | 装填（Screening Shell） | 用户口径：OC 配装填；Double Screaming 爆发输出非常高，适合近距离一轮爆发，代价是射程与持续射速 |
 | Multi-Cannon | Overcharged 或 Short Range（SRB），按缠斗距离二选一 | H 级：Auto Loader；其他：Incendiary Rounds；小型：一个 Corrosive Shell + 一个 Emissive Munitions | SRB 伤害更高，但射程 1.5 km，比 OC 的衰减起点短 500 m |
 | Plasma Accelerator | Efficient | Thermal Conduit（TC）；可另带一个 Target Lock Breaker / Dazzle Shell / Dispersal Field；PvE 可用 Plasma Slug | 若热量不足以触发 TC，可带少量 SRB（Short Range）硬点补热 |
 | Rail Gun | Long Range 或 Short Range（SRB） | Feedback Cascade / Super Penetrator / Plasma Slug | — |
@@ -558,6 +558,10 @@ Artemis 专属：**Improved Genetic Sampler**（更快基因采样）
 | **Drag Seeker Missile Rack** | +弹量/弹匣/射速。+质量/功耗。高效导弹平台 |
 | **Lightweight Thermal Seeker Missile Rack** | +弹量/弹匣/射速。−质量/功耗。探索/轻量化配置 |
 | **Lockdown Seeker Missile Rack** | +弹量/完整性/−热负荷。−射速/伤害。持久战导弹平台 |
+
+**喷子（Fragment Cannon）：Double Screaming（红币预改造）**
+
+> 用户口径（2026-11-10）：Fragment Cannon 除 OC + Screening Shell 外，另一个推荐是 Merc Coins（红币）预改造 **Double Screaming**，**爆发输出非常高**，适合近距离一轮爆发。G5 数据：连发速率 18 发/秒、连发弹数 2、弹匣 +166.6%、总弹量 +67.8%；代价是最大射程 −7.5%、质量 +60%。完整逐级数值见 [[engineering-blueprints#Double Screaming（双啸）]]。
 
 ### 预改造核心模块 (Pre-Engineered Core Modules)
 
