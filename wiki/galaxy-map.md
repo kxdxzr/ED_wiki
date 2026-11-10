@@ -116,6 +116,7 @@ type: entity
 ## 相关页面
 
 - [[ship-operations]] — 超空间跃迁、油勺、FSS/DSS 探索操作
+- [[galaxy]] — 银河结构、Bubble/Colonia 与著名星系
 - [[fsd-technology]] — FSD 跳跃距离与 SCO 过充
 - [[tools-and-resources]] — Spansh 路线规划、Road to Riches
 - [[squadrons]] — 中队书签与中队航母

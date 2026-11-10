@@ -5,6 +5,25 @@ type: log
 
 # 操作日志
 
+## [2026-11-10] commodities-zh-galaxy-factions | 商品中文描述、银河与知名派系
+
+**操作类型**: wiki 内容补充 + 新页面
+
+**数据来源**:
+- Elite Dangerous Wiki (Fandom) 英文版：Core Systems、Sol、Achenar、Alioth、Shinrarta Dezhra、Colonia、Beagle Point、Sagittarius A\*、Pleiades Nebula、Coalsack Nebula、Witch Head Nebula、Hutton Orbital、Dav's Hope、Deciat、Old Worlds（抓取于 2026-11-10）
+- Elite Dangerous Wiki (Fandom) 中文版：商品页 `{{Quote|...|游戏内描述}}`（`elite-dangerous.fandom.com/zh`）
+- Elite Dangerous Wiki (Fandom) 英文版：Pilots Federation、The Dark Wheel、Sirius Corporation、Core Dynamics、Faulcon DeLacy、Lakon Spaceways、Gutamaya、Saud Kruger、Zorgon Peterson、Brewer Corporation、Azimuth Biotech、Nova Paresa、Aegis、Universal Cartographics
+
+**修改文件**:
+- `wiki/commodities.md` — 全部 261 种标准商品表格新增「中文描述」列：234 条取自 Fandom 中文维基游戏内描述，27 条中文维基缺页的由英文原文翻译（Helium、Helium-3、Iridium、Deuterium、Diamond、Ruby、Sapphire、Sagittarius 相关打捞物等）；概述与数据说明补充来源
+- `wiki/galaxy.md` — **新建**：银河系 1:1 模型与 4000 亿恒星系、42 个 Galactic Regions、银心 Sgr A\*、Bubble（半径约 200ly、2 万+ 有人星系、47 万+ 站点）、旧世界与 GalCop、Colonia/Pleiades/煤袋/女巫头；著名星系表（Sol、Achenar、Alioth、Shinrarta Dezhra、Lave、Leesti、Maia、Merope、HIP 22460、Colonia、Sgr A\*、Beagle Point、Hutton Orbital、Deciat、Dav's Hope）与探索基础
+- `wiki/factions.md` — 新增「常见/知名派系与组织」：Pilots Federation、The Dark Wheel、Sirius、Core Dynamics、Faulcon DeLacy、Lakon、Gutamaya、Saud Kruger、Zorgon Peterson、Brewer、Azimuth Biotech、Nova Paresa、Aegis、Universal Cartographics；相关页面与来源同步
+- `wiki/rare-commodities.md` — 全部 143 种稀有商品补上 Fandom 中文维基译名（如 Aepyornis Egg（象鸟蛋））；中文维基无商品页，背景描述保留英文；概述补充来源与 140/143 差异说明
+- `wiki/index.md` — 新增 galaxy 摘要；factions / commodities / rare-commodities 摘要更新
+- `wiki/log.md` — 本条目
+
+**说明**: 中文商品描述保持中文维基原文（简体为主，个别繁体），未逐字校对游戏文本；中文维基 143 种稀有商品均无对应商品页，稀有商品保留英文描述，但已补中文译名。`check_wiki_links.js` 校验 47 个 md 文件、0 断链。
+
 ## [2026-11-10] new-pages-galaxy-map-squadrons | 新建星系图与中队词条
 
 **操作类型**: wiki 新页面 + 内容重组

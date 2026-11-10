@@ -1,0 +1,101 @@
+---
+tags: [entity, galaxy, navigation, lore, regions]
+type: entity
+---
+
+# 银河系与著名星系 (The Galaxy)
+
+## 概述
+
+Elite Dangerous 的银河系是**1:1 比例的银河系模型**，包含约 **4000 亿个恒星系**。玩家不需要走遍全部——人类文明、任务、贸易与冲突几乎都集中在几个明确的区域里。
+
+- 坐标系以 **Sol 为原点 (0, 0, 0)**，单位是光年（ly）。
+- 3304 年 12 月，Universal Cartographics 把银河划分为 **42 个 Galactic Regions**，用于导航、探索与 Codex 归档。
+- 对人类最重要的两个区域是 **Inner Orion Spur**（Sol 与 Bubble 所在）和 **Inner Scutum-Centaurus Arm**（Colonia 所在）。
+
+> 本页讲“银河里有什么、哪些星系值得知道”；星系图操作与路线规划见 [[galaxy-map]]。
+
+## 银河结构
+
+### 银心
+
+| 项目 | 内容 |
+|------|------|
+| 区域 | Galactic Centre |
+| 代表天体 | **Sagittarius A\***（Sgr A\*），银河系中心超大质量黑洞 |
+| 距 Sol | 25,899.99 ly |
+| 附近站点 | **Explorer's Anchorage**（Stuemeae FG-Y d7561，距 Sgr A\* 仅 3.66 ly） |
+
+Sgr A\* 是探索者的“成年礼”：3300 年 12 月 1 日由 CMDR Zulu Romeo 首次抵达并扫描。Explorer's Anchorage 是距 Sol 最远的大型站点，也是前往 Beagle Point 途中最重要的补给点。
+
+### 主要区域
+
+| 区域 | 说明 |
+|------|------|
+| **Inner Orion Spur** | 人类核心区。Sol、Bubble、旧世界、Pleiades 都在这里 |
+| **Inner Scutum-Centaurus Arm** | Colonia 所在，距 Bubble 约 22,000 ly |
+| **Galactic Centre** | 银心，Sgr A\* 所在地 |
+| **The Abyss** | 银河边缘的稀疏区域，Beagle Point 位于此处 |
+| Norma Arm / Perseus Arm / Outer Arm 等 | 更远的旋臂，主要是深度探索区域 |
+
+### 人类空间：Bubble
+
+**Core Systems**（通称 **The Bubble**，核心区/泡泡）是以 Sol 为中心、半径约 **200 光年**的椭球区域：
+
+- 体积约 **1,380 万立方光年**
+- 超过 **20,000 个有人星系**
+- 超过 **470,000 个空间站、前哨站、小行星基地、地表港与定居点**
+- 联邦、帝国、联盟与各势力在此通过 Powerplay 争夺影响力
+
+Bubble 之外的人类聚居点很少，主要是星云中的几十个孤立小行星基地，以及两个大型飞地：**Colonia** 和 **Pleiades**。
+
+### 旧世界（Old Worlds）
+
+旧世界是 25 世纪初（约 2412–2422 年）最早殖民的一批星系，靠氢燃料生产起家，后来成为 **Galactic Cooperative（GalCop）** 的核心。GalCop 于 3174 年崩溃后，旧世界衰落，但为 3230 年**联盟**的崛起铺了路。
+
+- 代表星系：**Lave**（GalCop 前首都）、**Diso**、**Leesti**、**Zaonce**、**Reorte**、**Tionisla**
+- 今天旧世界名义上是联盟的历史核心，但不少星系已独立或加入联邦
+- 常见特产：Lavian Brandy（Lave）、Leestian Evil Juice 与 Azure Milk（Leesti）
+
+## 著名星系
+
+| 星系 | 位置 | 为什么著名 | 进入条件 |
+|------|------|------|------|
+| **Sol** | Bubble 中心 (0,0,0) | 人类起源地、**联邦首都**；Mars 的 Olympus Village 是政治与金融中心；Earth 是旅游圣地 | 联邦海军军衔 **Petty Officer** 许可 |
+| **Achenar** | Core Systems | **帝国首都**；Capitol 有皇宫与元老院 | 帝国海军军衔 **Squire** 许可 |
+| **Alioth** | Core Systems | **联盟首都**；Turner's World 的 Garden City 是联盟议会所在地；Lakon Spaceways 总部在此，全系飞船 5% 折扣 | 与 Alioth Independents 结盟后接邀请任务 |
+| **Shinrarta Dezhra** | Core Systems | **Pilots Federation 总部**；Jameson Memorial 出售全部飞船与模块并打 9 折；The Dark Wheel 在此活动 | **Founders World Permit**：任一领域达到 Elite |
+| **Lave** | Old Worlds | 旧世界代表、前 GalCop 首都、Lavian Brandy 产地；独立星系中人口最多 | 无 |
+| **Leesti** | Old Worlds | George Lucas 站；Leestian Evil Juice、Azure Milk | 无 |
+| **Maia** | Pleiades，距 Sol 384 ly | Obsidian Orbital；反 Thargoid 前线；Palin 教授原驻地（3305 年遭袭后迁往 Arque） | 无 |
+| **Merope** | Pleiades | 3302 年发现**第一个 Thargoid Barnacle**（Merope 5 c），Thargoid 回归的起点 | 无 |
+| **HIP 22460** | Pleiades 附近 | 3308 年 **Proteus Wave 失败**地；第二次 Thargoid 战争中最危险的空域之一 | 默认持有许可 |
+| **Colonia** | Inner Scutum-Centaurus Arm，距 Sol 约 22,000 ly | 第二个大型人类聚居地；Jaques Station 因误跳在此搁浅后建立 | 无 |
+| **Sagittarius A\*** | Galactic Centre，距 Sol 25,900 ly | 银河中心超大质量黑洞；探索里程碑 | 无 |
+| **Beagle Point** | The Abyss，距 Sol 65,279 ly | 最著名的远航终点之一；单跳至少 **34 ly** 才能抵达 | 无 |
+| **Hutton Orbital** | Alpha Centauri | 距跃入点 **0.22 ly**（约 1.5 小时全速超巡航）；Centauri Mega Gin、The Hutton Mug | 无 |
+| **Deciat** | Bubble | 工程师 **Felicity Farseer** 的工坊所在地，最常被访问的工程星系 | 无 |
+| **Dav's Hope** | Hyades Sector DR-V c2-23 A 5 | 废弃矿业定居点，**制造材料**打捞圣地 | 无 |
+
+> 许可星系（Sol、Achenar、Alioth、Shinrarta Dezhra 等）在未取得许可前无法跃迁进入；具体军衔与许可条件见 [[factions]]、[[engineering]]。
+
+## 著名星云
+
+| 星云 | 距 Sol | 看点 |
+|------|------|------|
+| **Pleiades Nebula**（昴星团） | 384 ly | Maia、Merope；Thargoid 活动核心区；Obsidian Orbital |
+| **Coalsack Nebula**（煤袋星云） | 约 500 ly | 3111 年 Azimuth 首次接触 Thargoid 的地点；3306 年联盟在此扩张 |
+| **Witch Head Nebula**（女巫头星云，IC 2118） | 约 890 ly | 3305 年 Aegis 建立飞地，开采 Meta-Alloy；Thargoid 争夺激烈 |
+
+## 探索基础
+
+- **发现与测绘**：扫描天体后回站卖给 Universal Cartographics；首次发现（First Discovered）与首次测绘（First Mapped）有额外署名与奖励。
+- **Codex**：记录发现、星区、生物与工程条目，也是查看银河区域划分的入口。
+- **跳跃范围**：远航前优先解决 FSD 工程与 Guardian FSD Booster，见 [[fsd-technology]]、[[engineering]]。
+- **补给**：Bubble 外站点稀少，燃料管理与自救见 [[ship-operations]]；长距离移动可用 [[fleet-carriers]]。
+- **殖民**：3310 年后玩家可在 Bubble 外建立新定居点，见 [[colonization]]。
+
+## 数据说明
+
+- Bubble 半径、人口与站点数量、各星系首都/许可/距离来自 Fandom ED Wiki 对应条目（Core Systems、Sol、Achenar、Alioth、Shinrarta Dezhra、Colonia、Beagle Point、Sagittarius A\*、Pleiades Nebula、Coalsack Nebula、Witch Head Nebula、Hutton Orbital、Dav's Hope、Deciat，抓取于 2026-11-10）。
+- 游戏版本更新可能改变站点、许可与星系状态；以游戏内星系图与百科为准。

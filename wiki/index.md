@@ -24,7 +24,7 @@ date: 2026-11-10
 | [[facilities]] | 设施与港口类型——T1/T2/T3设施、太空港口、行星港口、聚居地、枢纽；完整服务启用条件表、黑市政府类型规则、空间站内饰与命名系统 |
 | [[strong-weak-links]] | 强链与弱链机制——设施如何影响市场经济的核心机制，强链修正值、港口嵌套策略 |
 | [[system-states]] | 星系状态系统——25+种经济/治安/冲突/事件状态的触发、持续时间与影响；状态操纵指南、冲突规则表 |
-| [[factions]] | 派系系统——PMF、NPC派系、声望、影响力、资产与控制、政府类型与道德分类 |
+| [[factions]] | 派系系统——PMF、NPC派系、声望、影响力、资产与控制、政府类型与道德分类；常见/知名派系与组织（Pilots Federation、The Dark Wheel、Sirius、Core Dynamics、Faulcon DeLacy、Lakon、Gutamaya、Azimuth、Nova Paresa、Aegis 等） |
 | [[ships]] | 飞船与配置推荐——运输船、战斗船、探索船、采矿船的 BGS 和殖民用途；含 EDSY 2026-10-21 全量 49 艘属性表（默认配置/最大货舱/最远-满载跳跃） |
 | [[modules]] | 飞船模块目录——965 个变体 / 68 个类型；核心内部、可选内部、功能挂载、武器四类，含价格/质量/功耗/关键数值 |
 | [[population]] | 人口系统——人口增长公式、渐近人口、生产系数的影响 |
@@ -33,6 +33,7 @@ date: 2026-11-10
 | [[new-player-guide]] | 新玩家入门指南——游戏版本、货币系统、核心游戏循环、基本工具推荐 |
 | [[ship-operations]] | 飞船基本操作——起飞停靠、超巡航/超空间跃迁、SCO引擎、油勺、行星登陆、热管理、空间站服务与规则、模块评级、武器瞄准方式、合成系统、SRV 入门、Mass Lock 与 Low/High Wake 逃生、FSS/DSS 探索、Thargoid Hyperdiction、小队 Operations |
 | [[galaxy-map]] | 星系图——Info/Navigation/View 标签页、Economical/Fastest 路线规划、KGBFOAM 恒星过滤器、中子星 Jet Cone Boost、200 个人书签 + 100 中队书签、任务路线与数据购买 |
+| [[galaxy]] | 银河结构与著名星系——4000 亿恒星系、42 个 Galactic Regions、Bubble 与旧世界、Colonia/Pleiades/煤袋/女巫头星云；Sol、Achenar、Alioth、Shinrarta Dezhra、Lave、Maia、HIP 22460、Sgr A*、Beagle Point、Hutton Orbital 等 |
 | [[squadrons]] | 中队系统——创建/加入、600 人上限、军衔与权限、排行榜、Vanguards 2.0、中队银行、Javelin 中队航母、17 项中队特长 |
 | [[odyssey]] | 奥德赛地面玩法——站点大厅、个人装备、外星生物学、地面冲突区域、定居点；套装/武器改装推荐图（关键词：地面装备） |
 | [[engineering]] | 工程改造——25位飞船工程师+13位地面工程师、材料系统、G1-G5改造等级、实验效果、各武器魔改推荐（用户口径 2026-11-10）、核心组件/装甲推荐（发电厂、传感器、生命维持、装甲，用户口径）、护盾电池/增强器推荐（用户口径）、Optional 内部模块推荐（DSS/燃料勺/HRP/无人机控制器，用户口径）、Utility 推荐（Chaff/Heat Sink/Point Defence，用户口径）、Odyssey 套装/武器改装推荐图（关键词：地面装备）、Multi-Cannon Overcharged G1-G5（EDSY 2026-10-21 修正）；完整蓝图见 [[engineering-blueprints]]、实验效果见 [[engineering-experimental]] |
@@ -40,8 +41,8 @@ date: 2026-11-10
 | [[engineering-experimental]] | 实验效果全表——86 条按适用模块分组，含属性修正、安装材料与适用武器 |
 | [[mining]] | 采矿——激光采矿与核心爆破、托瓦尔型采矿激光、采矿船配置、与BGS贸易桶的关系 |
 | [[commodities-and-materials]] | 商品与材料总览——404 种商品（261 标准 + 143 稀有）、146 种工程材料；含类型/等级/用途/来源与 BGS/贸易/工程交叉索引 |
-| [[commodities]] | 标准商品目录——261 种标准商品，按 15 个类型分组，含 GAP、生产/消费经济与游戏内描述 |
-| [[rare-commodities]] | 稀有商品目录——143 种稀有商品，含已知销售点、GAP 与游戏内描述 |
+| [[commodities]] | 标准商品目录——261 种标准商品，按 15 个类型分组，含 GAP、生产/消费经济、英文原文与游戏内中文描述 |
+| [[rare-commodities]] | 稀有商品目录——143 种稀有商品，含中文译名、已知销售点、GAP 与英文背景描述 |
 | [[materials]] | 材料目录——146 种工程材料，按 Raw/Manufactured/Encoded 分组，含等级、工程/合成/SRV 用途、来源与描述 |
 | [[anti-xeno]] | 反异形战斗 (AX)——Thargoid Interceptor 全变体、Cold Orbiting 技术、Titan 轰炸、飞船配置、武器与装备完整指南 |
 | [[fleet-carriers]] | 舰队航母 (Drake-Class)——购买/服务/燃料/运营/退役完整指南。16停机坪、500ly跳跃、25,000t货舱的移动空间站 |

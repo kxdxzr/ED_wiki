@@ -151,9 +151,33 @@ type: entity
 - 撤退: 非本土派系<2.5%时可能被逐出星系
 - 本土派系（母星系）无法被撤退
 
+## 常见/知名派系与组织
+
+以下不是“每个星系都能遇到”的地方派系，而是贯穿背景设定、造船、任务与剧情的大型组织。它们常以地方派系（minor faction）的形式出现在特定星系，但知名度远超普通 NPC 派系。
+
+| 名称 | 类型 | 总部/基地 | 简介 |
+|------|------|------|------|
+| **Pilots Federation** | 飞行员组织 | Shinrarta Dezhra | 2805 年成立，政治中立，代表全银河独立飞行员并授予“Commander”头衔；按贸易、探索、战斗、雇佣兵、外星生物学、CQC 六个领域评定等级，任一领域达到 Elite 即获 Founders World 许可 |
+| **The Dark Wheel** | 秘密组织 | Shinrarta Dezhra（同名小派系） | 传说自星际旅行诞生起就存在的冒险者/调查者/寻宝者团体，主要目标之一是寻找 **Raxxla**；游戏内的同名小派系由独立飞行员中队建立，很可能只是借名的重建或模仿者 |
+| **Sirius Corporation** | 巨型企业 | Sirius（需许可） | 最古老、最富有的巨型企业，被称为“第四超级大国”；主营聚变反应堆、Power Plant、氢燃料与 FSD，也涉足采矿、餐饮、豪华运输；总部只对 Sirius 盟友开放 |
+| **Core Dynamics** | 联邦军工 | Sol | 联邦海军的主要飞船供应商，擅长高性能战斗船；产品从 Eagle 到 Farragut 级战列巡洋舰；子公司包括 Vodel（Scarab SRV）与 Imperial Dynamics；3307 年 Jupiter Division 分裂事件曾重创公司 |
+| **Faulcon DeLacy** | 独立造船 | Reorte | 28 世纪成立，银河最大的飞船制造商之一，以耐用可靠的多用途/战斗船著称（Sidewinder、Viper、Cobra、Python、Anaconda）；曾收购 deLacy ShipWorks 与 Zorgon Peterson，三大超级大国都试图与其签独家合同但未成功 |
+| **Lakon Spaceways** | 联盟造船 | Alioth | 银河最古老的船厂之一，以耐用、实用的货船与探索船闻名（Type 系列）；3307 年因财务危机与 Core Dynamics 恶意收购未遂，被联盟收购多数股权；生产 Type-10 Defender 与 Alliance Chieftain/Challenger/Crusader |
+| **Gutamaya** | 帝国造船 | 帝国 | 3000 年由皇帝 Gaylen Trasken Duval 皇家特许成立，帝国海军主要供应商；以优雅流线设计著称（Imperial Courier/Clipper/Cutter），最初只供贵族，后因需求过大开放量产 |
+| **Saud Kruger** | 豪华客运 | Bedaho | 专为富裕客户建造豪华客轮（Dolphin、Orca、Beluga）；子公司 Astrogator 经营大众探险度假；在帝国与独立空间拥有多处船厂 |
+| **Zorgon Peterson** | 独立造船 | — | 3126 年起为 Faulcon DeLacy 子公司；产品线覆盖小型/中型运输与战斗船，同级别中跳跃能力突出；口号“finesse follows function”，3310 年推出探索船 Mandalay |
+| **Brewer Corporation** | 巨型企业 | Minerva | 3100 年成立，建造 Coriolis 星港、武器平台与主力舰；3306 年推出 Drake 级舰队航母；3307 年启动 Colonia Bridge 工程，把 Bubble 与 Colonia 之间的补给站连成线 |
+| **Azimuth Biotech** | 军工/生化企业 | Mbooni（Prospect's Deep） | 前身是 3303 年在 T Tauri 出现的 **Taurus Mining Ventures**，实为 Salvation 的白手套；3308 年更名 Azimuth Biotech，主导 Proteus Wave 计划，计划失败后声望崩塌 |
+| **Nova Paresa**（原 Nova Imperium） | 帝国激进组织 | Paresa | 3304 年由 Duke Kaeso Mordanticus（“Imperator”）创立，主张传统主义与孤立主义，反对帝国与联邦/联盟合作对抗 Thargoid，并支持以 Hadrian Duval 取代 Arissa Lavigny-Duval；Paresa 战役失败、Mordanticus 被处决后遭全帝国清洗，势力衰落 |
+| **Aegis** | 三国联合研究机构 | Duamta | 3303 年由联邦、帝国、联盟科学家联合成立，负责 Thargoid 情报、研究与防御/救援协调；3307 年因 Alexandria 失踪案被调查后解散，后又重组 |
+| **Universal Cartographics** | 巨型企业 | — | 负责银河测绘；游戏内星系图、系统图与行星图均使用其数据；玩家可向其出售探索数据并提升 Explorer 等级 |
+
+> 这些组织的“总部星系”常与游戏内的同名地方派系绑定；实际控制权会随 BGS 与剧情变化。船厂总部信息用于理解背景，不代表当前一定有折扣或库存。
+
 ## 相关页面
 
 - [[bgs]] — BGS系统概述
+- [[galaxy]] — 银河结构与著名星系（首都、Colonia、Pleiades 等）
 - [[influence-management]] — 影响力管理
 - [[expansion-strategy]] — 扩张策略
 - [[conflict-management]] — 冲突管理
@@ -165,3 +189,4 @@ type: entity
 
 - [[source-ed-bgs-guide]] — BGS指南（派系、声望、影响力章节）
 - [[source-ed-colonization-guide]] — 殖民手册第3章（派系分布）
+- Fandom ED Wiki：Pilots Federation、The Dark Wheel、Sirius Corporation、Core Dynamics、Faulcon DeLacy、Lakon Spaceways、Gutamaya、Saud Kruger、Zorgon Peterson、Brewer Corporation、Azimuth Biotech、Nova Paresa、Aegis、Universal Cartographics（抓取于 2026-11-10）
