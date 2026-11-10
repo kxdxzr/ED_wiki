@@ -217,6 +217,7 @@ Vanguards 后，中队可选择被动特长加成全队。下表列出全部特�
 ## 相关页面
 
 - [[fleet-carriers]] — 个人 Drake-Class 航母
+- [[player-groups]] — 知名玩家组织与 PMF
 - [[galaxy-map]] — 中队书签与星系图导航
 - [[new-player-guide]] — 新手入门
 - [[bgs]] — 中队与 BGS 的配合

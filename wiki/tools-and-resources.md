@@ -138,6 +138,7 @@ type: entity
 ## 相关页面
 
 - [[new-player-guide]] — 新手入门（含基本工具推荐）
+- [[player-groups]] — 知名玩家组织、PMF 与招募渠道
 - [[bgs-manipulation]] — BGS日常操作中如何利用这些工具
 - [[colonization-planning]] — 殖民规划工具使用
 - [[trade-optimization]] — 贸易工具与社区承包商

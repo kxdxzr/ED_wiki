@@ -5,6 +5,23 @@ type: log
 
 # 操作日志
 
+## [2026-11-10] player-groups | 新增知名玩家组织词条
+
+**操作类型**: wiki 新页面 + 交叉索引
+
+**数据来源**:
+- Elite Dangerous Wiki (Fandom): Fuel Rats、Hull Seals、Canonn Interstellar Research Group、Anti-Xeno Initiative、East India Company、Cosmic State、EG Pilots、Distant Worlds、Player Minor Faction、Dangerous Games（抓取于 2026-11-10）
+
+**修改文件**:
+- `wiki/player-groups.md` — **新建**：玩家组织/中队/PMF 概念；Fuel Rats（免费燃料救援、去中心化、两个代表派系）、Hull Seals（船体/座舱/SRV 救援、HSRC Limpet's Call）、Canonn（科研、Varati、The Gnosis）、AXI（HR 1185、The Astras、HIP 22460 封锁、与 Canonn 合作）、East India Company（Kappa Fornacis、Harvestport、Onionhead）、Cosmic State（Hel、维京主题）、EG Pilots（Yuri Grom、Dangerous Games、Clayakarma）、Distant Worlds（3302 远征、Colonia）；PMF 母星系示例表与招募渠道
+- `wiki/index.md` — 新增 player-groups 摘要
+- `wiki/squadrons.md` — 相关页面新增 player-groups
+- `wiki/anti-xeno.md` — 相关页面新增 player-groups（AXI/AX 社区）
+- `wiki/tools-and-resources.md` — 相关页面新增 player-groups
+- `wiki/log.md` — 本条目
+
+**说明**: PMF 申请已于 2023 年 Update 15 关闭；组织人数、母星系与控制范围会随版本/BGS 变化。`check_wiki_links.js` 校验 48 个 md 文件、0 断链。
+
 ## [2026-11-10] commodities-zh-galaxy-factions | 商品中文描述、银河与知名派系
 
 **操作类型**: wiki 内容补充 + 新页面
