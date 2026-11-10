@@ -65,6 +65,10 @@ date: 2026-11-09
 | 可儿 | Federal Corvette | 联邦海军重型战斗船，需联邦海军军衔 **Rear Admiral** 解锁；社区简称“可儿”。 | [[ships]]、[[ranks]] |
 | 安娜 | Anaconda | Faulcon DeLacy 的大型多用途船，可兼顾战斗、贸易与探索；社区简称“安娜”。 | [[ships]] |
 | 卡特 | Imperial Cutter | 帝国重型多用途船，需帝国海军军衔 **Duke** 解锁；社区简称“卡特”。 | [[ships]]、[[ranks]] |
+| 卡卡鲸 | Beluga Liner | Saud Kruger 的大型客运船，可装 Luxury 客舱，主打观光与客运；社区昵称“卡卡鲸”。 | [[ships]]、[[missions]] |
+| 里海 | Caspian Explorer | 大型探索船，中子星跳跃距离比其他飞船远约 50%；社区昵称“里海”。 | [[ships]]、[[fsd-technology]] |
+| 帝国鹰 / 地锅鸡 | Imperial Eagle | 帝国小型战斗船，速度快、护盾强；“地锅鸡”为“帝国鹰”的谐音昵称。 | [[ships]] |
+| 隼 / 红隼 | Kestrel Mk II | 小型战斗船，SCO 优化，可装专属 Mk II Agile Boost Thrusters 与 Mk II Plasma Shock Accelerator；社区昵称“隼”“红隼”。 | [[ships]]、[[modules]] |
 
 ## 来源与维护
 

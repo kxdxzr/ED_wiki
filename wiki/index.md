@@ -69,7 +69,7 @@ date: 2026-11-10
 
 | 页面 | 摘要 |
 |------|------|
-| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations）、飞船昵称（可儿=Federal Corvette、安娜=Anaconda、卡特=Imperial Cutter）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面 |
+| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations）、飞船昵称（可儿=Federal Corvette、安娜=Anaconda、卡特=Imperial Cutter、卡卡鲸=Beluga Liner、里海=Caspian Explorer、帝国鹰/地锅鸡=Imperial Eagle、隼/红隼=Kestrel Mk II）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面 |
 
 ## 参考资料
 

@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] abbreviations-ships-batch2 | 新增飞船昵称“卡卡鲸”“里海”“帝国鹰/地锅鸡”“隼/红隼”
+
+**操作类型**: wiki 别名补充
+
+**数据来源**:
+- 用户口径（2026-11-11）：卡卡鲸 = Beluga Liner，里海 = Caspian Explorer，帝国鹰/地锅鸡 = Imperial Eagle，隼/红隼 = Kestrel Mk II
+- 交叉核对：`wiki/ships.md`（Beluga Liner 客运定位、Caspian Explorer 大型探索与中子星跳跃 +50%、Imperial Eagle 小型战斗、Kestrel Mk II 小型战斗）、`wiki/modules.md`（Kestrel Mk II 专属 Mk II 模块）
+
+**修改文件**:
+- `wiki/abbreviations.md` — 「飞船（Ship）」小节新增 4 行（帝国鹰与地锅鸡、隼与红隼各合并为一行）
+- `wiki/index.md` — abbreviations 摘要补充上述昵称
+- `wiki/log.md` — 本条目
+
+**说明**: “卡卡鲸”指 **Beluga Liner**；“里海”指 **Caspian Explorer**；“帝国鹰”“地锅鸡”均指 **Imperial Eagle**，后者为谐音叫法；“隼”“红隼”均指 **Kestrel Mk II**。`check_wiki_links.js` 校验 51 个 md 文件、0 断链；表格列数校验通过。
+
 ## [2026-11-11] abbreviations-ships-cutter | 新增飞船昵称“卡特”
 
 **操作类型**: wiki 别名补充
