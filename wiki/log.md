@@ -5,6 +5,23 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] modules-mkii | 新增 Mk II 变体索引
+
+**操作类型**: wiki 索引补充
+
+**数据来源**:
+- EDSY `eddb.js`（Last-Modified 2026-10-21）— `raw/module/_index.json`、`raw/module/{ct,cfsdo,cbh,icr,ipc,ipvh,ifh,imlc,hpa}.json`
+- EDSY `reserved` 字段与 `raw/ship/_index.json` — 核对 Mk II 模块的专用/兼容飞船
+- Fandom ED Wiki：Mk II Cargo Rack、Mk II Passenger Cabin、Mk II Mining Multi-Limpet Controller、Mk II Large Planetary Vehicle Hangar、Vessel Hangar、Nomad、Content update history（2026-11-11 抓取）
+
+**修改文件**:
+- `wiki/modules.md` — 新增「Mk II 变体索引」：28 个型号 / 34 条 EDSY 记录，按推进器、SCO FSD、Ablative 装甲、货架、客舱、采矿多用途无人机、Large PVH、Vessel Hangar、Plasma Shock Accelerator 汇总；列级别/评级、关键差异、兼容/专属飞船与详情页
+- `wiki/modules.md` — 新增「名称差异与未列入项」：Vessel Bay = Vessel Hangar、Mk II Mining Repeater = Mining Volley Repeater、Operations Multi Limpet Controller = Operations Limpet Controller、Nomad 的 Mk II Discovery/Biological Scanner 为机体内置
+- `wiki/index.md` — modules 摘要补充 Mk II 索引
+- `wiki/log.md` — 本条目
+
+**说明**: EDSY 2026-10-21 中所有名称含 “Mk II” 的模块在 `modules-*` 各页本来都已收录，缺的是 `modules.md` 的汇总入口与部分游戏内/EDSY 命名差异。`Mk II Cargo Rack` 的 6/7/8 级在 EDSY `reserved` 中同时绑定 Anaconda Mk II 与 Panther Clipper Mk II，Fandom 旧页只写 Panther，本页以 EDSY 为准。`check_wiki_links.js` 校验 51 个 md 文件、0 断链；表格列数校验通过。
+
 ## [2026-11-10] operations | 新增小队行动（Operations）词条
 
 **操作类型**: wiki 新页面 + 交叉索引

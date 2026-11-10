@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-本页是本地 EDSY 模块数据库的 wiki 目录，覆盖 **965 个模块变体 / 68 个模块类型**（含标准、Guardian、AX、势力专属与预工程变体）。模块数值来自 EDSY `eddb.js`（Last-Modified 2026-10-21，提取日期 2026-11-07），是**未工程改造的 stock 数值**；工程改造后的数值请用 EDSY 配船器计算。
+本页是本地 EDSY 模块数据库的 wiki 目录，覆盖 **965 个模块变体 / 68 个模块类型**（含标准、Guardian、AX、势力专属、预工程与 Mk II 变体）。模块数值来自 EDSY `eddb.js`（Last-Modified 2026-10-21，提取日期 2026-11-07），是**未工程改造的 stock 数值**；工程改造后的数值请用 EDSY 配船器计算。
 
 [[modules]] · [[modules-core]] · [[modules-optional]] · [[modules-weapons]] · [[modules-utility]]
 
@@ -95,6 +95,32 @@ type: entity
 | `hexxm` | AX Missile Rack（AX 导弹架） | 武器挂载 | 8 |
 | `hex` | Remote Release / Enzyme（遥控释放 / 酶导弹） | 武器挂载 | 5 |
 | `hexsc` | Shock Cannon（震荡炮） | 武器挂载 | 9 |
+
+## Mk II 变体索引
+
+> EDSY 2026-10-21 中含 **28 个 Mk II 型号**（34 条记录；Mk II Large PVH 与 Mk II Vessel Hangar 各有零价/付费两条重复记录）。它们分散在核心、可选与武器页，本表按类型汇总。**Mk II 不一定是纯升级**：部分只是更轻、更省电，部分绑定特定飞船的专用槽位。
+
+| 分类 | Mk II 模块 | 级别/评级 | 关键差异 | 兼容/专属（EDSY reserved） | 详情 |
+|------|-----------|----------|----------|---------------------------|------|
+| 核心 / 推进器 | **Mk II Agile Boost Thrusters** | 5A | opt mass 840 t；Kestrel Mk II 专用 | Kestrel Mk II | [[modules-core]] |
+| 核心 / 推进器 | **Mk II Gravity Optimised Thrusters** | 7A | opt mass 2,160 t；Caspian Explorer 专用 | Caspian Explorer | [[modules-core]] |
+| 核心 / FSD | **Mk II Supercharge Optimised FSD (SCO)** | 8A | opt mass 4,670 t；SCO；Caspian Explorer 专用 | Caspian Explorer | [[modules-core]] |
+| 核心 / 装甲 | **Mk II Ablative 装甲（5 种）** | 1C / 1B / 1A | 抗性与同级标准装甲相同，但允许更陡、更快的大气进入 | Anaconda Mk II、Caspian Explorer | [[modules-core]] |
+| 可选 / 货架 | **Mk II Cargo Rack** | 6D / 7D / 8D | 比同级标准货架 +50% 容量：96 / 192 / 384 t | Anaconda Mk II、Panther Clipper Mk II | [[modules-optional]] |
+| 可选 / 客舱 | **Mk II Economy / Business Passenger Cabin** | Economy 2D–6D；Business 3C–6C | 容量高于同级标准客舱（多数 +50%）；无 First/Luxury | Lynx Highliner | [[modules-optional]] |
+| 可选 / 无人机 | **Mk II Mining Multi-Limpet Controller** | 5A | 14 架无人机；采集速度更快 | Type-11 Prospector | [[modules-optional]] |
+| 可选 / 行星车库 | **Mk II Large Planetary Vehicle Hangar** | 2F / 4F / 6F | 比标准 Large PVH 更轻、更省电；可载 Rhino | Anaconda Mk II、Type-11 Prospector、Caspian Explorer、Panther Clipper Mk II | [[modules-optional]] |
+| 可选 / 舰载机库 | **Mk II Vessel Hangar** | 5D / 6D / 7D | 容量与同级标准相同，质量减半（20/40/60 → 10/20/30 t） | Anaconda Mk II、Type-11 Prospector、Caspian Explorer、Panther Clipper Mk II | [[modules-optional]] |
+| 武器 | **Mk II Plasma Shock Accelerator** | 3B 固定 | 109.3 DPS、60 穿甲、3,000 m 射程 | Kestrel Mk II | [[modules-weapons]] |
+
+### 名称差异与未列入项
+
+- **Mk II Vessel Bay**（游戏内/补丁说明）= **Mk II Vessel Hangar**（EDSY 与 wiki 表）
+- **Mk II Mining Repeater**（补丁/社区）= **Mining Volley Repeater**（EDSY 与 wiki 表）
+- **Operations Multi Limpet Controller**（Fandom）= **Operations Limpet Controller**（EDSY 与 wiki 表）
+- **Mk II Discovery / Biological Scanner**：Nomad 舰载机（SLV）的机体内置扫描仪，不是独立可选模块，因此不在本表；Nomad 本身属于 Ship-Launched Vessel，不在 49 艘飞船的属性表内
+
+> 兼容/专属列来自 EDSY 的 `reserved` 字段，表示该模块只能装入对应飞船的专用槽位；不表示这些飞船只能装这一种模块。
 
 ## 如何读表
 
