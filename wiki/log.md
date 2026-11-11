@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] abbreviations-thargoid | 新增社区简称“八角”
+
+**操作类型**: wiki 术语补充（用户口径）
+
+**数据来源**:
+- 用户口径（2026-11-11）：Thargoid 简称“八角”（也作“八角怪”）
+
+**修改文件**:
+- `wiki/abbreviations.md` — 通用术语表新增“八角 = Thargoid”行；日期更新
+- `wiki/anti-xeno.md` — 概述首次出现 Thargoid 处补注中文社区简称
+- `wiki/index.md` — abbreviations 摘要补“八角=Thargoid”
+- `wiki/log.md` — 本条目
+
+**说明**: `check_wiki_links.js` 与表格列数校验通过。
+
 ## [2026-11-11] exploration-exobiology-guardian-supercharge | 新增探索/外生物/守护者/超巡航四页
 
 **操作类型**: wiki 机制页新增（批次 4 页）

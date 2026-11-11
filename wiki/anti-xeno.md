@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid 的专属高难度玩法。需要专门的飞船配置、守护者武器、和对 **Cold Orbiting（低温轨道）** 等核心技术的掌握。
+Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称“八角”）的专属高难度玩法。需要专门的飞船配置、守护者武器、和对 **Cold Orbiting（低温轨道）** 等核心技术的掌握。
 
 > 关键社区资源: **Anti-Xeno Initiative (AXI)** — wiki.antixenoinitiative.com / Discord — 全银河 AX 飞行员的核心组织。
 

@@ -1,7 +1,7 @@
 ---
 tags: [reference, abbreviations, glossary]
 type: reference
-date: 2026-11-09
+date: 2026-11-11
 ---
 
 # 缩写与别名速查（Abbreviations）
@@ -22,6 +22,7 @@ date: 2026-11-09
 | 魔改 | Engineering Modification | 指通过工程师（Engineers）对模块进行 G1-G5 改造并附加实验效果；也泛指工程改造后的配置。 | [[engineering]]、[[modules]] |
 | 红币 | Merc Coins | Operations 专属货币，用于兑换 MercGear 预改造装备、蓝图与地面装备改装；最多持有 9,999，每周获取软上限 1,000。 | [[operations]]、[[engineering]] |
 | Ops / 行动 | Operations | Odyssey 的 1–4 人多阶段 PvE 行动，混合步行与太空战斗；这里的 squad 是临时小队，不是 Squadron（中队）。 | [[operations]]、[[ship-operations]] |
+| 八角 | Thargoid | 异形种族 Thargoid 的中文社区简称（也作“八角怪”）；相关战斗玩法见反异形（AX）页。 | [[anti-xeno]] |
 
 ## 模组（Module）
 
