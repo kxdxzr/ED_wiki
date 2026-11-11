@@ -12,6 +12,15 @@
 
 > Since the 2026-11-07 refresh, individual files contain the full EDSY module record (all non-null fields), including type-specific stats such as damage/ammo, shield-generator mass curves, FSD parameters, cargo capacity, fuel capacity, and slot restrictions.
 
+## Power Fields
+
+- `pwrdraw` — Power Draw in MW: continuous load on the power plant (PP).
+- `distdraw` — Distributor Draw in MW: WEP capacitor draw per shot, or per second for beam weapons. Present on hardpoints (`h*`), Chaff (`ucl`), and heat-sink launchers (`uhsl`).
+- `genpwr` — shield-generator Distributor Draw in MW: SYS capacitor draw to recharge one shield unit (`isg` only).
+- EDSY's `eps` (MW/s) is derived as `distdraw × rof` and is not stored.
+
+Do not treat `pwrdraw` and `distdraw` as the same attribute.
+
 ## Module Type Codes (mtype)
 
 ### Core Internals

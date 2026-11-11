@@ -126,14 +126,16 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 
 > 完整变体（固定/炮塔、各评级）见 EDSY；此处列固定型代表值。全部为 Guardian 系武器：对 Thargoid 有伤害（人类常规武器对 Interceptor 无效，见 [[anti-xeno]]），也可用于对人类目标。
 
-| 武器（固定型） | 等级 | DPS | 单发伤害 | 射速 (发/s) | 功耗 (MW) | 特点 |
-|----------------|------|-----|----------|-------------|-----------|------|
-| Guardian Gauss Cannon | 1 | 48.2 | 40 | 1.205 | 1.91 | 高穿甲、心跳狙击 meta |
-| Guardian Gauss Cannon | 2 | 84.3 | 70 | 1.205 | 2.61 | 同上，C2 为主力 |
-| Guardian Plasma Charger | 1（D 评级） | 15.0 | 3 | 5 | 1.40 | 高射速远射程弹道 |
-| Guardian Plasma Charger | 2（B 评级） | 25.0 | 5 | 5 | 2.13 | 同上 |
-| Guardian Shard Cannon | 1（D 评级） | 72.8 | 3.64 | 1.667 | 0.87 | 霰射弹道、近距高伤 |
-| Guardian Shard Cannon | 2（A 评级） | 135.4 | 6.77 | 1.667 | 1.21 | 同上 |
+| 武器（固定型） | 等级 | DPS | 单发伤害 | 射速 (发/s) | 功耗 (MW) | PD 消耗 (MW) | 特点 |
+|----------------|------|-----|----------|-------------|-----------|--------------|------|
+| Guardian Gauss Cannon | 1 | 48.2 | 40 | 1.205 | 1.91 | 3.80 | 高穿甲、心跳狙击 meta |
+| Guardian Gauss Cannon | 2 | 84.3 | 70 | 1.205 | 2.61 | 7.20 | 同上，C2 为主力 |
+| Guardian Plasma Charger | 1（D 评级） | 15.0 | 3 | 5 | 1.40 | 0.68 | 高射速远射程弹道 |
+| Guardian Plasma Charger | 2（B 评级） | 25.0 | 5 | 5 | 2.13 | 1.25 | 同上 |
+| Guardian Shard Cannon | 1（D 评级） | 72.8 | 3.64 | 1.667 | 0.87 | 0.42 | 霰射弹道、近距高伤 |
+| Guardian Shard Cannon | 2（A 评级） | 135.4 | 6.77 | 1.667 | 1.21 | 0.65 | 同上 |
+
+> 表中“功耗 (MW)”是发电厂 PP 的 Power Draw；“PD 消耗 (MW)”是配电器 WEP 电容的 Distributor Draw（以上三种均为每发消耗）。两者不是同一属性。
 
 另有 **Guardian Nanite Torpedo Pylon**（C2/C3，对普通目标无效，**专用于 Titan 排气口轰炸**，2–3 枚/口、8 口全开暴露核心，见 [[anti-xeno]] Titan 轰炸节）。
 

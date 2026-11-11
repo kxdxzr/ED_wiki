@@ -13,6 +13,8 @@ type: entity
 
 本页共收录 **35 个变体 / 10 个类型**。数值为 EDSY stock 数据，工程改造后数值请用 EDSY 配船器计算。
 
+> **PD 消耗**：本页只有 Chaff Launcher、Heat Sink Launcher 与 Caustic Sink Launcher 在 EDSY 中有 `distdraw`（MW，按每次使用计），列在下表；其他 Utility 在 EDSY 中没有该字段，故不列 PD 列。它与发电厂 Power Draw 是不同属性，不能混称。
+
 ## Shield Booster（usb）— 5 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 护盾加成 (%) |
@@ -65,9 +67,9 @@ type: entity
 
 ## Chaff Launcher（ucl）— 1 个变体
 
-| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 干扰时长 (s) | 总弹药 |
-|------|------|------|------|------|------|------|------|
-| Chaff Launcher | 0 | I | 8,500 | 1.3 | 0.20 | 20 | 10 |
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | PD 消耗 (MW) | 干扰时长 (s) | 总弹药 |
+|------|------|------|------|------|------|------|------|------|
+| Chaff Launcher | 0 | I | 8,500 | 1.3 | 0.20 | 4.00 | 20 | 10 |
 
 ## Electronic Countermeasure（uec）— 1 个变体
 
@@ -83,10 +85,10 @@ type: entity
 
 ## Heat Sink Launcher（uhsl）— 2 个变体
 
-| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 散热持续 (s) | 散热强度 | 总弹药 |
-|------|------|------|------|------|------|------|------|------|
-| Heat Sink Launcher | 0 | I | 3,500 | 1.3 | 0.20 | 10 | 100 | 2 |
-| Caustic Sink Launcher | 0 | I | 50,000 | 1.7 | 0.60 | — | — | 5 |
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | PD 消耗 (MW) | 散热持续 (s) | 散热强度 | 总弹药 |
+|------|------|------|------|------|------|------|------|------|------|
+| Heat Sink Launcher | 0 | I | 3,500 | 1.3 | 0.20 | 2.00 | 10 | 100 | 2 |
+| Caustic Sink Launcher | 0 | I | 50,000 | 1.7 | 0.60 | 2.00 | — | — | 5 |
 
 ## Xeno Scanner / Neutraliser（uex）— 5 个变体
 

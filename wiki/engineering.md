@@ -125,10 +125,12 @@ type: entity
 
 武器改造按武器类型有不同蓝图；所有武器共享一组通用蓝图名称，但具体数值和可用蓝图因武器而异。各武器 stock 数值见 [[modules-weapons]]，完整逐级清单见 [[engineering-blueprints]]（EDSY 2026-10-21）。
 
+> **PP 与 PD 消耗不可混称**：**Power Draw（MW）** 是武器对发电厂（PP）的持续功率负载；**Distributor Draw** 是武器从配电器（PD）WEP 电容取用的能量，EDSY 按“每发”记录（光束武器按“每秒”）。两者不是同一项属性：前者影响 PP 供电，后者影响 WEP 电容续航。[[modules-weapons]] 的“功耗 (MW)”与“PD 消耗 (MW)”两列分别给出这两项；PD 改造通常改变电容容量/恢复，武器蓝图则可单独改变 Distributor Draw。
+
 | 通用蓝图 | 效果方向 | 适用场景 |
 |----------|----------|----------|
-| Overcharged（过充） | 大幅提高伤害 (DPS)，增加电力消耗和热负荷 | PvE 战斗、速杀 |
-| Efficient（高效） | 降低电力消耗、电容消耗和热负荷，并小幅提高伤害 | 持续战斗、热敏感配置；主要用于能量武器 |
+| Overcharged（过充） | 大幅提高伤害；提高 Distributor Draw（PD/WEP 电容消耗）和热负荷 | PvE 战斗、速杀 |
+| Efficient（高效） | 适用蓝图可降低 Power Draw（PP/MW）、Distributor Draw（PD/WEP 电容）和热负荷，并小幅提高伤害 | 持续战斗、热敏感配置；主要用于能量武器 |
 | Long Range（长距离） | 消除伤害衰减（最高达 6 km），增加弹速 | PvP、远距离交火 |
 | Short Range（短距离） | 近距离极大伤害提升，但射程锐减 | 贴身格斗 |
 | Sturdy（坚固） | 大幅增加 integrity 和 armour piercing | 需要高穿透力的场景 |
