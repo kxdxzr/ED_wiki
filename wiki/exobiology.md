@@ -17,7 +17,7 @@ type: entity
 
 - **Artemis 套装** + **Genetic Sampler**：Pioneer Supplies 购买（采样器默认按键 5）
 - **DSS（详细地表扫描器）**：探测行星表面的 Biological 信号（FSS 全系标配，DSS 需自装）
-- 推荐载具：小落点船（Imperial Courier / Dolphin / Diamondback Explorer，见 [[ships]]）贴地掠过地表搜索；**Nomad SLV**（Mk I/II Vessel Hangar 释放）最适合小落点/崎岖地形，Mk II Discovery Scanner 可在舱内直接探生物
+- 推荐载具：小落点船（Imperial Courier / Dolphin / Diamondback Explorer / Cobra Mk V，见 [[ships]]）贴地掠过地表搜索；**Nomad SLV**（Mk I/II Vessel Hangar 释放）最适合小落点/崎岖地形，Mk II Discovery Scanner 可在舱内直接探生物
 - 有 **Drake-Class Carrier**（[[fleet-carriers]]）随队可跳过燃料/跳距/维修的顾虑
 - 物种只出现在**有大气的可着陆天体**（薄大气为主）；部分物种在无大气天体也可通过 FSS 信号找到
 
