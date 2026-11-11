@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] caustic-translation | 修正 caustic 误译为“钙化”
+
+**操作类型**: wiki 术语修正
+
+**数据来源**:
+- 游戏中文口径：现有 [[anti-xeno]]、[[materials]] 页均用“腐蚀”（Caustic Sink=腐蚀吸收器、腐蚀伤害/腐蚀性云）
+- EDSY 字段 `caures` = caustic resistance
+
+**修改文件**:
+- `wiki/guardian-technology.md` — “钙化抗性/钙化抗/钙化环境”改为“腐蚀抗性/腐蚀抗/腐蚀环境”（3 处）
+- `wiki/index.md` — guardian-technology 摘要同步为“腐蚀抗”
+- `wiki/log.md` — 本条目；同日四页批次条目中的两处措辞同步修正
+
+**说明**: caustic 应为“腐蚀（性）”，此前误作“钙化”。`check_wiki_links.js` 与表格列数校验通过。
+
 ## [2026-11-11] abbreviations-thargoid | 新增社区简称“八角”
 
 **操作类型**: wiki 术语补充（用户口径）
@@ -26,14 +41,14 @@ type: log
 
 **数据来源**:
 - Fandom ED Wiki：Explorer、Exobiologist、Technology Broker、Frame Shift Drive、Mass Lock、Interdiction（2026-11-11 抓取）
-- EDSY `eddb.js`（2026-10-21）：`raw/module/ifsdb.json`（Guardian FSD Booster）、`ihrp.json`（Guardian HRP，确认 E/D 双评级与 caures 钙化抗字段）、`isrp.json`（Guardian SRP）、`imrp.json`（Guardian MRP）、Guardian 武器文件
+- EDSY `eddb.js`（2026-10-21）：`raw/module/ifsdb.json`（Guardian FSD Booster）、`ihrp.json`（Guardian HRP，确认 E/D 双评级与 caures 腐蚀抗字段）、`isrp.json`（Guardian SRP）、`imrp.json`（Guardian MRP）、Guardian 武器文件
 - FSD 燃料公式为 Fandom 页面标注的推测性公式（社区实测逆推）
 
 **修改文件**:
 - `wiki/exploration.md` — 新增：探索军衔利润表（Fandom Explorer 页，Aimless→Elite V）、Honk/FSS/DSS 工具链、出售规则（20 ly 距离限制、首发现/首绘按出售判定、首绘 +50%）、扫描价值表（22 行中位值，Beyond 3.3 起）、可地球化倍率（WW ~2x/HMC ~6x/Rocky ~3x）、KGBFOAM、深空补给点（DSSA）、First Footfall
 - `wiki/exobiology.md` — 新增：Artemis + Genetic Sampler 三样本流程、CCR 克隆群落距离（100–1000 m）、Vista Genomics 出售规则（First Logged 首录 ×5）、高价值物种表（Stratum Tectonicas 等 19.01M 基础值）、各属价值范围表、Exobiologist 军衔阈值（Aunty Sledge 2023 口径，Elite V 为估算）、舰毁数据清零风险
 - `wiki/supercruise-hyperspace.md` — 新增：Low/High Wake 机制差异、超巡航机制、Mass Lock 范围表（2/2.5/5 km、2 秒启停延迟）、全舰 Mass Lock Factor 表（40+ 船型：主力舰 100、Interceptor 40、Cutter/T-10 26、Corvette 24、Anaconda 23…Sidewinder 6）、MLF 只拖慢低跳充能（标准 5 秒→30–80+ 秒，高跳免疫）、高跳燃料公式与评级/等级常数（r: A12/B10/C8/D10/E11；p: C2–C8 2.00–2.90）、喷射锥助推（中子星 ×4/白矮 ×1.25，不可与 Injection 叠加）、FSD Injection +25/+50/+100%、拦截判定（拔河/逃生向量/Submit 投降规则/执法舰与海盗行为）、Hyperdiction
-- `wiki/guardian-technology.md` — 新增：Guardian Tech Broker 解锁机制与三类蓝图碎片、23 项解锁材料总表（Fandom Technology Broker 页）、预改造武器按次购买说明、FSD Booster C1–C5 绝对加成表（+4/6/7.75/9.25/10.5 ly）、HRP（E/D 双评级，+钙化抗 caures +5，无动能/爆炸抗性——与普通 HRP 关键差异）、MRP（integ 85–424）、SRP（shieldrnf 44–215）、固定型武器 DPS 表（Gauss 48.2/84.3、Plasma Charger、Shard Cannon）、Nanite Torpedo 专用性、材料获取流程（柱碑 Pattern 数据/Sentinel 卫兵）、Anti-Guardian Zone 与 AGZR 改造
+- `wiki/guardian-technology.md` — 新增：Guardian Tech Broker 解锁机制与三类蓝图碎片、23 项解锁材料总表（Fandom Technology Broker 页）、预改造武器按次购买说明、FSD Booster C1–C5 绝对加成表（+4/6/7.75/9.25/10.5 ly）、HRP（E/D 双评级，+腐蚀抗 caures +5，无动能/爆炸抗性——与普通 HRP 关键差异）、MRP（integ 85–424）、SRP（shieldrnf 44–215）、固定型武器 DPS 表（Gauss 48.2/84.3、Plasma Charger、Shard Cannon）、Nanite Torpedo 专用性、材料获取流程（柱碑 Pattern 数据/Sentinel 卫兵）、Anti-Guardian Zone 与 AGZR 改造
 - `wiki/index.md` — 实体页表新增 4 行摘要；日期更新
 - `wiki/log.md` — 本条目
 
