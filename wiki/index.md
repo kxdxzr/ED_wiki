@@ -1,7 +1,7 @@
 ---
 tags: [index]
 type: index
-date: 2026-11-10
+date: 2026-11-11
 ---
 
 # LLM-WIKI 索引：精英：危险 知识库
@@ -52,6 +52,10 @@ date: 2026-11-10
 | [[fleet-carriers]] | 舰队航母 (Drake-Class)——购买/服务/燃料/运营/退役完整指南。16停机坪、500ly跳跃、25,000t货舱的移动空间站 |
 | [[fsd-technology]] | 超光速引擎技术——FSD五代演进史（世代飞船→Faraway/Quirium→Type 2b→FSD→SCO FSD）、双模式（高跳/低跳）、跳跃距离加成、SCO过充 |
 | [[tools-and-resources]] | 第三方工具与资源——Inara/EDMC/Spansh/EDSY、承包商社区、外交平台、参考站点汇总 |
+| [[exploration]] | 探索 (Exploration)——探索军衔利润表（Aimless→Elite V）、Honk/FSS/DSS 工具链、数据出售规则（20 ly 限制、首发现/首绘按出售判定、首绘 +50%）、扫描价值表（22 行中位值，Beyond 3.3 起）、可地球化倍率（WW ~2x/HMC ~6x/Rocky ~3x）、KGBFOAM 燃料舀取、DSSA 深空补给点、First Footfall |
+| [[exobiology]] | 外星生物学 (Exobiology)——Odyssey 采样职业：Artemis 套装 + Genetic Sampler 三样本流程、Vista Genomics 出售规则（首录 ×5）、高价值物种表（最高 19.01M/95.05M）、CCR 克隆群落距离、军衔阈值（Directionless→Elite V ~30.9B） |
+| [[supercruise-hyperspace]] | 超巡航与超空间跳跃——Low/High Wake 机制差异、超巡航速度与锁定范围表（2/2.5/5 km）、全舰 Mass Lock Factor 表（Carrier 未知→主力舰 100→小船 6）、MLF 只拖慢低跳充能（5 秒→30–80+ 秒）、高跳燃料公式与评级/等级常数、喷射锥助推（中子星 ×4/白矮 ×1.25）、FSD Injection 合成、拦截判定（逃生向量/投降规则）、Hyperdiction |
+| [[guardian-technology]] | 守护者技术 (Guardian)——Tech Broker 解锁机制、23 项解锁材料总表（Module/Weapon/Vessel 蓝图线）、FSD Booster C1–C5 +4/6/7.75/9.25/10.5 ly（EDSY 2026-10-21）、HRP/MRP/SRP 数值表（E/D 双评级 + 钙化抗）、Guardian 武器 DPS（Gauss 48.2/84.3）、Nanite Torpedo、材料获取流程与 Anti-Guardian Zone |
 
 ## 概念页（策略与模式）
 

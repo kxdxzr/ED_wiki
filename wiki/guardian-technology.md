@@ -1,0 +1,156 @@
+---
+tags: [entity, technology, guardian, engineering, combat]
+type: entity
+---
+
+# 守护者技术 (Guardian Technology)
+
+## 概述
+
+守护者技术是人类基于已灭绝文明 **Guardians** 遗迹逆向研发的装备线，通过**守护者技术经纪人（Guardian Technology Broker）**解锁：在拥有 Tech Broker 服务的空间站找到 Guardian 类型的经纪人，一次性交齐所需材料后**永久解锁**，之后可在任何有同类型经纪人的空间站用信用点正常购买（每个经纪人物品独立解锁）。
+
+三类蓝图碎片对应三条产品线（均为材料，见 [[materials]]）：
+
+| 蓝图碎片（Very Rare） | 对应产品线 |
+|------------------------|-----------|
+| Guardian Module Blueprint Fragment | FSD 增强器、HRP/MRP/SRP、Hybrid 发电/配电 |
+| Guardian Weapon Blueprint Fragment | Gauss / Plasma Charger / Shard Cannon |
+| Guardian Vessel Blueprint Fragment | XG7/XG8/XG9 战斗机 |
+
+[[anti-xeno]] · [[engineering]] · [[materials]] · [[modules-core]] · [[tools-and-resources]]
+
+## 解锁材料总表
+
+> 来源：Fandom Technology Broker 页（2026-11-11 抓取）。所有材料必须一次性同时交付，不能分期。Guardian 专属材料（Power Cell / Power Conduit / Wreckage Components / Sentinel Weapon Parts / Technology Component / 蓝图碎片 / Pattern X Obelisk Data）的获取见下文"材料获取"。
+
+| 物品 | 所需材料 |
+|------|----------|
+| Guardian Frame Shift Drive Booster | Module 蓝图×1、Power Cell×21、Technology Component×21、Focus Crystals×24、HN Shock Mount×8 |
+| Guardian Gauss Cannon（固定 C1） | Weapon 蓝图×1、Power Conduit×12、Wreckage Components×12、Sentinel Weapon Parts×15 |
+| Guardian Gauss Cannon（固定 C2） | Weapon 蓝图×1、Power Cell×18、Technology Component×20、Manganese×15、Magnetic Emitter Coil×6 |
+| Guardian Hull Reinforcement Package | Module 蓝图×1、Wreckage Components×21、Pattern Beta 柱碑数据×16、Pattern Gamma 柱碑数据×16、Reinforced Mounting Plate×12 |
+| Guardian Hybrid Power Distributor | Module 蓝图×1、Pattern Alpha 柱碑数据×20、Power Cell×24、Phase Alloys×18、Heatsink Interlink×6 |
+| Guardian Hybrid Power Plant | Module 蓝图×1、Power Conduit×18、Pattern Epsilon 柱碑数据×21、Heat Resistant Ceramics×15、Energy Grid Assembly×10 |
+| Guardian Module Reinforcement Package | Module 蓝图×1、Wreckage Components×18、Pattern Epsilon 柱碑数据×15、Power Conduit×20、Reinforced Mounting Plate×9 |
+| Guardian Plasma Charger（固定 C1） | Weapon 蓝图×1、Power Cell×12、Sentinel Weapon Parts×12、Technology Component×15 |
+| Guardian Plasma Charger（固定 C2） | Weapon 蓝图×1、Power Conduit×19、Sentinel Weapon Parts×16、Chromium×14、Micro-Weave Cooling Hoses×8 |
+| Guardian Plasma Charger（固定 C3） | Weapon 蓝图×1、Power Conduit×28、Sentinel Weapon Parts×20、Chromium×28、Micro-Weave Cooling Hoses×10 |
+| Guardian Plasma Charger（炮塔 C1） | 同固定 C1 |
+| Guardian Plasma Charger（炮塔 C2） | Weapon 蓝图×2、Power Conduit×21、Sentinel Weapon Parts×20、Chromium×16、Articulation Motors×8 |
+| Guardian Plasma Charger（炮塔 C3） | Weapon 蓝图×2、Power Conduit×26、Sentinel Weapon Parts×24、Chromium×26、Articulation Motors×10 |
+| Guardian Shard Cannon（固定 C1） | Weapon 蓝图×1、Power Conduit×12、Technology Component×12、Sentinel Weapon Parts×15 |
+| Guardian Shard Cannon（固定 C2） | Weapon 蓝图×1、Wreckage Components×20、Technology Component×18、Carbon×14、Power Transfer Bus×12 |
+| Guardian Shard Cannon（固定 C3） | Weapon 蓝图×1、Wreckage Components×20、Technology Component×28、Carbon×20、Micro Controllers×18 |
+| Guardian Shard Cannon（炮塔 C1） | Weapon 蓝图×1、Power Conduit×12、Technology Component×15、Sentinel Weapon Parts×12 |
+| Guardian Shard Cannon（炮塔 C2） | Weapon 蓝图×2、Wreckage Components×16、Technology Component×20、Carbon×15、Micro Controllers×12 |
+| Guardian Shard Cannon（炮塔 C3） | Weapon 蓝图×2、Wreckage Components×20、Technology Component×28、Carbon×28、Micro Controllers×12 |
+| Guardian Shield Reinforcement Package | Module 蓝图×1、Power Cell×17、Technology Component×20、Pattern Delta 柱碑数据×24、Hardware Diagnostic Sensor×8 |
+| XG7 Trident 战斗机 | Vessel 蓝图×1、Power Cell×25、Pattern Epsilon×26、Pattern Beta×18、Technology Component×25 |
+| XG8 Javelin 战斗机 | Vessel 蓝图×1、Power Cell×25、Pattern Epsilon×26、Wreckage Components×18、Technology Component×25 |
+| XG9 Lance 战斗机 | Vessel 蓝图×1、Power Cell×25、Pattern Epsilon×26、Sentinel Weapon Parts×18、Technology Component×25 |
+
+**预改造（Modified）变体为按次购买**（交一次材料得一件，不永久解锁）：Modified Gauss Cannon C1/C2、Modified Plasma Charger C1/C2、Modified Shard Cannon C1/C2。其中 Modified Shard Cannon 需要 Mbooni 许可（详见 [[anti-xeno]] AX 武器节的社区评价：Modified Gauss 为全变体高效心跳狙击首选、Modified Shard Cannon 为 Cyclops 杀手）。
+
+## 模块数值
+
+> 来源：EDSY `eddb.js`（2026-10-21）。Guardian Hybrid 发电/配电的完整 stock 表已收录在 [[modules-core]]（Hybrid 发电输出约为人造同级 A 的约 +20%，配电网电容略优且发热更低），此处不重复。
+
+### Guardian FSD Booster（最重要的解锁目标）
+
+跳跃距离为**绝对加成**（ly），不是百分比；所有等级质量仅 1.3t、integrity 32、启动 15 秒。
+
+| 等级 | 价格 (Cr) | 功耗 (MW) | 跳跃加成 (ly) |
+|------|-----------|-----------|---------------|
+| 1 | 405,020 | 0.75 | +4.00 |
+| 2 | 810,520 | 0.98 | +6.00 |
+| 3 | 1,620,430 | 1.27 | +7.75 |
+| 4 | 3,245,010 | 1.65 | +9.25 |
+| 5 | 6,483,100 | 2.14 | +10.50 |
+
+C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[[exploration]]）。
+
+### Guardian Hull Reinforcement Package（HRP）
+
+同等级比普通 HRP（见 [[modules-core]]）装甲值高约 15–25%，且自带**钙化（caustic）抗性**；但**没有**普通 HRP 的动能/爆炸抗性项。E/D 双评级均存在，功率锁定（不可部分供电关闭）。
+
+| 等级 | 评级 | 价格 (Cr) | 质量 (t) | 装甲值 | 热抗 | 钙化抗 | 功耗 (MW) |
+|------|------|-----------|----------|--------|------|--------|-----------|
+| 1 | E | 10,000 | 2 | +100 | +2 | +5 | 0.45 |
+| 1 | D | 30,000 | 1 | +138 | +2 | +5 | 0.56 |
+| 2 | E | 24,000 | 4 | +188 | +2 | +5 | 0.68 |
+| 2 | D | 72,000 | 2 | +238 | +2 | +5 | 0.79 |
+| 3 | E | 57,600 | 8 | +288 | +2 | +5 | 0.90 |
+| 3 | D | 172,800 | 4 | +325 | +2 | +5 | 1.01 |
+| 4 | E | 138,240 | 16 | +375 | +2 | +5 | 1.13 |
+| 4 | D | 414,720 | 8 | +413 | +2 | +5 | 1.24 |
+| 5 | E | 331,780 | 32 | +450 | +2 | +5 | 1.35 |
+| 5 | D | 995,330 | 16 | +488 | +2 | +5 | 1.46 |
+
+钙化抗性使其成为 Thargoid 钙化环境（Hydra/Titan 交战、钙化壳剥落）配装的常规件（见 [[anti-xeno]]）。
+
+### Guardian Module Reinforcement Package（MRP）
+
+给内部模块提供模块保护值（module protection），Thargoid 战配装核心件。integrity 为保护池：
+
+| 等级 | 评级 | 价格 (Cr) | 质量 (t) | 模块保护 | 功耗 (MW) |
+|------|------|-----------|----------|----------|-----------|
+| 1 | E | 10,000 | 2 | 85 | 0.27 |
+| 1 | D | 30,000 | 1 | 77 | 0.34 |
+| 2 | E | 24,000 | 4 | 127 | 0.41 |
+| 2 | D | 72,000 | 2 | 116 | 0.47 |
+| 3 | E | 57,600 | 8 | 187 | 0.54 |
+| 3 | D | 172,800 | 4 | 171 | 0.61 |
+| 4 | E | 138,240 | 16 | 286 | 0.68 |
+| 4 | D | 414,720 | 8 | 259 | 0.74 |
+| 5 | E | 331,780 | 32 | 424 | 0.81 |
+| 5 | D | 995,330 | 16 | 385 | 0.88 |
+
+### Guardian Shield Reinforcement Package（SRP）
+
+无质量以外的额外耗电面，纯**护盾值加成**（shieldrnf，MJ），与 Bi-Weave/普通护盾发生器叠加：
+
+| 等级 | 评级 | 价格 (Cr) | 质量 (t) | 护盾值 |
+|------|------|-----------|----------|--------|
+| 1 | E | 10,000 | 2 | +44 |
+| 1 | D | 30,000 | 1 | +61 |
+| 2 | E | 24,000 | 4 | +83 |
+| 2 | D | 72,000 | 2 | +105 |
+| 3 | E | 57,600 | 8 | +127 |
+| 3 | D | 172,800 | 4 | +143 |
+| 4 | E | 138,240 | 16 | +165 |
+| 4 | D | 414,720 | 8 | +182 |
+| 5 | E | 331,780 | 32 | +198 |
+| 5 | D | 995,330 | 16 | +215 |
+
+### Guardian 武器（DPS 对比）
+
+> 完整变体（固定/炮塔、各评级）见 EDSY；此处列固定型代表值。全部为 Guardian 系武器：对 Thargoid 有伤害（人类常规武器对 Interceptor 无效，见 [[anti-xeno]]），也可用于对人类目标。
+
+| 武器（固定型） | 等级 | DPS | 单发伤害 | 射速 (发/s) | 功耗 (MW) | 特点 |
+|----------------|------|-----|----------|-------------|-----------|------|
+| Guardian Gauss Cannon | 1 | 48.2 | 40 | 1.205 | 1.91 | 高穿甲、心跳狙击 meta |
+| Guardian Gauss Cannon | 2 | 84.3 | 70 | 1.205 | 2.61 | 同上，C2 为主力 |
+| Guardian Plasma Charger | 1（D 评级） | 15.0 | 3 | 5 | 1.40 | 高射速远射程弹道 |
+| Guardian Plasma Charger | 2（B 评级） | 25.0 | 5 | 5 | 2.13 | 同上 |
+| Guardian Shard Cannon | 1（D 评级） | 72.8 | 3.64 | 1.667 | 0.87 | 霰射弹道、近距高伤 |
+| Guardian Shard Cannon | 2（A 评级） | 135.4 | 6.77 | 1.667 | 1.21 | 同上 |
+
+另有 **Guardian Nanite Torpedo Pylon**（C2/C3，对普通目标无效，**专用于 Titan 排气口轰炸**，2–3 枚/口、8 口全开暴露核心，见 [[anti-xeno]] Titan 轰炸节）。
+
+## 材料获取
+
+- **地点**：Guardian 遗迹分两类——**Ancient Ruins**（古代遗迹群，多处分布于 Bubble 以远 600–1500 ly 的球状区域）与 **Guardian Structure**（守护者建筑，结构化遗迹）。星系图无内置搜索，推荐用 Canonn/EDSM/Spansh 查具体坐标（见 [[tools-and-resources]]）。
+- **柱碑数据（Pattern Alpha–Epsilon Obelisk Data）**：在遗迹内用 SRV 对准柱碑（Obelisk），**消耗对应的 Ancient 物品**（Urn/Totem/Orb/Tablet/Casket/Relic 等，遗迹现场可拾取的商品类残骸）激活后下载对应 Pattern 数据；同一柱碑组同一 Pattern 只能领一次，需在多个柱碑组间轮换。
+- **蓝图碎片**：Module/Weapon/Vessel Blueprint Fragment 从遗迹的特定柱碑组激活获得（Very Rare 材料）。
+- **Sentinel 卫兵**：所有遗迹有 Sentinel 无人机巡逻（主动攻击 SRV）；摧毁后掉落 Sentinel Weapon Parts / Wreckage Components，附近也可扫到 Power Cell、Technology Component 等材料。遗迹交战注意弹药与 SRV 血量，必要时用舰载武器支援。
+- 战斗机（XG7/XG8/XG9）需要 **Vessel 蓝图碎片**，只在极少数遗迹出产，是整条线里最难凑的部分；解锁后还需舰船装有 **Guardian Fighter Hangar**（C5–C7，仅大型舰可用）。
+
+## Anti-Guardian Zone（泰坦系统限制）
+
+在 Thargoid 泰坦所在星系等 "Anti-Guardian Zone" 内，Guardian 系装备会被强制失效；用 **Tactical Core Chip**（击杀 Revenant/Banshee 掉落，见 [[materials]]）走 **Anti-Guardian Zone Resistance** 蓝图（G1–G5，见 [[engineering-blueprints]]）改造 Guardian 模块后可在区域内正常工作。
+
+## 版本历史
+
+- Horizons 2.4 "The Return"（2017-09）：Guardian 遗迹、Sentinel 卫兵、Technology Broker 与首批 Guardian 武器/战斗机实装。
+- Beyond 3.0（2018-02）：Guardian 模块线（HRP/MRP/SRP/Hybrid PP/PD/FSD Booster）实装。
+- 泰坦战争期间（2022 起）：Nanite Torpedo 实装用于 Titan 轰炸；同期限定泰坦系统的 Anti-Guardian Zone 与 AGZR 改造。
