@@ -292,6 +292,9 @@ BGS 的完整运作见 [[bgs]]、[[bgs-manipulation]] 和 [[influence-management
 - [[ships]] — 客运船与任务用船数值
 - [[modules-optional]] — 客舱、货舱、无人机控制器
 - [[security]] — 非法任务、罚款、通缉与恶名度
+- [[crime-and-punishment]] — 非法任务的法律后果与洗白流程
+- [[bounty-hunting]] — 赏金狩猎、暗杀与 Massacre 任务
+- [[signal-sources]] — Mission Target 与任务信号源
 - [[galaxy-map]] — 任务路线与星系图筛选
 - [[new-player-guide]] — 新手任务与社区目标
 - [[player-groups]] — Fuel Rats、Hull Seals 等救援组织

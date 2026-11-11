@@ -5,6 +5,29 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] crime-anarchy-bounty-signals-materials-permits | 新增犯罪/无政府/赏金/信号/材料交易/许可六页
+
+**操作类型**: wiki 机制页批次新增（此前 lint 报告列为缺失页的四项 + 高频玩法两项）
+
+**数据来源**:
+- Fandom ED Wiki（2026-11-11 抓取）：Crime & Punishment、Notoriety、Bounty、Interstellar Factor、Detention Centre、Advanced Tactical Response、Anarchy、Black Market、Bounty Hunter、Bounty Voucher、Resource Extraction Site、System Signal Sources、Unidentified Signal Source、High Grade Emissions、Material Trader、Materials、Permits 及 Permits/Federation、Permits/Empire、Permits/Independent、Permits/Alliance、Permits/Uninhabited、Permits/Region、Permits/Local
+- 版本提示：Fandom 引用的 Law & Disorder Dev Log（2026-09/10）——2026-12 重构犯罪系统，恶名度改为与舰船关联、移除 Interstellar Factors、有人无政府星系改称 Criminal
+- 本地既有口径：`security.md`、`bgs.md`、`bgs-manipulation.md`、`influence-management.md`、`conflict-zones.md`、`missions.md`、`materials.md`、`engineering.md`、`ranks.md`、`galaxy.md`、`facilities.md`
+
+**修改文件**:
+- `wiki/crime-and-punishment.md` — 新增：罚款/赏金/三种特殊赏金、Wanted vs Warrant、热船热模块与清洗、恶名度增减表与 2 小时/点衰减、ATR、拘留中心/破产/扣押、Interstellar Factors 25% 与 Odyssey 限制、无政府例外、实务清单
+- `wiki/anarchy-factions.md` — 新增：无政府法律效果、政府属性、黑市与走私、BGS 维护优劣与收缩资产策略、Odyssey 定居点、玩法建议、Law & Disorder 改名预告
+- `wiki/bounty-hunting.md` — 新增：KWS/扫描、RES 四档与激光采矿加成、NAV/CNB、击杀判定 15–30 秒窗口、赏金券兑现与典型数值表、Massacre/CZ 叠加、飞船配置、误伤与恶名
+- `wiki/signal-sources.md` — 新增：Deep Space/Shipping Lane/SOI、USS 类型表（含量子威胁等级）、固定/事件信号表、HGE 状态-材料表与刷法、材料/任务/探索/AX 交叉、已移除信号
+- `wiki/materials-trading.md` — 新增：三类交易商与经济/治安/人口条件、G1–G5 存储上限、Raw/Manufactured/Encoded 类别表、同类别与跨类别兑换矩阵及公式、兑换策略、材料来源
+- `wiki/permits.md` — 新增：许可机制、联邦/帝国军衔许可、Shinrarta/CQC/Alioth、独立派系邀请任务表、无人/不可进入区域、地方天体许可、Pilots' Federation District、航母限制与 Odyssey 注意事项
+- `wiki/security.md` — 纠正“罚款未支付会转赏金”的旧说法为“罚款与赏金均不自动过期”；犯罪节加 [[crime-and-punishment]] 链接；相关页面补三页
+- `wiki/anti-xeno.md`、`missions.md`、`ranks.md`、`system-states.md`、`galaxy.md`、`materials.md` — 相关页面/说明补六页交叉链接
+- `wiki/index.md` — 实体页表新增六行摘要
+- `wiki/log.md` — 本条目
+
+**说明**: 本批以机制为主，数值仅赏金券参考区间与材料兑换率/上限；Fandom 的赏金券页自带“可能过时”标注，已在页内注明。表格列数校验与链接校验见下。`git add -A` 仅纳入以上 wiki 文件。
+
 ## [2026-11-11] abbreviations-expansion | 缩写页扩充六类术语
 
 **操作类型**: wiki 术语表扩充（用户口径 + 高频词扫描）

@@ -1,0 +1,147 @@
+---
+tags: [entity, combat, career, bounty]
+type: entity
+---
+
+# 赏金狩猎 (Bounty Hunting)
+
+## 概述
+
+赏金狩猎是战斗职业的核心循环：找到被通缉（Wanted）的飞船，击毁它，获得**赏金券（Bounty Voucher）**，再到签发赏金的派系站点兑现。它同时推进 **Combat 军衔**、提升与签发派系的**声望**，并影响星系的 BGS 治安滑块。
+
+赏金狩猎和 [[conflict-zones]] 的战斗债券是两条不同的收入线：赏金来自“罪犯”，债券来自“战争中的敌方战斗人员”。两者可以叠加（例如 Massacre 任务 + CZ），但凭证类型和兑现地点不同。
+
+## 识别目标
+
+| 工具 | 作用 |
+|------|------|
+| Sensors 基础扫描 | 锁定目标后显示 `Clean` 或 `Wanted`；只反映**当前辖区** |
+| Kill Warrant Scanner（KWS） | 扫描目标在所有辖区的赏金；绑定到开火组，对准目标“开火”直到完成 |
+| Frame Shift Wake Scanner | 扫描高能量尾流，目标跳走时可追踪；只对高价值目标值得追 |
+| Profile Analyser（步行） | 扫描步行目标，显示其犯罪记录；不能扫飞船 |
+
+要点：
+
+- **先扫再打**。目标未显示 `Wanted` 就开火，会给自己招来赏金。
+- 基础扫描只显示当前辖区。`WARRANT` 表示目标只在其他辖区被通缉；在当前辖区击毁它**仍然算犯罪**。
+- 在无政府星系，基础扫描通常不显示 `Wanted`，必须用 KWS 才能发现外系赏金；击毁后回签发系兑现（见 [[anarchy-factions]]）。
+- KWS 扫描需要时间，目标可能反抗或跳走；优先扫大船/高价值目标。
+
+## 猎场
+
+### Resource Extraction Site（RES）
+
+行星环内的持久信号点，是赏金狩猎的主场。RES 会刷新矿工、海盗和安保飞船；强度越高，刷出的船越大、越多、赏金越高。
+
+| RES 类型 | 刷新规模 | 激光采矿加成（20 km 内） | 备注 |
+|----------|----------|--------------------------|------|
+| Low RES | 低 | 约 +20% | 新手友好，安保响应快 |
+| RES（普通） | 中 | 约 +50% | 平衡选择 |
+| High RES | 高 | 约 +75% | 大船比例上升 |
+| Hazardous RES（HazRES） | 极高 | 约 +100% | 无安保响应；但仍是法治空间，打清白船照样犯法 |
+
+- 激光采矿加成是社区实测的近似值（±3%），与赏金狩猎无关，但顺路采矿时可用。
+- HazRES 里没有安保来帮你，也没有安保来抓你；但**不是无政府空间**。打清白船仍会罚款，若在 6–9 分钟内击毁目标会升级为谋杀赏金。
+- 刷新可以“重摇”：无人时重新进入 RES，或退出重登，船种/数量会重新生成。
+- 高治安 + High/HazRES 通常是最佳组合；但随机性很大，运气差时 HighRES 也可能很空。
+
+### Nav Beacon / Compromised Nav Beacon
+
+- **Nav Beacon**：每个有人星系主星附近都有；NPC 流量大，商船、海盗、安保、赏金猎人都会经过。适合新手和“边做任务边顺手打”。
+- **Compromised Nav Beacon（CNB）**：部分星系出现的受干扰导航信标，海盗密度高、风险大；适合有战斗配置的玩家。
+
+### 空间站外围
+
+在空间站/前哨站外悬停，扫描减速进站的目标。早期船小、没有 KWS 时可用；收益低于 RES，但胜在稳定、离补给近。
+
+### 任务目标
+
+- **Assassination（暗杀）**：任务会给出目标所在星系/信号源；目标多为海盗，也可能是政客、逃兵、恐怖分子。
+- **Massacre（屠杀）**：击毁指定派系数量的飞船；可与 CZ 或其他猎场叠加。
+- **Mission Target** 信号源只在接受对应任务后出现（见 [[missions]]）。
+
+### 无政府星系 + KWS
+
+无政府星系没有本地法律，基础扫描不显示 Wanted；用 KWS 找出在其他星系被通缉的目标，击毁后去签发系兑现。适合“顺手打猎”，但不适合新手——没有警察，目标也可能很强。
+
+## 击杀判定（Kill Credit）
+
+不需要抢到最后一击。满足以下条件即可获得赏金券：
+
+1. 你对目标造成过有效命中。
+2. 从你最后一次命中到目标被击毁，间隔较短（社区实测约 **15–30 秒**）。
+3. 在这段时间内，没有**非队友玩家**攻击并命中过目标；NPC 的攻击不影响你的击杀归属。
+4. 队友打出最后一击，只要你的最后命中在有效窗口内，你仍能获得凭证。
+
+因此组队时不要吝啬开火；每人摸一下，击杀后都能分到凭证（具体分配以游戏内为准）。
+
+## 赏金券与兑现
+
+- 击毁 Wanted 飞船后获得 **Bounty Voucher**，可在**签发派系的站点** Security Contact 兑现。
+- 也可在 **Interstellar Factors** 兑现，但扣 **25%** 手续费。
+- 凭证在飞船被击毁时**永久丢失**；打完一波先回站兑现，不要带着一大叠券去冒险。
+- 兑现会提升与签发派系的声望，并影响该星系 BGS（治安滑块上升）。
+
+### 典型赏金区间
+
+> 以下为 Fandom Bounty Voucher 页的参考值（2020-11-30 平衡后整体提高 4–10 倍）。实际值随船型、战斗军衔、KWS 额外辖区赏金浮动，页面本身也标注可能过时。
+
+| 目标船型 | 参考赏金 (Cr) |
+|----------|---------------|
+| Sidewinder Mk I | 1,000 – 8,000 |
+| Eagle Mk II / Imperial Eagle / Imperial Courier | 1,000 – 9,000 |
+| Cobra Mk III / Mk IV | 5,000 – 35,000 |
+| Viper Mk III / Mk IV | 10,000 – 30,000 |
+| Asp Explorer | 约 14,000 |
+| Adder / Hauler | 1,500 – 10,000 |
+| Type-6 / Type-7 | 3,000 – 20,000 |
+| Imperial Clipper、Federal Dropship/Gunship/Assault Ship、Python、Alliance Chieftain/Challenger/Crusader | 20,000 – 130,000 |
+| Anaconda、Fer-de-Lance、Federal Corvette、Type-10 Defender | 50,000 – 300,000 |
+
+KWS 可以显著提高总额：Anaconda/Fer-de-Lance 有时能到 40–50 万 Cr，极少数高价值目标可超过 60–70 万 Cr。
+
+## 收益优化
+
+1. **装 KWS**：多扫一个辖区就多一份赏金，尤其在外系通缉目标多的区域。
+2. **选 High/HazRES**：大船比例高，单杀收益远高于普通 RES；但要有对应火力。
+3. **组队**：队友互相摸目标，击杀后各自拿券；多人还能提高刷新数量（Open/Private 下 RES 刷新受在场指挥官数量影响）。
+4. **叠加 Massacre 任务**：在 CZ 或 RES 刷指定派系，同时完成屠杀任务；注意 [[missions]] 里“多个 Massacre 任务击杀优先计入最早接受的任务”的规则，接任务前先规划。
+5. **叠加社区目标**：赏金类 CG 往往按兑现额计贡献；先看 CG 要求再决定猎场。
+6. **顺路做 BGS**：在目标星系兑现赏金，可推高控制派系影响力与治安；如果不想帮控制派系，去别处兑现或走 IF。
+
+## 飞船与配置
+
+| 部位 | 推荐 |
+|------|------|
+| 核心 | 足够大的 Power Distributor、A 级 Thrusters、A 级 Sensors（远距离发现目标） |
+| 功能 | KWS 必备；Frame Shift Interdictor 用于主动拉人；Frame Shift Wake Scanner 可选 |
+| 防御 | 护盾 + Shield Booster；装甲船可带 HRP/MRP |
+| 武器 | 激光削盾 + Multi-Cannon 打船体；大船可上 Plasma Accelerator/Rail Gun |
+| 移动 | SCO FSD 用于快速转场；Fuel Scoop 视路线而定 |
+
+常见船型：Viper Mk III、Cobra Mk III、Vulture、Federal Assault Ship、Fer-de-Lance、Mamba、Python/Python Mk II、Asp Explorer、Federal Corvette、Imperial Cutter。工程改造优先推子、分电器、护盾与武器（见 [[engineering]]、[[ships]]）。
+
+## 风险与误伤
+
+- **误伤安保**：流弹、炮塔、AI 队友都可能打到安保。少量误伤有容忍度，但打残/击毁安保会立刻招来赏金。立即停火，确认是否变 Wanted。
+- **已变 Wanted**：离开该派系辖区，恶名归零后找 IF 清赏金；不要开着热船回该派系港口（见 [[crime-and-punishment]]）。
+- **恶名度**：击毁清白船 +1；被通缉后击毁追捕你的赏金猎人也会 +1。恶名高会招 ATR。
+- **目标跳走**：不要盲目追进未知星系；高价值目标才值得用 Wake Scanner 追。
+- **队友误伤**：Team/Wing 内互相打到也会触发法律判定；开火前确认射线。
+
+## 相关页面
+
+- [[crime-and-punishment]] — 罚款/赏金/热船/恶名度/拘留中心
+- [[security]] — 治安等级、ATR、治安滑块
+- [[conflict-zones]] — 战斗债券、CZ、Massacre 叠加
+- [[missions]] — 暗杀、屠杀、任务目标信号源
+- [[anarchy-factions]] — 无政府星系与 KWS 狩猎
+- [[signal-sources]] — RES/NAV/CNB/USS 的刷新机制
+- [[engineering]] — 武器/护盾/推子改造
+- [[ships]] — 战斗船与配置
+- [[powerplay]] — 势力赏金与 Powerplay 冲突
+
+## 来源
+
+- Fandom ED Wiki：Bounty Hunter、Bounty Voucher、Resource Extraction Site、Bounty、Notoriety、Crime & Punishment（2026-11-11 抓取）。
+- 本地 [[conflict-zones]]、[[missions]]、[[security]]、[[abbreviations]] 的既有口径。

@@ -29,6 +29,12 @@ date: 2026-11-11
 | [[modules]] | 飞船模块目录——965 个变体 / 68 个类型；核心内部、可选内部、功能挂载、武器四类，含价格/质量/功耗/关键数值；新增 Mk II 变体索引（28 个型号、专属飞船与命名差异） |
 | [[population]] | 人口系统——人口增长公式、渐近人口、生产系数的影响 |
 | [[security]] | 治安系统——安全值、治安滑块、星系安全等级、ATR先进战术反应部队、恶名度机制、无政府主义派系特殊治安 |
+| [[crime-and-punishment]] | 犯罪与惩罚——罚款/赏金/热船热模块、恶名度 0–10 与衰减、ATR、拘留中心与破产、星际代理人洗白、无政府空间例外；Law & Disorder（2026-12）重构预告 |
+| [[anarchy-factions]] | 无政府主义派系——无法无天机制、无安保/无罚款/无恶名、黑市与赃物、BGS 维护特殊规则（治安滑块锁中、放弃次要资产）、Odyssey 定居点突袭、2026-12 改称 Criminal |
+| [[bounty-hunting]] | 赏金狩猎——Wanted/Warrant 与 KWS 扫描、RES 四档/NAV/CNB、击杀判定与赏金凭证、典型赏金数值、Massacre/CZ 叠加、误伤与恶名 |
+| [[signal-sources]] | 信号源——System Signal Source 与 USS 类型（Degraded/Encoded/Combat Aftermath/HGE/Convoy/Distress/Weapons Fire/NHSS）、Deep Space/Shipping Lane/SOI 刷新、HGE 材料表与刷法、固定/事件信号 |
+| [[materials-trading]] | 材料交易——三类 Material Trader 与经济/治安/人口条件、G1–G5 存储上限、同类别/跨类别兑换率（1:3 / 1:6 / 6:1）、类别表、刷材料与兑换策略 |
+| [[permits]] | 许可系统——许可锁星系、联邦/帝国军衔、Alioth/Shinrarta/CQC/工程师相关许可、独立派系邀请任务、不可进入区域与地方天体许可、航母限制 |
 | [[powerplay]] | 势力玩法 2.0——十二大势力、新手宣誓与军衔门槛、Power Contact、星系图筛选、强化与削弱、与 BGS 的战略交互、势力模块解锁顺序 |
 | [[new-player-guide]] | 新玩家入门指南——游戏版本、货币系统、核心游戏循环、基本工具推荐 |
 | [[missions]] | 任务系统——任务板、8 类任务、威胁等级、非法/走私、队伍任务、VIP/散客客运、搜索救援、地面任务与 BGS 关系 |

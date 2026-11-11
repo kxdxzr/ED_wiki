@@ -211,6 +211,7 @@ Fandom 列出的常见方式：
 - [[ships]] — 海军飞船与客运船数值
 - [[new-player-guide]] — Rebuy、贷款与新手进度
 - [[galaxy]] — Sol、Achenar、Shinrarta Dezhra 等许可星系
+- [[permits]] — 军衔、声望与许可星系的完整清单
 - [[engineering]] — 工程师邀请与解锁条件
 - [[odyssey]] — Mercenary/Exobiologist 的地面活动
 - [[operations]] — Merc Coins 与 Mercenary 军衔是两套独立进度

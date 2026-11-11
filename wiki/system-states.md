@@ -216,6 +216,7 @@ type: entity
 - [[bgs-manipulation]] — 如何操控状态滑块
 - [[conflict-management]] — 冲突状态的处理
 - [[security]] — 治安系统
+- [[anarchy-factions]] — 无政府派系与不会进入的状态
 - [[factions]] — 派系与状态的关系
 - [[powerplay]] — 势力玩法与状态交互
 - [[expansion-strategy]] — 扩张状态详述

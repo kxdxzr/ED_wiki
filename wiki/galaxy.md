@@ -77,7 +77,7 @@ Bubble 之外的人类聚居点很少，主要是星云中的几十个孤立小�
 | **Deciat** | Bubble | 工程师 **Felicity Farseer** 的工坊所在地，最常被访问的工程星系 | 无 |
 | **Dav's Hope** | Hyades Sector DR-V c2-23 A 5 | 废弃矿业定居点，**制造材料**打捞圣地 | 无 |
 
-> 许可星系（Sol、Achenar、Alioth、Shinrarta Dezhra 等）在未取得许可前无法跃迁进入；具体军衔与许可条件见 [[factions]]、[[engineering]]。
+> 许可星系（Sol、Achenar、Alioth、Shinrarta Dezhra 等）在未取得许可前无法跃迁进入；具体军衔与许可条件见 [[permits]]、[[factions]]、[[engineering]]。
 
 ## 著名星云
 

@@ -12,6 +12,7 @@ type: entity
 - 商品目录见 [[commodities]]、[[rare-commodities]]
 - 商品/材料总览见 [[commodities-and-materials]]
 - 工程改造数值与配方以 [[engineering-blueprints]]、[[engineering-experimental]]（EDSY 2026-10-21）为准；工程师解锁条件见 `raw/engineers-database.md`；旧 `raw/engineering-manifest-{1-5}.md` 保留作历史存档
+- 材料交易商、存储上限与兑换率见 [[materials-trading]]；材料信号源（HGE 等）见 [[signal-sources]]
 - 原始数据：`raw/materials/_index.json`、`raw/materials/_by_category.json`
 
 > 等级映射：Very Common=1，Common=2，Standard=3，Rare=4，Very Rare=5。Fandom 的等级记录可能与游戏内材料交易商界面略有差异。

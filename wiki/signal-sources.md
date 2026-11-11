@@ -1,0 +1,147 @@
+---
+tags: [entity, signals, exploration, materials, combat]
+type: entity
+---
+
+# 信号源 (Signal Sources)
+
+## 概述
+
+**System Signal Source（星系信号源）** 是超巡航中可被选为目标、飞过去的遭遇点。它通常意味着普通空间里至少有一艘船或人造物体；信号名称本身就提示了那里有什么船、在做什么。**Unidentified Signal Source（USS，不明信号源）** 是其中一个子类：必须先锁定并扫描，才会显示具体类型。
+
+信号源有**威胁等级（Threat）0–9**：0 基本无害，9 极度危险。威胁等级是内容强度的粗略提示，不是绝对保证——同类型信号也可能刷出不同船型。
+
+自 Beyond 3.3（2018-12）起，USS 是**半持久**对象：生成后会在原地保留一段时间，锁定后 HUD 会显示倒计时。USS 对每个玩家/实例独立；别人看不到你的 USS，但可以在你跳进去后跟随你的低 wake 信号进入。
+
+## 刷新规则
+
+USS 可出现在有人空间任何位置，偶尔也出现在无人星系；人口和交通流量越高，刷新越频繁。具体类型由以下因素决定：
+
+- 星系归属（联邦/帝国/独立）
+- 星系状态（Boom、War、Outbreak、Civil Unrest 等）
+- 星系治安（Anarchy/Low/Medium/High）
+- 所在空间区域
+
+### 三种空间区域
+
+| 区域 | 判定 | 特点 |
+|------|------|------|
+| Deep Space（深空） | 不在 Sphere of Influence、也不在 Shipping Lane 的任何空间 | 最快进入方式：从主星沿垂直于轨道面的方向飞约 200 ls |
+| Shipping Lane（航道） | 从到达点到有人地点之间的常用路线 | 商船、海盗、客船多；NPC 流量大 |
+| Sphere of Influence（SOI，影响球） | 天体或空间站周围、以该对象命名的区域 | 大小取决于质量；可着陆天体周围包含 Orbital Cruise 区域 |
+
+> 扫描星系的 **Nav Beacon** 可以“催生”信号源：如果当前没有 HGE，扫描导航信标有时会让它出现。
+
+## USS 类型
+
+| 名称 | 类型 | 威胁 | 内容与用途 |
+|------|------|------|------------|
+| Ceremonial Comms | USS | 0 | 婚礼/葬礼包船，非敌对；可听公共频道消息 |
+| Combat Aftermath | USS | 0–1 | 残骸场 + 制造材料；与星系状态/治安无关 |
+| Convoy Dispersal Pattern | USS | 0–4 | 运输船队临时降入普通空间；海盗的肥羊 |
+| Degraded Emissions | USS | 0–4 | 最常见的信号之一；内容杂，可能是回收任务现场 |
+| Distress Call | USS | 0–9 | 随机内容，通常是遇险 NPC；是 Weapons Fire 的变体，可作暗杀任务目标 |
+| Encoded Emissions | USS | 0 | 制造材料 + 编码材料 |
+| High Grade Emissions | USS | 0 | 稀有/极稀有制造材料；详见下文 HGE 表 |
+| Mission Target | USS | 0–4 | 任务目标；通常只在接受任务后出现 |
+| Non-Human Signal Source | USS | 0–9 | Thargoid 遭遇；威胁等级对应不同变体 |
+| Pirate Activity Detected | 事件 | 5–7 | Civil Unrest 星系出现；多艘重武装海盗，可能带工程改造 |
+| Search and Rescue Patrol | USS | 0 | 装备 Fuel Transfer Limpet 的巡逻船，可给没油的船加油 |
+| Weapons Fire | USS | 1–5 | 主要是海盗；也可能有安保舰和中性船 |
+
+> **SSS / 命名信号**：Cruise Ship、Seeking Foods、Seeking Meds 等在 Fandom 表中标为 SSS，指有明确名称的系统信号源，不需要先扫描解锁类型；不要与已移除的 Strong Signal Source 混淆。
+
+## 固定与事件信号
+
+| 名称 | 类型 | 说明 |
+|------|------|------|
+| Nav Beacon | 持久 | 有人星系主星附近；商船、海盗、安保、赏金猎人混流 |
+| Resource Extraction Site | 持久 | 行星环内；矿工、海盗、安保；赏金狩猎主场（见 [[bounty-hunting]]） |
+| Hotspot | 持久 | 行星环内的高浓度矿区；可爆破 motherlode |
+| Megaship | 持久/主力舰 | 可打捞货物、数据、材料；不显示在系统图 |
+| Tourist Beacon | 持久 | 旅游信标；提供历史/景点文本 |
+| Listening Post | 持久 | 深空监听站；播放音频信息 |
+| Unregistered Comms Beacon | 持久 | 未注册通讯卫星；定时播放音频 |
+| Debris Field | 持久 | 残骸场；可打捞 |
+| Notable Stellar Phenomena | 持久 | 独特有机/无机天体；可扫 Codex |
+| Experimental Habitat | 持久 | 人造 NSP 变体；内部实体不能扫 Codex |
+| Conflict Zone | 事件 | War/Civil War 战场；战斗债券（见 [[conflict-zones]]） |
+| AX Conflict Zone | 事件 | Incursion 星系；Thargoid 连续波次 |
+| Convoy Beacon | 事件 | 被拦截/攻击的贸易船队 |
+| Crime Sweep | Powerplay | Arissa Lavigny-Duval 扩张专属冲突区 |
+| Military Strike | Powerplay | Zachary Hudson / Denton Patreus 扩张专属冲突区 |
+| Resistance Pocket | Powerplay | Archon Delaine 扩张专属冲突区 |
+| Violent Protest | Powerplay | Simguru Pranav Antal 扩张专属冲突区 |
+| Armed Revolt | Powerplay | Yuri Grom 专属冲突区 |
+| Salvageable Wreckage | 事件 | 可打捞的货柜残骸 |
+| Rogue Signal Source | 事件 | 最远 3 ly 可见；后来演变为 Thargoid Maelstrom |
+| Seeking Foods | 命名信号 | Famine 星系；出售 Food Cartridges |
+| Seeking Meds | 命名信号 | Outbreak 星系；出售 Basic Medicines |
+| Seeking Weapons | 持久 | War/Civil War 附近；出售武器 |
+| Cruise Ship | 命名信号 | 航道上的客船 |
+
+## High Grade Emissions（HGE）
+
+HGE 是刷 **G4/G5 制造材料**的核心信号源：威胁 0，现场只有漂浮材料和偶尔一艘非敌对船（会自行离开）。掉落由**信号所属派系的归属与状态**决定：
+
+| 归属/状态 | 主要 G5 材料 |
+|-----------|--------------|
+| 联邦星系 | Core Dynamics Composites、Proprietary Composites |
+| 帝国星系 | Imperial Shielding |
+| Civil Unrest | Improvised Components |
+| War / Civil War | Military Grade Alloys、Military Supercapacitors |
+| Boom / Expansion | Proto Heat Radiators、Proto Light Alloys、Proto Radiolic Alloys |
+| Outbreak + 人口 > 1,000,000 | Pharmaceutical Isolators |
+
+规则细节：
+
+- 信号会分配给某个派系，内容按该派系的条件生成；一个派系满足多个条件时，按隐藏优先级选一种。联邦/帝国派系永远只出本阵营的复合材料/护盾，不会出其他 G5。
+- HGE 常见于 **Deep Space**，偶尔在 SOI；人口 ≥100 万的高人口星系最常见。
+- 联邦/帝国星系里的 HGE 状态通常显示为 `N/A` 或 `Civil Liberty`。
+- 刷法：用 Inara 找高人口 + 目标状态的星系 → 进 HGE → 收集无人机捡完 → 退出重登/重新进入刷新 → 重复到满仓。
+- 材料上限：G5 每种 **100**，别刷过头（见 [[materials-trading]]）。
+
+## 信号源与材料
+
+| 信号 | 主要产出 |
+|------|----------|
+| Degraded Emissions | 杂项材料、任务物品 |
+| Encoded Emissions | 制造材料 + 编码材料 |
+| Combat Aftermath | 制造材料（残骸） |
+| High Grade Emissions | G4/G5 制造材料 |
+| 数据点扫描（定居点/坠机点） | 编码数据 |
+| 高能量尾流扫描 | Wake Scans 类编码数据（如 Datamined Wake Exceptions） |
+
+更系统的材料刷取路线（HGE、Jameson 坠机点、Crashed Anaconda、Brain Trees）见 [[engineering]] 的“材料刷取”节；兑换规则见 [[materials-trading]]，完整材料目录见 [[materials]]。
+
+## 任务、探索与 AX
+
+- **任务**：Mission Target 通常只在接受任务后出现；暗杀任务会引导你去特定 USS 找目标，可能先遇到受损运输船询问最后位置。
+- **探索**：Notable Stellar Phenomena 可扫 Codex；Tourist Beacon、Listening Post、Unregistered Comms Beacon 提供背景文本/音频。
+- **反异形**：Non-Human Signal Source（NHSS）是 Thargoid 遭遇的统称，威胁 0–9 对应不同变体与虫群规模；AX CZ 是连续波次战场。详见 [[anti-xeno]]。
+- **Powerplay**：Crime Sweep、Military Strike、Resistance Pocket、Violent Protest、Armed Revolt 是各势力扩张期的特殊冲突区，债券以 Power 名义发行（见 [[powerplay]]）。
+
+## 已移除的信号类型
+
+以下旧信号已被移除或替换，旧攻略里仍可能出现：
+
+- **Weak Signal Source**：暗示少量船，常用于任务，可能刷走私 NPC。
+- **Strong Signal Source**：暗示大量船，常用于任务，可能刷海盗。
+- **Seeking Luxuries**：大型货船收购 Performance Enhancers。
+
+## 相关页面
+
+- [[materials-trading]] — 材料交易商与兑换率
+- [[materials]] — 146 种材料目录
+- [[engineering]] — 材料刷取路线与工程改造
+- [[bounty-hunting]] — RES/NAV/CNB 与赏金
+- [[conflict-zones]] — CZ、AX CZ、战斗债券
+- [[anti-xeno]] — NHSS 与 Thargoid 威胁等级
+- [[exploration]] — Codex、Tourist Beacon、NSP
+- [[powerplay]] — 势力冲突区
+- [[ship-operations]] — 超巡航与信号源操作
+
+## 来源
+
+- Fandom ED Wiki：System Signal Sources、Unidentified Signal Source、High Grade Emissions、Resource Extraction Site，以及各 USS 子类型页面（2026-11-11 抓取）。
+- 本地 [[engineering]]、[[materials]]、[[anti-xeno]]、[[conflict-zones]] 的既有口径。
