@@ -24,6 +24,8 @@ type: log
 
 **说明**: 四页互相交叉链接并回链现有页（fsd-technology、ship-operations、anti-xeno、odyssey、ranks、ships 等）。`check_wiki_links.js` 与表格列数校验通过。
 
+**补记（同日）**: 复查翻译时清理了 4 页中残留的普通英文词（victim / scooping / Ship destroyed / skim / Rough / integrity / stock），统一为中文表述；船名、模块名与游戏术语（Mass Lock、First Footfall 等）保留英文。
+
 ## [2026-11-11] engineering-mc-pp-pd | MC 魔改推荐补充 PP/PD 需求说明
 
 **操作类型**: wiki 内容补充（用户口径）

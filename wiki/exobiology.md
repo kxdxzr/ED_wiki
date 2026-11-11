@@ -9,7 +9,7 @@ type: entity
 
 外星生物学是 Odyssey 实装的 Pilots Federation 认可职业（见 [[ranks]]）：穿 **Artemis 套装**（唯一可装 Genetic Sampler 的套装）用**基因采样器（Genetic Sampler）**在行星表面采集外星物种样本，卖给 **Vista Genomics**（Pioneer Supplies 所在站/哨站的 Vista Genomics Lab 售卖柜台）换信用点。高风险高回报高投入的远程玩法，与星图探索（[[exploration]]）配套：**详细地表扫描器（DSS）**是找到生物信号的前提。
 
-风险提示：**舰船被毁 = 未售出的全部外生物数据与探索数据清零**，可能损失数天/数周进度；Ship destroyed 前务必先回有人空间出售。Solo/私人群组可避免玩家拦截（NPC 拦截见 [[supercruise-hyperspace]]）。
+风险提示：**舰船被毁 = 未售出的全部外生物数据与探索数据清零**，可能损失数天/数周进度；舰船被毁前务必先回有人空间出售。Solo/私人群组可避免玩家拦截（NPC 拦截见 [[supercruise-hyperspace]]）。
 
 [[odyssey]] · [[exploration]] · [[ranks]] · [[ships]] · [[galaxy-map]] · [[fleet-carriers]]
 
@@ -17,7 +17,7 @@ type: entity
 
 - **Artemis 套装** + **Genetic Sampler**：Pioneer Supplies 购买（采样器默认按键 5）
 - **DSS（详细地表扫描器）**：探测行星表面的 Biological 信号（FSS 全系标配，DSS 需自装）
-- 推荐载具：小落地足印船（Imperial Courier / Dolphin / Diamondback Explorer，见 [[ships]]） skim 地表；**Nomad SLV**（Mk I/II Vessel Hangar 释放）最适合小落点/崎岖地形，Mk II Discovery Scanner 可在舱内直接探生物
+- 推荐载具：小落点船（Imperial Courier / Dolphin / Diamondback Explorer，见 [[ships]]）贴地掠过地表搜索；**Nomad SLV**（Mk I/II Vessel Hangar 释放）最适合小落点/崎岖地形，Mk II Discovery Scanner 可在舱内直接探生物
 - 有 **Drake-Class Carrier**（[[fleet-carriers]]）随队可跳过燃料/跳距/维修的顾虑
 - 物种只出现在**有大气的可着陆天体**（薄大气为主）；部分物种在无大气天体也可通过 FSS 信号找到
 
@@ -35,7 +35,7 @@ type: entity
 - 用 Inara / EDSM 按大气类型、重力、恒星类筛选目标天体（见 [[tools-and-resources]]）；星系图恒星过滤见 [[galaxy-map]]
 - 生物有**聚集性**：某一星域出现某种生物群，邻近星系大概率同样出现；收藏好用的系统反复光顾
 - 部分属有专属条件：Anemone 只在 B/O 类恒星；Electricae 在白矮星/中子星；Bark Mound 靠星云；Brain Tree 在 Guardian 遗迹；Thargoid 物种（Spires / Mega Barnacles / Coral Tree / Coral Root）只在 Thargoid Spire 附近
-- 落在 Rough 地形的物种多数适合 SRV/SLV 巡逻后下船采集
+- 崎岖地形的物种多数适合 SRV/SLV 巡逻后下船采集
 
 ## 出售价值
 

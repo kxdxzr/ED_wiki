@@ -53,11 +53,11 @@ type: entity
 
 ## 模块数值
 
-> 来源：EDSY `eddb.js`（2026-10-21）。Guardian Hybrid 发电/配电的完整 stock 表已收录在 [[modules-core]]（Hybrid 发电输出约为人造同级 A 的约 +20%，配电网电容略优且发热更低），此处不重复。
+> 来源：EDSY `eddb.js`（2026-10-21）。Guardian Hybrid 发电/配电的完整原装数值表已收录在 [[modules-core]]（Hybrid 发电输出约为人造同级 A 的约 +20%，配电网电容略优且发热更低），此处不重复。
 
 ### Guardian FSD Booster（最重要的解锁目标）
 
-跳跃距离为**绝对加成**（ly），不是百分比；所有等级质量仅 1.3t、integrity 32、启动 15 秒。
+跳跃距离为**绝对加成**（ly），不是百分比；所有等级质量仅 1.3t、完整度 32、启动 15 秒。
 
 | 等级 | 价格 (Cr) | 功耗 (MW) | 跳跃加成 (ly) |
 |------|-----------|-----------|---------------|
@@ -90,7 +90,7 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 
 ### Guardian Module Reinforcement Package（MRP）
 
-给内部模块提供模块保护值（module protection），Thargoid 战配装核心件。integrity 为保护池：
+给内部模块提供模块保护值（module protection），Thargoid 战配装核心件。完整度（integrity）为保护池：
 
 | 等级 | 评级 | 价格 (Cr) | 质量 (t) | 模块保护 | 功耗 (MW) |
 |------|------|-----------|----------|----------|-----------|
