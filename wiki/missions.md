@@ -86,6 +86,8 @@ type: entity
 - Horizons 专属变体要求摧毁定居点的 **Skimmer**；任务写“Sentry Skimmers”，但 Stinger、Guardian 等型号也能计数
 - 用舰载武器打 Skimmer 很难，且定居点常有禁飞区和反舰激光炮塔，实际上仍需 SRV
 
+> 冲突区（太空/地面）的完整机制、选边规则、特殊目标与战斗债券数值见 [[conflict-zones]]；屠杀任务在 CZ 刷目标可同时赚债券（"double dip"），但 Spec Ops 等特殊目标不计入任务计数。
+
 ### 盗窃、解放与回收
 
 **Theft/Liberation** 本质上是 Supply 的子类：

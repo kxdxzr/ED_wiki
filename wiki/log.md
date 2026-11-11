@@ -5,6 +5,26 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] conflict-zones | 新增冲突区 (Conflict Zone) 词条
+
+**操作类型**: wiki 机制页新增（此前 2026-07-20 lint 报告中列为建议补建的缺失页）
+
+**数据来源**:
+- Fandom ED Wiki：Conflict Zone (Signal Source)、Conflict Zone (On Foot)、AX Conflict Zone、Bonds（2026-11-11 抓取）
+- 交叉核对：`wiki/odyssey.md`（地面 CZ 旧摘要）、`wiki/conflict-management.md`（War/Civil War 胜负判定）、`wiki/missions.md`（Massacre 与 warzone）、`wiki/powerplay.md`（Stronghold Carrier）
+
+**修改文件**:
+- `wiki/conflict-zones.md` — 新增：太空冲突区（出现条件/选边/特殊目标/派系船型/重置规则）、战斗债券数值全表（人类舰船 + Thargoid，含历次调整）、地面冲突区（FS 加入流程、12v12 增援点与 Alpha–Foxtrot 控制点、NPC 五兵种、装备建议、载具规则）、势力冲突区（Power CZ 与 Stronghold Carrier 兑现）、AX 冲突区、与 BGS/任务/CG 的关系、版本历史
+- `wiki/missions.md` — Massacre 小节补充指向 [[conflict-zones]] 的 double dip 说明
+- `wiki/anti-xeno.md` — 相关页面补 [[conflict-zones]]
+- `wiki/conflict-management.md` — 相关页面补 [[conflict-zones]]
+- `wiki/odyssey.md` — Ground CZ 小节补指向 [[conflict-zones]]
+- `wiki/powerplay.md` — Stronghold Carrier 表补势力冲突区债券兑现行
+- `wiki/index.md` — 实体页新增 conflict-zones 摘要
+- `wiki/log.md` — 本条目
+
+**说明**: 地面 CZ 收益数字（低强度 ~50 万 Cr、高强度 500 万–2,000 万 Cr）为 Fandom 社区口径，已在页面标注。太空 CZ 击杀不掉材料、Spec Ops 不计入屠杀任务等易错点均已注明。`check_wiki_links.js` 校验 52 个 md 文件、0 断链；表格列数校验通过。
+
 ## [2026-11-11] ships-sco | 补充 SCO 优化船标注与说明
 
 **操作类型**: wiki 内容修正

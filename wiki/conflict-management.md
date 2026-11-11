@@ -201,6 +201,7 @@ type: concept
 - [[factions]] — 派系系统
 - [[system-states]] — 冲突相关状态
 - [[security]] — 治安等级与冲突的关系
+- [[conflict-zones]] — 冲突区机制（太空/地面/AX/势力）与战斗债券数值
 - [[powerplay]] — 冲突期间的势力玩法数据端口锁定
 
 ## 来源

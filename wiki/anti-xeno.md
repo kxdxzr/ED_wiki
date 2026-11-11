@@ -213,6 +213,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid 的专属高难度玩�
 ## 相关页面
 
 - [[engineering]] — 工程改造与守护者模块解锁
+- [[conflict-zones]] — AX 冲突区机制与 Thargoid 债券数值
 - [[modules]] — Guardian/AX 武器与功能模块的 stock 数值
 - [[ship-operations]] — 热管理、FA-OFF 与紧急逃生
 - [[player-groups]] — AXI 等玩家组织与 AX 社区

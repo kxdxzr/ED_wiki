@@ -74,6 +74,8 @@ type: entity
 - 敌方包括步兵、无人机(Goliath)、精锐部队
 - 影响BGS战争/内战的胜负判定
 
+> 加入流程、强度等级、增援点/控制点规则、NPC 兵种与装备建议的完整说明见 [[conflict-zones]]。
+
 ## 地面定居点 (Odyssey Settlements)
 
 可步行的地面设施。殖民系统中有多种等级和类型（见 [[facilities]] 行星聚居地章节）：
