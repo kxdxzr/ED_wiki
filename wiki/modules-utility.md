@@ -100,6 +100,25 @@ type: entity
 | Pulse Wave Xeno Scanner | 0 | C | 850,000 | 3.0 | 1.00 | 1,000 | 10.0 | — | — | — |
 | Shutdown Field Neutraliser | 0 | F | 63,000 | 1.3 | 0.20 | — | — | 3,000 | 1.0 | 0.25 |
 
+## 机制补充
+
+以下为 Fandom ED Wiki 对应模块页的使用机制（2026-11-12 抓取），补充表格之外的行为差异。
+
+- **Shield Booster**：直接增加护盾 MJ，可多台叠加；同时增加 PP 负载与质量，工程可强化特定抗性或整体护盾量。
+- **Kill Warrant Scanner**：扫描目标在其他司法辖区的赏金；扫描会惊动目标。对已有赏金目标可能提高总赏金，对 Clean 目标也可能发现此前未记录的犯罪。
+- **Frame Shift Wake Scanner**：扫描高能/低能 wake，获得目的地信息与 Encoded 材料。
+- **Manifest Scanner**：扫描货舱与客舱，目标会被惊动；若发现赃物会给目标带来赏金。
+- **Pulse Wave Analyser**：在环带中发射脉冲，高亮有矿小行星；对 motherlode 小行星反应最强。
+- **Chaff Launcher**：干扰万向/炮塔的锁定，对固定武器无效；多台会轮流发射以延长覆盖；目标可在干扰结束后重新锁定。
+- **ECM**：按住蓄力可把作用范围扩大到 3 km；能打断 Seeker、Torpedo 与 Hatch Breaker limpet。Seeker 直接失效，Torpedo 短暂失控后重新锁定；10 s 冷却；Thargoid caustic missile 不受影响。
+- **Point Defence**：2.5 km 内自动拦截导弹、鱼雷、地雷与 Hatch Breaker limpet，只有视线内有效；每夹 4 组三连发，散布较大，远距离精度低。
+- **Heat Sink Launcher**：每台 3 发，瞬间排热；部署中的 heatsink 还会给 WEP 电容 +2.0 MJ/s（可叠加），常用于 SCB 或持续激光输出。
+- **Xeno Scanner**：500 m / 10 s；Enhanced 版 2,000 m；扫描后高亮 Interceptor 的心脏，便于瞄准。
+- **Pulse Wave Xeno Scanner**：结合 Pulse Wave Analyser 与 Xeno Scanner，用于定位 Titan 的 limpet 采样点、sub-surface storage chamber 与人类生命信号；不装备也能锁定 Titan 的热排气口。
+- **Shutdown Field Neutraliser**：提前充能，在 Thargoid Interceptor 的 shutdown field 命中时保护飞船；没有工程改造选项。
+- **Thargoid Pulse Neutraliser**：专用于 Maelstrom 冲击波；充能时间比 Shutdown Field Neutraliser 更长、活动 PD 消耗更高，必须在冲击波到达前充满，否则不提供保护。
+- **Caustic Sink Launcher**：自动吸收 caustic 伤害，装满后需手动弹出更换；可在空间站补充或合成。
+
 ## 数据说明
 
 - 本页只列 stock 数值；工程改造、实验效果与材料见 [[engineering]]。

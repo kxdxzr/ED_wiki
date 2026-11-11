@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-本页是本地 EDSY 模块数据库的 wiki 目录，覆盖 **965 个模块变体 / 68 个模块类型**（含标准、Guardian、AX、势力专属、预工程与 Mk II 变体）。模块数值来自 EDSY `eddb.js`（Last-Modified 2026-10-21，提取日期 2026-11-07），是**未工程改造的 stock 数值**；工程改造后的数值请用 EDSY 配船器计算。
+本页是本地 EDSY 模块数据库的 wiki 目录，覆盖 **965 个模块变体 / 68 个模块类型**（含标准、Guardian、AX、势力专属、预工程与 Mk II 变体）。模块数值来自 EDSY `eddb.js`（Last-Modified 2026-10-21，提取日期 2026-11-07），是**未工程改造的 stock 数值**；工程改造后的数值请用 EDSY 配船器计算。各分类页末尾的“机制补充”另汇总了 Fandom 的武器/模块使用机制，数值仍以 EDSY 表为准。
 
 [[modules]] · [[modules-core]] · [[modules-optional]] · [[modules-weapons]] · [[modules-utility]]
 

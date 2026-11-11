@@ -279,6 +279,58 @@ type: entity
 | Shock Cannon | 固定 | 3 | C | 1,015,750 | 8.0 | 0.89 | 0.92 | 181.40 | 18.14 | 60 | 3,000 | 16 | 880 | 6.0 |
 | Shock Cannon | 万向 | 3 | C | 2,249,050 | 8.0 | 0.89 | 1.07 | 148.70 | 14.87 | 60 | 3,000 | 16 | 880 | 6.0 |
 
+## 机制补充
+
+以下为 Fandom ED Wiki 对应武器页的使用机制（2026-11-12 抓取），补充表格未列出的伤害类型、衰减起点与操作差异。衰减距离取 EDSY `dmgfall`；与 Fandom 旧值不一致时以 EDSY 为准。
+
+### 激光
+
+- **Pulse / Burst / Beam**：三者都是纯热能伤害，对护盾有效、对装甲较差。伤害衰减起点分别为 500 / 500 / 600 m，最大射程均为 3,000 m。
+- Pulse 单发、发热与 PD 消耗最低；Burst 为连发点射，热与耗电居中；Beam 持续输出，DPS 最高，但 PD 消耗与发热也最高，需要足够的 WEP 电容。
+- Beam 没有弹速与弹药，表中“单发伤害”实际是每秒伤害；Pulse / Burst 的 DPS 已包含射速。
+- **Cytoscrambler** 是 Burst Laser 的势力变体，穿透只有 1，专职破盾；**Pulse Disruptor**、**Retributor** 分别是 Pulse / Beam 的势力变体，不能按普通型号横向比较。
+
+### 动能
+
+- **Multi-cannon**：弹速 1,600 m/s，衰减 2,000 m，最大 4,000 m；单发伤害低但持续输出稳定，PD 消耗极低，适合与激光混装。对高硬度大船时穿甲不足，伤害会被 Armour Hardness 削减。
+- **Cannon**：弹速随级别与挂点变化（约 750–1,200 m/s），最大射程 3,000–4,500 m；`dmgfall` 等于最大射程，即射程内没有衰减。单发伤害、穿甲与模块击穿（breach）率高，适合精确打模块；固定挂点比万向/炮塔更能发挥。
+- **Fragment Cannon**：弹速 667 m/s，5° 散布，衰减 1,800 m、最大 2,000 m；理论 DPS 极高，但有效杀伤通常要到 200 m 内，适合高速近战船。
+- **Shock Cannon**：Tech Broker 解锁，弹速 1,200 m/s、衰减 2,500 m；定位介于 Cannon 与 Multi-cannon 之间，自动装填，连射发热很高。
+- **Enforcer Cannon**（势力变体）弹速 1,800 m/s、衰减 3,000 m；**Pacifier Frag-Cannon** 弹速 1,000 m/s、衰减 2,800 m，均比基础型更远。
+
+### 精准与能量
+
+- **Railgun**：即时命中，伤害 66.7% 热能 + 33.3% 动能，穿甲 100；穿透极强，通常直接命中内部模块而不是船体。衰减 1,000 m、最大 3,000 m，蓄力与发热高、弹匣小。
+- **Plasma Accelerator**：弹速 875 m/s，衰减 2,000 m、最大 3,500 m；伤害约 60% 绝对 + 20% 热能 + 20% 动能，受抗性影响小，但 PD 消耗与发热极高，连射容易过热。
+- **Advanced Plasma Accelerator** 弹匣 20 / 总弹 300，单发伤害较低但持续输出更灵活；**Mk II Plasma Shock Accelerator** 弹速 1,200 m/s、衰减 2,500 m，是较新的变体。
+
+### 爆炸与部署物
+
+- **Missile Rack**：普通型为 dumbfire，弹速 750 m/s、单发 50；Seeker 型追踪，弹速 625 m/s、单发 40；Pack-Hound 一次齐射多枚 7.5 伤害小导弹。导弹对护盾差、对装甲好。
+- **Torpedo Pylon**：弹速仅 250 m/s，锁定约 10 s，ECM 可暂时打断（之后重新锁定），PD 因弹体小、耐久低而较难拦截；C1 / C2 / C3 分别 1 / 2 / 4 发，不能合成。Reverberating Cascade 可直接破坏护盾发生器。
+- **Mine Launcher**：地雷发射后静止，不主动追击；不会因非敌对船只接近而引爆，但爆炸仍会伤及友军和自己；PD 会把敌我地雷都列为目标；Reverberating Cascade 同样适用。
+- 这三类在 EDSY 中没有 `distdraw`，所以 PD 消耗列为“—”。
+
+### 采矿武器
+
+- **Mining Laser**：只能从小行星表面刮取碎片，战斗伤害低，射程 500 m、衰减 300 m；炮塔型只有在 Multicrew Gunner 控制下才作为完整炮塔工作。
+- **Abrasion Blaster**：打掉 Surface Deposit，弹速 667 m/s、射程 1,000 m。
+- **Mining Lance**：带采矿功能的 Beam Laser 变体，射程 2,000 m，战斗伤害高于普通 Mining Laser；是 Powerplay 奖励。
+- **Mining Volley Repeater**：Type-11 Prospector 与 Anaconda Mk II 专属，激光采矿工具，能提高碎片数量与高密度碎片的概率。
+- **Sub-surface Displacement Missile**：打入次表层沉积物；**Seismic Charge Launcher** 需把装药嵌入 fissure，按住扳机蓄力，装药强度决定爆炸效果，嵌入后 120 s 倒计时。
+
+### Guardian / AX / 特殊
+
+- **Guardian Gauss Cannon**：即时命中，穿甲 140，衰减 1,500 m；对 Thargoid 有效，也可打人类船，但对人类船通常不如同级工程 Railgun 划算。
+- **Guardian Plasma Charger**：弹速 1,200 m/s、衰减 1,000 m；比 Plasma Accelerator 伤害低，但发热更低、弹药更多、弹速更高；不能做常规工程改造。
+- **Guardian Shard Cannon**：类似 Fragment Cannon，弹速 1,133 m/s、射程 1,700 m；Guardian 武器只能做 Anti-Guardian Zone Resistance 改造。
+- **Guardian Nanite Torpedo**：对普通目标伤害为 0，专用于 Titan 排气口轰炸。
+- **AX Multi-cannon / AX Missile Rack**：对 Thargoid 有效，对人类船伤害低于普通型号；AX 导弹用于暴露 Interceptor 的心脏，AX MC 负责打心脏。
+- **Remote Release Flak**：专打 Thargon Swarm，对其他目标几乎无效；也可用于炸掉小行星表面 outcrop 来收集 raw 材料。
+- **Enzyme Missile**：命中仅 5 伤害，随后 60 s 内持续腐蚀伤害，前 11 s 约造成总伤害的 1/3，之后逐渐衰减。
+
+> 表中 Pulse Disruptor、Cytoscrambler、Enforcer Cannon、Concord Cannon、Pacifier、Imperial Hammer、Retributor、Advanced Plasma Accelerator、Pack-Hound、Rocket Propelled FSD Disrupter、Mk II Plasma Shock Accelerator 等属于势力 / 技术中间商 / 预工程变体，获取方式与普通型号不同，不能直接按价格或 DPS 横向比较。
+
 ## 数据说明
 
 - 本页只列 stock 数值；工程改造、实验效果与材料见 [[engineering]]。

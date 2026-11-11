@@ -137,6 +137,8 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 
 > 表中“功耗 (MW)”是发电厂 PP 的 Power Draw；“PD 消耗 (MW)”是配电器 WEP 电容的 Distributor Draw（以上三种均为每发消耗）。两者不是同一属性。
 
+> Guardian 武器不能做常规工程改造，只能做 Anti-Guardian Zone Resistance（AGZR）。
+
 另有 **Guardian Nanite Torpedo Pylon**（C2/C3，对普通目标无效，**专用于 Titan 排气口轰炸**，2–3 枚/口、8 口全开暴露核心，见 [[anti-xeno]] Titan 轰炸节）。
 
 ## 材料获取
