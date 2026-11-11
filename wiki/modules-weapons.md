@@ -13,7 +13,7 @@ type: entity
 
 本页共收录 **159 个变体 / 21 个类型**。数值为 EDSY stock 数据，工程改造后数值请用 EDSY 配船器计算。
 
-> **功耗口径**：表格“功耗 (MW)”是 **Power Draw（发电厂 PP 供电负载）**；“PD 消耗 (MW)”是 **Distributor Draw（配电器 WEP 电容消耗）**。两者都以 MW 计，但计量对象不同：前者是 PP 的持续负载，后者按 EDSY 定义为弹道/脉冲武器“每发”消耗、光束武器“每秒”消耗。EDSY 另以 EPS = `distdraw × 射速` 表示每秒持续耗电（不含装填）；本表列的是 `distdraw` 原值，不是 EPS。
+> **功耗口径**：表格“功耗 (MW)”是 **Power Draw（发电厂 PP 供电负载）**；“PD 消耗 (MW)”是 **Distributor Draw（配电器 WEP 电容消耗）**。两者都以 MW 计，但计量对象不同：前者是 PP 的持续负载，后者按 EDSY 定义为非光束武器“每发”消耗、光束武器“每秒”消耗。EDSY 另以 EPS = `distdraw × 射速` 表示每秒持续耗电（不含装填）；本表列的是 `distdraw` 原值，不是 EPS。
 
 ## Pulse Laser（hpl）— 12 个变体
 
