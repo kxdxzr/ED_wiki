@@ -358,7 +358,7 @@ type: entity
 
 ### 子系统锁定
 
-锁定目标后，按 `Y`/`U` 循环子系统——**Power Plant**（动力装置）是最常被锁定的 PvE/PvP 击杀加速目标。Gimballed 武器会自动瞄准被选中的子系统。
+锁定目标后，按 `Y`/`U` 循环子系统——**Power Plant**（动力装置）是最常被锁定的 PvE/PvP 击杀加速目标。Gimballed 武器会自动瞄准被选中的子系统。专门把 Power Plant 作为首要目标、打爆模块以摧毁敌船的打法，社区称为“园艺”（planting）。
 
 ## 拾取与丢弃
 

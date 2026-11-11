@@ -46,6 +46,7 @@ date: 2026-11-11
 | SLV | Ship-Launched Vessel | 舰载载具（如 Nomad），从 Vessel Hangar 部署。 | [[exobiology]]、[[ships]] |
 | SCB | Shield Cell Bank | 护盾电池，消耗弹药瞬间回盾。 | [[modules-optional]]、[[engineering]] |
 | KWS | Kill Warrant Scanner | 击杀授权扫描仪，扫描目标以获取其他星系的赏金。 | [[modules-utility]]、[[security]] |
+| 园艺 | planting | 社区黑话：以敌方飞船的 Power Plant（动力装置）子系统为主要攻击目标，击毁该模块以使敌船爆炸；因 plant 一词戏称“园艺”。 | [[ship-operations]]、[[bounty-hunting]]、[[conflict-zones]] |
 | CP | Construction Point | 殖民建筑点：T1 设施产出 T2 CP、T2 产出 T3 CP，用于建造更高级设施。 | [[colonization]]、[[colonization-planning]] |
 
 ## Thargoid（八角）
