@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] engineering-mc-pp-pd | MC 魔改推荐补充 PP/PD 需求说明
+
+**操作类型**: wiki 内容补充（用户口径）
+
+**数据来源**:
+- 用户口径（2026-11-11）：实弹武器对 PP 和 PD 的需求低，所以 OC/SRB 适合
+- 佐证：`wiki/engineering.md` 现有 OC 蓝图表（G5 电容 +35% 是相对原装 MC 的低基线）；`raw/module/hel.json`（激光功耗/电容显著高于 MC）
+
+**修改文件**:
+- `wiki/engineering.md` — 各武器魔改推荐表中 Multi-Cannon 行的 OC/SRB 说明补充：MC 对发电厂（PP）和配电（PD，WEP 电容）需求本来就低，即使 OC/SRB 抬高功耗与电容后绝对值仍远低于激光，适合功率/配电紧张的配装或长时间持续开火
+- `wiki/log.md` — 本条目
+
+**说明**: 仅补充一句说明，不改动数值。`check_wiki_links.js` 校验 52 个 md 文件、0 断链；表格列数校验通过。
+
 ## [2026-11-11] conflict-zones | 新增冲突区 (Conflict Zone) 词条
 
 **操作类型**: wiki 机制页新增（此前 2026-07-20 lint 报告中列为建议补建的缺失页）

@@ -146,7 +146,7 @@ type: entity
 | Pulse Laser | Long Range / Efficient | Oversized；PvE 可 Thermal Shock（CZ 迫使 NPC 停机） | 同上 |
 | Cannon | Short Range（SRB） | Oversized / Auto Loader | — |
 | Fragment Cannon | Overcharged（OC）；或 Merc 预改造 **Double Screaming**（双啸，社区称“尖叫喷”，红币） | 装填（Screening Shell） | 用户口径：OC 配装填；Double Screaming 爆发输出非常高，适合近距离一轮爆发，代价是射程与持续射速 |
-| Multi-Cannon | Overcharged 或 Short Range（SRB），按缠斗距离二选一 | H 级：Auto Loader；其他：Incendiary Rounds；小型：一个 Corrosive Shell + 一个 Emissive Munitions | SRB 伤害更高，但射程 1.5 km，比 OC 的衰减起点短 500 m |
+| Multi-Cannon | Overcharged 或 Short Range（SRB），按缠斗距离二选一 | H 级：Auto Loader；其他：Incendiary Rounds；小型：一个 Corrosive Shell + 一个 Emissive Munitions | 两者相对原装都加伤，但不能笼统说谁更高：同等级 MC 蓝图 G1-G5 的 OC 伤害加成为 +30/+40/+50/+60/+70%，SRB 为 +27/+39/+51/+63/+75%（OC 仅 G1-G2 略高，SRB 在 G3-G5 略高）。SRB 射程更短（中队口径有效射程约 1.5 km、伤害衰减起点比 OC 近约 500 m）；实际输出还取决于交战距离。MC 是实弹（动能）武器，对发电厂（PP）和配电（PD，WEP 电容）的需求本来就低——即使 OC/SRB 抬高了功耗与电容消耗，绝对值仍远低于激光，因此适合功率/配电紧张的配装或长时间持续开火（用户口径 2026-11-11）。 |
 | Plasma Accelerator | Efficient | Thermal Conduit（TC）；可另带一个 Target Lock Breaker / Dazzle Shell / Dispersal Field；PvE 可用 Plasma Slug | 若热量不足以触发 TC，可带少量 SRB（Short Range）硬点补热 |
 | Rail Gun | Long Range 或 Short Range（SRB） | Feedback Cascade / Super Penetrator / Plasma Slug | — |
 | Missile Rack（Pack-Hound） | High Capacity | Drag Munitions；另可选 Overload Munitions（转热伤）、Thermal Cascade（提升热量）、Oversized（加伤害） | Pack-Hound 不能对地 |

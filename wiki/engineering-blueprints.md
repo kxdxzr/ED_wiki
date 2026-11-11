@@ -101,6 +101,8 @@ Multi-Cannon 另有 **Merc Coins 预改造变体 Rapid Phase**（`wpn_rp`）。�
 | Maximum Range（最大射程） | -10% | -20% | -30% | -40% | -50% |
 | **材料（每次 roll）** | 1× Nickel | 1× Nickel、1× Modified Consumer Firmware | 1× Nickel、1× Modified Consumer Firmware、1× Electrochemical Arrays | 1× Modified Consumer Firmware、1× Electrochemical Arrays、1× Conductive Polymers | 1× Cracked Industrial Firmware、1× Configurable Components、1× Biotech Conductors |
 
+**Multi-Cannon 与 Overcharged 同级伤害对比**：两者相对原装都增加伤害，但 G1-G5 加成分别为 Overcharged +30/+40/+50/+60/+70%，Short Range +27/+39/+51/+63/+75%。因此 Overcharged 仅 G1-G2 加成略高，Short Range 在 G3-G5 略高；这比较的是蓝图伤害百分比，实际命中输出还受距离衰减影响。
+
 ### Rapid Fire（速射）
 
 **蓝图 ID**：`wpn_rf` ｜ **适用**：爆裂激光、加农炮、破片炮、地雷、导弹、多管炮、等离子加速器、脉冲激光；预改造变体另计（守护者高斯炮）

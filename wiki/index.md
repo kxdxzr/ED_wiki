@@ -40,7 +40,7 @@ date: 2026-11-10
 | [[squadrons]] | 中队系统——创建/加入、600 人上限、军衔与权限、排行榜、Vanguards 2.0、中队银行、Javelin 中队航母、17 项中队特长 |
 | [[player-groups]] | 玩家组织与知名中队——Fuel Rats、Hull Seals、Canonn、AXI、East India Company、Cosmic State、EG Pilots、Distant Worlds；PMF 母星系表与招募渠道 |
 | [[odyssey]] | 奥德赛地面玩法——站点大厅、个人装备、外星生物学、地面冲突区域、定居点；套装/武器改装推荐图（关键词：地面装备） |
-| [[engineering]] | 工程改造——25位飞船工程师+13位地面工程师、材料系统、G1-G5改造等级、实验效果、各武器魔改推荐（用户口径 2026-11-10）、核心组件/装甲推荐（发电厂、传感器、生命维持、装甲，用户口径）、护盾电池/增强器推荐（用户口径）、Optional 内部模块推荐（DSS/燃料勺/HRP/无人机控制器，用户口径）、Utility 推荐（Chaff/Heat Sink/Point Defence，用户口径）、Odyssey 套装/武器改装推荐图（关键词：地面装备）、Multi-Cannon Overcharged G1-G5（EDSY 2026-10-21 修正）、Fragment Cannon Double Screaming（红币 Merc 预改造 / 社区称“尖叫喷”，用户口径高爆发）；完整蓝图见 [[engineering-blueprints]]、实验效果见 [[engineering-experimental]] |
+| [[engineering]] | 工程改造——25位飞船工程师+13位地面工程师、材料系统、G1-G5改造等级、实验效果、各武器魔改推荐（用户口径 2026-11-10）、核心组件/装甲推荐（发电厂、传感器、生命维持、装甲，用户口径）、护盾电池/增强器推荐（用户口径）、Optional 内部模块推荐（DSS/燃料勺/HRP/无人机控制器，用户口径）、Utility 推荐（Chaff/Heat Sink/Point Defence，用户口径）、Odyssey 套装/武器改装推荐图（关键词：地面装备）、Multi-Cannon Overcharged/Short Range 同级伤害加成对照（OC G1-G2略高、SRB G3-G5略高；EDSY 2026-10-21）、Fragment Cannon Double Screaming（红币 Merc 预改造 / 社区称“尖叫喷”，用户口径高爆发）；完整蓝图见 [[engineering-blueprints]]、实验效果见 [[engineering-experimental]] |
 | [[engineering-blueprints]] | 工程蓝图全表——87 条蓝图（62 常规 + 6 Merc + 14 预改造 + 4 装饰 + 1 不完整）的 G1-G5 属性修正与每次 roll 材料；含 MC Rapid Phase Merc 预改造、Fragment Cannon Double Screaming 与 MC 旧数据差异说明 |
 | [[engineering-experimental]] | 实验效果全表——86 条按适用模块分组，含属性修正、安装材料与适用武器 |
 | [[mining]] | 采矿——激光采矿与核心爆破、托瓦尔型采矿激光、采矿船配置、与BGS贸易桶的关系 |
