@@ -24,6 +24,120 @@ date: 2026-11-11
 | Ops / 行动 | Operations | Odyssey 的 1–4 人多阶段 PvE 行动，混合步行与太空战斗；这里的 squad 是临时小队，不是 Squadron（中队）。 | [[operations]]、[[ship-operations]] |
 | 八角 | Thargoid | 异形种族 Thargoid 的中文社区简称（也作“八角怪”）；相关战斗玩法见反异形（AX）页。 | [[anti-xeno]] |
 
+## 玩法与信号（Gameplay & Signals）
+
+| 简写 | 英文全称 | 含义 | 相关页面 |
+|------|----------|------|----------|
+| BGS | Background Simulation | 背景模拟，银河系派系、经济与状态的底层模拟系统。 | [[bgs]] |
+| AX | Anti-Xeno | 反异形战斗，专指对抗 Thargoid（八角）。 | [[anti-xeno]] |
+| AXI | Anti-Xeno Initiative | 反异形倡议组织，AX 配装与战术的社区权威。 | [[anti-xeno]]、[[player-groups]] |
+| CZ | Conflict Zone | 冲突区，War / Civil War 状态下的太空或地面战场。 | [[conflict-zones]]、[[conflict-management]] |
+| RES | Resource Extraction Site | 资源开采点，小行星带内的赏金狩猎信号源；HazRES = Hazardous RES（危险难度）。 | [[missions]]、[[mining]] |
+| CNB | Compromised Nav Beacon | 受干扰导航信标，高密度海盗刷新区。 | [[missions]]、[[security]] |
+| NAV | Nav Beacon | 导航信标，扫描可获取星系星图数据，也刷新海盗。 | [[exploration]]、[[galaxy-map]] |
+| USS | Unidentified Signal Source | 不明信号源，超巡航中随机出现的信号点统称。 | [[ship-operations]]、[[materials]] |
+| NHSS | Non-Human Signal Source | 非人类信号源，Thargoid 相关信号（含 AX CZ、Titan 等）。 | [[anti-xeno]] |
+| HGE | High Grade Emissions | 高等级排放信号，高等级工程材料的主要来源之一。 | [[materials]]、[[engineering]] |
+| CG | Community Goal | 社区目标，全服共同推进的限时活动，按贡献发奖励。 | — |
+| PMF | Player Minor Faction | 玩家小派系（玩家申请创建的 NPC 派系）。 | [[factions]]、[[bgs]] |
+| MF | Minor Faction | 小派系，星系内除超级势力外的本地派系。 | [[factions]] |
+| SRV | Surface Recon Vehicle | 地面侦察车，从 SRV 舱部署，用于采集、扫描与地面战斗。 | [[ship-operations]]、[[materials]] |
+| SLF | Ship-Launched Fighter | 舰载战斗机，从 Fighter Hangar 部署，可由 NPC 驾驶。 | [[ships]]、[[modules-optional]] |
+| SLV | Ship-Launched Vessel | 舰载载具（如 Nomad），从 Vessel Hangar 部署。 | [[exobiology]]、[[ships]] |
+| SCB | Shield Cell Bank | 护盾电池，消耗弹药瞬间回盾。 | [[modules-optional]]、[[engineering]] |
+| KWS | Kill Warrant Scanner | 击杀授权扫描仪，扫描目标以获取其他星系的赏金。 | [[modules-utility]]、[[security]] |
+| CP | Construction Point | 殖民建筑点：T1 设施产出 T2 CP、T2 产出 T3 CP，用于建造更高级设施。 | [[colonization]]、[[colonization-planning]] |
+
+## Thargoid（八角）
+
+| 名称 | 中文 | 说明 |
+|------|------|------|
+| Thargoid | 八角 / 异形 | 非人类外星种族，见 [[anti-xeno]]。 |
+| Interceptor | 拦截者 | 大型 Thargoid 战舰；变体按强度为 Cyclops → Basilisk → Medusa → Hydra。 |
+| Scout | 侦察者 | 小型 Thargoid 单位，通常成群出现。 |
+| Cyclops | 独眼巨人 | 最低级 Interceptor 变体。 |
+| Basilisk | 蛇怪 | 第二级 Interceptor 变体。 |
+| Medusa | 美杜莎 | 第三级 Interceptor 变体。 |
+| Hydra | 九头蛇 | 最高级 Interceptor 变体。 |
+| Orthrus | 双头犬 | 特殊 Interceptor 变体（侦察/护航）。 |
+| Titan | 泰坦 | Thargoid 母舰级存在。 |
+| Maelstrom | 漩涡 | 泰坦周围的空间异常/云区。 |
+| Spire | 尖塔 | 泰坦地表结构，可采 Thargoid 生物样本。 |
+| Glaive | 长刃 | Thargoid 猎手（Hunter）变体。 |
+| Scythe | 镰刀 | Thargoid 猎手（Hunter）变体。 |
+| Banshee | 报丧女妖 | 泰坦/地面区域单位。 |
+| Revenant | 亡魂 | 地面单位。 |
+| Caustic | 腐蚀 | Thargoid 腐蚀伤害/抗性；注意不是“钙化”。 |
+
+## 天体与探索（Exploration）
+
+| 简写 | 英文全称 | 中文 | 相关页面 |
+|------|----------|------|----------|
+| ELW | Earth-like World | 类地世界 | [[exploration]] |
+| WW | Water World | 水世界 | [[exploration]] |
+| AW | Ammonia World | 氨世界 | [[exploration]] |
+| HMC | High Metal Content | 高金属含量天体 | [[exploration]] |
+| MR | Metal-Rich Body | 富金属天体 | [[exploration]] |
+| GG | Gas Giant | 气态巨行星 | [[exploration]] |
+| FD | First Discovered | 首发现（FSS 首扫标签） | [[exploration]] |
+| FM | First Mapped | 首绘（DSS 首测标签，+50% 收益） | [[exploration]] |
+| FF | First Footfall | 首足（首次踏足无人天体） | [[exploration]]、[[exobiology]] |
+| R2R | Road to Riches | 致富之路，按高价值天体规划的探索路线 | [[exploration]]、[[galaxy-map]] |
+| DSSA | Deep Space Support Array | 深空支援阵列，社区航母补给网络 | [[exploration]]、[[fleet-carriers]] |
+| KGBFOAM | — | 可舀燃料的恒星光谱型口诀（O/B/A/F/G/K/M） | [[exploration]]、[[ship-operations]] |
+
+## BGS 状态与 Powerplay 等级
+
+| BGS 状态 | 中文 |
+|----------|------|
+| Boom | 经济繁荣 |
+| Bust | 经济衰退 |
+| Famine | 饥荒 |
+| Outbreak | 瘟疫爆发 |
+| Lockdown | 戒严 |
+| Civil Liberty | 安居乐业 |
+| Investment | 投资 |
+| Retreat | 撤退 |
+| Expansion | 扩张 |
+| War | 战争 |
+| Civil War | 内战 |
+| Election | 选举 |
+| Pirate Attack | 海盗袭击 |
+| Terrorist Attack | 恐怖袭击 |
+| Natural Disaster | 自然灾害 |
+| Public Holiday | 公共假日 |
+| Infrastructure Failure | 基础设施故障 |
+
+| Powerplay 等级 | 中文 |
+|----------------|------|
+| Uncontrolled | 未控制 |
+| Exploited | 被开发 |
+| Fortified | 被强化 |
+| Stronghold | 要塞 |
+| Acquisition | 获取 |
+| Reinforcement | 强化 |
+| Undermining | 削弱 |
+| Turmoil | 动荡 |
+
+## Odyssey（地面玩法）
+
+| 名称 | 中文 | 说明 |
+|------|------|------|
+| Artemis Suit | 阿尔忒弥斯套装（社区“探索甲”） | 探索/采样套装，唯一可装 Genetic Sampler。 |
+| Maverick Suit | 独行侠套装（社区“工程甲”） | 潜入/切割/背负套装，装 Arc Cutter、Energy Link 等工具。 |
+| Dominator Suit | 支配者套装（社区“战斗甲”） | 战斗套装，可带双主武器。 |
+| Genetic Sampler | 基因采样器 | 采集外星生物样本（见 [[exobiology]]）。 |
+| Energy Link | 能量链接 | 给设备供电、开门。 |
+| Profile Analyzer | 轮廓分析仪 | 扫描人员档案与权限。 |
+| Arc Cutter | 电弧切割器 | 切割面板、取样。 |
+| Plasma Cutter | 等离子切割器 | 切割舱门与破坏。 |
+| Pioneer Supplies | 先驱补给 | 站内售卖套装与手持装备的商店。 |
+| Vista Genomics | 维斯塔基因组 | 出售外星生物数据的柜台。 |
+| Apex Interstellar | 顶点星际 | 站间出租车服务。 |
+| Frontline Solutions | 前线方案 | 地面冲突区投送服务。 |
+| Concourse | 大厅 | 站内社交与商店区。 |
+| Settlement | 定居点 | 地面任务主要场所。 |
+
 ## 模组（Module）
 
 | 简写 | 英文全称 | 含义 | 相关页面 |
@@ -63,14 +177,31 @@ date: 2026-11-11
 
 | 简写 | 英文全称 | 含义 | 相关页面 |
 |------|----------|------|----------|
-| 可儿 | Federal Corvette | 联邦海军重型战斗船，需联邦海军军衔 **Rear Admiral** 解锁；社区简称“可儿”。 | [[ships]]、[[ranks]] |
-| 安娜 | Anaconda | Faulcon DeLacy 的大型多用途船，可兼顾战斗、贸易与探索；社区简称“安娜”。 | [[ships]] |
-| 卡特 | Imperial Cutter | 帝国重型多用途船，需帝国海军军衔 **Duke** 解锁；社区简称“卡特”。 | [[ships]]、[[ranks]] |
-| 卡卡鲸 | Beluga Liner | Saud Kruger 的大型客运船，可装 Luxury 客舱，主打观光与客运；社区昵称“卡卡鲸”。 | [[ships]]、[[missions]] |
+| 可儿 | Federal Corvette | 联邦海军重型战斗船（中文名“联邦护卫舰”），需联邦海军军衔 **Rear Admiral** 解锁；社区简称“可儿”。 | [[ships]]、[[ranks]] |
+| 安娜 | Anaconda | Faulcon DeLacy 的大型多用途船（中文名“水蟒”），可兼顾战斗、贸易与探索；社区简称“安娜”。 | [[ships]] |
+| 卡特 | Imperial Cutter | 帝国重型多用途船（中文名“帝国切割者”），需帝国海军军衔 **Duke** 解锁；社区简称“卡特”。 | [[ships]]、[[ranks]] |
+| 卡卡鲸 | Beluga Liner | Saud Kruger 的大型客运船（中文名“白鲸”），可装 Luxury 客舱，主打观光与客运；社区昵称“卡卡鲸”。 | [[ships]]、[[missions]] |
 | 里海 | Caspian Explorer | 大型探索船，中子星跳跃距离比其他飞船远约 50%；社区昵称“里海”。 | [[ships]]、[[fsd-technology]] |
 | 帝国鹰 / 地锅鸡 | Imperial Eagle | 帝国小型战斗船，速度快、护盾强；“地锅鸡”为“帝国鹰”的谐音昵称。 | [[ships]] |
 | 隼 / 红隼 | Kestrel Mk II | 小型战斗船，SCO 优化，可装专属 Mk II Agile Boost Thrusters 与 Mk II Plasma Shock Accelerator；社区昵称“隼”“红隼”。 | [[ships]]、[[modules]] |
-| 滚船 | Federal Gunship | 联邦重型战斗船，需联邦海军军衔 **Ensign** 解锁；装甲厚重、火力强但机动性低，社区戏称“滚船”。 | [[ships]]、[[ranks]] |
+| 滚船 | Federal Gunship | 联邦重型战斗船（中文名“联邦炮艇”），需联邦海军军衔 **Ensign** 解锁；装甲厚重、火力强但机动性低，社区戏称“滚船”。 | [[ships]]、[[ranks]] |
+| FDL | Fer-de-Lance | 矛头蝮，中型战斗船；社区多直接叫 FDL。 | [[ships]] |
+| DBX | Diamondback Explorer | 菱背蛇探索者，小型探索船；社区简称 DBX。 | [[ships]]、[[exploration]] |
+| AspX | Asp Explorer | 阿斯普探索者，中型探索/多用途船；社区简称 AspX。 | [[ships]] |
+| FAS / FDS / FGS | Federal Assault Ship / Dropship / Gunship | 联邦突击舰/联邦运输舰/联邦炮艇；FGS 即“滚船”。 | [[ships]]、[[ranks]] |
+| T6–T10 | Type-6/7/8/9/10 | 6–10 型运输/多用途船。 | [[ships]] |
+| iCourier / iClipper / iCutter | Imperial Courier / Clipper / Cutter | 帝国信使/帝国快帆/帝国切割者；iCutter 即“卡特”。 | [[ships]]、[[ranks]] |
+| 响尾蛇 | Sidewinder Mk I | 新手船。 | [[ships]] |
+| 鹰 | Eagle Mk II | 小型战斗船。 | [[ships]] |
+| 毒蛇 | Viper Mk III/IV | 小型战斗船。 | [[ships]] |
+| 眼镜蛇 | Cobra Mk III/IV/V | 小型多用途船。 | [[ships]] |
+| 海豚 | Dolphin | 小型客运/探索船。 | [[ships]] |
+| 虎鲸 | Orca | 中型客运船。 | [[ships]] |
+| 秃鹫 | Vulture | 小型重型战斗船。 | [[ships]] |
+| 蟒蛇 | Python | 中型多用途船。 | [[ships]] |
+| 金环蛇 | Krait Mk II / Phantom | 中型多用途/战斗船。 | [[ships]] |
+| 曼巴蛇 | Mamba | 中型战斗船。 | [[ships]] |
+| 联盟酋长 / 挑战者 / 十字军 | Alliance Chieftain / Challenger / Crusader | 联盟中型战斗船系。 | [[ships]] |
 
 ## 来源与维护
 

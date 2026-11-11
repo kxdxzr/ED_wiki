@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-11-11] abbreviations-expansion | 缩写页扩充六类术语
+
+**操作类型**: wiki 术语表扩充（用户口径 + 高频词扫描）
+
+**数据来源**:
+- 用户口径（2026-11-11）：Artemis/Maverick/Dominator 套装社区简称“探索甲/工程甲/战斗甲”；Thargoid 简称“八角”
+- wiki 全文扫描：按 `\b缩写\b` 出现频率定位未收录高频词（BGS 145、AX 84、SRV 59、CZ 47、CP 23、PMF/RES 19、AXI 13、HGE/CG 9 等）
+- 译名对齐：`system-states.md`（Boom=经济繁荣、Bust=经济衰退、Lockdown=戒严、Civil Liberty=安居乐业等）、`powerplay.md`（Exploited=被开发、Fortified=被强化、Stronghold=要塞、Undermining=削弱）、`source-ed-colonization-guide.md`（CP=建筑点）
+
+**修改文件**:
+- `wiki/abbreviations.md` — 新增 5 个分区：玩法与信号（BGS/AX/AXI/CZ/RES/CNB/NAV/USS/NHSS/HGE/CG/PMF/MF/SRV/SLF/SLV/SCB/KWS/CP）、Thargoid 专名（Interceptor/Scout/四变体/Orthrus/Titan/Maelstrom/Spire/Glaive/Scythe/Banshee/Revenant/Caustic）、天体与探索（ELW/WW/AW/HMC/MR/GG/FD/FM/FF/R2R/DSSA/KGBFOAM）、BGS 状态与 Powerplay 等级中英对照、Odyssey 装备与地点（三套装含“探索甲/工程甲/战斗甲”、工具、Pioneer/Vista/Apex/Frontline）；飞船表扩充 FDL/DBX/AspX/FAS/FDS/FGS/T6–T10/iCourier/iClipper/iCutter 及 18 个中文船名
+- `wiki/index.md` — abbreviations 摘要同步新分区内容
+- `wiki/log.md` — 本条目
+
+**说明**: 仅收社区已通用的叫法，官方中文名以游戏内为准。`check_wiki_links.js` 与表格列数校验通过。
+
 ## [2026-11-11] caustic-translation | 修正 caustic 误译为“钙化”
 
 **操作类型**: wiki 术语修正

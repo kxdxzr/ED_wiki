@@ -74,7 +74,7 @@ date: 2026-11-11
 
 | 页面 | 摘要 |
 |------|------|
-| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations、八角=Thargoid）、飞船昵称（可儿=Federal Corvette、安娜=Anaconda、卡特=Imperial Cutter、卡卡鲸=Beluga Liner、里海=Caspian Explorer、帝国鹰/地锅鸡=Imperial Eagle、隼/红隼=Kestrel Mk II、滚船=Federal Gunship）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面 |
+| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations、八角=Thargoid）、玩法与信号缩写（BGS/AX/AXI/CZ/RES/CNB/NAV/USS/NHSS/HGE/CG/PMF/MF/SRV/SLF/SLV/SCB/KWS/CP）、Thargoid 专名汉化（拦截者/侦察者/Cyclops/Basilisk/Medusa/Hydra/Orthrus、Titan/Maelstrom/Spire、Glaive/Scythe/Banshee/Revenant、Caustic=腐蚀）、探索天体缩写（ELW/WW/AW/HMC/MR/GG/FD/FM/FF/R2R/DSSA/KGBFOAM）、BGS 状态与 Powerplay 等级中英对照、Odyssey 套装与地点（探索甲/工程甲/战斗甲、Pioneer/Vista/Apex/Frontline）、飞船昵称与简称（可儿/安娜/卡特/卡卡鲸/里海/帝国鹰/隼/滚船、FDL/DBX/AspX/FAS/FDS/FGS/T6–T10/iCourier/iClipper/iCutter、响尾蛇/眼镜蛇/蟒蛇/金环蛇/秃鹫等）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面 |
 
 ## 参考资料
 
