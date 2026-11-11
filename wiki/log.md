@@ -15,6 +15,8 @@ type: log
 
 **修改文件**:
 - `wiki/engineering.md` — 各武器魔改推荐表中 Multi-Cannon 行的 OC/SRB 说明补充：MC 对发电厂（PP）和配电（PD，WEP 电容）需求本来就低，即使 OC/SRB 抬高功耗与电容后绝对值仍远低于激光，适合功率/配电紧张的配装或长时间持续开火
+- `wiki/engineering-blueprints.md` — （待提交修改一并纳入）Short Range 蓝图段补 MC OC/SRB 同级伤害对照说明
+- `wiki/index.md` — （待提交修改一并纳入）engineering 摘要更新为 OC/SRB 同级加成对照（OC G1-G2 略高、SRB G3-G5 略高）
 - `wiki/log.md` — 本条目
 
 **说明**: 仅补充一句说明，不改动数值。`check_wiki_links.js` 校验 52 个 md 文件、0 断链；表格列数校验通过。
