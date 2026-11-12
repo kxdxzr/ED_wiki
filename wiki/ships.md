@@ -184,6 +184,70 @@ type: entity
 
 > 模块与槽位：完整的 965 个模块变体（核心/可选/功能/武器）见 [[modules]]；本表只列飞船层面的默认配置与理论最大货舱。
 
+## 满魔改竞速极速（参考）
+
+> **这是竞速/跑图配置，不是实用战斗或贸易配置。** 为了压质量，核心模块尽量缩到最小 D 级、油箱只留 2 t、无武器/功能/可选内部；实际战斗或贸易配置会重得多，极速通常更低——除非总质量已经低于推进器的最优质量下限（见下方 † 说明）。
+
+**计算口径**：轻质合金装甲；核心模块取 D 级并允许缩级（生命维持和传感器不能缩级，必须与槽位同级）；油箱取最小 2 t 并满油；无武器、功能、可选内部；推进器为本级最大 A 级（2/3 级优先 Enhanced Performance Thrusters，简称 EPT）；G5 Dirty Tuning + Drag Drives，其余模块不做工程改造。按 EDSY 质量曲线公式计算。
+
+| 飞船 | 推进器 | 配置质量 | 速度 | 助推 |
+| --- | --- | --- | --- | --- |
+| Sidewinder | 2A EPT | 33 t | 513 | 745 † |
+| Eagle | 3A EPT | 61 t | 559 | 815 † |
+| Hauler | 2A EPT | 22 t | 466 | 699 † |
+| Adder | 3A EPT | 47 t | 513 | 745 † |
+| Imperial Eagle | 3A EPT | 61 t | 699 | 932 † |
+| Viper Mk III | 3A EPT | 63 t | 725 | 906 |
+| Cobra Mk III | 4A Thrusters | 199 t | 465 | 665 |
+| Viper Mk IV | 4A Thrusters | 208 t | 461 | 593 |
+| Diamondback Scout | 4A Thrusters | 187 t | 471 | 640 |
+| Cobra Mk IV | 4A Thrusters | 229 t | 322 | 484 |
+| Dolphin | 5A Thrusters | 172 t | 422 | 591 † |
+| Cobra Mk V | 4A Thrusters | 169 t | 490 | 692 † |
+| Diamondback Explorer | 4A Thrusters | 280 t | 401 | 524 |
+| Imperial Courier | 3A EPT | 46 t | 652 | 885 † |
+| Vulture | 5A Thrusters | 265 t | 355 | 574 † |
+| Kestrel Mk II | 5A Thrusters | 218 t | 456 | 608 † |
+| Type-6 Transporter | 4A Thrusters | 172 t | 372 | 591 † |
+| Keelback | 4A Thrusters | 196 t | 333 | 500 |
+| Asp Scout | 4A Thrusters | 162 t | 456 | 608 † |
+| Asp Explorer | 5A Thrusters | 319 t | 422 | 574 † |
+| Federal Dropship | 6A Thrusters | 567 t | 338 | 507 † |
+| Mandalay | 5A Thrusters | 229 t | 473 | 591 † |
+| Alliance Chieftain | 6A Thrusters | 467 t | 388 | 557 † |
+| Federal Assault Ship | 6A Thrusters | 547 t | 355 | 591 † |
+| Alliance Crusader | 6A Thrusters | 567 t | 304 | 507 † |
+| Alliance Challenger | 6A Thrusters | 517 t | 338 | 524 † |
+| Federal Gunship | 6A Thrusters | 659 t | 285 | 469 |
+| Krait Phantom | 6A Thrusters | 339 t | 422 | 591 † |
+| Type-8 Transporter | 5A Thrusters | 430 t | 327 | 556 |
+| Krait Mk II | 6A Thrusters | 389 t | 405 | 557 † |
+| Fer-de-Lance | 5A Thrusters | 291 t | 439 | 591 † |
+| Python | 6A Thrusters | 433 t | 388 | 507 † |
+| Mamba | 5A Thrusters | 287 t | 524 | 642 † |
+| Python Mk II | 6A Thrusters | 517 t | 432 | 583 † |
+| Type-11 Prospector | 5A Thrusters | 365 t | 456 | 616 † |
+| Lynx Highliner | 6A Thrusters | 327 t | 481 | 591 † |
+| Corsair | 7A Thrusters | 380 t | 473 | 600 † |
+| Type-7 Transporter | 5A Thrusters | 332 t | 304 | 507 † |
+| Imperial Clipper | 6A Thrusters | 421 t | 507 | 642 † |
+| Orca | 6A Thrusters | 361 t | 507 | 642 † |
+| Type-9 Heavy | 7A Thrusters | 957 t | 219 | 337 |
+| Beluga Liner | 7A Thrusters | 1117 t | 326 | 457 |
+| Type-10 Defender | 7A Thrusters | 1307 t | 284 | 347 |
+| Anaconda | 7A Thrusters | 591 t | 304 | 405 † |
+| Federal Corvette | 7A Thrusters | 1091 t | 328 | 426 |
+| Caspian Explorer | 7A Thrusters | 1000 t | 351 | 484 |
+| Imperial Cutter | 8A Thrusters | 1351 t | 338 | 540 † |
+| Panther Clipper Mk II | 8A Thrusters | 1395 t | 304 | 422 † |
+| Anaconda Mk II | 7A Thrusters | 1131 t | 309 | 407 |
+
+> † 配置质量已低于该推进器工程后的最优质量下限，速度达到倍率上限——继续减重不会更快。表中 34 艘属于这种情况；中型以上船只要正常配置的总质量仍低于下限，极速就会接近表中值。例如 **Corsair** 装 7A G5 Dirty + Drag 时下限约 **945 t**，所以总质量低于 945 t 的正常配置也能跑到约 **600 m/s** 助推（和常见的「Corsair 600+」说法一致）。小型船（尤其用 EPT 的）对质量更敏感，正常战斗配置会明显低于表中值。
+
+> EPT = Enhanced Performance Thrusters，只有 2A/3A，能装 2/3 级推进器的小船才可用。Kestrel Mk II 的专用 5A Mk II Agile Boost Thrusters 极速与标准 5A 相同，但助推时的横向/纵向机动更强，本表按标准 5A 计算。
+
+> 数据来源：`raw/ship` + `raw/module` 的 EDSY 数据（2026-10-21），按 EDSY 质量曲线公式计算；原厂速度已用同一公式校验，与上方 stock 表一致。实际游戏/EDSY 会因取整与具体配装略有差异。
+
 ## 相关页面
 
 - [[ship-operations]] — 飞船基本操作（起飞、导航、跃迁、停靠）

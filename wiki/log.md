@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-11-12] ships-racing-speed | 新增满魔改竞速极速参考表
+
+**操作类型**: wiki 数据表补充
+
+**数据来源**:
+- `raw/ship/*.json`、`raw/module/*.json`（EDSY 2026-10-21 数据）
+- `raw/engineering/edsy-engineering.json`（Dirty Tuning G5、Drag Drives）
+- EDSY 质量曲线公式（`getMassCurveMultiplier`）与核心槽位缩级规则
+
+**修改文件**:
+- `wiki/ships.md` — 在主属性表后新增「满魔改竞速极速（参考）」：49 艘船的 2A/3A EPT 或最大 A 级标准推进器、轻装竞速配置质量、极速/助推；标注 34 艘已达到推进器倍率上限；补充 Corsair 7A 约 600 m/s 的阈值说明（总质量 ≤ 约 945 t）
+- `wiki/index.md` — 更新 ships 摘要
+- `wiki/log.md` — 本条目
+
+**说明**: 表中为轻装竞速配置（最小 D 级核心、2 t 油箱、无武器/可选），不是实用战斗/贸易速度；原厂速度已用同一公式复算并与此前 stock 表一致。
+
 ## [2026-11-12] galaxy-map-settings | 星系图设置与标签页补全
 
 **操作类型**: wiki 机制页补充
