@@ -23,7 +23,23 @@ type: entity
 
 ---
 
-## 三个标签页 (Tabs)
+## 基础操作
+
+| 操作 | 默认键鼠 |
+|------|----------|
+| 水平平移 | A / D / W / S |
+| 垂直平移 | R / F（或按住鼠标右键上下移动） |
+| 缩放 | Z / X（或滚轮） |
+| 俯仰 | T / G（或按住鼠标左键上下移动） |
+| 偏转 | Q / E（或按住鼠标左键左右移动） |
+| 选中星系 | 鼠标左键 |
+| 快捷菜单 | 鼠标悬停恒星 |
+
+> 默认绑定可在游戏控制设置中修改；主机手柄布局不同。
+
+---
+
+## 五个标签页 (Tabs)
 
 ### Info（信息）
 
@@ -40,11 +56,39 @@ type: entity
 
 ### View（视图）
 
-- **Map mode**：按**效忠势力、人口、经济类型**等给星系着色
-- **Trade routes**：显示贸易路线，并按运输的商品类型着色
-- **Realistic mode**：写实银河视图
-- **Powerplay view**：势力玩法视图
-- **Colonisation view**：殖民视图，显示殖民地相关图标
+- **Map mode**：按效忠势力、人口、经济类型等给星系着色。`Map View Configuration` 下拉菜单可选：**Allegiance、Commodity、Service、Civilisation、Government、Economy、State、Security、Star Class、Visited Stars、Cartographic Data、Trade Data、Trending Trade Route**。
+- **Trade routes**：显示贸易路线，并按运输的商品类型着色。
+- **Realistic mode**：写实银河视图；此模式不能使用筛选，需要筛选时切回 MAP。
+- **Powerplay view**：选择势力后，可用 **Overview / Expansion / Control** 查看领空、扩张优先级与控制范围。
+- **Colonisation view**：殖民视图，显示殖民地相关图标。
+
+> **Apply Filter To Route** 只影响路线规划；不勾选时筛选仅改变显示。Commodity 模式还可只看大型停机坪、隐藏地面站、切换超巡距离。
+
+### Bookmarks（书签）
+
+保存星系、天体、空间站、地面港或巨型飞船；数量、命名与中队书签详见下文「书签」。
+
+### Options（设置）
+
+**Display Options / Options** 标签控制星图上的图标与标记显示，不影响路线和数据：
+
+| 开关 | 作用 |
+|------|------|
+| Show navigation markers | 显示规划路线的下一跳 |
+| Show previous jumps | 显示已经跳过的路径 |
+| Show friend markers | 好友位置 |
+| Show wing markers | 小队成员位置 |
+| Show mission markers | 任务目标位置 |
+| Show community goals | 社区任务位置 |
+| Show Engineers | 工程师基地 |
+| Show ship markers | 机库中飞船的位置 |
+| Show grid | 显示银河平面网格 |
+| Bookmarks | 个人书签 |
+| Squadron Bookmarks | 中队书签 |
+| Show damaged starports | 损坏的空间站 |
+| Show repairing starports | 维修中的空间站 |
+
+> 具体开关随版本增删；以游戏内 Display Options 为准。
 
 ---
 
@@ -64,9 +108,11 @@ type: entity
 只显示**可油勺恒星**（K-G-B-F-O-A-M），确保路线不断油：
 
 1. 星系图 → **View** 标签页 → 选择 **"MAP"** 视图
-2. **"Show By Colour"** → **"Star Class"**
+2. **"Map View Configuration"**（旧版写作 "Show By Colour"）→ **"Star Class"**
 3. **只勾选前七项**（O、B、A、F、G、K、M——即 KGBFOAM）
 4. 勾选 **"Apply Filter To Route"**——路线只经过可油勺恒星
+
+> 勾选后若路线仍经过非油勺星，回到 Route Settings 重新 **Plot Route**；同时开启 Jet Cone Boost 时偶尔需要先关闭再重算。
 
 > 快速旅行 = Fastest + Jet Cone Boost + KGBFOAM + Non Sequence Stars；探索 = 关闭过滤器 + Economical。
 
@@ -79,6 +125,12 @@ type: entity
 - 每次消耗 **约 1% FSD 耐久**——长途携带 AFMU 维修，并定期绕行主序星加油
 
 > ⚠️ Odyssey 更新后即使有过滤器，路线偶尔仍会混入非油勺恒星。**虚线**段 = 燃料不足。
+
+### FSD Boost（FSD 注射）
+
+- 在 **Route Settings → FSD Boost** 滑块选择合成等级：**Basic +25% / Standard +50% / Premium +100%**，只作用于一次跳跃。
+- 路线规划器会按该等级计算跃迁；适合跳距边缘、跨越难达星系或探索应急。
+- FSD Injection 需要先在 Synthesis 中合成，且**不能与中子星/白矮星超充叠加**，规划时不要重复计算。
 
 ---
 
@@ -126,4 +178,5 @@ type: entity
 ## 来源
 
 - Elite Dangerous Wiki (Fandom): Galaxy Map — https://elite-dangerous.fandom.com/wiki/Galaxy_Map
+- Elite Dangerous Wiki (Fandom): Maps（中文，标签页、Map View Configuration 与 Options）— https://elite-dangerous.fandom.com/zh/wiki/Maps
 - Elite Dangerous Wiki (Fandom): Squadrons（中队书签部分）— https://elite-dangerous.fandom.com/wiki/Squadrons

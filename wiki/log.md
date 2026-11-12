@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-11-12] galaxy-map-settings | 星系图设置与标签页补全
+
+**操作类型**: wiki 机制页补充
+
+**数据来源**:
+- Fandom ED Wiki（中文 Maps，2026-11-12 抓取）：基础键鼠操作、五标签页、Map View Configuration、Options/Display Options、FSD Boost
+- 本地既有 `galaxy-map.md` 与 `ship-operations.md` 口径
+
+**修改文件**:
+- `wiki/galaxy-map.md` — 新增基础键鼠操作表；标签页由 3 个补为 5 个（Info/Navigation/Bookmarks/View/Options）；View 补全 Map View Configuration 选项与 Apply Filter To Route 说明；新增 Display Options 图标开关表；KGBFOAM 步骤改为当前 UI 名称并加重算提示；新增 FSD Boost 路线设置
+- `wiki/index.md` — 更新 galaxy-map 摘要
+- `wiki/log.md` — 本条目
+
+**说明**: 选项名称随版本可能变化，已在页内注明以游戏内 Display Options 为准。
+
 ## [2026-11-11] crime-anarchy-bounty-signals-materials-permits | 新增犯罪/无政府/赏金/信号/材料交易/许可六页
 
 **操作类型**: wiki 机制页批次新增（此前 lint 报告列为缺失页的四项 + 高频玩法两项）
