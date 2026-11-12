@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-12] fuel-scoop-alias | 补充“油勺”= Fuel Scoop 社区简称
+
+**操作类型**: 术语补充
+
+**修改文件**:
+- `wiki/abbreviations.md` — 通用术语新增“油勺 → Fuel Scoop”
+- `wiki/modules.md`、`wiki/modules-optional.md`、`wiki/engineering.md` — Fuel Scoop 处补“油勺”别名
+
+**说明**: wiki 正文原用“燃料勺”，社区口语与部分 raw 资料（`raw/engineering-manifest-2-optional-internal.md`、`raw/ED-BGS指南.md`）用“油勺”；统一写作“燃料勺（油勺）”以便检索。`raw/glossary-zh-en.md` 仍用“燃料采集器”，只读存档未改。
+
 ## [2026-11-12] dss-preengineered | 修正 DSS 预改/工程数据并写入模块页
 
 **操作类型**: wiki 数据修正 + 机制补充

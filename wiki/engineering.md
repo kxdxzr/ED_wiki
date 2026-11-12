@@ -101,7 +101,7 @@ type: entity
 | 模块 | 推荐 | 说明 |
 |------|------|------|
 | 表面扫描仪 (DSS) | 预改版本（Engineered Detailed Surface Scanner V1，人类科技商） | 常规蓝图只有一条，直接用预改 V1；**Merc 的 Long Range 版不要买**（升满效果相同但更贵）。数值、材料与对比见 [[modules-optional]] 的 DSS 段 |
-| 燃料勺 (Fuel Scoop) | 不必改 | 常规只有 Shielded（只加完整性、功耗翻倍，无意义）；只有 Merc 的 Scoop Rate Enhanced 能 +50% 加油速度，按需。详见 [[modules-optional]] 的 Fuel Scoop 段 |
+| 燃料勺 / 油勺 (Fuel Scoop) | 不必改 | 常规只有 Shielded（只加完整性、功耗翻倍，无意义）；只有 Merc 的 Scoop Rate Enhanced 能 +50% 加油速度，按需。详见 [[modules-optional]] 的 Fuel Scoop 段 |
 | 船体增强包 (HRP) | Heavy Duty + Deep Plating | 也可按特定抗性配 Deep Plating；特定抗性通常用**最小的 HRP**，用来平衡装甲抗性 |
 | 无人机控制器 (Limpet Controllers) | Lightweight | 可选，不完全必要 |
 | FSD 拦截器 / AFMU / 精炼厂 / MRP | 不必魔改 | 用户口径：没有改造必要 |

@@ -23,6 +23,7 @@ date: 2026-11-11
 | 红币 | Merc Coins | Operations 专属货币，用于兑换 MercGear 预改造装备、蓝图与地面装备改装；最多持有 9,999，每周获取软上限 1,000。 | [[operations]]、[[engineering]] |
 | Ops / 行动 | Operations | Odyssey 的 1–4 人多阶段 PvE 行动，混合步行与太空战斗；这里的 squad 是临时小队，不是 Squadron（中队）。 | [[operations]]、[[ship-operations]] |
 | 八角 | Thargoid | 异形种族 Thargoid 的中文社区简称（也作“八角怪”）；相关战斗玩法见反异形（AX）页。 | [[anti-xeno]] |
+| 油勺 | Fuel Scoop | 燃料勺（Fuel Scoop）的社区简称，从 KGBFOAM 类恒星大气采集氢燃料；0 吨、不影响跳跃距离。 | [[modules-optional]]、[[exploration]]、[[ship-operations]] |
 
 ## 玩法与信号（Gameplay & Signals）
 

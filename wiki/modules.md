@@ -44,7 +44,7 @@ type: entity
 | `ihrp` | Hull Reinforcement Package（船体强化包） | 可选内部模块 | 20 |
 | `imrp` | Module Reinforcement Package（模块强化包） | 可选内部模块 | 20 |
 | `imahrp` | Meta-Alloy Hull Reinforcement（Meta 合金船体强化） | 可选内部模块 | 10 |
-| `ifs` | Fuel Scoop（燃料勺） | 可选内部模块 | 40 |
+| `ifs` | Fuel Scoop（燃料勺 / 油勺） | 可选内部模块 | 40 |
 | `ifsdb` | Guardian FSD Booster（守护者 FSD 助推器） | 可选内部模块 | 5 |
 | `iss` | Detailed Surface Scanner（详细表面扫描仪） | 可选内部模块 | 1 |
 | `icr` | Cargo Rack（货架） | 可选内部模块 | 17 |
