@@ -103,6 +103,10 @@ type: entity
 
 > 直观理解：Fastest = 少跳多耗油；Economical = 多跳少耗油。
 
+> **推荐**：把默认的 **Economical** 改为 **Fastest**。游戏初始默认是经济航线，同样距离下跳数会明显增多；只要船上有油勺，Fastest 通常更省时间。Economical 只在燃料不足、穿越无可油勺星区或刻意密集探索时使用。
+>
+> 设置位置：星系图 → **Navigation** → 路线模式选 **Fastest**；设置一次后会沿用，之后规划路线默认按 Fastest 计算。
+
 ### KGBFOAM 恒星过滤器
 
 只显示**可油勺恒星**（K-G-B-F-O-A-M），确保路线不断油：

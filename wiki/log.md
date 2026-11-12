@@ -14,7 +14,7 @@ type: log
 - 本地既有 `galaxy-map.md` 与 `ship-operations.md` 口径
 
 **修改文件**:
-- `wiki/galaxy-map.md` — 新增基础键鼠操作表；标签页由 3 个补为 5 个（Info/Navigation/Bookmarks/View/Options）；View 补全 Map View Configuration 选项与 Apply Filter To Route 说明；新增 Display Options 图标开关表；KGBFOAM 步骤改为当前 UI 名称并加重算提示；新增 FSD Boost 路线设置
+- `wiki/galaxy-map.md` — 新增基础键鼠操作表；标签页由 3 个补为 5 个（Info/Navigation/Bookmarks/View/Options）；View 补全 Map View Configuration 选项与 Apply Filter To Route 说明；新增 Display Options 图标开关表；KGBFOAM 步骤改为当前 UI 名称并加重算提示；新增 FSD Boost 路线设置；路线模式补「默认改为 Fastest」推荐
 - `wiki/index.md` — 更新 galaxy-map 摘要
 - `wiki/log.md` — 本条目
 
