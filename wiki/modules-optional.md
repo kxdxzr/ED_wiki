@@ -634,15 +634,17 @@ type: entity
 以下为 Fandom ED Wiki 对应模块页的使用机制（2026-11-12 抓取），补充表格之外的行为差异。
 
 - **Shield Generator**：每船只能装一个；class 决定最小/最优/最大船体质量区间，rating 决定护盾强度（每级约 +7.5%，Fandom 观察值）。受击后回充会暂停，护盾破碎后按更慢的 broken regen 重建；SYS 电容负责供能，PD 的 SYS 充能率影响恢复速度。
+- **Bi-Weave / Prismatic Shield Generator**：Bi-Weave 护盾容量较低但回充更快，适合持续战斗；Prismatic 容量更高但回充更慢、质量与功耗更大，适合护盾坦。两者都遵循同一 class/rating 质量区间规则。
 - **Shield Cell Bank**：瞬间回复护盾，但不能恢复已经破碎的护盾；多台同时只有一台会激活，可做成 cascade（用完一台再开下一台）。从关闭状态开机需 25 s 才能使用第一发；激活有 spin-up，期间可被 Feedback Cascade 打断；使用会产生大量热。
 - **AFMU**：只能修模块，不能修船体、发电厂或自身；被修模块必须先关闭，修完需手动重新开启；消耗专用维修弹药。装两台 AFMU 可以互相维修。
-- **HRP / MRP**：HRP 增加船体耐久与三系抗性，不增加护盾；MRP 吸收打到模块的伤害，保护内部模块，但对武器等外部模块只有约一半效果。
+- **HRP / MRP**：HRP 增加船体耐久与三系抗性，不增加护盾；MRP 吸收打到模块的伤害，保护内部模块，但对武器等外部模块只有约一半效果，且没有常规工程改造选项。
 - **Guardian Shield Reinforcement**：提供固定护盾 MJ，可叠加，需 Technology Broker 解锁。
 - **Meta-Alloy HRP**：只提供 caustic 抗性，不提供动能/热能/爆炸抗性，用于 Thargoid 武器或 Enzyme Missile 环境。
 - **Fuel Scoop**：只在 supercruise 中靠近可 scoop 的恒星时工作；scoop 率随级别/评级提高，同时受飞船散热能力限制。
 - **FSD Interdictor**：只能在 supercruise 使用；tether 最大时长 3–16 s（随 class/rating），有效距离 = 时长 × 速度；默认有效角度 50°。目标逃脱或遇到天体遮挡会中断。
 - **Limpet Controller**：class 决定同时控制的 limpet 数量，rating 影响控制距离与寿命；limpet 是占用货舱的消耗品，可在空间站补充或合成。Collector 的 targeted 模式取一件后 limpet 自毁，non-targeted 模式会持续收集。
 - **Decontamination / Recon / Research Limpet**：分别移除 caustic 酶、黑入数据点、提取 Thargoid 或太空生物样本。
+- **Repair / Fuel Transfer / Hatch Breaker Limpet**：Repair 修复目标船体（空间站外唯一船体修复手段），Fuel Transfer 把自己的燃料转给目标，Hatch Breaker 贴上目标货舱门并强制抛货。
 - **Multi Limpet Controller**：一个模块集成多种功能——Mining 为 Collector + Prospector，Operations 为 Collector + Hatch Breaker + Recon，Rescue 为 Fuel Transfer + Hatch Breaker + Repair，Xeno 为 Decontamination + Repair + Research，Universal 覆盖全部八种。
 - **Passenger Cabin**：Economy / Business / First / Luxury 四档；VIP 占整间客舱，普通乘客按座位；Luxury 只能装在 Dolphin、Orca、Beluga Liner；客舱不能装 Military 槽。
 - **Planetary Vehicle Hangar**：只提供车库，不包含 SRV；需在行星表面或 Surface Port 部署。

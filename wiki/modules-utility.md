@@ -117,6 +117,7 @@ type: entity
 - **Pulse Wave Xeno Scanner**：结合 Pulse Wave Analyser 与 Xeno Scanner，用于定位 Titan 的 limpet 采样点、sub-surface storage chamber 与人类生命信号；不装备也能锁定 Titan 的热排气口。
 - **Shutdown Field Neutraliser**：提前充能，在 Thargoid Interceptor 的 shutdown field 命中时保护飞船；没有工程改造选项。
 - **Thargoid Pulse Neutraliser**：专用于 Maelstrom 冲击波；充能时间比 Shutdown Field Neutraliser 更长、活动 PD 消耗更高，必须在冲击波到达前充满，否则不提供保护。
+- **Xeno / Neutraliser 系列**：Xeno Scanner、Enhanced Xeno Scanner、Pulse Wave Xeno Scanner、Shutdown Field Neutraliser、Thargoid Pulse Neutraliser 均没有常规工程改造选项。
 - **Caustic Sink Launcher**：自动吸收 caustic 伤害，装满后需手动弹出更换；可在空间站补充或合成。
 
 ## 数据说明

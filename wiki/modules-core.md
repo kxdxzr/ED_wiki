@@ -363,14 +363,14 @@ type: entity
 
 以下为 Fandom ED Wiki 对应模块页的使用机制（2026-11-12 抓取），补充表格之外的行为差异。
 
-- **Power Plant**：评级决定散热效率（A 0.40 最好，E 1.00 最差），级别决定输出功率；发电厂废热会计入飞船总热量。配船时可用模块优先级，在超载时自动关闭低优先级模块。
-- **Thrusters**：Optimal Mass 是发挥全部推力的质量上限；超过后速度与机动性下降。更高级别/评级提高 Optimal Mass，但质量、功耗与价格也更高。
+- **Power Plant**：评级决定散热效率（A 0.40 最好，E 1.00 最差），级别决定输出功率；发电厂废热会计入飞船总热量。配船时可用模块优先级，在超载时自动关闭低优先级模块。**Guardian Hybrid Power Plant** 输出比同级人类 A 级高 32%、发热高 25%、质量高 17%，且不能做常规工程改造；需 Technology Broker 解锁，完整数值见 [[guardian-technology]]。
+- **Thrusters**：Optimal Mass 是发挥全部推力的质量上限；超过后速度与机动性下降。更高级别/评级提高 Optimal Mass，但质量、功耗与价格也更高。**Enhanced Performance Thrusters** 只在工程师工坊出售，显著提高小型船速度，代价是更高的功耗与价格。
 - **Frame Shift Drive**：class 决定单次跳跃的最大燃料消耗，rating 决定 Optimal Mass；两者共同决定跳跃距离。SCO 型可在 supercruise 中短时超速，但燃料消耗与发热显著增加。
 - **Life Support**：评级决定座舱破损后的应急氧气时间；A 级最长、E 级最短。生命维持被击毁或座舱破裂后开始倒计时。
-- **Power Distributor**：容量决定 SYS / ENG / WEP 电容上限，充能率决定回充速度；4 pips 时按标称充能率工作，2 pips 约为一半。WEP 充能率显著高于 SYS / ENG；SYS pips 提升护盾抗打击能力，ENG pips 提升推力与机动。
+- **Power Distributor**：容量决定 SYS / ENG / WEP 电容上限，充能率决定回充速度；4 pips 时按标称充能率工作，2 pips 约为一半。WEP 充能率显著高于 SYS / ENG；SYS pips 提升护盾抗打击能力，ENG pips 提升推力与机动。**Guardian Hybrid Power Distributor** 电容更低但充能更快、发热更高，并让飞船总输出功率 +4%（104%）；不能做常规工程改造。
 - **Sensors**：决定接触显示的最优距离；D 级质量最低，常被战斗船选用。
 - **Fuel Tank**：燃料同时用于跳跃与 SCO；油箱越大跳距规划越灵活，但满油质量会降低跳跃距离。
-- **Bulkheads**：越重装甲值越高，但质量与价格也越高；可工程改造。
+- **Bulkheads**：越重装甲值越高，但质量与价格也越高；可工程改造。材质上，Lightweight 最轻、防护最低；Reinforced 均衡；Military、Mirrored、Reactive 的船体加成相同，但 Military 无额外抗性，Mirrored 热能抗性高而动能/爆炸为负，Reactive 动能/爆炸抗性高而热能为负。
 - **Cargo Hatch**：cargo scoop 展开时负载为 0.60 MW，用于拾取货舱与材料。
 
 ## 数据说明

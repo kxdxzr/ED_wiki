@@ -288,11 +288,10 @@ type: entity
 - **Pulse / Burst / Beam**：三者都是纯热能伤害，对护盾有效、对装甲较差。伤害衰减起点分别为 500 / 500 / 600 m，最大射程均为 3,000 m。
 - Pulse 单发、发热与 PD 消耗最低；Burst 为连发点射，热与耗电居中；Beam 持续输出，DPS 最高，但 PD 消耗与发热也最高，需要足够的 WEP 电容。
 - Beam 没有弹速与弹药，表中“单发伤害”实际是每秒伤害；Pulse / Burst 的 DPS 已包含射速。
-- **Cytoscrambler** 是 Burst Laser 的势力变体，穿透只有 1，专职破盾；**Pulse Disruptor**、**Retributor** 分别是 Pulse / Beam 的势力变体，不能按普通型号横向比较。
 
 ### 动能
 
-- **Multi-cannon**：弹速 1,600 m/s，衰减 2,000 m，最大 4,000 m；单发伤害低但持续输出稳定，PD 消耗极低，适合与激光混装。对高硬度大船时穿甲不足，伤害会被 Armour Hardness 削减。
+- **Multi-cannon**：弹速 1,600 m/s，衰减 2,000 m，最大 4,000 m；单发伤害低但持续输出稳定，PD 消耗极低，适合与激光混装。对高硬度大船时穿甲不足，伤害会被 Armour Hardness 削减。**Advanced Multi-cannon** 默认数值与普通 MC 相同，但可现场合成 AX 弹药，且不受实验武器数量限制。
 - **Cannon**：弹速随级别与挂点变化（约 750–1,200 m/s），最大射程 3,000–4,500 m；`dmgfall` 等于最大射程，即射程内没有衰减。单发伤害、穿甲与模块击穿（breach）率高，适合精确打模块；固定挂点比万向/炮塔更能发挥。
 - **Fragment Cannon**：弹速 667 m/s，5° 散布，衰减 1,800 m、最大 2,000 m；理论 DPS 极高，但有效杀伤通常要到 200 m 内，适合高速近战船。
 - **Shock Cannon**：Tech Broker 解锁，弹速 1,200 m/s、衰减 2,500 m；定位介于 Cannon 与 Multi-cannon 之间，自动装填，连射发热很高。
@@ -306,9 +305,9 @@ type: entity
 
 ### 爆炸与部署物
 
-- **Missile Rack**：普通型为 dumbfire，弹速 750 m/s、单发 50；Seeker 型追踪，弹速 625 m/s、单发 40；Pack-Hound 一次齐射多枚 7.5 伤害小导弹。导弹对护盾差、对装甲好。
+- **Missile Rack**：普通型为 dumbfire，弹速 750 m/s、单发 50；Seeker 型追踪，弹速 625 m/s、单发 40；Pack-Hound 一次齐射多枚 7.5 伤害小导弹。导弹对护盾差、对装甲好。**Advanced Missile Rack** 默认与普通型相同，但总弹量更高（C2 为 48→64），可现场合成 AX 弹药，且不受实验武器数量限制。
 - **Torpedo Pylon**：弹速仅 250 m/s，锁定约 10 s，ECM 可暂时打断（之后重新锁定），PD 因弹体小、耐久低而较难拦截；C1 / C2 / C3 分别 1 / 2 / 4 发，不能合成。Reverberating Cascade 可直接破坏护盾发生器。
-- **Mine Launcher**：地雷发射后静止，不主动追击；不会因非敌对船只接近而引爆，但爆炸仍会伤及友军和自己；PD 会把敌我地雷都列为目标；Reverberating Cascade 同样适用。
+- **Mine Launcher**：地雷发射后静止，不主动追击；不会因非敌对船只接近而引爆，但爆炸仍会伤及友军和自己；PD 会把敌我地雷都列为目标；Reverberating Cascade 同样适用。**Shock Mine Launcher** 改为震荡雷，爆炸伤害略低，主要用冲击力扰乱追击者、争取逃脱时间。
 - 这三类在 EDSY 中没有 `distdraw`，所以 PD 消耗列为“—”。
 
 ### 采矿武器
@@ -317,7 +316,7 @@ type: entity
 - **Abrasion Blaster**：打掉 Surface Deposit，弹速 667 m/s、射程 1,000 m。
 - **Mining Lance**：带采矿功能的 Beam Laser 变体，射程 2,000 m，战斗伤害高于普通 Mining Laser；是 Powerplay 奖励。
 - **Mining Volley Repeater**：Type-11 Prospector 与 Anaconda Mk II 专属，激光采矿工具，能提高碎片数量与高密度碎片的概率。
-- **Sub-surface Displacement Missile**：打入次表层沉积物；**Seismic Charge Launcher** 需把装药嵌入 fissure，按住扳机蓄力，装药强度决定爆炸效果，嵌入后 120 s 倒计时。
+- **Sub-surface Displacement Missile**：打入次表层沉积物；**Seismic Charge Launcher** 需把装药嵌入 fissure，按住扳机蓄力，装药强度决定爆炸效果，嵌入后 120 s 倒计时。**Sub-surface Extraction Missile** 是 Titan 人类救援专用改型，可钻入 sub-surface storage chamber 释放 Bio-Storage Capsule。
 
 ### Guardian / AX / 特殊
 
@@ -325,11 +324,23 @@ type: entity
 - **Guardian Plasma Charger**：弹速 1,200 m/s、衰减 1,000 m；比 Plasma Accelerator 伤害低，但发热更低、弹药更多、弹速更高；不能做常规工程改造。
 - **Guardian Shard Cannon**：类似 Fragment Cannon，弹速 1,133 m/s、射程 1,700 m；Guardian 武器只能做 Anti-Guardian Zone Resistance 改造。
 - **Guardian Nanite Torpedo**：对普通目标伤害为 0，专用于 Titan 排气口轰炸。
-- **AX Multi-cannon / AX Missile Rack**：对 Thargoid 有效，对人类船伤害低于普通型号；AX 导弹用于暴露 Interceptor 的心脏，AX MC 负责打心脏。
-- **Remote Release Flak**：专打 Thargon Swarm，对其他目标几乎无效；也可用于炸掉小行星表面 outcrop 来收集 raw 材料。
+- **AX Multi-cannon / AX Missile Rack**：对 Thargoid 有效，对人类船伤害低于普通型号；AX 导弹用于暴露 Interceptor 的心脏，AX MC 负责打心脏。**Enhanced AX** 版本伤害略高、弹速显著提高，基本没有额外代价。AX 武器数量受实验武器上限限制，可用 Experimental Weapon Stabiliser 扩容（见 [[modules-optional]]）。
+- **Remote Release Flak**：专打 Thargon Swarm，对其他目标几乎无效；也可用于炸掉小行星表面 outcrop 来收集 raw 材料。**Remote Release Flechette** 是 Tech Broker 解锁的另一种 remote release 武器：弹体碰到护盾会弹开而不引爆，需在贴近护盾目标时松手，让金属碎片造成船体/模块伤害并附加 Hull Breach。
 - **Enzyme Missile**：命中仅 5 伤害，随后 60 s 内持续腐蚀伤害，前 11 s 约造成总伤害的 1/3，之后逐渐衰减。
 
-> 表中 Pulse Disruptor、Cytoscrambler、Enforcer Cannon、Concord Cannon、Pacifier、Imperial Hammer、Retributor、Advanced Plasma Accelerator、Pack-Hound、Rocket Propelled FSD Disrupter、Mk II Plasma Shock Accelerator 等属于势力 / 技术中间商 / 预工程变体，获取方式与普通型号不同，不能直接按价格或 DPS 横向比较。
+### 势力与专属变体
+
+- **Pulse Disruptor**：Pulse Laser 变体，命中时有几率造成模块暂时失灵（malfunction），不直接摧毁模块；Powerplay merit 奖励。
+- **Cytoscrambler**：C1 固定 Burst Laser 变体，射程仅 1,000 m，穿透 1，专职破盾、对装甲几乎无效；Powerplay merit 奖励。
+- **Enforcer Cannon**：C1 固定 Multi-cannon 变体，单发伤害更高、射速更低，需要明显的枪管 spin-up；Powerplay merit 奖励。
+- **Concord Cannon**：C2 Cannon 变体，三连发点射，单发伤害低于普通 Cannon；Powerplay merit 奖励。
+- **Pacifier Frag-Cannon**：C3 固定 Fragment 变体，散布更紧、射程更远（3,000 m），但单发伤害较低；Powerplay merit 奖励。
+- **Imperial Hammer**：Railgun 变体，三连发点射；Powerplay merit 奖励。
+- **Retributor**：Beam Laser 变体，设计目标是给目标灌热而非直接伤害，单发/持续伤害很低；Powerplay merit 奖励。
+- **Advanced Plasma Accelerator**：Plasma Accelerator 变体，射速更高、单发伤害更低，弹匣 20 / 总弹 300；Powerplay merit 奖励。
+- **Pack-Hound Missile Rack**：Seeker Missile Rack 变体，一次齐射 4 枚追踪微型导弹；Powerplay merit 奖励。
+- **Rocket Propelled FSD Disrupter**（Containment Missile）：Dumbfire Missile Rack 变体，命中后强制目标 FSD 重启 17 s；效果不叠加，约 29 s 才能再次触发，单发伤害与射速低于普通 dumbfire；Powerplay merit 奖励。
+- **Mk II Plasma Shock Accelerator**：Kestrel Mk II 专属武器，机制类似 Shock Cannon，全自动、弹药储备更大，擅长近距离但中距离散布仍可用；不能做常规工程改造，也不是 Powerplay 模块。
 
 ## 数据说明
 
