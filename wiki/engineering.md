@@ -100,7 +100,7 @@ type: entity
 
 | 模块 | 推荐 | 说明 |
 |------|------|------|
-| 表面扫描仪 (DSS) | 预改版本（Engineered Detailed Surface Scanner V1，人类科技商） | 自带两次 G5 Expanded Probe Scanning Radius，探针半径 **40（+40%，相对 stock +100%）**；常规单次 G5 只有 **+50% → 30**。通常直接用 V1。**Merc 的 Long Range 版本不要买——升满也只与 V1 持平，却要 Merc Coins 且更贵** |
+| 表面扫描仪 (DSS) | 预改版本（Engineered Detailed Surface Scanner V1，人类科技商） | 常规蓝图只有一条，直接用预改 V1；**Merc 的 Long Range 版不要买**（升满效果相同但更贵）。数值、材料与对比见 [[modules-optional]] 的 DSS 段 |
 | 燃料勺 (Fuel Scoop) | 加油速度（Scoop Rate Enhanced） | 按需选择，不是必需 |
 | 船体增强包 (HRP) | Heavy Duty + Deep Plating | 也可按特定抗性配 Deep Plating；特定抗性通常用**最小的 HRP**，用来平衡装甲抗性 |
 | 无人机控制器 (Limpet Controllers) | Lightweight | 可选，不完全必要 |

@@ -27,6 +27,8 @@ type: log
 
 **说明**: 旧清单 `raw/engineering-manifest-2-optional-internal.md` 的 DSS G1–G5 +6/+13/+20/+27/+34% 已过时；现行常规工程为 +10/+20/+30/+40/+50%。预改 V1 是两次 G5（相对 +100%，最终 40），Merc `iss_lrd` G5 也是 +100%，两者最终半径相同，但 Merc 需 Merc Coins 逐级升级，故不推荐。`raw/` 为只读存档，未改动。
 
+**结构说明**: DSS 只有一条常规蓝图，工程/预改信息已并入 `modules-optional.md` 的 DSS 模块描述（`### 工程与预改`），其他页面只保留一句结论与链接，避免同一数值在多个页面重复漂移。
+
 ## [2026-11-12] ships-racing-speed | 新增满魔改竞速极速参考表
 
 **操作类型**: wiki 数据表补充
