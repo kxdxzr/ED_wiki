@@ -48,6 +48,8 @@ Beyond 3.3 起探索工具统一在**分析模式**（Analysis Mode）下工作�
 
 具体按键与操作流程见 [[ship-operations]]（FSS/DSS 探索节）。
 
+> DSS 模块选择：优先**预改 V1**（人类科技商，探针半径 40 / 相对 +100%）；常规 G5 只有 +50% → 30。详见 [[modules-optional]] 的 DSS 段。
+
 ## 数据出售规则
 
 - 出售入口：空间站 Starport Services 的 **Universal Cartographics** 标签页；部分舰队航母若开放 Cartographics 服务也可出售（见 [[fleet-carriers]]）。

@@ -11,7 +11,7 @@ type: entity
 
 可选内部模块占用内部槽位，用于护盾、货舱、燃料、维修、无人机、客舱、车库与机库等。内部槽位数量与级别因船体而异，是配装时最主要的取舍空间。
 
-本页共收录 **477 个变体 / 27 个类型**。数值为 EDSY stock 数据，工程改造后数值请用 EDSY 配船器计算。
+本页共收录 **477 个变体 / 27 个类型**。数值为 EDSY stock 数据，工程改造后数值请用 EDSY 配船器计算；DSS 段另附常规工程与预改 V1/Merc 的对照。
 
 ## Shield Generator（isg）— 55 个变体
 
@@ -302,9 +302,18 @@ type: entity
 
 ## Detailed Surface Scanner（iss）— 1 个变体
 
-| 名称 | 级别 | 评级 | 价格 (Cr) | 探测器半径 |
-|------|------|------|------|------|
-| Detailed Surface Scanner | 1 | I | 250,000 | 20 |
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 探针半径 | 弹夹（探针） |
+|------|------|------|------|------|------|------|------|
+| Detailed Surface Scanner | 1 | I | 250,000 | 0 | 0 | 20（+20%） | 3 |
+
+> **探针半径口径**：游戏内显示为 **+20%**（EDSY 记作 20）。工程/预改的百分比均以 stock 20 为基数：+50% → 30，+100% → 40。若在游戏内看到 G5 DSS 显示 40，说明它的实际效果相当于两次 G5 叠加（预改 V1 就是 40）；常规单次 G5 新改只有 30。
+>
+> **工程与预改（2026-11-12 核对）**
+> - **常规工程 — Expanded Probe Scanning Radius（`iss_er`）**：G1–G5 探针半径 **+10% / +20% / +30% / +40% / +50%**（最终 22 / 24 / 26 / 28 / **30**）；同时功耗 +10%→+50%、质量 +20%→+100%，但 DSS 基础质量与功耗都是 0，实际无影响。G5 常找 Lei Cheung、Hera Tani、Juri Ishmaak、Bill Turner、Lori Jameson；Felicity Farseer / Tiana Fortune 最高 G3。逐级材料见 [[engineering-blueprints#Expanded Radius（扩大半径）]]。
+> - **预改版本（推荐）— Engineered Detailed Surface Scanner V1**：人类 Technology Broker 解锁，自带两次 G5 Expanded Probe Scanning Radius，探针半径 **40（+40%，相对 stock +100%）**，相对加成是常规 G5（+50%）的两倍。解锁材料：24 Niobium、28 Mechanical Components、22 Germanium、26 Mechanical Scrap；解锁后直接获得 1 个模块（不再收 credits），可重复解锁获取多个。两条预改改造不能再改；追加其它工程会移除第二条改造。
+> - **Merc 版本（不推荐）— Long Range Detailed Surface Scanner**：4.4 MercGear，用 Merc Coins 购买；`iss_lrd` 蓝图仅适用于 Merc 模块。购入为基础级，需用 Merc Coins 逐级升到 G5；升满后探针半径 **40（+100%）**，与 V1 持平，但更贵且要额外材料——**直接买 V1，不要买 Merc 版**。
+>
+> **结论**：DSS 装 1 个即可，优先 **V1（最终 40）**；没有 V1 时再自行改 G5（+50% → 30）；Merc 版没有额外收益。DSS 也是外生物学找生物信号蓝区的前提，见 [[exobiology]]。
 
 ## Cargo Rack（icr）— 17 个变体
 

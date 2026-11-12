@@ -598,7 +598,7 @@ Multi-Cannon 另有 **Merc Coins 预改造变体 Rapid Phase**（`wpn_rp`）。�
 
 ### Expanded Radius（扩大半径）
 
-**蓝图 ID**：`iss_er` ｜ **适用**：表面扫描仪
+**蓝图 ID**：`iss_er` ｜ **游戏内名称**：Expanded Probe Scanning Radius（扩大探针扫描半径）｜ **适用**：表面扫描仪
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
@@ -1077,12 +1077,14 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 
 ### Long Range（长距离）
 
-**蓝图 ID**：`iss_lrd` ｜ **适用**：仅预改造变体（表面扫描仪）
+**蓝图 ID**：`iss_lrd` ｜ **适用**：仅 Merc 模块（MercGear 的 Long Range Detailed Surface Scanner）
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
-| Probe Radius（探针半径） | +10% | +33% | +50% | +75.2% | +1% |
+| Probe Radius（探针半径） | +10% | +33% | +50% | +75.2% | +100% |
 | **材料（每次 roll）** | — | 1× Mechanical Scrap、1× Germanium、1× Modified Consumer Firmware | 1× Mechanical Scrap、1× Germanium、1× Phase Alloys | 1× Mechanical Equipment、1× Niobium、1× Phase Alloys、1× Proto Light Alloys | 1× Mechanical Equipment、1× Mechanical Components、1× Tin、1× Proto Radiolic Alloys |
+
+> G5 的 **+100%** 按 Inara 蓝图 205 修正（EDSY 原始数据为 `1`，明显笔误）；最终探针半径 = 20 × (1 + 100%) = **40**。普通 DSS 不能应用该蓝图；人类科技商的 V1 是独立预改模块（两次 G5，最终 40）。
 
 ## 装饰性与未实装条目
 
@@ -1106,7 +1108,7 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 
 ## 数据缺口与注意事项
 
-- `iss_lrd`（Long Range DSS 预改造）G5 的 `proberad` 在 EDSY 中为 `1`（G4 为 `75.2`），疑似笔误；本页照录，实际以游戏内为准。
+- `iss_lrd`（Merc Long Range DSS 预改造）G5 的 `proberad` 在 EDSY 原始数据中为 `1`（G4 为 `75.2`），按 Inara 蓝图 205 修正为 **+100%**（最终探针半径 40）；该蓝图仅适用于 Merc 模块。
 - `wpn_lrml`（Long Range Mining Laser 预改造）的热负荷数值与 Inara/Fandom 记录不一致（EDSY G5 为 -83%，Inara 为 -49%）；本页照录 EDSY，实际以游戏内为准。
 - `misc_agzr`（反守护者区域抗性）为 G1 一次性应用；EDSY 的 3 个材料对象已合并为单次消耗。
 - `wpn_fi`（Force Impact）在 EDSY 中材料全为空，保留数值但不保证可改造。

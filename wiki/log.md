@@ -5,6 +5,28 @@ type: log
 
 # 操作日志
 
+## [2026-11-12] dss-preengineered | 修正 DSS 预改/工程数据并写入模块页
+
+**操作类型**: wiki 数据修正 + 机制补充
+
+**数据来源**:
+- Fandom ED Wiki：`Detailed Surface Scanner`、`Expanded Probe Scanning Radius Scanner`（2026-11-12 抓取）
+- Inara 蓝图 177（Expanded probe scanning radius）、205（Long range detailed）
+- 玩家 Journal（2026-11-10）：双 G5/预改 DSS `DSS_PatchRadius` 40（stock 20）
+- `raw/module/iss.json`、`raw/update logs/Patch4.4.0.0.md`
+
+**修改文件**:
+- `wiki/modules-optional.md` — DSS 段补 stock 质量/功耗/弹夹、探针半径口径（20 = +20%）、常规 G5（+50% → 30）、预改 V1（+100% → 40）、Merc Long Range（升满同为 40，不推荐）与结论
+- `wiki/engineering.md` — 修正 Optional 推荐表中 DSS 预改名称（V1，不是 Long Range）；Merc Long Range 行明确为 MercGear、G5 +100% → 40、不推荐
+- `wiki/engineering-blueprints.md` — `iss_lrd` 适用改为仅 Merc 模块；G5 由 EDSY 笔误 `+1%` 修正为 `+100%`，并注明来源
+- `wiki/ship-operations.md` — DSS 测绘段补探针半径口径（V1 40 vs 常规 G5 30）
+- `wiki/exploration.md` — DSS 工具链段补模块选择（V1 优先）
+- `wiki/abbreviations.md` — DSS 释义补探针测绘/生物信号
+- `wiki/index.md` — modules 摘要补 DSS stock/常规 G5/预改 V1/Merc 对比
+- `wiki/log.md` — 本条目
+
+**说明**: 旧清单 `raw/engineering-manifest-2-optional-internal.md` 的 DSS G1–G5 +6/+13/+20/+27/+34% 已过时；现行常规工程为 +10/+20/+30/+40/+50%。预改 V1 是两次 G5（相对 +100%，最终 40），Merc `iss_lrd` G5 也是 +100%，两者最终半径相同，但 Merc 需 Merc Coins 逐级升级，故不推荐。`raw/` 为只读存档，未改动。
+
 ## [2026-11-12] ships-racing-speed | 新增满魔改竞速极速参考表
 
 **操作类型**: wiki 数据表补充

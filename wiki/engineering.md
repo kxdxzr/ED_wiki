@@ -96,17 +96,17 @@ type: entity
 
 ### 其他 Optional 内部模块（用户口径，2026-11-10）
 
-> 来源：**用户提供（中队口径）**，不是 EDSY 数值。
+> 来源：**用户提供（中队口径）**，不是 EDSY 数值；DSS 一行的工程/预改数值于 2026-11-12 按 Inara 蓝图 177/205 与 Fandom 核对。
 
 | 模块 | 推荐 | 说明 |
 |------|------|------|
-| 表面扫描仪 (DSS) | 预改版本（Long Range DSS，人类科技商） | 通常直接用预改版本，探针半径比自行改造更大；**红币（Merc）版本无意义——过于昂贵且效果与预改版本一致，不要买** |
+| 表面扫描仪 (DSS) | 预改版本（Engineered Detailed Surface Scanner V1，人类科技商） | 自带两次 G5 Expanded Probe Scanning Radius，探针半径 **40（+40%，相对 stock +100%）**；常规单次 G5 只有 **+50% → 30**。通常直接用 V1。**Merc 的 Long Range 版本不要买——升满也只与 V1 持平，却要 Merc Coins 且更贵** |
 | 燃料勺 (Fuel Scoop) | 加油速度（Scoop Rate Enhanced） | 按需选择，不是必需 |
 | 船体增强包 (HRP) | Heavy Duty + Deep Plating | 也可按特定抗性配 Deep Plating；特定抗性通常用**最小的 HRP**，用来平衡装甲抗性 |
 | 无人机控制器 (Limpet Controllers) | Lightweight | 可选，不完全必要 |
 | FSD 拦截器 / AFMU / 精炼厂 / MRP | 不必魔改 | 用户口径：没有改造必要 |
 
-> 本地 EDSY 数据中，燃料勺的 Scoop Rate Enhanced（`ifs_sre`）与 MRP 的 Heavy Duty（`imrp_hd`）仅标注为 Merc 模块；DSS 的 Long Range（`iss_lrd`）标注为仅预改造变体。
+> 本地 EDSY 数据中，燃料勺的 Scoop Rate Enhanced（`ifs_sre`）与 MRP 的 Heavy Duty（`imrp_hd`）仅标注为 Merc 模块；DSS 的 Long Range（`iss_lrd`）标注为仅预改造变体，且只适用于 MercGear 的 Long Range DSS。人类科技商的 V1 是另一条固定双 G5 预改，不在 `iss_lrd` 蓝图内。
 
 ### 功能模块 (Utility)（用户口径，2026-11-10）
 
@@ -574,10 +574,12 @@ Artemis 专属：**Improved Genetic Sampler**（更快基因采样）
 
 ### 预改造可选内部模块 (Pre-Engineered Optional Modules)
 
+> 下表为 **MercGear（Merc Coins）** 的预改造模块；人类科技商的 DSS V1 不是 Merc 模块，见上文「其他 Optional 内部模块」。
+
 | 模块 | 效果 |
 |------|------|
 | **Extended Cargo Rack** | +货舱容量。运输优化 |
-| **Long Range Detailed Surface Scanner** | +质量/功耗=更大的探针半径。比常规工程改造 DSS (+30%) 更强——**+40%** 探针半径 |
+| **Long Range Detailed Surface Scanner**（MercGear） | Merc Coins 购买，基础级；`iss_lrd` 升满 G5 为 **+100% → 探针半径 40**，与人类科技商 V1 持平，但更贵且需 Merc Coins 逐级升级——**不推荐** |
 | **Heavy Duty Module Reinforcement Package** | +模块保护/−质量惩罚。保护关键内部模块 |
 
 > ⚠️ 所有 MercGear 装备为**基础级**——需拜访对应工程师进行进一步升级。Merc Coins 不可交易——仅通过完成 Operations 获取。Hard 难度奖励远高于 Easy。另见 [[operations]]。
