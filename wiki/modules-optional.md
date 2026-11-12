@@ -290,6 +290,15 @@ type: entity
 | Fuel Scoop | 8 | B | 72,260,660 | 0.96 | 1.440 |
 | Fuel Scoop | 8 | A | 289,042,640 | 1.12 | 1.680 |
 
+**工程与预改**
+
+燃料勺没有值得做的常规工程，可选项都很边缘：
+
+- **Shielded（`misc_sh`，常规）**：G5 完整性 +300%，代价是**功耗翻倍**。燃料勺极少受损，完整性收益基本为零，纯亏——**不要改**。
+- **Scoop Rate Enhanced（`ifs_sre`，MercGear）**：只适用于 Merc Coins 购买的燃料勺 Merc 变体（买入是基础级，要逐级升）。G5 汲取速率 **+50%**、功耗 +15%，是唯一能真正加快加油的改造，但需要 Merc Coins——**按需，不是必需**。
+
+**结论**：普通燃料勺不改；只有很在意加油速度、且愿意花 Merc Coins 时才考虑 Merc 版。逐级数值见 [[engineering-blueprints#Scoop Rate Enhanced（燃料勺速率增强）]]。
+
 ## Guardian FSD Booster（ifsdb）— 5 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 跳跃加成 (ly) |
