@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-13] ship-prices | 飞船全量表补价格列
+
+**操作类型**: wiki 数据表补充
+
+**数据来源**: `raw/ship/_index.json` 的 `retail`（EDSY `eddb.js`，2026-10-21）
+
+**修改文件**:
+- `wiki/ships.md` — 49 艘飞船属性表在“定位”后新增“价格 (Cr)”列，并补价格口径说明（stock 整船价、不含配装/改装、受折扣影响）
+- `wiki/index.md` — ships 摘要注明含价格
+
+**说明**: 模组页各表原本已有“价格 (Cr)”列；仅 Bulkheads（装甲）表没有价格，因为装甲随船体、不能单独购买，属正常。
+
 ## [2026-11-13] shield-only-modules | AFMU/精炼厂工程说明并入模块页
 
 **操作类型**: wiki 结构整理
