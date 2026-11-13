@@ -545,10 +545,10 @@ Cocijo 的毁灭标志着 Titan 级别的存亡威胁结束。Frontier 宣布人
 | 暗轮                        | The Dark Wheel                  | 初代 Elite 中篇小说中的秘密组织                                                                                                 |
 | 超空间 / Witchspace         | Hyperspace / Witchspace         | 太空飞船的超光速跳跃维度                                                                                                        |
 | Quirium                     | Quirium                         | Faraway Jump 的专属高密度燃料——由 GalCop 独家制造，配方3174年随其解散永久丢失                                                   |
-| Faraway Jump                | Faraway Jump                    | 第二代超光速引擎（2800s–3174）——Quirium 驱动，秒级跳跃，依赖GalCop基础设施                                                      |
-| Type 2b                     | Type 2b Hyperdrive              | 第三代超光速引擎（3174–3297）——氢燃料，跳跃需数小时至数天，留下可追踪的云尾                                                     |
-| Frame Shift Drive (FSD)     | Frame Shift Drive               | 第四代引擎（3297–至今）——逆向工程自Thargoid船舰，首次融合超巡航与超空间跳跃                                                     |
-| SCO FSD                     | Supercruise Overcharge FSD      | 第五代引擎（3310–至今）——Achilles Aerospace 基于Titan Taranis残骸开发，超巡航可助推                                             |
+| Faraway Jump                | Faraway Jump                    | 第三代超光速引擎（2800s–3174）——Quirium 驱动，秒级跳跃，依赖GalCop基础设施                                                      |
+| Type 2b                     | Type 2b Hyperdrive              | 第四代超光速引擎（3174–3297）——氢燃料，跳跃需数小时至数天，留下可追踪的云尾                                                     |
+| Frame Shift Drive (FSD)     | Frame Shift Drive               | 第五代引擎（3297–至今）——逆向工程自Thargoid船舰，首次融合超巡航与超空间跳跃                                                     |
+| SCO FSD                     | Supercruise Overcharge FSD      | 第六代引擎（3310–至今）——Achilles Aerospace 基于Titan Taranis残骸开发，超巡航可助推                                             |
 | Li Qin Jao                  | Li Qin Jao                      | 早期超空间引擎发明者（22世纪中叶）——人类FTL旅行的奠基人                                                                         |
 | Achilles Aerospace          | Achilles Aerospace              | Achilles Corporation宇航部门——SCO FSD 开发者（3310），Alioth                                                                    |
 | 超巡航                      | Supercruise                     | FSD的系内FTL模式——压缩空间框架实现超光速，受Mass Lock影响                                                                       |
@@ -560,7 +560,7 @@ Cocijo 的毁灭标志着 Titan 级别的存亡威胁结束。Frontier 宣布人
 
 > 超光速旅行是人类星际文明的生命线。从最初笨拙的亚光速世代飞船到如今精准可靠的FSD，每一次技术跃迁都重塑了银河系的政治格局和人类的生存方式。本节追溯超光速引擎从22世纪至今的完整演进历程。
 
-### 世代零：亚光速时代（21世纪末 – 22世纪中）
+### 第一代：亚光速世代飞船（前FTL，21世纪末 – 22世纪中）
 
 在真正的超光速引擎诞生之前，人类唯一的星际旅行方式就是**世代飞船（Generation Ship）**。这些巨大的飞船以亚光速航行，船上的人繁衍数代才能到达目的地。
 
@@ -571,7 +571,7 @@ Cocijo 的毁灭标志着 Titan 级别的存亡威胁结束。Frontier 宣布人
 
 世代飞船时代暴露了一个残酷现实：**人类文明不可能依赖亚光速实现真正的星际扩张**。直到22世纪中叶，一位天才改变了这一切。
 
-### 第一代：早期超空间引擎（Early Hyperdrive）— 约2150s–2800s
+### 第二代：早期超空间引擎（Early Hyperdrive）— 约2150s–2800s
 
 超空间技术的原始突破发生在**22世纪中叶**，由工程师 **Li Qin Jao（李秦昭）** 领导的团队实现。这是人类历史上第一个能够将飞船推入超空间（当时俗称"witch-space"）的引擎。
 
@@ -583,7 +583,7 @@ Cocijo 的毁灭标志着 Titan 级别的存亡威胁结束。Frontier 宣布人
 
 **局限性**：此后数百年，超空间技术始终是精英阶层的特权。直到28世纪之前，大量平民仍被迫使用世代飞船，因为没有可负担的商业超空间引擎存在。这种技术垄断直到 **Galactic Cooperative（GalCop，银河合作社）** 的出现才被打破。
 
-### 第二代：Faraway Jump（Quirium 引擎）— 2800s–3174
+### 第三代：Faraway Jump（Quirium 引擎）— 2800s–3174
 
 **2800s**，首个**商业化超空间系统 Faraway Jump** 问世，开启了人类星际航行的黄金时代。
 
@@ -620,7 +620,7 @@ Faraway 时代孕育了"**witch-space**"（巫术空间）这一充满恐惧的�
 
 GalCop 崩溃危机引发了接下来一个多世纪的**技术倒退**——但也在黑暗中催生了下一场革命。
 
-### 第三代：Type 2b 超空间引擎 — 3174–3297
+### 第四代：Type 2b 超空间引擎 — 3174–3297
 
 在 Quirium 丢失后的约**120年真空期**中，数种替代方案竞争填补空白。**Type 2b** 最终成为最普及的型号，但它是一场明显的倒退。
 
@@ -634,7 +634,7 @@ GalCop 崩溃危机引发了接下来一个多世纪的**技术倒退**——但
 
 Type 2b 时代是人类超光速技术的**低谷期**。漫长的跳跃时间严重制约了贸易和军事部署速度，而云尾问题使得商船队对海盗的脆弱性攀升至历史顶点。但正是在这个黑暗时代，决定未来格局的秘密工作已经开始——在上锁的机库深处，联盟的工程师正在拆解异形飞船。
 
-### 第四代：Frame Shift Drive（FSD）— 3297–至今
+### 第五代：Frame Shift Drive（FSD）— 3297–至今
 
 Frame Shift Drive 是**人类历史上最伟大的技术革命之一**。它的诞生源于对**Thargoid 捕获船舰**的逆向工程——人类从天敌手中偷来了火种。
 
@@ -678,7 +678,7 @@ FSD 是首个融合两种工作模式的引擎——这也是"Frame Shift（时�
 
 **3304年**，工程师 **Ram Tah** 开发了 **Guardian FSD Booster（守护者FSD助推器）**——一种接入FSD的可选内部模块，利用守护者技术提供 **+4.0 ~ +10.5光年** 的固定跳跃加成。可与其他所有跳跃加成（工程改造、中子星超充、FSD注入）**叠加**。每艘飞船仅限安装一个。
 
-### 第五代：SCO FSD（超巡航过充FSD）— 3310–至今
+### 第六代：SCO FSD（超巡航过充FSD）— 3310–至今
 
 Thargoid 战争的惨烈催生了 FSD 家族的最新进化——这一次，同样从异形技术中窃取。
 

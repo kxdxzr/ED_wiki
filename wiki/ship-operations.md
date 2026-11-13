@@ -45,7 +45,7 @@ type: entity
 - **SCO优化飞船**（Mandalay、Cobra Mk V、Python Mk II、Type-8）大幅减少上述缺点
 - 超充能提供极高加速能力，可快速穿越星系内长距离
 - 所有现代飞船配置推荐均使用SCO引擎（但不使用超充能功能时优势为净正面）
-- SCO FSD 是第五代超光速引擎（逆向工程自 Titan Taranis 残骸）——完整演进史参见 [[fsd-technology]]
+- SCO FSD 是第六代超光速引擎（逆向工程自 Titan Taranis 残骸）——完整演进史参见 [[fsd-technology]]
 
 ## "超速制动"技巧
 

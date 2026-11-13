@@ -30,7 +30,7 @@ type: entity
 - **增加跳跃距离 (Increased Range)**: 最高优先级。G5改造 + 实验效果"Mass Manager（质量优化）"——优化FSD最优质量系数，等效增加跳跃距离。
 - **实验效果选择（旧 manifest 原文）**: G4 及以上 FSD 推荐 **Mass Manager**；G3 及以下推荐 **Deep Charge**。
 - FSD改造是新手最先应追求的改造
-- FSD 五代演进史（世代飞船→Faraway/Quirium→Type 2b→FSD→SCO FSD）详见 [[fsd-technology]]
+- FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）详见 [[fsd-technology]]
 
 ### 推进器 (Thrusters)
 - **肮脏驱动 (Dirty Drives)**: 大幅提高速度与机动性（轻微增加热负荷）

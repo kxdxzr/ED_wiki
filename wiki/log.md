@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-13] ftl-generation-count | FTL 世代计数统一为 FSD=第五代
+
+**操作类型**: 术语口径统一
+
+**修改文件**:
+- `raw/game_lore.md` — 第十三章“世代零：亚光速时代”改为“第一代：亚光速世代飞船（前FTL）”，后续各代顺延；术语表同步为 Faraway=第三代、Type 2b=第四代、FSD=第五代、SCO=第六代
+- `raw/glossary-zh-en.md` — §8 与 §22 的 FSD/SCO 词条改为第五/第六代；Faraway、Type 2b 顺延；早期超空间引擎改称“首个 FTL 引擎”（仍为第一个 FTL，但按整体世代为第二代）
+- `wiki/fsd-technology.md` — 世代表加入“第一代～第六代”编号，并注明计数从亚光速世代飞船起算
+- `wiki/ship-operations.md` — SCO FSD 由“第五代”改为“第六代”
+- `wiki/engineering.md`、`wiki/index.md` — “五代演进史”改为完整世代列表，避免与代次编号冲突
+
+**说明**: 采用“世代飞船=第一代”的口径，因此 FSD 为第五代、SCO FSD 为第六代。`wiki/log.md` 中旧记录保持原样，不回改历史日志。
+
 ## [2026-11-13] fsd-cn-name | FSD 中文译名统一为“时空系切换引擎”
 
 **操作类型**: 术语/译名统一
