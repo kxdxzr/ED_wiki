@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-13] mining-large-ana2 | 大型采矿船改为 Anaconda Mk II
+
+**操作类型**: wiki 内容修订（用户口径）
+
+**数据来源**: EDSY `raw/ship/AnacondaMkII.json`（硬点 1×C4 + 4×C3 + 2×C1、C8 配电、12 个可选内部、750 t 最大货舱、8 个功能挂载）；`raw/module/hmtl.json` 80339 Mining Volley Repeater（class 3，`reserved` 仅 18/38）；Fandom 补充（Odyssey、舰载机）
+
+**修改文件**:
+- `wiki/mining.md` — 新增“Anaconda Mk II（大型首选）”专节；总述改为大型船选 Ana2；按需求表新增大船行，Cutter 降为“传统大型激光”、Panther 标注“最大货舱但无 Volley Repeater”，旧 Anaconda 标注“旧型”
+- `wiki/ships.md` — 采矿船摘要加入 Ana2，Cutter/Panther 调整定位；新船表 Ana2 描述注明可装 Mining Volley Repeater
+- `wiki/index.md` — ships 摘要改为 T11/Ana2/Cutter/Python/AspX
+
+**说明**: Ana2 是唯一能装 Mining Volley Repeater 的大型船，750 t 货舱 + C8 配电 + SCO 优化，作为大型矿船优于 Cutter（512 t、无 Repeater）和 Panther（1,238 t、无 Repeater）。注意 Ana2 没有 T11 的 5A Mk II 采矿多用途无人机控制器，需用多台 3C 控制器补足。
+
 ## [2026-11-13] mining-ship-t11 | 采矿船推荐统一以 Type-11 Prospector 为首选
 
 **操作类型**: wiki 内容修订

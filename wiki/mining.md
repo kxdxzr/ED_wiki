@@ -38,7 +38,7 @@ BGS中，采矿活动属于贸易桶，可在当地产生影响力效应。参�
 
 ## 采矿船推荐
 
-> 当前版本的默认答案是 **Type-11 Prospector**。它是唯一为采矿专门设计的飞船，专属武器与无人机控制器通常让它的吨/小时效率高于通用船；只有需要单趟最大货量时才考虑 Cutter / Panther Clipper Mk II。
+> 当前版本的默认答案是 **Type-11 Prospector**。它是唯一为采矿专门设计的飞船，专属武器与无人机控制器通常让它的吨/小时效率高于通用船。需要大型船时选 **Anaconda Mk II**——它是唯一能装 Mining Volley Repeater 的大型船，750 t 货舱 + C8 配电 + SCO 优化；Cutter / Panther Clipper Mk II 仅在特定货量需求下考虑。
 
 ### Type-11 Prospector（首选）
 
@@ -60,17 +60,33 @@ BGS中，采矿活动属于贸易桶，可在当地产生影响力效应。参�
 
 **注意**：
 
-- 货舱上限约 288 t，单趟货量不如 Cutter / Panther Clipper Mk II；长时段批量刷同一种矿时，后者减少回站次数仍有价值。
+- 货舱上限约 288 t，单趟货量不如 Anaconda Mk II（750 t）/ Cutter / Panther Clipper Mk II；大型船减少回站次数，长时段批量刷同一种矿时仍有价值。
 - Odyssey 玩家可用信用币购买；非 Odyssey 玩家需用 ARX 解锁。
+
+### Anaconda Mk II（大型首选）
+
+| 项目 | 数据 |
+|:---|:---|
+| 价格 / 停机坪 | 384,958,850 Cr（含默认配置）/ 大型（需 Odyssey） |
+| 采矿硬点 | 1×C4 + 4×C3 + 2×C1（均可装采矿工具；Volley Repeater 用 C4/C3） |
+| 配电 | **C8**——可同时驱动多门采矿激光 |
+| 可选内部 | 12 个（8/7/7/6/5/5/5/4/4/3/2/1），含 1 个 C6 专用货舱 |
+| 最大货舱 | **750 t**（默认 208 t） |
+| 其他 | SCO 优化、8 个功能挂载、4 人船员、可载舰载机 |
+
+- 与 T11 同样能装 **Mining Volley Repeater**，但货舱约为 T11 的 2.6 倍，适合长时间单点开采、减少回站。
+- 没有 T11 的 5A Mk II 采矿多用途无人机控制器（14 架），需用多台 3C 采矿多用途控制器（每台 4 架）补足。
+- 船体大、转向慢，Haz RES 中不如中型船灵活；纯核心爆破仍优先 T11 / Python。
 
 ### 按需求选择
 
 | 飞船 | 定位 | 说明 |
 |:---|:---|:---|
 | **Type-11 Prospector** | **默认首选 / 全能** | 吨/小时通常最高；专属采矿模块；中型停机坪 |
-| Imperial Cutter | 单趟最大（激光） | 4 门采矿激光 + 512 t 货舱，需帝国军衔；船体笨重 |
-| Panther Clipper Mk II | 超大货舱 | 常见矿（如 Platinum）大批量开采时减少回站次数；转向笨重 |
-| Anaconda | 武装激光 / Haz RES | 跳跃好、无需军衔，可带武器自卫 |
+| **Anaconda Mk II** | **大型首选** | 750 t 货舱、C8 配电、同样能装 Mining Volley Repeater；需 Odyssey |
+| Imperial Cutter | 传统大型激光 | 4 门采矿激光 + 512 t 货舱，需帝国军衔；无 Volley Repeater |
+| Panther Clipper Mk II | 最大货舱 | 1,238 t 货舱，回站次数最少；无 Volley Repeater，转向笨重 |
+| Anaconda（旧型） | 武装激光 / Haz RES | 跳跃好、无需军衔，可带武器自卫 |
 | Python | 预算 / 纯核心 | 中型、灵活、便宜；核心爆破穿梭碎片方便 |
 | Type-8 | 核心爆破 | SCO 优化、灵活；C4 配电弱，不适合激光 |
 | Krait Mk II | 激光替代 | 与 Python 同级的中型平台 |

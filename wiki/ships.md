@@ -92,16 +92,18 @@ type: entity
 
 ## 采矿船
 
-> 完整对比与选船理由见 [[mining#采矿船推荐]]。当前默认首选是 **Type-11 Prospector**；只有需要单趟最大货量时才用 Cutter / Panther Clipper Mk II。
+> 完整对比与选船理由见 [[mining#采矿船推荐]]。当前默认首选是 **Type-11 Prospector**；大型船首选 **Anaconda Mk II**（750 t，同样能装 Mining Volley Repeater）。
 
 | 飞船               | 定位           | 特点                                                    |
 | ------------------ | -------------- | ------------------------------------------------------- |
 | Type-11 Prospector | **默认首选**   | 专属 Mining Volley Repeater + 14 架无人机控制器，吨/小时通常最高 |
-| Imperial Cutter    | 单趟最大（激光） | 512 t 货舱、4 门采矿激光，需帝国军衔                  |
+| Anaconda Mk II     | **大型首选**   | 750 t 货舱、C8 配电、SCO 优化，可装 Mining Volley Repeater |
+| Imperial Cutter    | 传统大型激光   | 512 t 货舱、4 门采矿激光，需帝国军衔；无 Volley Repeater |
+| Panther Clipper Mk II | 最大货舱    | 1,238 t 货舱；无 Volley Repeater，转向笨重             |
 | Python             | 预算 / 纯核心  | 中型灵活，核心爆破穿梭碎片方便                          |
 | Asp Explorer       | 入门           | 最低推荐采矿船，激光/核心均可                           |
 
-> 核心爆破不再强制小型船：Type-11 的机动性足以在碎块间收集；预算有限时 Python 仍是可靠的纯核心选择。Anaconda、Panther Clipper Mk II、Type-8、Krait Mk II、Type-9/10 等其余选项见 [[mining#采矿船推荐]]。
+> 核心爆破不再强制小型船：Type-11 的机动性足以在碎块间收集；预算有限时 Python 仍是可靠的纯核心选择。Anaconda（旧型）、Type-8、Krait Mk II、Type-9/10 等其余选项见 [[mining#采矿船推荐]]。
 
 ## 2024-2026 年新飞船
 
@@ -116,7 +118,7 @@ type: entity
 | **Type-11 Prospector**    | 专属采矿               | 中     | Mining Volley Repeater + 5A Mk II 采矿无人机控制器，当前首选矿船 |
 | **Caspian Explorer**      | 大型探索               | 大     | 中子星跳跃比其他所有船远50%                   |
 | **Lynx Highliner**        | 中型客运               | 中     | SCO优化、3个固定客舱位、无默认货舱            |
-| **Anaconda Mk II**        | 大型旗舰               | 大     | SCO优化、战机库、208T默认货舱、1341装甲       |
+| **Anaconda Mk II**        | 大型旗舰               | 大     | SCO优化、战机库、208T默认货舱、1341装甲，可装 Mining Volley Repeater（大型矿船首选） |
 
 ## 完整飞船属性参考
 
