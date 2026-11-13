@@ -15,6 +15,8 @@ type: entity
 
 ## Power Plant（cpp）— 42 个变体
 
+飞船发电厂（Power Plant，PP，玩家有时称发电机）和配电器（Power Distributor，PD）是不同模块。发电厂故障期间功率输出暂降至额定输出的 **40%**；完整度降至 **0%** 后，未故障时通常保持额定输出的 **50%**，但仍可能发生故障，故障期间降至 **40%**。这里比较的是发电厂额定输出功率，不是 PD 电容容量或充能率。来源：[ED PvE Combat Wiki — Power Priorities](https://sites.google.com/view/ed-pve-combat/outfitting/power-priorities)、[Elite Dangerous Wiki — Outfitting](https://elite-dangerous.fandom.com/wiki/Outfitting)。
+
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功率输出 (MW) | 散热效率 |
 |------|------|------|------|------|------|------|
 | Power Plant | 2 | E | 1,980 | 2.5 | 6.40 | 1.00 |
@@ -224,6 +226,16 @@ type: entity
 | Life Support | 8 | C | 4,359,900 | 160.0 | 1.00 | 600 |
 | Life Support | 8 | B | 10,899,770 | 256.0 | 1.10 | 900 |
 | Life Support | 8 | A | 27,249,400 | 160.0 | 1.20 | 1,500 |
+
+**工程与预改**
+
+生命维持没有专属蓝图，只能套用通用模块蓝图（Lightweight / Reinforced / Shielded）。常规只考虑 Lightweight，另外两条基本无意义：
+
+- **Lightweight（`misc_lw`，常用）**：G5 质量 **−85%**、完整性 −50%。收益随级别放大：Class 1 D 只有 0.5 t（几乎没差别），Class 8 D 有 64 t（压完约省 54 t）。完整性下降无所谓——生命维持极少被打坏。
+- **Reinforced（`misc_rf`）/ Shielded（`misc_sh`）**：G5 完整性都是 +300%，代价分别是**质量 +150%** / **功耗 +100%**。只有生命维持被打坏才会进入缺氧倒计时，实战中极少发生，堆完整性纯亏——**不改**。
+- **G5 获取**：只有 Colonia 的 **Etienne Dorn** 提供 G5；Bubble 内最高 G4（Lori Jameson）。多数配置用 G4 或不改即可。
+
+**结论**：Lightweight（能 G4 就 G4）或者干脆不改；不要用 Reinforced / Shielded。
 
 ## Power Distributor（cpd）— 48 个变体
 

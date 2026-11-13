@@ -91,7 +91,7 @@ type: entity
 |------|----------|----------|----------|
 | 发电厂 (Power Plant) | Overcharged | 需要压热：Armoured；低温船：Low Emissions | 一般 Thermal Spread（散热）或 Stripped Down（降重）；缺电：Monstered |
 | 传感器 (Sensors) | 战斗船：D 级 + Long Range | 探索船：D 级 + Lightweight | — |
-| 生命维持 (Life Support) | 探索船：Lightweight | 战斗船：Lightweight 或不改造 | — |
+| 生命维持 (Life Support) | Lightweight（或干脆不改） | 大级别 D 级压质量收益更明显；Reinforced / Shielded 无意义。详见 [[modules-core]] 的 Life Support 段 | — |
 | 装甲 (Armour) | Heavy Duty | — | Deep Plating |
 
 ### 其他 Optional 内部模块（用户口径，2026-11-10）

@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-13] life-support-engineering | 生命维持工程说明并入模块页
+
+**操作类型**: wiki 结构整理 + 工程说明
+
+**数据来源**: EDSY 蓝图 `misc_lw` / `misc_rf` / `misc_sh` 数值；`wiki/modules-core.md` 的 Life Support stock 表
+
+**修改文件**:
+- `wiki/modules-core.md` — Life Support 段补工程说明：Lightweight 常用（G5 质量 −85% / 完整性 −50%），Reinforced / Shielded 堆完整性无意义；G5 仅 Colonia 的 Etienne Dorn
+- `wiki/engineering.md` — 生命维持推荐行改为“Lightweight 或干脆不改”，并指向模块页
+
+**说明**: 延续 2026-11-12 的写法：模块只有通用蓝图、且实际只有一种合理选择时，工程说明并入模块页，工程页只保留结论与链接。
+
 ## [2026-11-12] fuel-scoop-alias | 补充“油勺”= Fuel Scoop 社区简称
 
 **操作类型**: 术语补充
