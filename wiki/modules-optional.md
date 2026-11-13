@@ -165,6 +165,10 @@ type: entity
 | Auto Field-Maintenance Unit | 8 | B | 16,529,940 | 3.45 | 12,000 | 0.023 |
 | Auto Field-Maintenance Unit | 8 | A | 49,589,820 | 4.20 | 11,000 | 0.028 |
 
+**工程与预改**
+
+AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%，代价是**功耗翻倍**（8A 从 4.20 → 8.40 MW）。AFMU 极少被直接打坏，完整性收益很小，功耗翻倍反而挤占发电余量——**通常不改**；真要保 AFMU，优先靠 MRP 而不是工程。
+
 ## Guardian Shield Reinforcement（isrp）— 10 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 护盾强化 |
@@ -373,6 +377,10 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Refinery | 4 | C | 500,090 | 0.41 | 7 |
 | Refinery | 4 | B | 1,500,280 | 0.49 | 9 |
 | Refinery | 4 | A | 4,500,850 | 0.57 | 10 |
+
+**工程与预改**
+
+精炼厂同样只有通用 Shielded（`misc_sh`）：G5 完整性 +300%、功耗 +100%。精炼厂几乎不会被打坏，多出来的完整性没有实战价值，反而占电——**不改**。
 
 ## Frame Shift Drive Interdictor（ifsdi）— 20 个变体
 

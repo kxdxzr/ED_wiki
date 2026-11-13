@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-13] shield-only-modules | AFMU/精炼厂工程说明并入模块页
+
+**操作类型**: wiki 结构整理
+
+**修改文件**:
+- `wiki/modules-optional.md` — AFMU、Refinery 段各补一句：唯一蓝图 Shielded（G5 完整性 +300%、功耗翻倍），无实战价值，不改
+- `wiki/engineering.md` — “FSD 拦截器 / AFMU / 精炼厂 / MRP”行的说明改为引用模块页
+
+**说明**: 与 DSS / 燃料勺 / 生命维持同一写法：单一且无意义的蓝图直接在模块段给出结论，不再单独列工程条目。
+
 ## [2026-11-13] life-support-engineering | 生命维持工程说明并入模块页
 
 **操作类型**: wiki 结构整理 + 工程说明
