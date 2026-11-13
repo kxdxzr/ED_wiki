@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-13] fsd-cn-name | FSD 中文译名统一为“时空系切换引擎”
+
+**操作类型**: 术语/译名统一
+
+**修改文件**:
+- `raw/glossary-zh-en.md` — FSD 两条词条（§8 速查、§22 技术史）由“空间折叠引擎”改为“时空系切换引擎”
+- `wiki/fsd-technology.md` — 概述与命名说明改用“时空系切换引擎 / 时空系切换”
+- `raw/game_lore.md` — 第十三章 FSD 命名说明同步
+- `wiki/abbreviations.md` — 新增 FSD 词条，标注中文名与相关页面
+- `.stashed_ideas/translation-high-low-wake.md` — 尾流扫描仪草案同步（Frame Shift → 时空系切换）
+
+**说明**: 仅改中文译名，英文原名 Frame Shift Drive 和缩写 FSD 不变；`audit/glossary-audit-2026-07-31.md` 为历史审计记录，保留原样。
+
 ## [2026-11-13] ship-prices | 飞船全量表补价格列
 
 **操作类型**: wiki 数据表补充

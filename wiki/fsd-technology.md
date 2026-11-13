@@ -7,9 +7,9 @@ type: entity
 
 ## 概述
 
-Frame Shift Drive（FSD，框架位移引擎）是人类当前使用的第五代超光速引擎——逆向工程自捕获的 Thargoid 船舰技术。本页面覆盖 FSD 的技术演进史、工作模式和游戏机制，工程改造详情参见 [[engineering]]。
+Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五代超光速引擎——逆向工程自捕获的 Thargoid 船舰技术。本页面覆盖 FSD 的技术演进史、工作模式和游戏机制，工程改造详情参见 [[engineering]]。
 
-> FSD 是首个融合**星系内超光速航行（超巡航/Supercruise）**和**跨星系跳跃（超空间跳跃/Hyperspace Jump）**两种工作模式的引擎。"Frame Shift（框架位移）"之名正是来源于其双重空间框架操作原理。
+> FSD 是首个融合**星系内超光速航行（超巡航/Supercruise）**和**跨星系跳跃（超空间跳跃/Hyperspace Jump）**两种工作模式的引擎。"Frame Shift（时空系切换）"之名正是来源于它在星系参考系与超空间两套时空系之间切换的工作方式。
 
 ## 超光速引擎世代概览
 

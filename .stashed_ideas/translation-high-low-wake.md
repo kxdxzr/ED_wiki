@@ -55,7 +55,7 @@ High Wake / Low Wake 在游戏中有两层含义：
 | Low Wake（动作） | 低跳 | 同上 |
 | High Wake Signature | 高跳尾流（信号） | 可省略"信号" |
 | Low Wake Signature | 低跳尾流（信号） | 同上 |
-| Frame Shift Wake Scanner | 框架位移尾流扫描仪 | 或简称"尾流扫描仪" |
+| Frame Shift Wake Scanner | 时空系切换尾流扫描仪 | 或简称"尾流扫描仪" |
 
 ## 实施要点
 
