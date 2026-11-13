@@ -25,7 +25,7 @@ date: 2026-11-12
 | [[strong-weak-links]] | 强链与弱链机制——设施如何影响市场经济的核心机制，强链修正值、港口嵌套策略 |
 | [[system-states]] | 星系状态系统——25+种经济/治安/冲突/事件状态的触发、持续时间与影响；状态操纵指南、冲突规则表 |
 | [[factions]] | 派系系统——PMF、NPC派系、声望、影响力、资产与控制、政府类型与道德分类；常见/知名派系与组织（Pilots Federation、The Dark Wheel、Sirius、Core Dynamics、Faulcon DeLacy、Lakon、Gutamaya、Azimuth、Nova Paresa、Aegis 等） |
-| [[ships]] | 飞船与配置推荐——运输船、战斗船、探索船、采矿船的 BGS 和殖民用途；含 EDSY 2026-10-21 全量 49 艘属性表（价格/默认配置/最大货舱/最远-满载跳跃）、11 艘 SCO 优化船说明，以及轻装竞速配置的满魔改极速/助推参考表（G5 Dirty + Drag，标注质量上限） |
+| [[ships]] | 飞船与配置推荐——运输船、战斗船、探索船、采矿船的 BGS 和殖民用途；采矿船仅保留 T11/Cutter/Python/AspX 摘要，完整对比见 [[mining]]；含 EDSY 2026-10-21 全量 49 艘属性表（价格/默认配置/最大货舱/最远-满载跳跃）、11 艘 SCO 优化船说明，以及轻装竞速配置的满魔改极速/助推参考表（G5 Dirty + Drag，标注质量上限） |
 | [[modules]] | 飞船模块目录——965 个变体 / 68 个类型；核心内部、可选内部、功能挂载、武器四类，含价格/质量/功耗/关键数值；新增 Mk II 变体索引（28 个型号、专属飞船与命名差异）、武器伤害类型/衰减/弹速与模块机制补充；DSS 段含 stock / 常规 G5 / 预改 V1 / Merc Long Range 对比（V1 探针 40，常规 G5 30）；Bulkheads 段含 49 艘船各型号装甲价格表（随船体定价） |
 | [[population]] | 人口系统——人口增长公式、渐近人口、生产系数的影响 |
 | [[security]] | 治安系统——安全值、治安滑块、星系安全等级、ATR先进战术反应部队、恶名度机制、无政府主义派系特殊治安 |
@@ -49,7 +49,7 @@ date: 2026-11-12
 | [[engineering]] | 工程改造——25位飞船工程师+13位地面工程师、材料系统、G1-G5改造等级、实验效果、各武器魔改推荐（用户口径 2026-11-10）、核心组件/装甲推荐（发电厂、传感器、生命维持、装甲，用户口径）、护盾电池/增强器推荐（用户口径）、Optional 内部模块推荐（DSS/燃料勺/HRP/无人机控制器，用户口径）、Utility 推荐（Chaff/Heat Sink/Point Defence，用户口径）、Odyssey 套装/武器改装推荐图（关键词：地面装备）、Multi-Cannon Overcharged/Short Range 同级伤害加成对照（OC G1-G2略高、SRB G3-G5略高；EDSY 2026-10-21）、Fragment Cannon Double Screaming（红币 Merc 预改造 / 社区称“尖叫喷”，用户口径高爆发）；完整蓝图见 [[engineering-blueprints]]、实验效果见 [[engineering-experimental]] |
 | [[engineering-blueprints]] | 工程蓝图全表——87 条蓝图（62 常规 + 6 Merc + 14 预改造 + 4 装饰 + 1 不完整）的 G1-G5 属性修正与每次 roll 材料；含 MC Rapid Phase Merc 预改造、Fragment Cannon Double Screaming 与 MC 旧数据差异说明 |
 | [[engineering-experimental]] | 实验效果全表——86 条按适用模块分组，含属性修正、安装材料与适用武器；武器效果的触发条件、时长与叠加规则补充 |
-| [[mining]] | 采矿——激光采矿与核心爆破、托瓦尔型采矿激光、采矿船配置、与BGS贸易桶的关系 |
+| [[mining]] | 采矿——激光采矿与核心爆破、托瓦尔型采矿激光、**采矿船推荐（Type-11 Prospector 为首选）**、与BGS贸易桶的关系 |
 | [[commodities-and-materials]] | 商品与材料总览——404 种商品（261 标准 + 143 稀有）、146 种工程材料；含类型/等级/用途/来源与 BGS/贸易/工程交叉索引 |
 | [[commodities]] | 标准商品目录——261 种标准商品，按 15 个类型分组，含 GAP、生产/消费经济、英文原文与游戏内中文描述 |
 | [[rare-commodities]] | 稀有商品目录——143 种稀有商品，含中文译名、已知销售点、GAP 与英文背景描述 |

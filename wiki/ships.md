@@ -16,10 +16,10 @@ type: entity
 | 1    | **Sidewinder**                   | 0 (初始)          | 教程、数据快递     | 熟悉基础操作                                       |
 | 2    | **Cobra Mk III**                 | ~5M (D级挖矿配置) | 核心爆破采矿       | 首个"像样的飞船"；一次好矿即回本                   |
 | 3    | **Asp Explorer**                 | ~6.6M (基础)      | 激光采矿/探索/通勤 | 两次核心矿石即可购入；首个多用途平台               |
-| 4    | **Python**                       | ~57M              | 中停机坪万能船     | 最佳核心采矿船+全能BGS任务船                       |
+| 4    | **Python**                       | ~57M              | 中停机坪万能船     | 经典核心采矿船+全能BGS任务船                       |
 | 5    | **Anaconda / Cutter / Corvette** | 146M+             | 终局大型船         | 需军衔(Cutter=帝国公爵, Corvette=联邦Rear Admiral) |
 
-> 核心采矿在小型船中即可高效运行(Adder→Cobra→Asp)。激光采矿在 Asp 以上开始有利可图。贸易和客运推荐 Type-6→Type-8→Type-9→Cutter 路线。探索推荐 Cobra→AspX→Krait Phantom→Mandalay(最远跳跃)。参见 [[mining]]、[[engineering]]、[[fsd-technology]]、[[factions#海军军衔-Naval-Rank]]。
+> 核心采矿在小型船中即可高效运行(Adder→Cobra→Asp)，之后可直接升级 Type-11 Prospector；激光采矿在 Asp 以上开始有利可图。贸易和客运推荐 Type-6→Type-8→Type-9→Cutter 路线。探索推荐 Cobra→AspX→Krait Phantom→Mandalay(最远跳跃)。参见 [[mining]]、[[engineering]]、[[fsd-technology]]、[[factions#海军军衔-Naval-Rank]]。
 
 ## 殖民运输船
 
@@ -92,18 +92,16 @@ type: entity
 
 ## 采矿船
 
-采矿是BGS中的贸易桶活动。以下配置来自 r/EliteMiners 社区推荐：
+> 完整对比与选船理由见 [[mining#采矿船推荐]]。当前默认首选是 **Type-11 Prospector**；只有需要单趟最大货量时才用 Cutter / Panther Clipper Mk II。
 
-| 飞船               | 角色           | 特点                                  |
-| ------------------ | -------------- | ------------------------------------- |
-| Python             | 全能矿工       | 灵活穿梭于破碎小行星碎片间            |
-| Type 8             | 核心爆破       | SCO优化、极灵活——不适合激光（配电弱） |
-| Cutter             | 激光矿工       | 大容量专业采矿——**激光之王**          |
-| Anaconda           | 危险资源点矿工 | 可武装采矿                            |
-| Type 10            | 危险资源点矿工 | 重装防御采矿                          |
-| Type-11 Prospector | 专属采矿       | 独特采矿产出模块、中型停机坪          |
+| 飞船               | 定位           | 特点                                                    |
+| ------------------ | -------------- | ------------------------------------------------------- |
+| Type-11 Prospector | **默认首选**   | 专属 Mining Volley Repeater + 14 架无人机控制器，吨/小时通常最高 |
+| Imperial Cutter    | 单趟最大（激光） | 512 t 货舱、4 门采矿激光，需帝国军衔                  |
+| Python             | 预算 / 纯核心  | 中型灵活，核心爆破穿梭碎片方便                          |
+| Asp Explorer       | 入门           | 最低推荐采矿船，激光/核心均可                           |
 
-> 深空核心爆破采矿推荐 Python——只有小型灵活飞船才能在炸碎的核心小行星碎片间高效收集。
+> 核心爆破不再强制小型船：Type-11 的机动性足以在碎块间收集；预算有限时 Python 仍是可靠的纯核心选择。Anaconda、Panther Clipper Mk II、Type-8、Krait Mk II、Type-9/10 等其余选项见 [[mining#采矿船推荐]]。
 
 ## 2024-2026 年新飞船
 
@@ -115,7 +113,7 @@ type: entity
 | **Cobra Mk V**            | 小型多功能             | 小     | 最佳Cobra——极佳座舱视野                       |
 | **Corsair**               | Gutamaya中型多功能     | 中     | SCO优化——很多人期待的"Python Mk II应有的样子" |
 | **Panther Clipper Mk II** | 巨型货船               | 大     | Lakon Type-9的大哥(~1,238t改造后)             |
-| **Type-11 Prospector**    | 专属采矿               | 中     | 独特采矿模块、SLF舱位                         |
+| **Type-11 Prospector**    | 专属采矿               | 中     | Mining Volley Repeater + 5A Mk II 采矿无人机控制器，当前首选矿船 |
 | **Caspian Explorer**      | 大型探索               | 大     | 中子星跳跃比其他所有船远50%                   |
 | **Lynx Highliner**        | 中型客运               | 中     | SCO优化、3个固定客舱位、无默认货舱            |
 | **Anaconda Mk II**        | 大型旗舰               | 大     | SCO优化、战机库、208T默认货舱、1341装甲       |

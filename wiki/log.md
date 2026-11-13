@@ -5,6 +5,24 @@ type: log
 
 # 操作日志
 
+## [2026-11-13] mining-ship-t11 | 采矿船推荐统一以 Type-11 Prospector 为首选
+
+**操作类型**: wiki 内容修订
+
+**数据来源**: EDSY 舰船数据（Type-11 硬点/配电/内部槽，Last-Modified 2026-11-11）；SiriusCorp《Laser Mining Guide - Platinum Meta》（2026-01）、Pilots Trade Network Mining Builds、NEWP Mining Guide（2026）
+
+**修改文件**:
+- `wiki/mining.md` — 原“采矿船配置”与“采矿船详细推荐”两张表合并为“采矿船推荐”：新增 Type-11 Prospector 专节（价格、采矿硬点、C7 配电、12 个可选内部、288 t 货舱、Mining Volley Repeater 与 5A Mk II 采矿无人机控制器），并按需求列出 Cutter/Panther/Anaconda/Python/Type-8/Krait Mk II/AspX/Type-9/Type-10；核心爆破“最佳飞船”改为 Type-11，Python 降为预算/纯核心选项
+- `wiki/ships.md` — 采矿船表压缩为 T11/Cutter/Python/AspX 四行摘要，并指向 [[mining#采矿船推荐]]；新手路径与 2024-2026 新船表同步 T11 描述
+- `wiki/index.md` — ships 与 mining 摘要注明采矿船推荐以 mining 为准、T11 为首选
+
+**说明**: 旧推荐仍以 Cutter 为“激光之王”、Python 为“最佳核心采矿船”，未反映 Type-11 的专属采矿武器与 14 架无人机控制器带来的吨/小时优势。现统一为单一权威表，其他页面只保留摘要，避免多处口径漂移。
+
+**来源**:
+- https://siriuscorp.cc/guides/laser-mining.html
+- https://pilotstradenetwork.com/ship-builds/mining
+- https://newp.io/mining
+
 ## [2026-11-13] bulkhead-prices | 补各船装甲价格表
 
 **操作类型**: wiki 数据补充
