@@ -49,6 +49,12 @@
 7. Sensors
 8. Fuel Tank
 
+## 装甲价格
+
+- `_bulkheads.json` — 49 艘船的五种 Bulkheads 价格（Lightweight / Reinforced / Military / Mirrored / Reactive），提取自 EDSY `eddb.js`（Last-Modified 2026-11-11）。
+- 装甲与船体绑定，同一型号在不同船上价格不同；`lightweight` 为随船默认（0 Cr），其余为整件购入价。
+- Anaconda Mk II 与 Caspian Explorer 使用 Mk II Ablative 系列，`reinforced`/`military`/`mirrored`/`reactive` 取该系列对应等级；`ablativeLightweight` 为付费的 Mk II Ablative Lightweight Alloy。
+
 ## Fandom 描述性补充
 
 - `_fandom_supplement.json` — 49 艘船的制造商、生产年份、尺寸、座位数、资料片要求、SCO 优化、游戏内描述等描述性字段。

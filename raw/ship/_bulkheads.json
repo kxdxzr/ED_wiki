@@ -1,0 +1,492 @@
+[
+ {
+  "name": "Sidewinder",
+  "fdname": "SideWinder",
+  "lightweight": 0,
+  "reinforced": 25600,
+  "military": 80320,
+  "mirrored": 132060,
+  "reactive": 139420,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Eagle",
+  "fdname": "Eagle",
+  "lightweight": 0,
+  "reinforced": 26880,
+  "military": 90050,
+  "mirrored": 140090,
+  "reactive": 150390,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Hauler",
+  "fdname": "Hauler",
+  "lightweight": 0,
+  "reinforced": 42180,
+  "military": 185050,
+  "mirrored": 270300,
+  "reactive": 282420,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Adder",
+  "fdname": "Adder",
+  "lightweight": 0,
+  "reinforced": 35120,
+  "military": 79030,
+  "mirrored": 186770,
+  "reactive": 206960,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Imperial Eagle",
+  "fdname": "Empire_Eagle",
+  "lightweight": 0,
+  "reinforced": 66500,
+  "military": 222760,
+  "mirrored": 346550,
+  "reactive": 372040,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Viper Mk III",
+  "fdname": "Viper",
+  "lightweight": 0,
+  "reinforced": 57170,
+  "military": 128640,
+  "mirrored": 304010,
+  "reactive": 336890,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Cobra Mk III",
+  "fdname": "CobraMkIII",
+  "lightweight": 0,
+  "reinforced": 151890,
+  "military": 341750,
+  "mirrored": 797410,
+  "reactive": 895000,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Viper Mk IV",
+  "fdname": "Viper_MkIV",
+  "lightweight": 0,
+  "reinforced": 175180,
+  "military": 394140,
+  "mirrored": 931480,
+  "reactive": 1032200,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Diamondback Scout",
+  "fdname": "DiamondBack",
+  "lightweight": 0,
+  "reinforced": 225730,
+  "military": 507900,
+  "mirrored": 1185090,
+  "reactive": 1330120,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Cobra Mk IV",
+  "fdname": "CobraMkIV",
+  "lightweight": 0,
+  "reinforced": 305890,
+  "military": 688250,
+  "mirrored": 1605910,
+  "reactive": 1802440,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Dolphin",
+  "fdname": "Dolphin",
+  "lightweight": 0,
+  "reinforced": 534940,
+  "military": 1203600,
+  "mirrored": 2808390,
+  "reactive": 3152080,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Cobra Mk V",
+  "fdname": "CobraMkV",
+  "lightweight": 0,
+  "reinforced": 795785,
+  "military": 1790515,
+  "mirrored": 4177867,
+  "reactive": 4689158,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Diamondback Explorer",
+  "fdname": "DiamondBackXL",
+  "lightweight": 0,
+  "reinforced": 757910,
+  "military": 1705290,
+  "mirrored": 3979000,
+  "reactive": 4465950,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Imperial Courier",
+  "fdname": "Empire_Courier",
+  "lightweight": 0,
+  "reinforced": 1017170,
+  "military": 2288640,
+  "mirrored": 5408810,
+  "reactive": 5993690,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Vulture",
+  "fdname": "Vulture",
+  "lightweight": 0,
+  "reinforced": 1970250,
+  "military": 4433050,
+  "mirrored": 10476780,
+  "reactive": 11609670,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Kestrel Mk II",
+  "fdname": "SmallCombat01_NX",
+  "lightweight": 0,
+  "reinforced": 5709530,
+  "military": 12846440,
+  "mirrored": 30360410,
+  "reactive": 33643390,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Type-6 Transporter",
+  "fdname": "Type6",
+  "lightweight": 0,
+  "reinforced": 418380,
+  "military": 941350,
+  "mirrored": 2224730,
+  "reactive": 2465290,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Keelback",
+  "fdname": "Independant_Trader",
+  "lightweight": 0,
+  "reinforced": 1250460,
+  "military": 2813540,
+  "mirrored": 6649330,
+  "reactive": 7368340,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Asp Scout",
+  "fdname": "Asp_Scout",
+  "lightweight": 0,
+  "reinforced": 1584460,
+  "military": 3565040,
+  "mirrored": 8425380,
+  "reactive": 9336440,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Asp Explorer",
+  "fdname": "Asp",
+  "lightweight": 0,
+  "reinforced": 2664460,
+  "military": 5995040,
+  "mirrored": 14168270,
+  "reactive": 15700340,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Federal Dropship",
+  "fdname": "Federation_Dropship",
+  "lightweight": 0,
+  "reinforced": 5725680,
+  "military": 12882780,
+  "mirrored": 30446310,
+  "reactive": 33738580,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Mandalay",
+  "fdname": "Mandalay",
+  "lightweight": 0,
+  "reinforced": 7055690,
+  "military": 15875300,
+  "mirrored": 37518620,
+  "reactive": 41575640,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Alliance Chieftain",
+  "fdname": "TypeX",
+  "lightweight": 0,
+  "reinforced": 7752900,
+  "military": 17444030,
+  "mirrored": 41226050,
+  "reactive": 45683980,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Federal Assault Ship",
+  "fdname": "Federation_Dropship_MkII",
+  "lightweight": 0,
+  "reinforced": 7925680,
+  "military": 17832780,
+  "mirrored": 42144810,
+  "reactive": 46702080,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Alliance Crusader",
+  "fdname": "TypeX_2",
+  "lightweight": 0,
+  "reinforced": 9146540,
+  "military": 20579710,
+  "mirrored": 48636710,
+  "reactive": 53895970,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Alliance Challenger",
+  "fdname": "TypeX_3",
+  "lightweight": 0,
+  "reinforced": 6803170,
+  "military": 15307130,
+  "mirrored": 36175860,
+  "reactive": 40087680,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Federal Gunship",
+  "fdname": "Federation_Gunship",
+  "lightweight": 0,
+  "reinforced": 14325690,
+  "military": 32232790,
+  "mirrored": 76176810,
+  "reactive": 84414090,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Krait Phantom",
+  "fdname": "Krait_Light",
+  "lightweight": 0,
+  "reinforced": 14988900,
+  "military": 33725030,
+  "mirrored": 79703480,
+  "reactive": 88322100,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Type-8 Transporter",
+  "fdname": "Type8",
+  "lightweight": 0,
+  "reinforced": 15381590,
+  "military": 34608570,
+  "mirrored": 81791590,
+  "reactive": 90636000,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Krait Mk II",
+  "fdname": "Krait_MkII",
+  "lightweight": 0,
+  "reinforced": 18325680,
+  "military": 41232790,
+  "mirrored": 97446810,
+  "reactive": 107984080,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Fer-de-Lance",
+  "fdname": "FerDeLance",
+  "lightweight": 0,
+  "reinforced": 20626820,
+  "military": 46410340,
+  "mirrored": 109683100,
+  "reactive": 121543510,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Python",
+  "fdname": "Python",
+  "lightweight": 0,
+  "reinforced": 22791270,
+  "military": 51280360,
+  "mirrored": 121192590,
+  "reactive": 134297570,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Mamba",
+  "fdname": "Mamba",
+  "lightweight": 0,
+  "reinforced": 20626820,
+  "military": 46410340,
+  "mirrored": 109683090,
+  "reactive": 121543510,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Python Mk II",
+  "fdname": "Python_NX",
+  "lightweight": 0,
+  "reinforced": 27010944,
+  "military": 60774623,
+  "mirrored": 143630693,
+  "reactive": 159161986,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Type-11 Prospector",
+  "fdname": "LakonMiner",
+  "lightweight": 0,
+  "reinforced": 27144740,
+  "military": 61075670,
+  "mirrored": 144342150,
+  "reactive": 159950380,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Lynx Highliner",
+  "fdname": "MediumTransport01",
+  "lightweight": 0,
+  "reinforced": 27715790,
+  "military": 62360520,
+  "mirrored": 147378700,
+  "reactive": 163315270,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Corsair",
+  "fdname": "Corsair",
+  "lightweight": 0,
+  "reinforced": 31721900,
+  "military": 71374270,
+  "mirrored": 166539970,
+  "reactive": 186921290,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Type-7 Transporter",
+  "fdname": "Type7",
+  "lightweight": 0,
+  "reinforced": 6988900,
+  "military": 15725030,
+  "mirrored": 37163480,
+  "reactive": 41182100,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Imperial Clipper",
+  "fdname": "Empire_Trader",
+  "lightweight": 0,
+  "reinforced": 8918340,
+  "military": 20066270,
+  "mirrored": 47423290,
+  "reactive": 52551340,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Orca",
+  "fdname": "Orca",
+  "lightweight": 0,
+  "reinforced": 19415960,
+  "military": 43685900,
+  "mirrored": 103244340,
+  "reactive": 114408510,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Type-9 Heavy",
+  "fdname": "Type9",
+  "lightweight": 0,
+  "reinforced": 30622340,
+  "military": 68900260,
+  "mirrored": 162834280,
+  "reactive": 180442120,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Beluga Liner",
+  "fdname": "BelugaLiner",
+  "lightweight": 0,
+  "reinforced": 33813120,
+  "military": 76079500,
+  "mirrored": 179801200,
+  "reactive": 199243730,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Type-10 Defender",
+  "fdname": "Type9_Military",
+  "lightweight": 0,
+  "reinforced": 49902130,
+  "military": 112279810,
+  "mirrored": 265354610,
+  "reactive": 294048340,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Anaconda",
+  "fdname": "Anaconda",
+  "lightweight": 0,
+  "reinforced": 58787780,
+  "military": 132272510,
+  "mirrored": 312604020,
+  "reactive": 346407000,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Federal Corvette",
+  "fdname": "Federation_Corvette",
+  "lightweight": 0,
+  "reinforced": 75187780,
+  "military": 169172510,
+  "mirrored": 399811020,
+  "reactive": 443044000,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Caspian Explorer",
+  "fdname": "Explorer_NX",
+  "lightweight": 0,
+  "reinforced": 77944520,
+  "military": 175375160,
+  "mirrored": 414469960,
+  "reactive": 459288060,
+  "ablativeLightweight": 9743070
+ },
+ {
+  "name": "Imperial Cutter",
+  "fdname": "Cutter",
+  "lightweight": 0,
+  "reinforced": 83587780,
+  "military": 188072510,
+  "mirrored": 444478020,
+  "reactive": 492541000,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Panther Clipper Mk II",
+  "fdname": "PantherMkII",
+  "lightweight": 0,
+  "reinforced": 120539430,
+  "military": 271213730,
+  "mirrored": 632832030,
+  "reactive": 710278610,
+  "ablativeLightweight": null
+ },
+ {
+  "name": "Anaconda Mk II",
+  "fdname": "AnacondaMkII",
+  "lightweight": 0,
+  "reinforced": 153983540,
+  "military": 346462970,
+  "mirrored": 818807470,
+  "reactive": 907348010,
+  "ablativeLightweight": 19247940
+ }
+]

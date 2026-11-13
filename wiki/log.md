@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-11-13] bulkhead-prices | 补各船装甲价格表
+
+**操作类型**: wiki 数据补充
+
+**数据来源**: EDSY `eddb.js`（Last-Modified 2026-11-11）中各船的 `module` 装甲条目；旧 47 艘取 `40122/40113/40114/40115`，Anaconda Mk II 与 Caspian Explorer 取 Mk II Ablative 系列 `40127/40118/40119/40110`
+
+**修改文件**:
+- `raw/ship/_bulkheads.json` — 新增 49 艘船 × 5 种装甲价格（Lightweight / Reinforced / Military / Mirrored / Reactive）
+- `raw/ship/README.md` — 补充该文件的字段与来源说明
+- `wiki/modules-core.md` — Bulkheads 段新增“各船装甲价格”表（49 行），说明轻量合金随船 0 Cr、价格未计折扣/折抵，以及两艘新船的 Mk II Ablative 特例
+- `wiki/index.md` — modules 摘要注明含各船装甲价格
+
+**说明**: 装甲与船体绑定，同型号装甲在不同船上价格不同，因此不在 10 变体总表中放单一价格列，而是单独列各船价格。
+
 ## [2026-11-13] ftl-generation-count | FTL 世代计数统一为 FSD=第五代
 
 **操作类型**: 术语口径统一
