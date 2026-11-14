@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-14] ship-commentary-player | 收录玩家口径的 12 艘舰船点评
+
+**操作类型**: wiki 内容补充（玩家口径）
+
+**修改文件**:
+- `wiki/ships.md` — 新增“其他舰船点评”，按小型/中型/大型收录 Imperial Eagle、Viper Mk III、Hauler、Cobra Mk IV、Kestrel Mk II、Imperial Courier、Type-6、Keelback、Krait Mk II、Fer-de-Lance、Type-7、Type-10 Defender 的玩家点评
+- `wiki/index.md` — ships 摘要注明含玩家口径的补充点评
+
+**说明**: 点评内容由玩家提供，仅做措辞整理，不替代上方按角色划分的首选表。剩余 15 艘（Eagle、Adder、Viper Mk IV、Diamondback Scout/Explorer、Asp Scout、Federal Dropship/Assault Ship/Gunship、Alliance Crusader/Challenger、Mamba、Imperial Clipper、Orca、Beluga）暂无点评。
+
 ## [2026-11-13] mining-large-ana2 | 大型采矿船改为 Anaconda Mk II
 
 **操作类型**: wiki 内容修订（用户口径）
