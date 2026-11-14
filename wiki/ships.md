@@ -119,6 +119,7 @@ type: entity
 | Cobra Mk IV | 限定多用途 | 老玩家的证明。 |
 | Kestrel Mk II | 小型战斗机 | 新时代最优秀的小战斗船，但机动性过高，不适合萌新。 |
 | Imperial Courier | 高速多用途 | 高速配置下仍能携带一定设备。 |
+| Diamondback Explorer | 探索 | 上一个时代的优秀探索船，可作为相对廉价的 Mandalay 替代。 |
 
 ### 中型
 

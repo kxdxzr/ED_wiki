@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-14] ship-commentary-dbx | 补充 Diamondback Explorer 玩家点评
+
+**操作类型**: wiki 内容补充（玩家口径）
+
+**修改文件**:
+- `wiki/ships.md` — “其他舰船点评”小型表新增 Diamondback Explorer
+- `wiki/index.md` — ships 摘要的点评数量更新为 13 艘
+
+**说明**: 玩家口径：上一个时代的优秀探索船，可作为相对廉价的 Mandalay 替代（DBX 1,894,760 Cr，Mandalay 17,639,220 Cr）。剩余 14 艘暂无点评。
+
 ## [2026-11-14] merc-coin-prices | 补充 MercGear 红币价格与魔改总消耗
 
 **操作类型**: wiki 内容补充（价格数据）
