@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-14] ship-table-rotation | 舰船属性表拆分机动性
+
+**操作类型**: wiki 内容修订（属性表）
+
+**数据来源**: `raw/ship/*.json`（EDSY `eddb.js` 2026-10-21）中的 `pitch` / `roll` / `yaw` 基准角速度
+
+**修改文件**:
+- `wiki/ships.md` — 全量属性表把单一“机动”评级替换为“俯仰 / 滚转 / 偏航 (°/s)”三列，速度/助推保留；数据来源注同步更新
+- `wiki/index.md` — ships 摘要注明属性表含速度与三轴角速度
+
+**说明**: 三轴数值为 EDSY 基准角速度，未按 stock 总质量曲线折算；实际角速度随推进器、总质量、ENG 分配电与油门区间变化。
+
 ## [2026-11-14] ship-commentary-dbx | 补充 Diamondback Explorer 玩家点评
 
 **操作类型**: wiki 内容补充（玩家口径）
