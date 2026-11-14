@@ -537,7 +537,9 @@ Artemis 专属：**Improved Genetic Sampler**（更快基因采样）
 
 ## MercGear — Merc Coins 改造项目
 
-> Operations 系统 (Patch 4.4.0.0, 2026-06-30) 引入。Merc Coins 为 Operations 专属货币——通过完成 Operations 获取，在 **Outfitting** 和 **Engineers** 处消费。共 **15 件**物品。行动机制与 Merc Coins 上限见 [[operations]]。
+> Operations 系统 (Patch 4.4.0.0, 2026-06-30) 引入。Merc Coins（红币）为 Operations 专属货币——通过完成 Operations 获取，在 **Outfitting** 和 **Engineers** 处消费。初始版本为 8 种武器、2 种核心模块、3 种可选内部模块和 2 条蓝图；当前游戏内另可购买 High-Yield Enzyme Missile Rack、Overloaded Beam Laser、Regenerative Burst Laser、Force Impact Cannon、Exposing Missiles。行动机制与 Merc Coins 上限见 [[operations]]。
+>
+> **价格口径**：`模组价格` 为 Outfitting 购买 MercGear 变体的红币价；`魔改总消耗` 为 G1 → G5 的红币总额（G2–G5，每级需要 g 次 roll，每次按该级单价计：Σ g × 单价）。`合计` = 模组价格 + 魔改总消耗。MercGear 买入即为 G1，因此不计 G1；工程师关系不足时可能需要更多 roll。按此口径，一件顶端武器通常要 **1,000–1,400 红币** 才能买齐并升满。
 
 ### 蓝图 (Blueprints) — 从 Engineers 购买
 
@@ -550,16 +552,25 @@ Artemis 专属：**Improved Genetic Sampler**（更快基因采样）
 
 ### 预改造武器挂架 (Pre-Engineered Hardpoints)
 
-| 武器 | 关键特性 |
-|------|---------|
-| **Enduring Feedback Rail Gun** | +装弹速度/热管理/射程/弹量。内置 **Feedback Cascade**（反SCB）。−伤害/质量/功耗 |
-| **Far-Reaching Abrasion Blaster** | −功耗/热负荷。+弹速/+最大射程。核心爆破后收集碎片的顶级工具 |
-| **Double Screaming Fragment Cannon** | +弹量/弹匣/连发/装弹速度。−射程/射速。近距离爆发输出 |
-| **Long Range Mining Laser** | +射程/−功耗/热负荷。−完整性/伤害。矿工福音——更远距离开采 |
-| **Rapid Phase Multi-Cannon** | +每轮投射量/弹匣/射速。−射程/+抖动。G1-G5 升级消耗 Merc Coins；完整蓝图见 [[engineering-blueprints#Rapid Phase（快速相位）]] |
-| **Drag Seeker Missile Rack** | +弹量/弹匣/射速。+质量/功耗。高效导弹平台 |
-| **Lightweight Thermal Seeker Missile Rack** | +弹量/弹匣/射速。−质量/功耗。探索/轻量化配置 |
-| **Lockdown Seeker Missile Rack** | +弹量/完整性/−热负荷。−射速/伤害。持久战导弹平台 |
+| 武器 | 规格 | 模组价格 | 魔改总消耗 (G2–G5) | 合计 | 关键特性 |
+|------|------|---------:|-------------------:|-----:|---------|
+| **Enduring Feedback Rail Gun** | 2B 固定 | 950 | 415 | **1365** | +装弹速度/热管理/射程/弹量。内置 **Feedback Cascade**（反SCB）。−伤害/质量/功耗 |
+| **Far-Reaching Abrasion Blaster** | 1D 固定 | 400 | 165 | **565** | −功耗/热负荷。+弹速/+最大射程。核心爆破后收集碎片的顶级工具 |
+| **Double Screaming Fragment Cannon** | 1E 万向 | 800 | 415 | **1215** | +弹量/弹匣/连发/装弹速度。−射程/射速。近距离爆发输出 |
+| **Double Screaming Fragment Cannon** | 3C 万向 | 950 | 415 | **1365** | 同上，大型版本；单发爆发更高，价格也更贵 |
+| **Long Range Mining Laser** | 1D 固定 | 450 | 190 | **640** | +射程/−功耗/热负荷。−完整性/伤害。矿工福音——更远距离开采 |
+| **Rapid Phase Multi-Cannon** | 2E 固定 | 850 | 370 | **1220** | +每轮投射量/弹匣/射速。−射程/+抖动。完整蓝图见 [[engineering-blueprints#Rapid Phase（快速相位）]] |
+| **Drag Seeker Missile Rack** | 2B 固定 | 800 | 330 | **1130** | +弹量/弹匣/射速。+质量/功耗。高效导弹平台 |
+| **Lightweight Thermal Seeker Missile Rack** | 2B 固定 | 800 | 330 | **1130** | +弹量/弹匣/射速。−质量/功耗。探索/轻量化配置 |
+| **Lockdown Seeker Missile Rack** | 2B 固定 | 800 | 330 | **1130** | +弹量/完整性/−热负荷。−射速/伤害。持久战导弹平台 |
+| **Lockdown Seeker Missile Rack** | 3A 固定 | 900 | 390 | **1290** | 同上，大型版本；弹量/完整性更高 |
+| **High-Yield Enzyme Missile Rack** | 2B 固定 | 850 | 370 | **1220** | +弹匣/备弹（G2 起弹匣 +100%），+质量/功耗；G1 伤害 +5% |
+| **Exposing Missiles** | 3A 固定 | 800 | 330* | **1130*** | Exposing 导弹变体；EDSY 仅有 G1 数值，330 仅见 Almanac 2026-08 快照（Inara 现为占位值），逐级属性待核实 |
+| **Overloaded Beam Laser** | 4A 固定 | 950 | 415 | **1365** | +伤害（G5 +100%），+功耗/电容/热负荷 |
+| **Regenerative Burst Laser** | 2F 万向 | 750 | 330 | **1080** | +伤害（G5 +40%）/+射程（G5 +100%），+功耗/电容 |
+| **Force Impact Cannon** | 4B 固定 | 850 | 370 | **1220** | 伤害 −35%，动能/爆炸各 50%，+弹匣/备弹与持续输出 |
+
+> 上表前 10 行为 4.4.0.0 初始的 8 种武器（Double Screaming Fragment Cannon 与 Lockdown Seeker 各有 2 个规格）；High-Yield Enzyme、Exposing Missiles、Overloaded Beam、Regenerative Burst、Force Impact 为当前游戏内新增的 MercGear 武器。所有 `魔改总消耗` 按每级 g 次 roll 的基准计算；完整逐级数值见 [[engineering-blueprints]] 对应小节。带 `*` 的 Exposing Missiles 魔改值仅见 Almanac 2026-08 快照，Inara 现页为占位值，待游戏内核实。
 
 **喷子（Fragment Cannon）：Double Screaming（双啸 / 尖叫喷，红币预改造）**
 
@@ -567,22 +578,26 @@ Artemis 专属：**Improved Genetic Sampler**（更快基因采样）
 
 ### 预改造核心模块 (Pre-Engineered Core Modules)
 
-| 模块 | 效果 |
-|------|------|
-| **Support Focused Power Distributor** | +ENG/SYS 容量与充能率。−WEP 容量与充能率。探索/货运专用——放弃武器换取引擎和系统性能 |
-| **Balanced Power Distributor** | 中等全属性提升+降低功耗。+质量/−完整性。通用升级 |
+| 模块 | 规格 | 模组价格 | 魔改总消耗 (G2–G5) | 合计 | 效果 |
+|------|------|---------:|-------------------:|-----:|------|
+| **Support Focused Power Distributor** | 3D | 300 | 140 | **440** | +ENG/SYS 容量与充能率。−WEP 容量与充能率。探索/货运专用——放弃武器换取引擎和系统性能 |
+| **Support Focused Power Distributor** | 3A | 350 | 140 | **490** | 同上 |
+| **Support Focused Power Distributor** | 4D | 400 | 140 | **540** | 同上 |
+| **Support Focused Power Distributor** | 4A | 450 | 140 | **590** | 同上 |
+| **Support Focused Power Distributor** | 6A | 550 | 140 | **690** | 同上 |
+| **Balanced Power Distributor** | 5A | 500 | 225 | **725** | 中等全属性提升+降低功耗。+质量/−完整性。通用升级 |
 
 ### 预改造可选内部模块 (Pre-Engineered Optional Modules)
 
 > 下表为 **MercGear（Merc Coins）** 的预改造模块；人类科技商的 DSS V1 不是 Merc 模块，见上文「其他 Optional 内部模块」。
 
-| 模块 | 效果 |
-|------|------|
-| **Extended Cargo Rack** | +货舱容量。运输优化 |
-| **Long Range Detailed Surface Scanner**（MercGear） | Merc Coins 购买，基础级；`iss_lrd` 升满 G5 为 **+100% → 探针半径 40**，与人类科技商 V1 持平，但更贵且需 Merc Coins 逐级升级——**不推荐** |
-| **Heavy Duty Module Reinforcement Package** | +模块保护/−质量惩罚。保护关键内部模块 |
+| 模块 | 规格 | 模组价格 | 魔改总消耗 | 合计 | 效果 |
+|------|------|---------:|-----------:|-----:|------|
+| **Extended Cargo Rack** | 5E / 6E | 550 | 250 (G2–G4) | **800** | +货舱容量。当前游戏内上限 **G4**（+34.4%，等同旧 G5）；Inara 2026-11 逐级 15/20/40 |
+| **Long Range Detailed Surface Scanner**（MercGear） | 1I | 350 | 165 | **515** | Merc Coins 购买，基础级；`iss_lrd` 升满 G5 为 **+100% → 探针半径 40**，与人类科技商 V1 持平，但更贵且需 Merc Coins 逐级升级——**不推荐** |
+| **Heavy Duty Module Reinforcement Package** | 5D | 450 | 190 | **640** | +模块保护/−质量惩罚。保护关键内部模块 |
 
-> ⚠️ 所有 MercGear 装备为**基础级**——需拜访对应工程师进行进一步升级。Merc Coins 不可交易——仅通过完成 Operations 获取。Hard 难度奖励远高于 Easy。另见 [[operations]]。
+> ⚠️ 所有 MercGear 装备为**基础级（G1）**——需拜访对应工程师进行进一步升级。表中 `魔改总消耗` 按每级 g 次 roll 的基准计算（G2 2 次、G3 3 次、G4 4 次、G5 5 次）；工程师关系不足时可能需要更多 roll。Merc Coins 不可交易——仅通过完成 Operations 获取，每周软上限 1,000。Hard 难度奖励远高于 Easy。另见 [[operations]]。
 
 ## 工程改造对BGS的影响
 
@@ -613,4 +628,5 @@ Artemis 专属：**Improved Genetic Sampler**（更快基因采样）
 - `raw/engineering-manifest-5-odyssey.md` — Odyssey 地面工程完整清单
 - EDSY `eddb.js` — https://edsy.org/eddb.js （HTTP Last-Modified 2026-10-21；蓝图/实验效果/材料数值）
 - `raw/engineering/edsy-engineering.json` — EDSY 工程数据的机器可读提取
+- Almanac-Core `data/ships/pre-engineered.jsonc`、`blueprint-merc-coin-costs.jsonc` — https://github.com/Elite-Dangerous-Almanac/Almanac-Core （MercGear 商店价、逐级红币成本；2026-11 数据）
 - Inara.cz Engineers — https://inara.cz/elite/engineers/ （实时数据源）

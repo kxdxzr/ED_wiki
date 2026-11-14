@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-14] merc-coin-prices | 补充 MercGear 红币价格与魔改总消耗
+
+**操作类型**: wiki 内容补充（价格数据）
+
+**修改文件**:
+- `wiki/engineering.md` — MercGear 段新增红币价格口径；武器表补充 15 个武器条目（含小型/大型变体）的模组价格、G2–G5 魔改总消耗与合计；核心/可选模块表同步补价；来源加入 Almanac-Core
+- `wiki/engineering-blueprints.md` — 6 条 Merc 蓝图与 13 条预改造武器/DSS 蓝图新增逐级红币成本、G2–G5 总消耗、模组价格与合计；补记 Extended Cargo Rack 当前 G4 上限与现值、Exposing Missiles 数据缺口与 Force Impact 材料缺口
+- `wiki/index.md` — 更新 engineering / engineering-blueprints 摘要
+
+**价格口径**: 模组价格 + 魔改总消耗 = 合计；魔改总消耗按每级 g 次 roll 计算（G2 2 次、G3 3 次、G4 4 次、G5 5 次），即 Σ(g × 该级单次红币)。MercGear 买入即为 G1，通常只计 G2–G5。数据来自 Almanac-Core `pre-engineered.jsonc` 与 `blueprint-merc-coin-costs.jsonc`（转自 Inara），并与 Inara 2026-11-14 逐级价格抽查核对。Extended Cargo Rack 当前上限 G4，Inara 现值逐级 15/20/40，总消耗 250、合计 800；Almanac 旧快照的 100 会低估。
+
+**示例**: Enduring Feedback Rail Gun 950 + 415 = 1365；Double Screaming 小型 800 + 415 = 1215、大型 950 + 415 = 1365；Rapid Phase MC 850 + 370 = 1220；Extended Cargo Rack 550 + 250 = 800。
+
 ## [2026-11-14] ship-commentary-player | 收录玩家口径的 12 艘舰船点评
 
 **操作类型**: wiki 内容补充（玩家口径）

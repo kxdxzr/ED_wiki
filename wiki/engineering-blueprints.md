@@ -800,11 +800,15 @@ Multi-Cannon 另有 **Merc Coins 预改造变体 Rapid Phase**（`wpn_rp`）。�
 
 Operations 版本（4.4.0.0）引入，改造需要 **Merc Coins**。Merc 蓝图只能用于对应的 **MercGear 模块**，不会把普通模块变成 Merc 变体；其中 Plasma Conversion 仅适用于光束/脉冲/爆裂激光的 Merc 变体。
 
+> **红币总消耗口径**：每级需要 g 次 roll（G2 2 次、G3 3 次、G4 4 次、G5 5 次），总消耗 = Σ(g × 该级每次 roll 红币)。MercGear 买入即为 G1，因此通常只计 G2–G5；工程师关系不足时可能需要更多 roll。
+
 > **MC 的 Merc Coins 升级不是 Plasma Conversion**：可升级的 MC 是预改造 **Rapid Phase**（`wpn_rp`），其蓝图归入下方预改造段；Plasma Conversion 仅限激光。
 
 ### Plasma Conversion（等离子转化）
 
 **蓝图 ID**：`wpn_pc` ｜ **适用**：仅 Merc 模块（光束激光、爆裂激光、脉冲激光）
+
+**红币消耗**：每次 roll G1 10 / G2 15 / G3 20 / G4 25 / G5 30；G1–G5 全程 **350**。若模块买入时已带 G1，则从 G2 起算 **340**。
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
@@ -818,6 +822,8 @@ Operations 版本（4.4.0.0）引入，改造需要 **Merc Coins**。Merc 蓝图
 
 **蓝图 ID**：`ifs_sre` ｜ **适用**：仅 Merc 模块（燃料勺）
 
+**红币消耗**：每次 roll G1 10 / G2 15 / G3 20 / G4 25 / G5 30；G1–G5 全程 **350**。普通燃料勺可直接应用，无需购买 Merc 模块。
+
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
 | Scoop Rate（燃料勺速率） | +10% | +20% | +30% | +40% | +50% |
@@ -828,6 +834,10 @@ Operations 版本（4.4.0.0）引入，改造需要 **Merc Coins**。Merc 蓝图
 
 **蓝图 ID**：`icr_xcr` ｜ **适用**：仅 Merc 模块（货舱架）
 
+**红币消耗**：每次 roll G2 15 / G3 20 / G4 40（Inara 2026-11-14）；游戏内上限 G4，G2–G4 总消耗 **250**。模组价格 **550** → 合计 **800**。Almanac 2026-08 快照与 EDSY 仍保留旧版 5 / 10 / 15（另有旧 G5 30）和 G5 行；以游戏内/Inara 现值为准。
+
+> 下表属性行为 EDSY 旧版 G1–G5 记录；当前游戏内对应 **G2 +17.2% / G3 +26.6% / G4 +34.4%**。
+
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
 | Cargo Capacity（货舱容量） | +3.13% | +12.5% | +18.75% | +25% | +34.38% |
@@ -836,6 +846,8 @@ Operations 版本（4.4.0.0）引入，改造需要 **Merc Coins**。Merc 蓝图
 ### Heavy Duty（重型）
 
 **蓝图 ID**：`imrp_hd` ｜ **适用**：仅 Merc 模块（MRP）
+
+**红币消耗**：每次 roll G2 5 / G3 5 / G4 10 / G5 25；G2–G5 总消耗 **190**。模组价格 **450** → 合计 **640**。
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
@@ -847,6 +859,8 @@ Operations 版本（4.4.0.0）引入，改造需要 **Merc Coins**。Merc 蓝图
 ### Balanced（均衡）
 
 **蓝图 ID**：`cpd_b` ｜ **适用**：仅 Merc 模块（能量分配器）
+
+**红币消耗**：每次 roll G2 5 / G3 10 / G4 15 / G5 25；G2–G5 总消耗 **225**。模组价格 **500**（5A）→ 合计 **725**。
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
@@ -865,6 +879,8 @@ Operations 版本（4.4.0.0）引入，改造需要 **Merc Coins**。Merc 蓝图
 
 **蓝图 ID**：`cpd_uf` ｜ **适用**：仅 Merc 模块（能量分配器）
 
+**红币消耗**：每次 roll G2 5 / G3 5 / G4 10 / G5 15；G2–G5 总消耗 **140**。模组价格按规格 **300–550** → 合计 **440–690**。
+
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
 | Weapons Capacity（WEP 电容容量） | -6.24% | -8.3% | -12.5% | -18.8% | -25% |
@@ -879,13 +895,15 @@ Operations 版本（4.4.0.0）引入，改造需要 **Merc Coins**。Merc 蓝图
 
 这些蓝图用于**预改造模块**（CG 奖励、科技 broker、MercGear 预改造装备）的 G2-G5 升级路径，不能像普通工程师蓝图那样从 G1 开始应用。G1 材料为空表示模块自带该等级；`—` 表示 EDSY 未给出材料。
 
-MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Mining Laser**）的升级消耗 **Merc Coins**，与普通工程师蓝图的材料体系不同。
+MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Mining Laser**）的升级消耗 **Merc Coins**，与普通工程师蓝图的材料体系不同。下文的 `红币消耗` 均按每级 g 次 roll 计算：`模组价格 + G2–G5 魔改总消耗 = 合计`。
 
 > ⚠️ 预改造蓝图的数值由 EDSY 按升级路径记录，G1 通常对应模块自带等级，部分条目（如 `wpn_lrml` 的热负荷）与 Inara/游戏内显示存在差异；冲突时以游戏内工程师界面为准。
 
 ### Enduring Feedback（持久反馈）
 
 **蓝图 ID**：`wpn_ef` ｜ **适用**：仅预改造变体（磁轨炮）
+
+**红币消耗**：每次 roll G2 10 / G3 15 / G4 25 / G5 50；G2–G5 总消耗 **415**。模组价格 **950** → 合计 **1365**。
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
@@ -904,6 +922,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 
 **蓝图 ID**：`wpn_fr` ｜ **适用**：仅预改造变体（采矿/磨蚀工具）
 
+**红币消耗**：每次 roll G2 5 / G3 5 / G4 10 / G5 20；G2–G5 总消耗 **165**。模组价格 **400** → 合计 **565**。
+
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
 | Integrity（完整度） | 0% | -16.7% | -25% | -37.6% | -50% |
@@ -919,6 +939,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 **社区别名**：**尖叫喷**（常见于中文社区检索）
 
 **蓝图 ID**：`wpn_dscr` ｜ **适用**：仅预改造变体（破片炮）
+
+**红币消耗**：每次 roll G2 10 / G3 15 / G4 25 / G5 50；G2–G5 总消耗 **415**。模组价格：小型 **800**（合计 **1215**）/ 大型 **950**（合计 **1365**）。
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
@@ -937,6 +959,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 
 **蓝图 ID**：`wpn_lrml` ｜ **适用**：仅预改造变体（采矿/磨蚀工具）
 
+**红币消耗**：每次 roll G2 5 / G3 5 / G4 10 / G5 25；G2–G5 总消耗 **190**。模组价格 **450** → 合计 **640**。
+
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
 | Integrity（完整度） | -12.5% | -1.7% | -25% | -37.6% | -50% |
@@ -951,6 +975,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 ### Rapid Phase（快速相位）
 
 **蓝图 ID**：`wpn_rp` ｜ **适用**：仅预改造变体（多管炮）
+
+**红币消耗**：每次 roll G2 10 / G3 15 / G4 20 / G5 45；G2–G5 总消耗 **370**。模组价格 **850** → 合计 **1220**。
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
@@ -967,6 +993,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 
 **蓝图 ID**：`wpn_drsk` ｜ **适用**：仅预改造变体（导弹）
 
+**红币消耗**：每次 roll G2 10 / G3 10 / G4 20 / G5 40；G2–G5 总消耗 **330**。模组价格 **800** → 合计 **1130**。
+
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
 | Mass（质量） | +37.5% | +50% | +75% | +112.75% | +150% |
@@ -980,6 +1008,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 ### Lightweight Thermal Seeker（轻型热追踪）
 
 **蓝图 ID**：`wpn_lwts` ｜ **适用**：仅预改造变体（导弹）
+
+**红币消耗**：每次 roll G2 10 / G3 10 / G4 20 / G5 40；G2–G5 总消耗 **330**。模组价格 **800** → 合计 **1130**。
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
@@ -995,6 +1025,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 ### Lockdown（锁定）
 
 **蓝图 ID**：`wpn_ld` ｜ **适用**：仅预改造变体（导弹）
+
+**红币消耗**：中型每次 roll G2 10 / G3 10 / G4 20 / G5 40，总 **330**，模组 **800** → 合计 **1130**；大型 G2 10 / G3 15 / G4 25 / G5 45，总 **390**，模组 **900** → 合计 **1290**。
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
@@ -1013,6 +1045,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 
 **蓝图 ID**：`wpn_hy` ｜ **适用**：仅预改造变体（实验性武器）
 
+**红币消耗**：每次 roll G2 10 / G3 15 / G4 20 / G5 45；G2–G5 总消耗 **370**。模组价格 **850** → 合计 **1220**。
+
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
 | Mass（质量） | +15% | +20% | +30% | +45.1% | +60% |
@@ -1025,6 +1059,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 ### Force Impact（力冲击）
 
 **蓝图 ID**：`wpn_fi` ｜ **适用**：仅预改造变体（加农炮）
+
+**红币消耗**：每次 roll G2 10 / G3 15 / G4 20 / G5 45；G2–G5 总消耗 **370**。模组价格 **850** → 合计 **1220**。EDSY 材料列为空，红币成本来自 Inara/Almanac。
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
@@ -1043,6 +1079,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 
 **蓝图 ID**：`wpn_ol` ｜ **适用**：仅预改造变体（光束激光）
 
+**红币消耗**：每次 roll G2 10 / G3 15 / G4 25 / G5 50；G2–G5 总消耗 **415**。模组价格 **950** → 合计 **1365**。
+
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
 | Mass（质量） | +50% | +66.6% | +100% | +150.4% | +200% |
@@ -1055,6 +1093,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 ### Regenerative（再生）
 
 **蓝图 ID**：`wpn_reg` ｜ **适用**：仅预改造变体（爆裂激光）
+
+**红币消耗**：每次 roll G2 10 / G3 10 / G4 20 / G5 40；G2–G5 总消耗 **330**。模组价格 **750** → 合计 **1080**。
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
@@ -1079,6 +1119,8 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 
 **蓝图 ID**：`iss_lrd` ｜ **适用**：仅 Merc 模块（MercGear 的 Long Range Detailed Surface Scanner）
 
+**红币消耗**：每次 roll G2 5 / G3 5 / G4 10 / G5 20；G2–G5 总消耗 **165**。模组价格 **350** → 合计 **515**。
+
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|
 | Probe Radius（探针半径） | +10% | +33% | +50% | +75.2% | +100% |
@@ -1094,7 +1136,7 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 | `dec_p` | Decorative Pink | 装饰性 | 同上 |
 | `dec_r` | Decorative Red | 装饰性 | 同上 |
 | `dec_y` | Decorative Yellow | 装饰性 | 同上 |
-| `wpn_exp` | Exposing Seeker | 数据不完整 | EDSY 仅有 G1 数值且材料为空，疑似未实装/NPC 专用 |
+| `wpn_exp` | Exposing Seeker | 数据不完整 | EDSY 仅有 G1 数值且材料为空；商店可购买 **Exposing Missiles**（模组 800 + 魔改 330* = **1130*** 红币；魔改值仅见 Almanac 快照），逐级属性数值仍缺 |
 
 ## 与旧清单的差异
 
@@ -1109,11 +1151,13 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 ## 数据缺口与注意事项
 
 - `iss_lrd`（Merc Long Range DSS 预改造）G5 的 `proberad` 在 EDSY 原始数据中为 `1`（G4 为 `75.2`），按 Inara 蓝图 205 修正为 **+100%**（最终探针半径 40）；该蓝图仅适用于 Merc 模块。
+- `icr_xcr`（Extended Cargo Rack）游戏内上限为 **G4**，G4 的 +34.4% 等同旧 G5。Inara 现值（2026-11-14）为 G2 15 / G3 20 / G4 40，G2–G4 总消耗 **250**；Almanac 2026-08 快照与 EDSY 仍保留旧版 G2–G5（5 / 10 / 15 / 30）和 G5 行，使用旧值会把总消耗低估为 100。以游戏内界面为准。
+- `wpn_exp`（Exposing Seeker）EDSY 仅有 G1 数值；商店中的 Exposing Missiles 为 800 红币，G2–G5 魔改总消耗 330 仅见于 Almanac 2026-08 快照（当时取自 Inara）；Inara 现页显示“WORK IN PROGRESS”与占位值，逐级属性与红币单价待核实。
 - `wpn_lrml`（Long Range Mining Laser 预改造）的热负荷数值与 Inara/Fandom 记录不一致（EDSY G5 为 -83%，Inara 为 -49%）；本页照录 EDSY，实际以游戏内为准。
 - `misc_agzr`（反守护者区域抗性）为 G1 一次性应用；EDSY 的 3 个材料对象已合并为单次消耗。
-- `wpn_fi`（Force Impact）在 EDSY 中材料全为空，保留数值但不保证可改造。
+- `wpn_fi`（Force Impact）在 EDSY 中材料全为空，保留数值但不保证可改造；红币成本 850 + 370 = 1220 来自 Inara/Almanac，材料消耗未知。
+- 红币逐级单价主要来自 Almanac-Core `blueprint-merc-coin-costs.jsonc`（转自 Inara）；Extended Cargo Rack 按 Inara 2026-11 现值更新。总消耗按每级 g 次 roll 计算。与游戏内界面冲突时，以游戏内为准。
 - 预改造/Merc 分类依据 Operations 4.4.0.0 官方说明与 wiki MercGear 段；EDSY 本身不标注蓝图类型。
-- 与游戏内 outfitting/工程师界面冲突时，以游戏内为准。
 
 ## 相关页面
 
@@ -1127,4 +1171,5 @@ MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Minin
 
 - EDSY `eddb.js` — https://edsy.org/eddb.js（HTTP Last-Modified 2026-10-21）
 - `raw/engineering/edsy-engineering.json` — 本页的机器可读原始提取
+- Almanac-Core `data/ships/pre-engineered.jsonc`、`blueprint-merc-coin-costs.jsonc` — https://github.com/Elite-Dangerous-Almanac/Almanac-Core （MercGear 商店价、逐级红币成本；2026-11 数据）
 - `raw/engineering-manifest-{1-5}.md` — 旧版清单（保留作历史存档，冲突时以本页为准）
