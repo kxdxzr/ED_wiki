@@ -414,6 +414,22 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Experimental Weapon Stabiliser | 3 | F | 2,000,000 | 8.0 | 0.00 | 1 |
 | Experimental Weapon Stabiliser | 5 | F | 4,000,000 | 20.0 | 0.00 | 2 |
 
+## 无人机控制器功能总览
+
+> 无人机（limpet）是占用货舱的消耗品，由控制器编程后发射；**class 决定同时控制数量，rating 影响控制距离与寿命**，可在空间站补充或用合成制作。以下为各控制器的用途，具体级别/评级数值见后续小节。
+
+| 控制器 | 功能 | 典型用途 |
+|--------|------|----------|
+| Collector（收集） | 回收货舱外的货物、材料与舷外物品；targeted 模式取一件后自毁，non-targeted 模式持续收集 | 采矿、打捞、捡材料 |
+| Prospector（勘探） | 对小行星发射探针，显示成分与含量，并按评级提升碎片产出（1.0–3.5×） | 采矿必备 |
+| Repair（维修） | 修复目标飞船的船体，是空间站外唯一的船体修复手段 | 深空自修、编队支援 |
+| Fuel Transfer（燃料传输） | 把自身燃料转给目标飞船 | 救援、编队支援 |
+| Hatch Breaker（货舱破解） | 附着目标货舱门，强制抛出货物 | 海盗、打捞 |
+| Decontamination（去污） | 清除目标船体的 caustic 腐蚀 | 反异形（AX） |
+| Recon（侦察） | 黑入巨型船与设施的数据点 | 数据、任务 |
+| Research（研究） | 从 Thargoid 或太空生物身上提取样本 | 反异形、外生物学 |
+| Multi（多用途） | 一个模块集成多种功能，组合见 Multi Limpet Controller 一节 | 节省槽位 |
+
 ## Collector Limpet Controller（iclc）— 20 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 多目标速度 (m/s) |
@@ -566,6 +582,8 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 ## Multi Limpet Controller（imlc）— 11 个变体
 
+> **功能组合**：Mining = Collector + Prospector；Operations = Collector + Hatch Breaker + Recon；Rescue = Fuel Transfer + Hatch Breaker + Repair；Xeno = Decontamination + Repair + Research；Universal 覆盖全部八种。Mk II Mining 是 Type-11 Prospector 专属的强化采矿版（14 架无人机）。
+
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 多目标速度 (m/s) | 维修容量 | 燃料传输 (t) | 破解时间 (s) | 多用途类型 |
 |------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
 | Mining Multi-Limpet Controller | 3 | E | 15,000 | 12.0 | 0.50 | 4 | 3,300 | — | 200 | 60 | — | — | — | 采矿 |
@@ -671,10 +689,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 - **Meta-Alloy HRP**：只提供 caustic 抗性，不提供动能/热能/爆炸抗性，用于 Thargoid 武器或 Enzyme Missile 环境。
 - **Fuel Scoop**：只在 supercruise 中靠近可 scoop 的恒星时工作；scoop 率随级别/评级提高，同时受飞船散热能力限制。
 - **FSD Interdictor**：只能在 supercruise 使用；tether 最大时长 3–16 s（随 class/rating），有效距离 = 时长 × 速度；默认有效角度 50°。目标逃脱或遇到天体遮挡会中断。
-- **Limpet Controller**：class 决定同时控制的 limpet 数量，rating 影响控制距离与寿命；limpet 是占用货舱的消耗品，可在空间站补充或合成。Collector 的 targeted 模式取一件后 limpet 自毁，non-targeted 模式会持续收集。
-- **Decontamination / Recon / Research Limpet**：分别移除 caustic 酶、黑入数据点、提取 Thargoid 或太空生物样本。
-- **Repair / Fuel Transfer / Hatch Breaker Limpet**：Repair 修复目标船体（空间站外唯一船体修复手段），Fuel Transfer 把自己的燃料转给目标，Hatch Breaker 贴上目标货舱门并强制抛货。
-- **Multi Limpet Controller**：一个模块集成多种功能——Mining 为 Collector + Prospector，Operations 为 Collector + Hatch Breaker + Recon，Rescue 为 Fuel Transfer + Hatch Breaker + Repair，Xeno 为 Decontamination + Repair + Research，Universal 覆盖全部八种。
+- **Limpet Controller**：class 决定同时控制的 limpet 数量，rating 影响控制距离与寿命；limpet 是占用货舱的消耗品，可在空间站补充或合成。各类型功能见上文“无人机控制器功能总览”。
 - **Passenger Cabin**：Economy / Business / First / Luxury 四档；VIP 占整间客舱，普通乘客按座位；Luxury 只能装在 Dolphin、Orca、Beluga Liner；客舱不能装 Military 槽。
 - **Planetary Vehicle Hangar**：只提供车库，不包含 SRV；需在行星表面或 Surface Port 部署。
 - **Vessel Hangar**：仅部分舰船可装，搭载 SLF；被击落的战斗机可在战斗中自动补充。

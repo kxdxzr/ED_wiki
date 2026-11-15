@@ -5,6 +5,26 @@ type: log
 
 # 操作日志
 
+## [2026-11-15] limpet-controller-functions | 补充无人机控制器功能总览
+
+**操作类型**: wiki 内容补充（速查表）
+
+**数据来源**: Fandom ED Wiki Limpet Controller 页；本页既有 `raw/module/*.json` 数值与“机制补充”条目
+
+**修改文件**:
+- `wiki/modules-optional.md` — 在 Collector 小节前新增“无人机控制器功能总览”表（Collector/Prospector/Repair/Fuel Transfer/Hatch Breaker/Decontamination/Recon/Research/Multi 的功能与典型用途）；Multi Limpet Controller 小节补功能组合说明；删除“机制补充”中已被总览覆盖的重复条目
+
+**说明**: 此前各控制器只有数值表，功能只散落在页末“机制补充”；现改为开头一张总览表，各控制器具体级别/评级数值仍在后续小节。
+
+## [2026-11-15] fuel-scoop-merc-correction | 更正燃料勺 Merc 模块说法
+
+**操作类型**: wiki 内容修订（数据更正）
+
+**修改文件**:
+- `wiki/engineering.md` — 注明 Scoop Rate Enhanced（`ifs_sre`）可直接用于普通燃料勺，不存在需另购的 Merc 燃料勺模块
+- `wiki/engineering-blueprints.md` — 同上，蓝图适用范围更正
+- `wiki/modules-optional.md` — 燃料勺小节同步更正，结论改为“普通燃料勺可不改，按需考虑 Scoop Rate Enhanced”
+
 ## [2026-11-15] powerplay-power-nicknames | 补充十二势力中文昵称
 
 **操作类型**: wiki 内容补充（速查表）
