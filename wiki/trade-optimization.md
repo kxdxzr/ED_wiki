@@ -13,12 +13,17 @@ type: concept
 
 ## 运输船选择
 
-1. **Panther Clipper Mk II** — 终局殖民运输，1,238T，SCO 优化
-2. **Type-9 Heavy** — 廉价过渡，740-790T，无军衔要求
-3. **Anaconda** — 长途运输，470T，跳跃远、可武装
-4. **Caspian Explorer（里海）** — 长途运输，434T，SCO 优化、跳跃最远
-5. **Type-8 Transporter** — 中型船首选，354-406T
-6. **Imperial Cutter** — 不推荐作为运输目标：公爵门槛；容量不如 PC2，长途不如 Anaconda/里海
+按价格从低到高，也是实际的升级顺序：
+
+1. **Type-6 Transporter**（~1.0M，178T）— 入门货船，小型停机坪，价格最低
+2. **Type-7 Transporter**（~17M，502T）— 大型廉价过渡，容量跳跃平衡
+3. **Type-8 Transporter**（~38M，406T）— 中型船首选，SCO 优化
+4. **Type-9 Heavy**（~77M，790T）— 大宗廉价过渡，无军衔要求，攒够钱换 PC2
+5. **Anaconda**（~147M，470T）— 长途运输，跳跃与火力平衡、可武装
+6. **Caspian Explorer（里海）**（~195M，434T）— 长途运输，SCO 优化、出厂跳跃最远
+7. **Panther Clipper Mk II**（~301M，1,238T）— 终局殖民运输，SCO 优化
+
+> **Imperial Cutter** 不推荐作为运输目标：需公爵军衔，容量不如 PC2，长途不如 Anaconda/里海；已有船可继续用。
 
 ### 配置原则
 - **始终保留护盾**——轨道建造工地在双星系统中可能存在极端轨道运动，无护盾停靠极其危险；高G行星着陆也威胁无护盾飞船
@@ -109,7 +114,7 @@ type: concept
 
 ### 贸易船升级路径
 
-Adder/Cobra MkIII (早期多功能) → Type-6 Transporter (首艘专属货船~5M Cr) → Type-8 Transporter (中型~400T) → Type-9 Heavy (廉价过渡) → Panther Clipper Mk II (终局大宗运输)；长途运输用 Anaconda 或 Caspian Explorer（里海）
+Adder/Cobra MkIII (早期多功能) → Type-6 Transporter (首艘专属货船，船体~1M Cr) → Type-7 Transporter (~17M) → Type-8 Transporter (~38M) → Type-9 Heavy (廉价过渡~77M) → Panther Clipper Mk II (终局大宗运输~301M)；长途运输用 Anaconda 或 Caspian Explorer（里海）
 
 > 永远不要将超过50-60%的现金放在单次货运上——货物**不在保险范围内**。若船被击毁，货物全部丢失。
 

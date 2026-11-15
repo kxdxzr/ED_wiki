@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-15] cargo-ship-progression-order | 货船说明改为 T6→PC2 升级顺序
+
+**操作类型**: wiki 内容整理（排序口径）
+
+**修改文件**:
+- `wiki/ships.md` — 原「殖民运输船」改为「货船与殖民运输船」，表头改为 T6→T7→T8→T9→Anaconda→里海→PC2 的价格递增顺序并补价格列；「贸易船」表同步按价格排序、货舱取最大值、跳跃列改标注为出厂满载（最大货舱）；概述路线补入 T7。
+- `wiki/trade-optimization.md` — 「运输船选择」按价格从低到高重写为升级顺序（T6→T7→T8→T9→Anaconda→里海→PC2），Cutter 降为脚注；贸易船升级路径同步补入 T7 与价格。
+- `wiki/index.md` — ships 摘要改为 T6→T7→T8→T9→PC2 的升级路径表述。
+
+**备注**: 价格与货舱取 EDSY 2026-10-21 出厂数据（T6 1.0M/178T、T7 17M/502T、T8 38M/406T、T9 77M/790T、Anaconda 147M/470T、里海 195M/434T、PC2 301M/1,238T、Cutter 209M/794T）。Cutter 虽比 PC2 便宜，但需公爵且运输定位已被取代，故列在末尾作反例而非升级步骤。
+
 ## [2026-11-15] cargo-ship-meta | 更新货船推荐：T9 过渡、PC2 终局、长途 Anaconda/里海
 
 **操作类型**: wiki 内容更新（船舰推荐口径）
