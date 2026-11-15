@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-15] module-usage-modes | 标注模块的超巡/常规空间使用场景
+
+**操作类型**: wiki 内容补充（使用方式）
+
+**数据来源**: Fandom ED Wiki 的 Detailed Surface Scanner（“Can only be used in supercruise and only functions in analysis mode”）、Pulse Wave Analyser（“Can only be used in normal space”）、Frame Shift Wake Scanner、Kill Warrant Scanner；游戏内描述
+
+**修改文件**:
+- `wiki/modules-optional.md` — 概述补使用场景总览；燃料勺、FSD 拦截器、DSS 小节各补“只能在超巡中使用”；DSS 注明需分析模式并减速到低/最低超巡速度；无人机总览注明“无法在超巡中发射，必须先进入常规空间”
+- `wiki/modules-utility.md` — 概述补使用场景总览；机制补充注明 PWA 只能常规空间 + 分析模式，KWS/Manifest/Xeno 扫描仪只能常规空间，Wake Scanner 常规空间与超巡均可
+- `wiki/exploration.md` — DSS 步骤补“在超巡中接近并减速后发射探针”
+
+**说明**: 之前只有燃料勺与 FSD 拦截器写了超巡限制；这次把 DSS、无人机与功能挂载扫描仪的使用场景一并标明，避免在常规空间误用。
+
 ## [2026-11-15] limpet-controller-functions | 补充无人机控制器功能总览
 
 **操作类型**: wiki 内容补充（速查表）
