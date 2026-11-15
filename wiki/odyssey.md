@@ -149,7 +149,7 @@ type: entity
 ## 相关页面
 
 - [[new-player-guide]] — 新玩家入门（含奥德赛教程开局）
-- [[missions]] — 地面任务、隐蔽抢劫与 Mercenary 进度
+- [[missions]] — 地面任务类别（递送/采购/回收/供电重启/盗窃/抢劫/刺杀/突袭/破坏等）、隐蔽抢劫与 Mercenary 进度
 - [[operations]] — Odyssey 1–4 人 PvE 行动（步行 + 太空）
 - [[facilities]] — 殖民中的奥德赛地面设施
 - [[bgs-manipulation]] — 地面战斗与定居点破坏的BGS应用

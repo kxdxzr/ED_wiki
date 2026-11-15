@@ -37,7 +37,7 @@ date: 2026-11-12
 | [[permits]] | 许可系统——许可锁星系、联邦/帝国军衔、Alioth/Shinrarta/CQC/工程师相关许可、独立派系邀请任务、不可进入区域与地方天体许可、航母限制 |
 | [[powerplay]] | 势力玩法 2.0——十二大势力中英文名、简称与中文昵称速查（公主/女皇/阿彻/海盗王等；ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG；固定福利仅在本势力领地生效，不随 Rank 提升）、新手宣誓与军衔门槛、Power Contact、星系图筛选、强化与削弱、与 BGS 的战略交互、势力模块解锁顺序 |
 | [[new-player-guide]] | 新玩家入门指南——游戏版本、货币系统、核心游戏循环、基本工具推荐 |
-| [[missions]] | 任务系统——任务板、8 类任务、威胁等级、非法/走私、队伍任务、VIP/散客客运、搜索救援、地面任务与 BGS 关系 |
+| [[missions]] | 任务系统——任务板、8 类飞船/SRV 任务、威胁等级、非法/走私、队伍任务、VIP/散客客运、搜索救援、Odyssey 地面任务类别（递送/采购/回收/供电重启/盗窃/抢劫/入侵/刺杀/突袭/破坏/防守/定居点争夺战）与 BGS 关系 |
 | [[ranks]] | 军衔系统——Pilots Federation 六类军衔（Combat/Trade/Explorer/CQC/Mercenary/Exobiologist）与 Elite I-V、Triple Elite、Elite 特权；联邦/帝国海军各 14 级军衔与飞船/许可解锁 |
 | [[operations]] | 小队行动（Operations）——Odyssey 1–4 人 PvE 多阶段副本；入口与匹配、Operation Runner 部署/重生/补给、8 种行动与各行动装备要求、Mercenary/Powerplay 模式、Merc Coins 奖励与每周软上限 |
 | [[ship-operations]] | 飞船基本操作——起飞停靠、超巡航/超空间跃迁、SCO引擎、油勺、行星登陆、热管理、空间站服务与规则、模块评级、武器瞄准方式、合成系统、SRV 入门、Mass Lock 与 Low/High Wake 逃生、FSS/DSS 探索、Thargoid Hyperdiction、小队 Operations 摘要 |
