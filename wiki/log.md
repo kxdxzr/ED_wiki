@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-15] powerplay-power-nicknames | 补充十二势力中文昵称
+
+**操作类型**: wiki 内容补充（速查表）
+
+**修改文件**:
+- `wiki/powerplay.md` — “十二势力速查”的“简称”列改为“简称 / 昵称”，补入女皇、公主、阿彻、海盗王、李永瑞等中文称呼；补注阿彻 = Jerome Archer（JA），Delaine = 海盗王 / 德莱恩
+- `wiki/abbreviations.md` — Powerplay 十二势力表新增“中文称呼”列；补注阿彻与 Archon Delaine 的区分
+- `wiki/index.md` — 摘要补充中文昵称
+
+**说明**: 中文社区常以“公主”称 Aisling Duval、“女皇”称 Arissa Lavigny-Duval、“阿彻”称 Jerome Archer；“海盗王 / 德莱恩”指 Archon Delaine。其余势力多用姓氏简称。
+
 ## [2026-11-15] powerplay-power-names | 补充十二势力中英文名与简称
 
 **操作类型**: wiki 内容补充（速查表）

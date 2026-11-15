@@ -23,22 +23,22 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 
 ### 十二势力速查
 
-| 简称 | 英文名 | 中文名 | 阵营 | 总部 | 核心玩法 |
+| 简称 / 昵称 | 英文名 | 中文名 | 阵营 | 总部 | 核心玩法 |
 |------|--------|--------|------|------|----------|
-| ALD | Arissa Lavigny-Duval | 阿里萨·拉维尼-杜瓦尔（女皇） | 帝国 | Kamadhenu | 赏金 |
-| A | Aisling Duval | 艾斯琳·杜瓦尔（公主） | 帝国 | Cubeo | 搜救 |
-| DP | Denton Patreus | 丹顿·帕特鲁斯 | 帝国 | Eotienses | 战斗/弹药 |
-| ZT | Zemina Torval | 泽米娜·托瓦尔 | 帝国 | Synteini | 采矿/贸易 |
-| FW | Felicia Winters | 费利西亚·温特斯 | 联邦 | Rhea | 搜救/人道贸易 |
-| JA | Jerome Archer | 杰罗姆·阿彻 | 联邦 | Nanomam | 赏金 |
-| EM | Edmund Mahon | 埃德蒙·马洪 | 联盟 | Gateway | 稀有商品贸易 |
-| NK | Nakato Kaine | 纳卡托·凯恩 | 联盟 | Tionisla | 采矿/搜救 |
-| D | Archon Delaine | 阿克恩·德莱恩（海盗王） | 独立 | Harma | 走私/黑市 |
-| LYR | Li Yong-Rui | 李永瑞 | 独立 | Lembava | 探索/折扣 |
-| PA | Pranav Antal | 普拉纳夫·安塔尔 | 独立 | Polevnic | 外生物学/科技贸易 |
-| YG | Yuri Grom | 尤里·格罗姆 | 独立 | Clayakarma | 混合 |
+| ALD / 女皇 | Arissa Lavigny-Duval | 阿里萨·拉维尼-杜瓦尔 | 帝国 | Kamadhenu | 赏金 |
+| A / 公主 | Aisling Duval | 艾斯琳·杜瓦尔 | 帝国 | Cubeo | 搜救 |
+| DP / 帕特鲁斯 | Denton Patreus | 丹顿·帕特鲁斯 | 帝国 | Eotienses | 战斗/弹药 |
+| ZT / 托瓦尔 | Zemina Torval | 泽米娜·托瓦尔 | 帝国 | Synteini | 采矿/贸易 |
+| FW / 温特斯 | Felicia Winters | 费利西亚·温特斯 | 联邦 | Rhea | 搜救/人道贸易 |
+| JA / 阿彻 | Jerome Archer | 杰罗姆·阿彻 | 联邦 | Nanomam | 赏金 |
+| EM / 马洪 | Edmund Mahon | 埃德蒙·马洪 | 联盟 | Gateway | 稀有商品贸易 |
+| NK / 凯恩 | Nakato Kaine | 纳卡托·凯恩 | 联盟 | Tionisla | 采矿/搜救 |
+| D / 海盗王 | Archon Delaine | 阿克恩·德莱恩 | 独立 | Harma | 走私/黑市 |
+| LYR / 李永瑞 | Li Yong-Rui | 李永瑞 | 独立 | Lembava | 探索/折扣 |
+| PA / 安塔尔 | Pranav Antal | 普拉纳夫·安塔尔 | 独立 | Polevnic | 外生物学/科技贸易 |
+| YG / 格罗姆 | Yuri Grom | 尤里·格罗姆 | 独立 | Clayakarma | 混合 |
 
-> 简称采用 Fandom Powerplay 活动表的写法：`A` = Aisling Duval、`D` = Archon Delaine，以避免与 ALD、DP、ZT 等双字母简称混淆；社区也常直接用姓氏称呼（Winters、Mahon、Grom 等）。Aisling 与 Arissa 在中文社区分别常称“公主”“女皇”。
+> 英文简称采用 Fandom Powerplay 活动表的写法：`A` = Aisling Duval、`D` = Archon Delaine，以避免与 ALD、DP、ZT 等双字母简称混淆。中文昵称中，**“公主”指 Aisling Duval，“女皇”指 Arissa Lavigny-Duval，“阿彻”指 Jerome Archer（JA）**；Archon Delaine（D）通常称“德莱恩”或“海盗王”。
 >
 > **注意**：各势力的核心加成（如 +100% 赏金、+50% 采矿等）仅在**该势力领地**（Exploited / Fortified / Stronghold 星系）内生效，离开领地则不享受。这些百分比是势力的固定福利，**不随 Rank 提升**；Rank 解锁的是势力模块、补给包与保险减免（见下文“初始任务与军衔”）。
 
