@@ -73,11 +73,26 @@ Bubble 之外的人类聚居点很少，主要是星云中的几十个孤立小�
 | **Colonia** | Inner Scutum-Centaurus Arm，距 Sol 约 22,000 ly | 第二个大型人类聚居地；Jaques Station 因误跳在此搁浅后建立 | 无 |
 | **Sagittarius A\*** | Galactic Centre，距 Sol 25,900 ly | 银河中心超大质量黑洞；探索里程碑 | 无 |
 | **Beagle Point** | The Abyss，距 Sol 65,279 ly | 最著名的远航终点之一；单跳至少 **34 ly** 才能抵达 | 无 |
+| **HIP 58832**（银河之巅） | Inner Orion Spur，距 Sol **5,436 ly**，银道面上方 **5,319 ly** | 玩家爱称“银河之巅”，银河盘面上方最高的人类据点；**Rackham's Peak** 旅游前哨站（3306 年 12 月建成）可停靠、补给、卖探索数据；站外可俯瞰银河盘面 | 无许可；但周边约 **390 ly** 内无其他恒星系，常规飞船单跳无法抵达，需搭乘航母（例如经 **HD 102000** 中转）；Outpost 仅有中小型停机坪 |
 | **Hutton Orbital** | Alpha Centauri | 距跃入点 **0.22 ly**（约 1.5 小时全速超巡航）；Centauri Mega Gin、The Hutton Mug | 无 |
 | **Deciat** | Bubble | 工程师 **Felicity Farseer** 的工坊所在地，最常被访问的工程星系 | 无 |
 | **Dav's Hope** | Hyades Sector DR-V c2-23 A 5 | 废弃矿业定居点，**制造材料**打捞圣地 | 无 |
 
 > 许可星系（Sol、Achenar、Alioth、Shinrarta Dezhra 等）在未取得许可前无法跃迁进入；具体军衔与许可条件见 [[permits]]、[[factions]]、[[engineering]]。
+
+### 自然地标
+
+除人类据点外，银河里还有一批以天体本身闻名的打卡点。它们大多没有站点，出发前要备足燃料与维修。
+
+| 地标 | 位置 | 看点 | 备注 |
+|------|------|------|------|
+| **Mitterand Hollow**（Epsilon Indi） | 距 Sol **11.8 ly**，距跃入点约 **260 ls** | 绕类地行星 **New Africa** 公转的卫星，轨道周期仅约 **86 秒**；能肉眼看到它飞驰而过，是著名的“追月”与着陆挑战 | Bubble 内，无许可；着陆要预判轨道 |
+| **Betelgeuse** | 距 Sol 约 **498 ly** | 半径约 **640 倍太阳半径**的红超巨星，猎户座方向的醒目地标 | 无站点；燃料勺注意热控 |
+| **VY Canis Majoris** | 距 Sol 约 **1,832 ly** | 半径约 **1,420 倍太阳半径**的红超巨星，游戏内已知最大的恒星之一 | 无站点；恒星体积大，燃料勺时留出安全距离 |
+| **Collection of Wonders**（Skaude AA-A h294） | Inner Scutum-Centaurus Arm，距 Sol 约 **11,569 ly** | 一个系统里集齐双黑洞、带环红矮星、带环白矮星、带环中子星与多颗带环气态巨行星，被称为“奇观合集” | 位于 Sol–Colonia 走廊附近，常有航母经过；无站点，适合长航拍照 |
+| **Great Annihilator** | Empyrean Straits，距 Sol 约 **23,000 ly** | 双黑洞系统（A、B 均为黑洞），前往银心途中的经典打卡点 | 无站点；注意引力透镜效应与燃料规划 |
+
+> 银河之巅（HIP 58832）虽已建有 **Rackham's Peak**，但常规飞船仍无法自行跃迁抵达，详见上方“著名星系”表。
 
 ## 著名星云
 
@@ -98,4 +113,6 @@ Bubble 之外的人类聚居点很少，主要是星云中的几十个孤立小�
 ## 数据说明
 
 - Bubble 半径、人口与站点数量、各星系首都/许可/距离来自 Fandom ED Wiki 对应条目（Core Systems、Sol、Achenar、Alioth、Shinrarta Dezhra、Colonia、Beagle Point、Sagittarius A\*、Pleiades Nebula、Coalsack Nebula、Witch Head Nebula、Hutton Orbital、Dav's Hope、Deciat，抓取于 2026-11-10）。
+- 地标坐标、距 Sol 距离、天体类型、恒星半径与 Mitterand Hollow 轨道周期来自 Spansh / EDSM API（查询于 2026-11-15）；Rackham's Peak 的建成时间、站点类型与服务来自 EDSM / Fandom / GEC，站点数据更新于 2026-11-13。
+- “银河之巅”距最近恒星系约 390 ly、需航母抵达的说法来自玩家社区报道（游研社 2025-02-02），不是 API 实测；Rackham's Peak 为距银道面最远的空间站。
 - 游戏版本更新可能改变站点、许可与星系状态；以游戏内星系图与百科为准。

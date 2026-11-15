@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-15] landmark-systems | 补录银河之巅与自然地标
+
+**操作类型**: wiki 内容补充（地标星系）
+
+**数据来源**: Spansh / EDSM API（2026-11-15 查询）：HIP 58832 坐标 (-111.69, 5319.22, -1115.38)、Rackham's Peak 站点服务、Great Annihilator 双黑洞、Skaude AA-A h294 天体构成、Mitterand Hollow 轨道周期 0.001 d、VY Canis Majoris 半径 1,420 R☉、Betelgeuse 半径 640 R☉；距最近恒星系约 390 ly 与需航母抵达来自玩家社区报道（游研社 2025-02-02）。
+
+**修改文件**:
+- `wiki/galaxy.md` — “著名星系”新增 HIP 58832（银河之巅 / Rackham's Peak），注明距 Sol 5,436 ly、银道面上方 5,319 ly、Outpost 仅中小型停机坪、需航母；新增“自然地标”表（Mitterand Hollow、Betelgeuse、VY Canis Majoris、Collection of Wonders、Great Annihilator）；数据说明补来源。
+- `wiki/exploration.md` — “日志与景点”增加地标星系入口，指向 [[galaxy]]。
+- `wiki/index.md` — 更新 galaxy 摘要。
+
+**备注**: Rackham's Peak 为 Outpost，有市场、装备店、Universal Cartographics，无船坞；大型船需停航母。银河之巅不再是“无站点”状态，但 390 ly 的跳跃空档仍使常规飞船无法直达。
+
 ## [2026-11-15] module-usage-modes | 标注模块的超巡/常规空间使用场景
 
 **操作类型**: wiki 内容补充（使用方式）

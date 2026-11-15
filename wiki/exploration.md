@@ -132,6 +132,7 @@ Beyond 3.3 起探索工具统一在**分析模式**（Analysis Mode）下工作�
 ## 日志与景点
 
 - **Tourist Beacon**：全银河 700+ 处，多为纯文本日志。
+- **地标星系**：银河之巅（HIP 58832 / Rackham's Peak）、Collection of Wonders、Great Annihilator、Mitterand Hollow 等见 [[galaxy]]。
 - **废弃聚居地**：INRA 基地、Project Dynasty 站点等，含音频日志（AX 剧情线相关，见 [[anti-xeno]]）。
 - **世代飞船（Generation Ship）**：全部可通过 Ship Log Uplink 下载音频日志（背景见 [[fsd-technology]]）。
 - 着陆与足迹：默认 **Planetary Approach Suite** 可降零大气天体；**Advanced Planetary Approach Suite** 可降 0–0.1 atm 微弱大气天体。无人天体着陆自动获得 **First Footfall（首足）** 标签并有探索加成；离 Bubble 越远原始天体越多。
