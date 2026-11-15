@@ -19,23 +19,26 @@ type: entity
 | 4    | **Python**                       | ~57M              | 中停机坪万能船     | 经典核心采矿船+全能BGS任务船                       |
 | 5    | **Anaconda / Cutter / Corvette** | 146M+             | 终局大型船         | 需军衔(Cutter=帝国公爵, Corvette=联邦Rear Admiral) |
 
-> 核心采矿在小型船中即可高效运行(Adder→Cobra→Asp)，之后可直接升级 Type-11 Prospector；激光采矿在 Asp 以上开始有利可图。贸易和客运推荐 Type-6→Type-8→Type-9→Cutter 路线。探索推荐 Cobra→AspX→Krait Phantom→Mandalay(最远跳跃)。参见 [[mining]]、[[engineering]]、[[fsd-technology]]、[[factions#海军军衔-Naval-Rank]]。
+> 核心采矿在小型船中即可高效运行(Adder→Cobra→Asp)，之后可直接升级 Type-11 Prospector；激光采矿在 Asp 以上开始有利可图。贸易推荐 Type-6→Type-8→Type-9（廉价过渡）→Panther Clipper Mk II（终局），长途运输选 Anaconda 或 Caspian Explorer（里海）。探索推荐 Cobra→AspX→Krait Phantom→Mandalay(最远跳跃)。参见 [[mining]]、[[engineering]]、[[fsd-technology]]、[[factions#海军军衔-Naval-Rank]]。
 
 ## 殖民运输船
 
-### 首选（按效率排序）
+### 选船思路（按定位）
 
-| 飞船                 | 昵称 | 货舱     | 特点                   |
-| -------------------- | ---- | -------- | ---------------------- |
-| Panther Clipper Mk.2 | PC2  | 最大     | 殖民运输王者           |
-| Imperial Cutter      | 卡特 | 728-712T | 需帝国公爵军衔，可武装 |
-| Type 9 Transporter   | T9   | 740-756T | 无武装大容量           |
-| Type 8 Transport     | T8   | 354T     | 中型船首选             |
+| 飞船                 | 昵称 | 货舱        | 定位                                                         |
+| -------------------- | ---- | ----------- | ------------------------------------------------------------ |
+| Panther Clipper Mk II | PC2  | 最大 1,238T | 终局殖民运输；SCO 优化，货舱最大                             |
+| Type-9 Heavy          | T9   | 约 740-790T | 廉价过渡；无军衔、价格低，攒够钱换 PC2                       |
+| Anaconda             | 安娜 | 最大 470T   | 长途运输；跳跃远、可武装                                     |
+| Caspian Explorer     | 里海 | 最大 434T   | 长途运输；SCO 优化、跳跃最远                                 |
+| Type-8 Transporter   | T8   | 约 354-406T | 中型船首选；SCO 优化                                         |
+| Imperial Cutter      | 卡特 | 约 712-794T | 不推荐作为运输目标：公爵门槛；容量不如 PC2，长途不如 Anaconda/里海 |
 
 ### 运输配置建议
 - **最好有护盾！**——轨道建造工地在双星系统中可能存在极端轨道运动，高G行星着陆也威胁无护盾飞船
 - 绑定干扰弹、电子对抗、散热片快捷键以逃避海盗
-- Imperial Cutter的两格军用槽位可装5级船体增强，无盾状态下仍有充沛血量（但不推荐无盾运输——护盾>船体增强）
+- **长途运输**（Anaconda / 里海）优先装燃料勺与 Guardian FSD Booster，必要时牺牲部分货舱换跳跃；**短途大宗**（T9 / PC2）才堆满货舱
+- 已有 Cutter 可以继续用，但不必为运输专门肝帝国公爵；PC2 在容量、Anaconda/里海 在长途上都更省事
 
 ## BGS通用飞船
 
@@ -50,13 +53,18 @@ type: entity
 
 ### 贸易船
 
-| 飞船    | 货舱 | 跳跃距离(改造后) | 角色         |
-| ------- | ---- | ---------------- | ------------ |
-| Dolphin | 80T  | 63.2 ly          | 走私专用     |
-| Python  | 236T | 41 ly            | 长距中型贸易 |
-| Type 8  | 354T | 46 ly            | 中型大宗贸易 |
-| Type 9  | 740T | 31.4 ly          | 最大容量     |
-| Cutter  | 712T | 34.3 ly          | 武装贸易     |
+| 飞船                  | 货舱        | 出厂跳跃（默认货舱） | 定位                                             |
+| --------------------- | ----------- | ---------------- | ------------------------------------------------ |
+| Dolphin               | 80T         | 10.2 ly          | 走私专用（低热）                                 |
+| Python                | 236T        | 7.4 ly           | 长距中型贸易                                     |
+| Type-8 Transporter    | 354T        | 17.5 ly          | 中型大宗贸易；SCO 优化                           |
+| Type-9 Heavy          | 740-790T    | 6.7 ly           | 廉价过渡；短途大宗                               |
+| Anaconda              | 470T        | 8.5 ly           | 长途大型贸易；可武装                             |
+| Caspian Explorer      | 434T        | 20.8 ly          | 长途大型贸易；SCO 优化                           |
+| Panther Clipper Mk II | 1,238T      | 10.7 ly          | 终局大宗贸易；SCO 优化                           |
+| Imperial Cutter       | 712-794T    | 7.6 ly           | 不推荐作为运输目标；仍可作武装多用途             |
+
+> 表中跳跃为 EDSY 出厂默认配置（默认货舱满载，非最大货舱），仅作横向参考；工程改造与 Guardian FSD Booster 会显著提高。长途航线（跨多个补给点）优先 Anaconda 或里海：前者 470T、跳跃与火力平衡，后者 434T、出厂跳跃最高，都比 T9/Cutter 更省跳。
 
 ### 战斗船
 
@@ -135,7 +143,9 @@ type: entity
 | 飞船 | 定位 | 点评 |
 |:---|:---|:---|
 | Type-7 Transporter | 大型货船 | 廉价货船，可作 T6 之后的过渡。 |
+| Type-9 Heavy | 廉价大型货船 | 无军衔、货舱大、价格低；慢、跳跃短，作为 PC2 之前的过渡。 |
 | Type-10 Defender | 重装防御 | 初始为 AX 设计，火力与甲量不错，但盾量偏低、机动性差。 |
+| Imperial Cutter | 大型多用途 | 货舱大、可武装，但需公爵；运输定位已被 PC2、Anaconda、里海 取代。 |
 
 ## 2024-2026 年新飞船
 
@@ -146,9 +156,9 @@ type: entity
 | **Mandalay**              | 中型探索               | 中     | **最远跳跃** (87.7ly改造后)、SCO优化          |
 | **Cobra Mk V**            | 小型多功能             | 小     | 最佳Cobra——极佳座舱视野                       |
 | **Corsair**               | Gutamaya中型多功能     | 中     | SCO优化——很多人期待的"Python Mk II应有的样子" |
-| **Panther Clipper Mk II** | 巨型货船               | 大     | Lakon Type-9的大哥(~1,238t改造后)             |
+| **Panther Clipper Mk II** | 巨型货船               | 大     | 1,238T 殖民运输王者，SCO 优化                  |
 | **Type-11 Prospector**    | 专属采矿               | 中     | Mining Volley Repeater + 5A Mk II 采矿无人机控制器，当前首选矿船 |
-| **Caspian Explorer**      | 大型探索               | 大     | 中子星跳跃比其他所有船远50%                   |
+| **Caspian Explorer**      | 大型探索/长途运输      | 大     | SCO 优化，中子星跳跃比其他所有船远50%；可装 434T 货舱 |
 | **Lynx Highliner**        | 中型客运               | 中     | SCO优化、3个固定客舱位、无默认货舱            |
 | **Anaconda Mk II**        | 大型旗舰               | 大     | SCO优化、战机库、208T默认货舱、1341装甲，可装 Mining Volley Repeater（大型矿船首选） |
 

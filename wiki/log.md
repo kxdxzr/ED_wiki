@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-15] cargo-ship-meta | 更新货船推荐：T9 过渡、PC2 终局、长途 Anaconda/里海
+
+**操作类型**: wiki 内容更新（船舰推荐口径）
+
+**数据来源**: EDSY 2026-10-21 船体数据（货舱/满载跳跃）；用户口径（2026-11-15）：T9 现为廉价过渡、PC2 为终局、长途推荐 Anaconda 与 Caspian Explorer（里海）、Cutter 不再作为运输目标。
+
+**修改文件**:
+- `wiki/ships.md` — 殖民运输船与贸易船表改为按定位：PC2 终局、T9 廉价过渡、Anaconda/里海 长途、T8 中型、Cutter 标注不推荐；运输配置建议与升级路径同步；其他舰船点评补充 T9/Cutter；新船表更新 PC2 与 Caspian 描述。
+- `wiki/trade-optimization.md` — 运输船选择、配置原则、贸易船升级路径、卡特税示例同步；注明 PC2 大货舱更易触发大宗交易惩罚。
+- `wiki/index.md` — 更新 ships / trade-optimization 摘要。
+
+**备注**: 货舱数字沿用本页 EDSY 口径（T9 约 740-790T、Cutter 约 712-794T、Anaconda 470T、里海 434T、PC2 1,238T）；满载跳跃改用出厂值，避免继续引用无法核实的“改造后”数字。Cutter 仍可作武装多用途，但不必为运输专门肝公爵。
+
 ## [2026-11-15] landmark-systems | 补录银河之巅与自然地标
 
 **操作类型**: wiki 内容补充（地标星系）
