@@ -299,9 +299,9 @@ AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%
 燃料勺（油勺）没有值得做的常规工程，可选项都很边缘：
 
 - **Shielded（`misc_sh`，常规）**：G5 完整性 +300%，代价是**功耗翻倍**。燃料勺极少受损，完整性收益基本为零，纯亏——**不要改**。
-- **Scoop Rate Enhanced（`ifs_sre`，MercGear）**：只适用于 Merc Coins 购买的燃料勺 Merc 变体（买入是基础级，要逐级升）。G5 汲取速率 **+50%**、功耗 +15%，是唯一能真正加快加油的改造，但需要 Merc Coins——**按需，不是必需**。
+- **Scoop Rate Enhanced（`ifs_sre`）**：可直接应用于普通燃料勺，不存在需要另购的 Merc 燃料勺模块（用户更正）；改造需要 Merc Coins。G5 汲取速率 **+50%**、功耗 +15%，按需选择。
 
-**结论**：普通燃料勺不改；只有很在意加油速度、且愿意花 Merc Coins 时才考虑 Merc 版。逐级数值见 [[engineering-blueprints#Scoop Rate Enhanced（燃料勺速率增强）]]。
+**结论**：普通燃料勺可不改；很在意加油速度且愿意花 Merc Coins 时，可直接考虑 Scoop Rate Enhanced。逐级数值见 [[engineering-blueprints#Scoop Rate Enhanced（燃料勺速率增强）]]。
 
 ## Guardian FSD Booster（ifsdb）— 5 个变体
 

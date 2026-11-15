@@ -106,7 +106,7 @@ type: entity
 | 无人机控制器 (Limpet Controllers) | Lightweight | 可选，不完全必要 |
 | FSD 拦截器 / AFMU / 精炼厂 / MRP | 不必魔改 | AFMU、精炼厂只有 Shielded（只加完整性、功耗翻倍，无意义）；详见 [[modules-optional]] 对应模块段 |
 
-> 本地 EDSY 数据中，燃料勺的 Scoop Rate Enhanced（`ifs_sre`）与 MRP 的 Heavy Duty（`imrp_hd`）仅标注为 Merc 模块；DSS 的 Long Range（`iss_lrd`）标注为仅预改造变体，且只适用于 MercGear 的 Long Range DSS。人类科技商的 V1 是另一条固定双 G5 预改，不在 `iss_lrd` 蓝图内。
+> 燃料勺的 Scoop Rate Enhanced（`ifs_sre`）可直接用于普通燃料勺，消耗 Merc Coins；不存在需要另购的 Merc 燃料勺模块（用户更正）。本地 EDSY 数据中，MRP 的 Heavy Duty（`imrp_hd`）标注为仅 Merc 模块；DSS 的 Long Range（`iss_lrd`）标注为仅预改造变体，且只适用于 MercGear 的 Long Range DSS。人类科技商的 V1 是另一条固定双 G5 预改，不在 `iss_lrd` 蓝图内。
 
 ### 功能模块 (Utility)（用户口径，2026-11-10）
 
