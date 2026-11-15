@@ -422,7 +422,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 |--------|------|----------|
 | Collector（收集） | 回收货舱外的货物、材料与舷外物品；targeted 模式取一件后自毁，non-targeted 模式持续收集 | 采矿、打捞、捡材料 |
 | Prospector（勘探） | 对小行星发射探针，显示成分与含量，并按评级提升碎片产出（1.0–3.5×） | 采矿必备 |
-| Repair（维修） | 修复目标飞船的船体，是空间站外唯一的船体修复手段 | 深空自修、编队支援 |
+| Repair（维修） | 修复目标飞船的船体，是空间站外唯一的船体修复手段 | 深空自修、编队支援、AX 战后修船体 |
 | Fuel Transfer（燃料传输） | 把自身燃料转给目标飞船 | 救援、编队支援 |
 | Hatch Breaker（货舱破解） | 附着目标货舱门，强制抛出货物 | 海盗、打捞 |
 | Decontamination（去污） | 清除目标船体的 caustic 腐蚀 | 反异形（AX） |
@@ -481,6 +481,8 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Prospector Limpet Controller | 7 | A | 6,998,400 | 80.0 | 0.83 | 8 | 11,900 | 200 | 3.5 |
 
 ## Repair Limpet Controller（irlc）— 20 个变体
+
+> **AX 用途**：反异形战斗后船体常残留 caustic 腐蚀，先用 Decontamination 清除、再用 Repair 补船体；编队中也可互相维修。参见 [[anti-xeno]]。
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 维修容量 |
 |------|------|------|------|------|------|------|------|------|------|------|

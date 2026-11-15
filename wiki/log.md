@@ -12,7 +12,7 @@ type: log
 **数据来源**: Fandom ED Wiki Limpet Controller 页；本页既有 `raw/module/*.json` 数值与“机制补充”条目
 
 **修改文件**:
-- `wiki/modules-optional.md` — 在 Collector 小节前新增“无人机控制器功能总览”表（Collector/Prospector/Repair/Fuel Transfer/Hatch Breaker/Decontamination/Recon/Research/Multi 的功能与典型用途）；Multi Limpet Controller 小节补功能组合说明；删除“机制补充”中已被总览覆盖的重复条目
+- `wiki/modules-optional.md` — 在 Collector 小节前新增“无人机控制器功能总览”表（Collector/Prospector/Repair/Fuel Transfer/Hatch Breaker/Decontamination/Recon/Research/Multi 的功能与典型用途）；Multi Limpet Controller 小节补功能组合说明；Repair 小节补 AX 用途（先去污再修船体）；删除“机制补充”中已被总览覆盖的重复条目
 
 **说明**: 此前各控制器只有数值表，功能只散落在页末“机制补充”；现改为开头一张总览表，各控制器具体级别/评级数值仍在后续小节。
 
