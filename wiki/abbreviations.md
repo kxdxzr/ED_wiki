@@ -88,6 +88,27 @@ date: 2026-11-11
 | DSSA | Deep Space Support Array | 深空支援阵列，社区航母补给网络 | [[exploration]]、[[fleet-carriers]] |
 | KGBFOAM | — | 可舀燃料的恒星光谱型口诀（O/B/A/F/G/K/M） | [[exploration]]、[[ship-operations]] |
 
+## Powerplay 十二势力
+
+| 简称 | 英文名 | 中文名 | 阵营 | 核心福利（摘要） |
+|------|--------|--------|------|------|
+| ALD | Arissa Lavigny-Duval | 阿里萨·拉维尼-杜瓦尔 | 帝国 | 女皇；赏金 +100%、武器 −30% |
+| A | Aisling Duval | 艾斯琳·杜瓦尔 | 帝国 | 公主；搜救 +200%，最早解锁 Prismatic（Rank 34） |
+| DP | Denton Patreus | 丹顿·帕特鲁斯 | 帝国 | 赏金 +80%、弹药 −90%、武器 −40% |
+| ZT | Zemina Torval | 泽米娜·托瓦尔 | 帝国 | 采矿 +45%、贸易 +20% |
+| FW | Felicia Winters | 费利西亚·温特斯 | 联邦 | 搜救 +100%、药品/食品贸易 +60% |
+| JA | Jerome Archer | 杰罗姆·阿彻 | 联邦 | 赏金 +100%、武器 −30% |
+| EM | Edmund Mahon | 埃德蒙·马洪 | 联盟 | 稀有商品 +50%、贸易 +25% |
+| NK | Nakato Kaine | 纳卡托·凯恩 | 联盟 | 采矿 +50%、搜救 +120% |
+| D | Archon Delaine | 阿克恩·德莱恩 | 独立 | 黑市 +30%、控制区犯罪免罚 |
+| LYR | Li Yong-Rui | 李永瑞 | 独立 | 探索数据 +100%、运营免费、15% 折扣 |
+| PA | Pranav Antal | 普拉纳夫·安塔尔 | 独立 | 外生物学 +30%、科技贸易 +50% |
+| YG | Yuri Grom | 尤里·格罗姆 | 独立 | 赏金 +60%、探索 +15%、贸易 +15% |
+
+> `A`（Aisling Duval）与 `D`（Archon Delaine）是 Fandom Powerplay 活动表采用的单字母简称，避免与 ALD、DP、ZT 等混淆；社区也常直接用 Aisling、Delaine 或姓氏称呼。
+>
+> **注意**：上表中的加成数值是势力的固定福利，**不随 Rank 提升**；且仅在**该势力领地**（Exploited / Fortified / Stronghold 星系）内生效，离开领地则不享受。Rank 解锁的是势力模块、补给包与保险减免，详见 [[powerplay]]。
+
 ## BGS 状态与 Powerplay 等级
 
 | BGS 状态 | 中文 |

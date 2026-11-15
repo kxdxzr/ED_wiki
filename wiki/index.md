@@ -35,7 +35,7 @@ date: 2026-11-12
 | [[signal-sources]] | 信号源——System Signal Source 与 USS 类型（Degraded/Encoded/Combat Aftermath/HGE/Convoy/Distress/Weapons Fire/NHSS）、Deep Space/Shipping Lane/SOI 刷新、HGE 材料表与刷法、固定/事件信号 |
 | [[materials-trading]] | 材料交易——三类 Material Trader 与经济/治安/人口条件、G1–G5 存储上限、同类别/跨类别兑换率（1:3 / 1:6 / 6:1）、类别表、刷材料与兑换策略 |
 | [[permits]] | 许可系统——许可锁星系、联邦/帝国军衔、Alioth/Shinrarta/CQC/工程师相关许可、独立派系邀请任务、不可进入区域与地方天体许可、航母限制 |
-| [[powerplay]] | 势力玩法 2.0——十二大势力、新手宣誓与军衔门槛、Power Contact、星系图筛选、强化与削弱、与 BGS 的战略交互、势力模块解锁顺序 |
+| [[powerplay]] | 势力玩法 2.0——十二大势力中英文名与简称速查（ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG；固定福利仅在本势力领地生效，不随 Rank 提升）、新手宣誓与军衔门槛、Power Contact、星系图筛选、强化与削弱、与 BGS 的战略交互、势力模块解锁顺序 |
 | [[new-player-guide]] | 新玩家入门指南——游戏版本、货币系统、核心游戏循环、基本工具推荐 |
 | [[missions]] | 任务系统——任务板、8 类任务、威胁等级、非法/走私、队伍任务、VIP/散客客运、搜索救援、地面任务与 BGS 关系 |
 | [[ranks]] | 军衔系统——Pilots Federation 六类军衔（Combat/Trade/Explorer/CQC/Mercenary/Exobiologist）与 Elite I-V、Triple Elite、Elite 特权；联邦/帝国海军各 14 级军衔与飞船/许可解锁 |
@@ -80,7 +80,7 @@ date: 2026-11-12
 
 | 页面 | 摘要 |
 |------|------|
-| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations、八角=Thargoid）、玩法与信号缩写（BGS/AX/AXI/CZ/RES/CNB/NAV/USS/NHSS/HGE/CG/PMF/MF/SRV/SLF/SLV/SCB/KWS/CP）、Thargoid 专名汉化（拦截者/侦察者/Cyclops/Basilisk/Medusa/Hydra/Orthrus、Titan/Maelstrom/Spire、Glaive/Scythe/Banshee/Revenant、Caustic=腐蚀）、探索天体缩写（ELW/WW/AW/HMC/MR/GG/FD/FM/FF/R2R/DSSA/KGBFOAM）、BGS 状态与 Powerplay 等级中英对照、Odyssey 套装与地点（探索甲/工程甲/战斗甲、Pioneer/Vista/Apex/Frontline）、飞船昵称与简称（可儿/安娜/卡特/卡卡鲸/里海/帝国鹰/隼/滚船、FDL/DBX/AspX/FAS/FDS/FGS/T6–T10/iCourier/iClipper/iCutter、响尾蛇/眼镜蛇/蟒蛇/金环蛇/秃鹫等）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面 |
+| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations、八角=Thargoid）、玩法与信号缩写（BGS/AX/AXI/CZ/RES/CNB/NAV/USS/NHSS/HGE/CG/PMF/MF/SRV/SLF/SLV/SCB/KWS/CP）、Thargoid 专名汉化（拦截者/侦察者/Cyclops/Basilisk/Medusa/Hydra/Orthrus、Titan/Maelstrom/Spire、Glaive/Scythe/Banshee/Revenant、Caustic=腐蚀）、探索天体缩写（ELW/WW/AW/HMC/MR/GG/FD/FM/FF/R2R/DSSA/KGBFOAM）、Powerplay 十二势力简称（ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG）、BGS 状态与 Powerplay 等级中英对照、Odyssey 套装与地点（探索甲/工程甲/战斗甲、Pioneer/Vista/Apex/Frontline）、飞船昵称与简称（可儿/安娜/卡特/卡卡鲸/里海/帝国鹰/隼/滚船、FDL/DBX/AspX/FAS/FDS/FGS/T6–T10/iCourier/iClipper/iCutter、响尾蛇/眼镜蛇/蟒蛇/金环蛇/秃鹫等）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面 |
 
 ## 参考资料
 

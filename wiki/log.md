@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-15] powerplay-power-names | 补充十二势力中英文名与简称
+
+**操作类型**: wiki 内容补充（速查表）
+
+**数据来源**: Fandom Powerplay 活动表的势力缩写（A / ALD / D / DP / EM / FW / JA / LYR / NK / PA / YG / ZT）；中文站 Fandom 的 Nakato Kaine 译名（纳卡托·凯恩）
+
+**修改文件**:
+- `wiki/powerplay.md` — 概述新增“十二势力速查”表（简称/英文名/中文名/阵营/总部/核心玩法）；12 个势力小节标题补简称；Nakato Kaine 中文名由“中里·凯恩”更正为“纳卡托·凯恩”；速查表下补注“固定福利仅在本势力领地生效、不随 Rank 提升”
+- `wiki/abbreviations.md` — 新增“Powerplay 十二势力”表，含简称、英文名、中文名、阵营与核心福利；表下补注“固定福利仅在本势力领地生效、不随 Rank 提升”
+- `wiki/index.md` — 更新 powerplay 与 abbreviations 摘要
+
+**说明**: 简称采用 Fandom Powerplay 活动表的写法；`A` = Aisling Duval、`D` = Archon Delaine，避免与 ALD、DP、ZT 等双字母简称混淆。社区也常直接用 Aisling、Delaine 或姓氏称呼。表中百分比为势力固定福利，仅在本势力领地（Exploited / Fortified / Stronghold）内生效，不随 Rank 提升；Rank 解锁的是模块、补给包与保险减免。
+
 ## [2026-11-14] ship-table-maneuver-score | 舰船属性表机动性合并为综合评分
 
 **操作类型**: wiki 内容修订（属性表）

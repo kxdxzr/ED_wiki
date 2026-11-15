@@ -21,13 +21,34 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 
 所有12势力中，独立势力4个（Delaine / Li Yong-Rui / Antal / Grom）、联盟2个（Mahon / Kaine）、帝国4个（Aisling / Arissa / Patreus / Torval）、联邦2个（Winters / Archer），共同竞争被战争蹂躏后亟待重建和扩张的银河系。
 
+### 十二势力速查
+
+| 简称 | 英文名 | 中文名 | 阵营 | 总部 | 核心玩法 |
+|------|--------|--------|------|------|----------|
+| ALD | Arissa Lavigny-Duval | 阿里萨·拉维尼-杜瓦尔（女皇） | 帝国 | Kamadhenu | 赏金 |
+| A | Aisling Duval | 艾斯琳·杜瓦尔（公主） | 帝国 | Cubeo | 搜救 |
+| DP | Denton Patreus | 丹顿·帕特鲁斯 | 帝国 | Eotienses | 战斗/弹药 |
+| ZT | Zemina Torval | 泽米娜·托瓦尔 | 帝国 | Synteini | 采矿/贸易 |
+| FW | Felicia Winters | 费利西亚·温特斯 | 联邦 | Rhea | 搜救/人道贸易 |
+| JA | Jerome Archer | 杰罗姆·阿彻 | 联邦 | Nanomam | 赏金 |
+| EM | Edmund Mahon | 埃德蒙·马洪 | 联盟 | Gateway | 稀有商品贸易 |
+| NK | Nakato Kaine | 纳卡托·凯恩 | 联盟 | Tionisla | 采矿/搜救 |
+| D | Archon Delaine | 阿克恩·德莱恩（海盗王） | 独立 | Harma | 走私/黑市 |
+| LYR | Li Yong-Rui | 李永瑞 | 独立 | Lembava | 探索/折扣 |
+| PA | Pranav Antal | 普拉纳夫·安塔尔 | 独立 | Polevnic | 外生物学/科技贸易 |
+| YG | Yuri Grom | 尤里·格罗姆 | 独立 | Clayakarma | 混合 |
+
+> 简称采用 Fandom Powerplay 活动表的写法：`A` = Aisling Duval、`D` = Archon Delaine，以避免与 ALD、DP、ZT 等双字母简称混淆；社区也常直接用姓氏称呼（Winters、Mahon、Grom 等）。Aisling 与 Arissa 在中文社区分别常称“公主”“女皇”。
+>
+> **注意**：各势力的核心加成（如 +100% 赏金、+50% 采矿等）仅在**该势力领地**（Exploited / Fortified / Stronghold 星系）内生效，离开领地则不享受。这些百分比是势力的固定福利，**不随 Rank 提升**；Rank 解锁的是势力模块、补给包与保险减免（见下文“初始任务与军衔”）。
+
 ## 十二大势力详解
 
 > **通用福利（所有势力）**: 在己方势力控制的星系中被击毁获得 **100% 保险费返还**；被敌对势力 NPC 击毁同样。功勋**累计不衰减、无过期**，叛变时清零但已购买的模块永久保留。
 
 ### 帝国 (Empire) — 4势力
 
-**Arissa Lavigny-Duval（阿里萨·拉维尼-杜瓦尔）**
+**Arissa Lavigny-Duval（阿里萨·拉维尼-杜瓦尔，ALD）**
 
 | 属性 | 详情 |
 |------|------|
@@ -38,7 +59,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | 最佳活动 | 赏金狩猎——在己方控制星系击杀通缉船效率翻倍 |
 | 定位 | 帝国的军事铁腕。赏金猎人首选 |
 
-**Aisling Duval（艾斯琳·杜瓦尔）**
+**Aisling Duval（艾斯琳·杜瓦尔，A）**
 
 | 属性 | 详情 |
 |------|------|
@@ -49,7 +70,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | 最佳活动 | Search & Rescue——救援逃生舱和打捞品 |
 | 模块优势 | **Prismatic 护盾最早解锁** (Rank 34)——PP 2.0 中所有势力均可获得，但 Aisling 最早 |
 
-**Denton Patreus（丹顿·帕特鲁斯）**
+**Denton Patreus（丹顿·帕特鲁斯，DP）**
 
 | 属性 | 详情 |
 |------|------|
@@ -60,7 +81,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | 最佳活动 | 高强度战斗——弹药几乎免费 |
 | 定位 | 帝国真正的军事力量。3302年公开退出 London Treaty，引发主力舰军备竞赛 |
 
-**Zemina Torval（泽米娜·托瓦尔）**
+**Zemina Torval（泽米娜·托瓦尔，ZT）**
 
 | 属性 | 详情 |
 |------|------|
@@ -75,7 +96,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 
 ### 联邦 (Federation) — 2势力
 
-**Felicia Winters（费利西亚·温特斯）**
+**Felicia Winters（费利西亚·温特斯，FW）**
 
 | 属性 | 详情 |
 |------|------|
@@ -86,7 +107,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | 最佳活动 | Search & Rescue + 人道主义贸易 |
 | 定位 | 联邦的自由派声音。救援和人道主义行动首选 |
 
-**Jerome Archer（杰罗姆·阿彻）**
+**Jerome Archer（杰罗姆·阿彻，JA）**
 
 | 属性 | 详情 |
 |------|------|
@@ -101,7 +122,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 
 ### 联盟 (Alliance) — 2势力
 
-**Edmond Mahon（埃德蒙·马洪）**
+**Edmond Mahon（埃德蒙·马洪，EM）**
 
 | 属性 | 详情 |
 |------|------|
@@ -112,7 +133,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | 最佳活动 | 稀有商品贸易——将 Rare Goods 从来源星系长途运输至远方空间站 |
 | 定位 | 联盟的贸易中坚。Rare Goods 长途贸易回报最高 |
 
-**Nakato Kaine（中里·凯恩）**
+**Nakato Kaine（纳卡托·凯恩，NK）**
 
 | 属性 | 详情 |
 |------|------|
@@ -127,7 +148,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 
 ### 独立 (Independent) — 4势力
 
-**Archon Delaine（阿克恩·德莱恩）**
+**Archon Delaine（阿克恩·德莱恩，D）**
 
 | 属性 | 详情 |
 |------|------|
@@ -138,7 +159,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | 最佳活动 | 走私+黑市交易+海盗活动 |
 | 定位 | 犯罪帝国的终极选择。在 Delaine 控制区内犯罪不犯法 |
 
-**Li Yong-Rui（李永瑞）**
+**Li Yong-Rui（李永瑞，LYR）**
 
 | 属性 | 详情 |
 |------|------|
@@ -149,7 +170,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | 最佳活动 | 探索——探索数据收益翻倍，飞船运营零成本 |
 | 定位 | 探索者和独立商人的终极选择。在 LYR 空间站购买所有飞船和模块享 15% 永久折扣 |
 
-**Pranav Antal（普拉纳夫·安塔尔）**
+**Pranav Antal（普拉纳夫·安塔尔，PA）**
 
 | 属性 | 详情 |
 |------|------|
@@ -160,7 +181,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | 最佳活动 | 外星生物学 + 科技商品贸易 |
 | 定位 | 深空探索者和外星生物学家的首选——**Colonia 区域影响力极强** |
 
-**Yuri Grom（尤里·格罗姆）**
+**Yuri Grom（尤里·格罗姆，YG）**
 
 | 属性 | 详情 |
 |------|------|
