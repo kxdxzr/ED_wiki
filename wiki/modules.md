@@ -137,7 +137,7 @@ type: entity
 
 - 模块数值为 **stock（未工程改造）** 数据；工程改造后的属性、实验效果与材料消耗见 [[engineering]]。
 - 模块名称保留游戏内英文名；类型名提供中英对照。
-- 势力专属模块（如 Pacifier、Imperial Hammer、Prismatic Shield Generator）与预工程模块按 EDSY 记录列入对应类型。
+- 势力专属模块（如 Pacifier、Imperial Hammer、Prismatic Shield Generator）与预工程模块按 EDSY 记录列入对应类型；各势力解锁等级见 [[powerplay#势力模块解锁顺序]]。
 - 与游戏内当前版本冲突时，以游戏内 outfitting 界面为准；EDSY 数据可能随版本更新。
 - 原始数据：`raw/module/_index.json`、`raw/module/_by_type.json`、`raw/module/{mtype}.json`；字段说明见 `raw/module/README.md`。
 

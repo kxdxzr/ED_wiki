@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-16] powerplay-module-unlock-matrix | 补 12 势力 × 12 模块解锁等级表
+
+**操作类型**: wiki 内容补充（Powerplay）
+
+**修改文件**:
+- `wiki/powerplay.md` — 「势力专属模块」改为「势力模块解锁顺序」，新增 12 势力 × 12 等级矩阵：行 = 势力，列 = Rank 34/39/44/50/57/63/70/76/83/88/91/97，单元格 = 该级新解锁模块；附模块缩写对照（PS/PFC/PD/IH/APA/Ret/CC/EC/Cyto/CM/PHM/ML）与各级累计功勋。
+- `wiki/engineering.md` — Prismatic 护盾“获取”栏不再写具体势力与等级，只保留 PP 2.0 购买权规则并指向模块表。
+- `wiki/modules-weapons.md` — 「势力与专属变体」开头加一句指向模块表，武器条目只讲性能。
+- `wiki/modules.md` — 数据口径里补一句：势力模块的解锁等级见模块表。
+- `wiki/index.md` — 摘要补“12 势力 × 12 模块等级表”。
+
+**备注**: 矩阵依据 INARA Powerplay 2.0 指南（2024-12）与 Fandom Powerplay「Power Module Unlock Matrix」，两份数据逐格一致；Rank 34 首个模块即各势力 PP 1.0 招牌模块（Kaine 的 Concord Cannon 为 2.0 新增）。按用户要求，等级信息不再写进装备主描述。
+
 ## [2026-11-16] ggg-abbreviation | 补 GGG = Green Gas Giant
 
 **操作类型**: wiki 内容补充（缩写 / 探索）

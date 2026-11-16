@@ -78,7 +78,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | 福利摘要（公开或宣誓、等级与条件待核实） | **+200% 搜救收益**、**+100% 小派系声望** |
 | 领地公共效果（无需宣誓） | 领地内 **Imperial Slaves 与 Narcotics 列为违禁品**（4.0.19.01 更新说明），走这条线会被查 |
 | 最佳活动 | Search & Rescue——救援逃生舱和打捞品 |
-| 模块优势 | **Prismatic 护盾最早解锁** (Rank 34)——PP 2.0 中所有势力均可获得，但 Aisling 最早 |
+| 模块优势 | **Prismatic 护盾最早解锁** (Rank 34)——所有势力最终都能拿到，Aisling 最快；完整对照见 [[#势力模块解锁顺序]] |
 
 **Denton Patreus（丹顿·帕特鲁斯，DP）**
 
@@ -334,9 +334,47 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 - **数据端口说明**：势力玩法数据端口因开发者禁用（修复漏洞），非BGS战争锁定所致。"通过战争保护星系"策略基于误解
 - **利用戒严增加敌对成本**：戒严状态下商品市场关闭、任务面板受限、安全评级提高——增加敌对势力的行动成本，但不能完全瘫痪其所有行动
 
-### 势力专属模块
+### 势力模块解锁顺序
 
-> ⚠️ **PP 2.0重大变更**: 在势力玩法2.0中，**所有模块可从所有势力获得**——仅解锁顺序不同。各势力不再拥有专属模块。Aisling Duval最先解锁棱形能量护盾(Rank 34)，其他势力在更高等级解锁。此前"各势力提供独特/专属模块"的描述为PP 1.0机制，在PP 2.0中已不正确。
+> ⚠️ **PP 2.0 重大变更**：12 个 Powerplay 模块最终都能从**任意势力**解锁，区别只在顺序；PP 1.0 的“各势力专属模块”和“宣誓满 4 周 + Rank 3”门槛都已取消。每个势力在 **Rank 34** 先拿到自己的招牌模块（Nakato Kaine 的 Concord Cannon 是 PP 2.0 新增），之后按各自顺序推进，**Rank 97 拿全**。解锁的是**购买权**；已购买的模块在叛变后仍保留。
+
+下表行 = 势力，列 = 忠诚等级，单元格 = 该等级新解锁的模块：
+
+| 势力 | 34 | 39 | 44 | 50 | 57 | 63 | 70 | 76 | 83 | 88 | 91 | 97 |
+|------|----|----|----|----|----|----|----|----|----|----|----|----|
+| **Arissa Lavigny-Duval（ALD）** | IH | APA | ML | PS | EC | PHM | Ret | CC | CM | Cyto | PD | PFC |
+| **Aisling Duval（A）** | PS | IH | APA | ML | Ret | CC | PHM | CM | EC | PD | PFC | Cyto |
+| **Denton Patreus（DP）** | APA | ML | IH | PS | PHM | CM | Ret | EC | CC | PFC | PD | Cyto |
+| **Zemina Torval（ZT）** | ML | APA | IH | PS | CM | PHM | EC | PFC | Ret | Cyto | PD | CC |
+| **Felicia Winters（FW）** | PD | PFC | Ret | CC | PS | PHM | CM | EC | APA | IH | ML | Cyto |
+| **Jerome Archer（JA）** | PFC | PD | CM | EC | PHM | CC | APA | Cyto | PS | IH | Ret | ML |
+| **Edmund Mahon（EM）** | Ret | CC | PHM | EC | PS | CM | PD | APA | ML | IH | PFC | Cyto |
+| **Nakato Kaine（NK）** | CC | Ret | PHM | PD | EC | CM | PS | IH | APA | PFC | Cyto | ML |
+| **Archon Delaine（D）** | Cyto | CM | PFC | PD | APA | PHM | ML | EC | PS | CC | IH | Ret |
+| **Li Yong-Rui（LYR）** | PHM | EC | Ret | CC | PD | PS | CM | IH | ML | Cyto | PFC | APA |
+| **Pranav Antal（PA）** | EC | PHM | CM | PD | ML | Ret | CC | Cyto | PFC | PS | IH | APA |
+| **Yuri Grom（YG）** | CM | PHM | APA | EC | PFC | PD | PS | IH | Ret | CC | ML | Cyto |
+
+**模块缩写对照**
+
+| 缩写 | 模块 | 类型/备注 |
+|------|------|-----------|
+| **PS** | Prismatic Shield Generator（公主盾） | 护盾 |
+| **PFC** | Pacifier Frag-Cannon（总统喷） | C3 固定 Frag |
+| **PD** | Pulse Disruptor | C2 固定 Pulse Laser |
+| **IH** | Imperial Hammer | C2 固定 Railgun |
+| **APA** | Advanced Plasma Accelerator | C3 固定 Plasma |
+| **Ret** | Retributor | C1 固定 Beam Laser |
+| **CC** | Concord Cannon（和谐炮） | C2 万向 Cannon |
+| **EC** | Enforcer Cannon | C1 固定 Multi-cannon |
+| **Cyto** | Cytoscrambler | C1 固定 Burst Laser |
+| **CM** | Containment Missile（Rocket Propelled FSD Disrupter） | C2 固定 Dumbfire |
+| **PHM** | Pack-Hound Missile Rack（李狗蛋） | C2 Seeker Missile |
+| **ML** | Mining Lance | C1 固定 Beam / 采矿 |
+
+> 各等级累计功勋：34 = 247,000；39 = 287,000；44 = 327,000；50 = 375,000；57 = 431,000；63 = 479,000；70 = 535,000；76 = 583,000；83 = 639,000；88 = 679,000；91 = 703,000；97 = 751,000。
+>
+> 数据口径：INARA《A comprehensive Odyssey guide about Powerplay 2.0》解锁矩阵（2024-12）与 Fandom Powerplay「Power Module Unlock Matrix」逐格一致；数值随版本调整，以游戏内 Powerplay 面板为准。
 
 在势力玩法2.0中，指挥官积累的功勋与解锁的奖励**永久保存且不会过期**，无需反复叛变刷装备。
 
