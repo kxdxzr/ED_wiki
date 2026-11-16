@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-16] operations-stage-breakdowns | 补全八种行动的逐阶段流程
+
+**操作类型**: wiki 内容补充（Operations）
+
+**修改文件**:
+- `wiki/operations.md` — 将「各行动装备要求」扩为「各行动流程与装备」，为 8 种行动（Biohazard Takedown、Firestorm Rescue、Found Adrift、Rapid Response、Reclamation Point、Tactical Takedown、Terminal Prosecution、Under Siege）各加编号流程：抵达与停靠、进入/开门、阶段目标、计时或热量压力、撤离/首领战。补充具体机制：Biohazard 扫描研究员获 3 级权限；Firestorm 用 Recon Limpet 黑门或打 clamp、摧毁 environmental jammer 降温；Found Adrift 必须由 Maverick 切割且 classified material 为可掉落物理物品；Rapid Response 25 分钟、Easy 约 1,218 人 / Hard 约 2,460 人；Reclamation Point 15 分钟一层；Tactical Takedown 守下载、重启 circuit breaker、刺杀将军；Under Siege 反舰炮塔、dropship 与 capital ship heat relay。
+- `wiki/operations.md` — 八种行动表新增“缩写”与 Merc Coin 上限（Easy/Hard）两列，缩写为 **BT/FR/FA/RR/RP/TT/TP/US**；页首与来源补充 PTN Operations Guide、2026-05-26 开发者日志。
+- `wiki/index.md` — operations 摘要改为“逐阶段流程与装备要求”。
+
+**备注**: Operations 仍在 Networking & Balancing Beta，阶段名称、目标数量、计时与奖励会随版本调整；页面已注明以游戏内目标面板为准。Biohazard 的“每阶段 4 名研究员”、Rapid Response 人数等来自社区实测，未写入官方固定值。
+
 ## [2026-11-16] repair-limpet-capacity | 补充维修无人机容量与级别的说明
 
 **操作类型**: wiki 内容补充（模块数值解释）
