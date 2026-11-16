@@ -5,6 +5,15 @@ type: log
 
 # 操作日志
 
+## [2026-11-16] prismatic-unlock-fix | 修正 Prismatic 获取条件的 PP 1.0 旧描述
+
+**操作类型**: wiki 内容修正（护盾 / Powerplay）
+
+**修改文件**:
+- `wiki/engineering.md` — 护盾类型对比表中 Prismatic 的“获取”栏原为“PowerPlay—pledge Aisling Duval 4周+ Rank 3”，改成 PP 2.0 口径：宣誓任一势力后按 Rank 解锁**购买权**，Aisling Duval 最早，**Rank 34** 即可买；并注明不再有 PP 1.0 的“宣誓满 4 周”门槛。
+
+**备注**: “宣誓满 4 周 + Rank 3”是 PP 1.0 的模块解锁规则。PP 2.0 取消了 4 周等待，12 个模块统一按忠诚等级 34–97 逐个解锁，所有势力最终都能拿到全部模块，只是顺序不同。
+
 ## [2026-11-16] powerplay-public-vs-pledge | 区分领地公共效果与宣誓福利
 
 **操作类型**: wiki 内容修正（Powerplay）
