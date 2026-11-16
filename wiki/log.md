@@ -11,7 +11,7 @@ type: log
 
 **修改文件**:
 - `wiki/powerplay.md` — 十二势力详解前新增“两类加成”说明：`福利摘要` = **宣誓福利**（需宣誓、按 Rank 解锁、叛变失效），`领地公共效果` = **无需宣誓**、任何人在该势力控制的星系里都享受，两者可叠加（ALD 兑赏金最高 +140%）。
-- 各势力表新增 `领地公共效果（无需宣誓）` 行：**ALD / Grom** 兑赏金 +20%（Exploited）／+40%（Fortified / Stronghold）；**Archer** 武器模块 −10%／−20%；**LYR** 飞船与模块 −15%（原“公开折扣”行并入）；**Delaine** 黑市强制开放；**Aisling** 领地内 Imperial Slaves 与 Narcotics 违禁；**Antal** 关闭黑市。
+- 各势力表新增 `领地公共效果（无需宣誓）` 行：**ALD / Grom** 兑赏金 +20%（Exploited）／+40%（Fortified / Stronghold）；**LYR** 飞船与模块 −15%（原“公开折扣”行并入）；**Delaine** 黑市强制开放；**Aisling** 领地内 Imperial Slaves 与 Narcotics 违禁；**Antal** 关闭黑市。**Archer** 的“武器 −10%／−20%”实测未见生效，已标为未确认（疑似沿用 Hudson 时代旧数据）。
 - `wiki/powerplay.md` — 势力速选表 ALD、LYR 两行改写，区分“宣誓才有的 +100%”与“不用宣誓就有的领地折扣/赏金加成”。
 
 **备注**: 公共效果来源为 INTRA 赏金说明、Fandom 折扣表与 4.0.19.01 更新说明。Patreus、Archer 的兑赏金加成是否含公共部分尚无定论，未写入。
