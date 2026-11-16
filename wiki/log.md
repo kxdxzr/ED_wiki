@@ -5,6 +5,15 @@ type: log
 
 # 操作日志
 
+## [2026-11-16] firestorm-rescue-field-flow | 按实战修正 FR 流程
+
+**操作类型**: wiki 内容修正（Operations / Firestorm Rescue）
+
+**修改文件**:
+- `wiki/operations.md` — Firestorm Rescue 流程改为队员实战顺序：**导弹轰 door clamp 开门 → 进站用 Recon Limpet 骇 incinerator（需在 Contacts 面板选子目标，每次进出骇 4 个）→ 载客送往救援巨舰**，之后循环第 2、3 步；温度管理补充 jammer 与焚化炉可交替；装备改为客舱 + 导弹 + Recon Limpet 三件套，注明 4 艘 Lynx 的常见配置，以及 Lynx 装 Thermal Vent Beam 对站体开火排自身热的技巧。
+
+**备注**: 与 PTN 指南“别管焚化炉、骇入太慢”的说法不同，实战队伍每次进出都会骇 4 个焚化炉。Recon Limpet 的用途是焚化炉而非开门，开门以导弹为主。Thermal Vent 属玩家实测技巧，非官方说明。
+
 ## [2026-11-16] operations-stage-breakdowns | 补全八种行动的逐阶段流程
 
 **操作类型**: wiki 内容补充（Operations）

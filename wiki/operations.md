@@ -109,18 +109,21 @@ type: entity
 ### 火场救援（Firestorm Rescue / FR）
 
 - 场景：仅太空
-- 流程：
-  1. 从母舰飞往起火的空间站；站外有海盗，先清理或绕开
-  2. 站体防爆门被锁死。两条路：用 **Recon Limpet** 黑开门（需先选中门的子目标“limpet docking point”），或用舰炮打掉门上的 **clamp**；两条路都可行，社区对哪种更快说法不一
-  3. 进站停靠，用 **Economy 客舱**接收人质，再把人质运到附近的救援巨舰
-  4. 同时控制站内升温：摧毁站体外的 **environmental jammer** 可临时降温；也可黑入内部 **incinerator**，但速度慢。温度到顶即失败
-  5. 重复接送直到所有人质撤离，全程清掉骚扰的海盗
+- 流程（按队员实战顺序）：
+  1. 从母舰飞往起火的空间站；站外有海盗，先清掉或绕开
+  2. **开门**：防爆门被 **clamp** 锁死。用**导弹**（工程改造的 Missile Rack 更快）直接轰掉 clamp，实战基本都走这条；Recon Limpet 也能黑开，但慢，一般只当备用
+  3. **进站**：穿过门洞靠站。站内温度极高，飞船自身也会被烤热
+  4. **降温**：站内内圈有 **incinerator（焚化炉）**，用 **Recon Limpet** 骇入——必须先在 Contacts 面板里选中 incinerator 的**子目标**再发射，直接对着本体打是无效的。每次进出站都把 4 个 incinerator 全骇一遍
+  5. **拉人**：用 **Economy 客舱**（Lynx 可装 **Mk II Economy**，同尺寸容量 ×1.5）接收人质，运到附近的救援巨舰
+  6. **循环第 4、5 步**，直到人质全部撤离；站内温度到顶即任务失败
+  7. 站体外侧的 **environmental jammer** 打掉也能临时降温，可与骇焚化炉交替使用；全程清掉骚扰的海盗
 - 装备：
   - 必需：
-    - 至少 1 艘救援船，装 **Economy 级 Passenger Cabin**
-    - 至少 1 艘武装船
-    - 至少 1 艘带 **Recon Limpet Controller** 与 limpets 的船
-  - 推荐：2 艘大型救援船（大客运量）+ 2 艘空战船；**Lynx** 是社区首选救援船
+    - 至少 1 艘救援船，装 **Economy 级 Passenger Cabin**（单趟最好能装 200+ 人）
+    - 至少 1 艘带**导弹**的船（轰 clamp）
+    - 至少 1 艘带 **Recon Limpet Controller + limpets** 的船（骇焚化炉）
+  - 推荐：**Lynx** 是社区公认最优救援船（比 Beluga 更快、更小、载客更多）；成熟队伍常用 4 艘 Lynx，每艘同时带客舱、导弹和 Recon Limpet
+  - 技巧：给 Lynx 装 **Thermal Vent** 实验效果的 Beam Laser，进站后对着站体持续开火，靠它压住飞船自身热量（玩家实测技巧，非官方说明）
 
 ### 漂泊寻获（Found Adrift / FA）
 
