@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-16] ggg-abbreviation | 补 GGG = Green Gas Giant
+
+**操作类型**: wiki 内容补充（缩写 / 探索）
+
+**修改文件**:
+- `wiki/abbreviations.md` — 天体缩写表新增 `GGG = Green Gas Giant`（绿色气态巨行星），注明是稀有着色变体、不是独立天体类别，与 `GG = Gas Giant` 区分。
+- `wiki/exploration.md` — 收益表下补一条 GGG 说明：扫描收益按对应气巨等级计算，绿色本身不额外加成。
+
+**备注**: 中文社区说 GGG 一般指 Green Gas Giant，而非泛指气巨。
+
 ## [2026-11-16] prismatic-unlock-fix | 修正 Prismatic 获取条件的 PP 1.0 旧描述
 
 **操作类型**: wiki 内容修正（护盾 / Powerplay）

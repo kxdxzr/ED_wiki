@@ -82,6 +82,7 @@ date: 2026-11-11
 | HMC | High Metal Content | 高金属含量天体 | [[exploration]] |
 | MR | Metal-Rich Body | 富金属天体 | [[exploration]] |
 | GG | Gas Giant | 气态巨行星 | [[exploration]] |
+| GGG | Green Gas Giant | 绿色气态巨行星——稀有着色变体，不是独立天体类别，常用于打卡/拍照 | [[exploration]] |
 | FD | First Discovered | 首发现（FSS 首扫标签） | [[exploration]] |
 | FM | First Mapped | 首绘（DSS 首测标签，+50% 收益） | [[exploration]] |
 | FF | First Footfall | 首足（首次踏足无人天体） | [[exploration]]、[[exobiology]] |
