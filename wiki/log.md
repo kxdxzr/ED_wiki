@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-16] powerplay-minor-faction-rep | 补势力的小派系声望加成
+
+**操作类型**: wiki 内容修正（Powerplay）
+
+**修改文件**:
+- `wiki/powerplay.md` — Aisling Duval、Felicia Winters、Edmund Mahon 补上 **+100% 小派系声望**，Nakato Kaine、Pranav Antal 补上 **+150%**；「通用福利」下新增说明，写明该加成只在势力领地内加速与小派系（Minor Faction）的声望获取，不影响影响力与信用收益。
+- `wiki/powerplay.md` — 一并提交此前未提交的“公开/宣誓福利口径”改写：`核心福利` → `福利摘要（公开或宣誓、等级与条件待核实）`，LYR 折扣改为「公开折扣（社区资料）」。
+
+**备注**: 声望加成数值依据 INARA Powerplay 2.0 指南与 Fandom Powerplay 页面，取 Rank 100 上限；只有这 5 个势力带此加成。
+
 ## [2026-11-16] operation-combat-tips | 补 TT 首领与 TP 集火目标
 
 **操作类型**: wiki 内容补充（Operations 实战技巧）
