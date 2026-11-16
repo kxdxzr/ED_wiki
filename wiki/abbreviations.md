@@ -75,6 +75,7 @@ date: 2026-11-11
 
 | 简写 | 英文全称 | 中文 | 相关页面 |
 |------|----------|------|----------|
+| BP | Beagle Point | 比格尔角星系；在本次旅行语境中，指 Beagle Point 目的地，而非附近的“BP 区”景点。 | [[exploration]] |
 | ELW | Earth-like World | 类地世界 | [[exploration]] |
 | WW | Water World | 水世界 | [[exploration]] |
 | AW | Ammonia World | 氨世界 | [[exploration]] |
@@ -107,7 +108,7 @@ date: 2026-11-11
 
 > `A`（Aisling Duval）与 `D`（Archon Delaine）是 Fandom Powerplay 活动表采用的单字母简称，避免与 ALD、DP、ZT 等混淆；社区也常直接用 Aisling、Delaine 或姓氏称呼。注意：**“阿彻”是 Jerome Archer（JA），不是 Archon Delaine（D）**；后者常称“德莱恩”或“海盗王”。
 >
-> **注意**：上表中的加成数值是势力的固定福利，**不随 Rank 提升**；且仅在**该势力领地**（Exploited / Fortified / Stronghold 星系）内生效，离开领地则不享受。Rank 解锁的是势力模块、补给包与保险减免，详见 [[powerplay]]。
+> **注意**：上表不是公开福利清单，也不完整。根据 [INARA 玩家指南](https://inara.cz/elite/logbook/84502/)，其中多数收益数字是相应势力宣誓福利的 Rank 100 社区口径，需维持宣誓，并在该势力控制的星系范围内按各项规则生效；福利随等级解锁或增强，不是在银河各处都有。公主盾解锁是模块奖励，不是加成；公开福利的地点与条件另计，见 [[powerplay]]。具体数值和条件以游戏内说明为准。
 
 ## BGS 状态与 Powerplay 等级
 
