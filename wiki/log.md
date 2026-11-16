@@ -5,6 +5,15 @@ type: log
 
 # 操作日志
 
+## [2026-11-16] operation-combat-tips | 补 TT 首领与 TP 集火目标
+
+**操作类型**: wiki 内容补充（Operations 实战技巧）
+
+**修改文件**:
+- `wiki/operations.md` — **TT**：将军座舰为 **Type-10 Defender**，盾极厚，建议带 1 艘鱼雷舰用 **Reverberating Cascade** 破盾鱼雷直击盾发生器，至少 6 发命中才能把盾打崩。**TP**：一波中大型舰较多时优先集火 **Corsair**。
+
+**备注**: 两条均来自队员实战经验，非官方数值；具体波次构成随实例随机，6 发为下限估计。
+
 ## [2026-11-16] firestorm-rescue-field-flow | 按实战修正 FR 流程
 
 **操作类型**: wiki 内容修正（Operations / Firestorm Rescue）
