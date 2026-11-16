@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-16] repair-limpet-capacity | 补充维修无人机容量与级别的说明
+
+**操作类型**: wiki 内容补充（模块数值解释）
+
+**修改文件**:
+- `wiki/modules-optional.md` — Repair Limpet Controller 表后加注：**维修容量为单架无人机一次投放可修复的船体总量**，只随级别（尺寸）提高（1/3/5/7 级 = 60/180/310/450）；同级内 E→A 维修量相同，评级只影响活动范围、质量与功耗（D 最轻、功耗最低）；级别还决定同时活动无人机数与可携带数量。
+- `wiki/missions.md` — 救援支持工具中的 Repair Limpet 补充容量与级别关系。
+- `wiki/anti-xeno.md` — AX 护盾衰减期的维修条目补充 1/3/5/7 级维修量。
+
+**数据核对**: `raw/module/irlc.json` 的 `lmprepcap` 字段——同尺寸 5 个评级均为同一值（1 级 60、3 级 180、5 级 310、7 级 450），评级间仅 `lpactrng`/`mass`/`pwrdraw` 不同，确认“级别决定维修量、评级不影响”。
+
 ## [2026-11-15] on-foot-mission-categories | 补全地面任务类别
 
 **操作类型**: wiki 内容补充（任务系统）

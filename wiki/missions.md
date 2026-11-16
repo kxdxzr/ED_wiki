@@ -242,7 +242,7 @@ Fandom 给出的参考收益约为每人 **1 万 Cr**：Type-6 装 52 人约 **5
 ### 救援支持工具
 
 - **Fuel Transfer Limpet**：为其他飞船加油
-- **Repair Limpet**：修复船体
+- **Repair Limpet**：修复船体；维修量由控制器**级别**决定（1/3/5/7 级 = 单架 60/180/310/450），同级 E→A 维修量不变，只影响范围与功耗，详见 [[modules-optional]]
 - **Beam Laser + Regeneration Sequence**：恢复友军护盾
 - **Decontamination Limpet**：在 AX 冲突区域清除船体上的腐蚀性物质
 
