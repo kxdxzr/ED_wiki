@@ -156,6 +156,8 @@ type: entity
 | Torpedo Pylon | 无所谓（G5 可选 Sturdy 降产热 / Lightweight 减重） | 按用途：Reverberating Cascade（破盾）/ 反 FSD（Mass Lock Munition）/ Penetrator Payload（模组破坏） | 通常 G1 即可；点 G5 时选 Sturdy 或 Lightweight |
 | Mine Launcher | Rapid Fire（点满） | 按用途选破盾/反 FSD 等（同鱼雷） | — |
 
+> **Plasma Slug（油弹）**：Plasma Accelerator / Railgun 的燃料弹药实验效果，每发 **0.022 t**、约 **45 发/吨**，伤害 -10%（磁轨炮版另 -40% 热负荷）。油勺补油等于免费补弹，但它与跳跃、SCO 共用油箱；小油箱船慎用。完整油耗表见 [[engineering-experimental]]。
+
 #### Multi-Cannon（多管炮）— G5: Tod "The Blaster" McQuinn
 
 Tod McQuinn（Wolf 397 / Trophy Camp）是 Multi-Cannon 与 Rail Gun 的 G5 专精工程师。EDSY（2026-10-21）中 MC 共有 8 条常规蓝图；另有 **Merc Coins 预改造变体 Rapid Phase（`wpn_rp`）**。Merc 蓝图 Plasma Conversion 仅适用于光束/爆裂/脉冲激光的 Merc 模块，不适用于 MC：

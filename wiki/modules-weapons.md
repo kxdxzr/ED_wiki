@@ -302,6 +302,7 @@ type: entity
 - **Railgun**：即时命中，伤害 66.7% 热能 + 33.3% 动能，穿甲 100；穿透极强，通常直接命中内部模块而不是船体。衰减 1,000 m、最大 3,000 m，蓄力与发热高、弹匣小。
 - **Plasma Accelerator**：弹速 875 m/s，衰减 2,000 m、最大 3,500 m；伤害约 60% 绝对 + 20% 热能 + 20% 动能，受抗性影响小，但 PD 消耗与发热极高，连射容易过热。
 - **Advanced Plasma Accelerator** 弹匣 20 / 总弹 300，单发伤害较低但持续输出更灵活；**Mk II Plasma Shock Accelerator** 弹速 1,200 m/s、衰减 2,500 m，是较新的变体。
+- **Plasma Slug（油弹，实验效果）**：Plasma Accelerator 与 Railgun 可用，把弹药换成飞船燃料；每发 **0.022 t**（约 **45 发/吨**），按装填弹数扣油，5 发 PA 弹匣装满约 0.11 t。伤害 -10%，磁轨炮版另有热负荷 -40%。逐武器油耗与每吨伤害见 [[engineering-experimental]]。
 
 ### 爆炸与部署物
 

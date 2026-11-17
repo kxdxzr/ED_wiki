@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-17] plasma-slug-fuel-consumption | 补 Plasma Slug（油弹）耗油量
+
+**操作类型**: wiki 内容补充（工程 / 武器实验效果）
+
+**修改文件**:
+- `wiki/engineering-experimental.md` — Plasma Slug 两条表项补每发 **0.022 t**、约 **45 发/吨**；新增「Plasma Slug（油弹）油耗」小节：装填时按弹数扣油（5 发 PA 弹匣约 0.11 t）、与跳跃/SCO 共用主油箱、油勺免费补弹、高级弹药重置条件，并附 7 种适用武器（1D/2B Railgun、Imperial Hammer、2C/3B/4A PA、3B APA）的每吨燃料伤害表。
+- `wiki/engineering.md` — 武器改造推荐表下补 Plasma Slug 油耗说明。
+- `wiki/modules-weapons.md` — 精准与能量段补 Plasma Slug 机制与油耗。
+- `wiki/abbreviations.md` — 武器缩写新增「油弹 = Plasma Slug」。
+- `wiki/index.md` — 实验效果摘要补油耗要点。
+
+**备注**: 油耗数据来自 Fandom ED Wiki **Plasma Slug** 页（2026-11-17 抓取）：0.022 t/发、45 发/吨；工具站 Plasma Slug Calculator 同样按 0.022 t/发、0.11 t/满 5 发弹匣计算。每吨伤害为对无抗性船体的理论值，已含 -10% 伤害惩罚；版本更新后以游戏内为准。
+
 ## [2026-11-17] celestial-bodies-glossary | 新建天体类型与探索词汇页
 
 **操作类型**: wiki 内容补充（探索 / 词汇表）

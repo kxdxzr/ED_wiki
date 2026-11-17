@@ -195,6 +195,7 @@ date: 2026-11-11
 |------|----------|------|----------|
 | MC | Multi-Cannon | 速射炮，动能武器，相对无脑易上手。 | [[engineering]]、[[anti-xeno]] |
 | PA | Plasma Accelerator | 等离子体加速器，60% 绝对伤害、20% 动能伤害、20% 热能伤害，只有直瞄支架。 | [[engineering]] |
+| 油弹 | Plasma Slug | Plasma Accelerator / Railgun 的实验效果：用飞船燃料替代弹药，每发 **0.022 t**（约 **45 发/吨**），伤害 -10%；磁轨炮版另 -40% 热负荷。 | [[engineering-experimental]]、[[engineering]] |
 | APA | Advanced Plasma Accelerator | Powerplay 变体；与 3 级等离子加速器相比，单发伤害高 41%、射速高 286%，每秒伤害高 124%；但分电器吸力高 116%、持续射击热负荷高 145%。 | [[powerplay]]、[[engineering]] |
 | 瓜PA | Guardian Plasma Charger | 守护者装备。 | [[anti-xeno]]、[[engineering]] |
 | RG | Rail Gun | 轨道炮，穿甲值 100，66.6% 热能伤害和 33.3% 动能伤害，只有直瞄支架。 | [[engineering]] |

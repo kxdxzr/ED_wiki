@@ -48,8 +48,8 @@ date: 2026-11-12
 | Penetrator Munitions（穿透弹药） | 导弹穿透船体，直接损伤内部模块 | — | 5× Galvanising Alloys、3× Electrochemical Arrays、3× Zirconium | 导弹 |
 | Penetrator Payload（穿透弹头） | 鱼雷必定穿透船体，并损伤弹道上的多个内部模块 | — | 3× Mechanical Components、3× Tungsten、5× Anomalous Bulk Scan Data、3× Selenium | 鱼雷 |
 | Phasing Sequence（相位序列） | 护盾存在时，约 9-10% 伤害以绝对伤害穿过护盾直接打船体（无视抗性与距离衰减）；伤害 -10% | Damage（伤害） -10% | 5× Focus Crystals、3× Aberrant Shield Pattern Analysis、3× Niobium、3× Configurable Components | 爆裂激光、多管炮、等离子加速器、脉冲激光 |
-| Plasma Slug（等离子弹） | 用飞船燃料装填，弹药无限但每次射击消耗燃料；伤害 -10%、弹药上限 -100% | Damage（伤害） -10%；Ammo Maximum（最大弹药量） -100% | 3× Heat Exchangers、2× Modified Embedded Firmware、2× Refined Focus Crystals、4× Mercury | 等离子加速器 |
-| Plasma Slug（等离子弹） | 用飞船燃料装填，弹药无限但每次射击消耗燃料；伤害 -10%、热负荷 -40%、弹药上限 -100% | Damage（伤害） -10%；Thermal Load（热负荷） -40%；Ammo Maximum（最大弹药量） -100% | 3× Heat Exchangers、2× Modified Embedded Firmware、2× Refined Focus Crystals、4× Mercury | 磁轨炮 |
+| Plasma Slug（等离子弹 / 油弹） | 用飞船燃料装填，弹药无限但每次射击消耗 **0.022 t 燃料（约 45 发/吨）**；伤害 -10%、弹药上限 -100% | Damage（伤害） -10%；Ammo Maximum（最大弹药量） -100% | 3× Heat Exchangers、2× Modified Embedded Firmware、2× Refined Focus Crystals、4× Mercury | 等离子加速器 |
+| Plasma Slug（等离子弹 / 油弹） | 用飞船燃料装填，弹药无限但每次射击消耗 **0.022 t 燃料（约 45 发/吨）**；伤害 -10%、热负荷 -40%、弹药上限 -100% | Damage（伤害） -10%；Thermal Load（热负荷） -40%；Ammo Maximum（最大弹药量） -100% | 3× Heat Exchangers、2× Modified Embedded Firmware、2× Refined Focus Crystals、4× Mercury | 磁轨炮 |
 | Radiant Canister（辐射罐） | 爆炸范围内所有目标被显著加热，并暂时受到传感器干扰 | — | 1× Polonium、3× Phase Alloys、4× Heat Dispersion Plate | 地雷 |
 | Regeneration Sequence（再生序列） | 光束命中 Wing 友军护盾时转为恢复其护盾（不能治疗自己）；伤害 -10% | Damage（伤害） -10% | 3× Refined Focus Crystals、4× Shielding Sensors、1× Peculiar Shield Frequency Data | 光束激光、爆裂激光 |
 | Reverberating Cascade（回响级联） | 每发将武器伤害的 35% 直接打向目标护盾生成器，无视模块加固与抗性，护盾开/关均生效 | — | 2× Configurable Components、3× Classified Scan Databanks、4× Filament Composites、4× Chromium | 地雷、鱼雷 |
@@ -96,12 +96,33 @@ EDSY 的文字说明通常只有一句，上表已把可确认的触发条件、
 - **Drag Munitions（拖拽弹药）**：不是直接扣速度，而是让目标 ENG 分配器的额外推力失效（例如 4 PIP 引擎不生效），持续数秒。
 - **Mass Lock Munition / FSD Interrupt / Shift-Lock Canister / Ion Disruption**：分别造成 FSD 充能减速、FSD 强制重启、区域 FSD 重启、推进器重启；推进器重启期间目标也无法启动 FSD。FSD 重启类效果主要用于阻止目标逃脱，不造成额外伤害。
 
-### 友军与弹药
+### 友军、弹药与燃料消耗
 
 - **Concordant Sequence / Regeneration Sequence（协同序列/再生序列）**：只对 Wing 友军生效，不能治疗自己。Concordant Sequence 在约 5 秒内大幅提高友军护盾恢复速率，只对已激活护盾有效，不能加速破盾恢复；Regeneration Sequence 把光束伤害转为友军护盾恢复。
 - **Screening Shell（掩护弹）**：装填时间减半，并让破片炮能有效拦截导弹、鱼雷和 Hatch Breaker 等来袭弹药。
 - **Smart Rounds（智能弹）**：弹药在命中未锁定目标前自毁，只伤害当前锁定目标，避免误伤。
 - **Auto Loader（自动装填）**：射击过程中持续自动补弹，约每 2 个射击间隔补 1 发，长时间交火无需停火换弹。
+
+#### Plasma Slug（油弹）油耗
+
+**Plasma Slug** 是唯一直接用飞船燃料当弹药的效果，社区俗称“**油弹**”。每发固定消耗 **0.022 t** 燃料，**1 t 燃料 ≈ 45 发**；扣油发生在**装填弹匣**时，按实际装入的弹数计算——5 发 PA 弹匣装满一次约 **0.11 t**，磁轨炮弹匣装 1 发约 **0.022 t**。所有适用武器的单发油耗相同，所以级别越大的武器，每吨燃料换来的伤害越高。
+
+| 武器 | 燃料/发 (t) | 发/吨 | 每吨燃料伤害（裸船体，已含 -10%） |
+|------|------------:|------:|----------------------------------:|
+| 1D Railgun | 0.022 | 45 | 950 |
+| 2B Railgun | 0.022 | 45 | 1,700 |
+| 2B Imperial Hammer | 0.022 | 45 | 613 |
+| 2C Plasma Accelerator | 0.022 | 45 | 2,222 |
+| 3B Plasma Accelerator | 0.022 | 45 | 3,413 |
+| 3B Advanced Plasma Accelerator | 0.022 | 45 | 1,413 |
+| 4A Plasma Accelerator | 0.022 | 45 | 5,122 |
+
+- **燃料就是弹药**：弹药上限 -100% 表示武器不再有独立弹仓；燃料耗尽后无法开火，也不会自动切回普通弹药。
+- **和跳跃、SCO 共用同一箱油**：Plasma Slug 从飞船主油箱扣油，连续交火会实打实缩短跳距余量。小油箱船（如 8 t 级）约 360 发就见底；带 32 t 油箱的船约 1,440 发。
+- **油勺 = 免费补弹**：在 KGBFOAM 恒星补油即可补满“弹药”，远航时没有补弹成本；但战斗后要先确认余油够下一次跳跃或 SCO 撤离。
+- **高级弹药**：用合成做出的高级 Plasma Slug 弹药，在只靠油勺补油时不会重置；停靠补油、拆下模块，或（PA 版）跳出星系会重置——最后一条是社区报告的行为，可能随版本变化。
+
+> 油耗与每吨伤害来自 Fandom ED Wiki **Plasma Slug** 页（2026-11-17 抓取）；0.022 t/发与工具站 Plasma Slug Calculator 的 0.11 t/满弹匣一致。版本更新后以游戏内为准。
 
 ## 护盾增强器（6 条）
 

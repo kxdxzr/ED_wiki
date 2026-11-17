@@ -49,7 +49,7 @@ date: 2026-11-12
 | [[odyssey]] | 奥德赛地面玩法——站点大厅、个人装备、外星生物学、地面冲突区域、定居点；套装/武器改装推荐图（关键词：地面装备） |
 | [[engineering]] | 工程改造——25位飞船工程师+13位地面工程师、材料系统、G1-G5改造等级、实验效果、各武器魔改推荐（用户口径 2026-11-10）、核心组件/装甲推荐（发电厂、传感器、生命维持、装甲，用户口径）、护盾电池/增强器推荐（用户口径）、Optional 内部模块推荐（DSS/燃料勺/HRP/无人机控制器，用户口径）、Utility 推荐（Chaff/Heat Sink/Point Defence，用户口径）、Odyssey 套装/武器改装推荐图（关键词：地面装备）、Multi-Cannon Overcharged/Short Range 同级伤害加成对照（OC G1-G2略高、SRB G3-G5略高；EDSY 2026-10-21）、Fragment Cannon Double Screaming（红币 Merc 预改造 / 社区称“尖叫喷”，用户口径高爆发）、MercGear 红币价格速查（15 个武器条目的模组价格 + 魔改总消耗 = 合计，含小型/大型变体）；完整蓝图见 [[engineering-blueprints]]、实验效果见 [[engineering-experimental]] |
 | [[engineering-blueprints]] | 工程蓝图全表——87 条蓝图（62 常规 + 6 Merc + 14 预改造 + 4 装饰 + 1 不完整）的 G1-G5 属性修正与每次 roll 材料；含 MC Rapid Phase Merc 预改造、Fragment Cannon Double Screaming 与 MC 旧数据差异说明；Merc/预改造蓝图新增逐级红币成本、G2–G5 总消耗与“模组价格 + 魔改总消耗 = 合计” |
-| [[engineering-experimental]] | 实验效果全表——86 条按适用模块分组，含属性修正、安装材料与适用武器；武器效果的触发条件、时长与叠加规则补充 |
+| [[engineering-experimental]] | 实验效果全表——86 条按适用模块分组，含属性修正、安装材料与适用武器；武器效果的触发条件、时长与叠加规则补充；Plasma Slug（油弹）油耗 0.022 t/发（约 45 发/吨）与每吨伤害表 |
 | [[mining]] | 采矿——激光采矿与核心爆破、托瓦尔型采矿激光、**采矿船推荐（Type-11 Prospector 为首选）**、与BGS贸易桶的关系 |
 | [[commodities-and-materials]] | 商品与材料总览——404 种商品（261 标准 + 143 稀有）、146 种工程材料；含类型/等级/用途/来源与 BGS/贸易/工程交叉索引 |
 | [[commodities]] | 标准商品目录——261 种标准商品，按 15 个类型分组，含 GAP、生产/消费经济、英文原文与游戏内中文描述 |
