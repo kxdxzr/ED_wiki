@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-16] lynx-free-starter-hauler | 货船推荐补 Lynx 0 Cr 预构舰
+
+**操作类型**: wiki 内容补充（飞船 / 贸易）
+
+**修改文件**:
+- `wiki/ships.md` — 货船升级路径表置顶新增 Lynx Highliner（0 Cr Standard 预构舰，最大 142T）；贸易船表同步；概览路线与 2024-2026 新船点评补 0 ARX 免费预构舰说明，并加脚注区分预构舰价与船厂船体价（~69.3M Cr）。
+- `wiki/trade-optimization.md` — 运输船选择与贸易船升级路径把 Lynx 作为 0 Cr 起步选项，T6 改为“首艘专属货船”。
+- `wiki/index.md` — 摘要同步为 Lynx→T6→T7→T8→T9→PC2。
+
+**备注**: Lynx Standard 预构舰在官方 Pre-Built Ships 商店为 0 ARX（需 Odyssey，Legacy 不可用），领取后船坞免费部署；只有一份，毁后本体可免费重新部署，后加模块按正常 rebuy 取回。最大 142T 需把可更换客舱换成货架（3 个固定客舱位保留）；中型停机坪，不能进只收小船的哨站。
+
 ## [2026-11-16] powerplay-module-unlock-matrix | 补 12 势力 × 12 模块解锁等级表
 
 **操作类型**: wiki 内容补充（Powerplay）

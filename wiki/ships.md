@@ -19,7 +19,7 @@ type: entity
 | 4    | **Python**                       | ~57M              | 中停机坪万能船     | 经典核心采矿船+全能BGS任务船                       |
 | 5    | **Anaconda / Cutter / Corvette** | 146M+             | 终局大型船         | 需军衔(Cutter=帝国公爵, Corvette=联邦Rear Admiral) |
 
-> 核心采矿在小型船中即可高效运行(Adder→Cobra→Asp)，之后可直接升级 Type-11 Prospector；激光采矿在 Asp 以上开始有利可图。贸易推荐 Type-6→Type-7→Type-8→Type-9（廉价过渡）→Panther Clipper Mk II（终局）；长途运输选 Anaconda 或 Caspian Explorer（里海）。探索推荐 Cobra→AspX→Krait Phantom→Mandalay(最远跳跃)。参见 [[mining]]、[[engineering]]、[[fsd-technology]]、[[factions#海军军衔-Naval-Rank]]。
+> 核心采矿在小型船中即可高效运行(Adder→Cobra→Asp)，之后可直接升级 Type-11 Prospector；激光采矿在 Asp 以上开始有利可图。贸易推荐 **Lynx Highliner（0 Cr 预构舰，142T）→ Type-6→Type-7→Type-8→Type-9（廉价过渡）→Panther Clipper Mk II（终局）**；长途运输选 Anaconda 或 Caspian Explorer（里海）。探索推荐 Cobra→AspX→Krait Phantom→Mandalay(最远跳跃)。参见 [[mining]]、[[engineering]]、[[fsd-technology]]、[[factions#海军军衔-Naval-Rank]]。
 
 ## 货船与殖民运输船
 
@@ -27,6 +27,7 @@ type: entity
 
 | 飞船                  | 昵称 | 价格 (Cr) | 货舱(最大)  | 定位                                                     |
 | --------------------- | ---- | --------: | ----------- | -------------------------------------------------------- |
+| Lynx Highliner        | Lynx | 0（预构舰） | 142T        | 免费中型船体；客舱换货架后 142T，开局攒启动资金，之后换 T6/T8 |
 | Type-6 Transporter    | T6   |   1,045,950 | 178T        | 入门货船；小型停机坪，价格最低                           |
 | Type-7 Transporter    | T7   |  17,472,250 | 502T        | 大型廉价过渡；跳跃与容量平衡                             |
 | Type-8 Transporter    | T8   |  38,453,970 | 406T        | 中型大宗贸易首选；SCO 优化                               |
@@ -35,6 +36,8 @@ type: entity
 | Caspian Explorer      | 里海 | 194,861,290 | 434T        | 长途大型运输；SCO 优化、出厂跳跃最远                     |
 | Panther Clipper Mk II | PC2  | 301,348,585 | 1,238T      | 终局殖民运输；货舱最大                                   |
 | Imperial Cutter       | 卡特 | 208,969,450 | 794T        | 不推荐作为运输目标：公爵门槛；容量不如 PC2，长途不如 Anaconda/里海 |
+
+> **Lynx 的 0 Cr 是预构舰价**：官方 Pre-Built Ships 商店的 **Lynx Highliner Standard**（0 ARX，需 Odyssey；Legacy 不可用）登录领取后在船坞免费部署；船厂直接购买船体仍约 **69,289,470 Cr**。预构舰只有一份，毁后本体可免费重新部署，后加模块按正常 rebuy 取回；最大 142T 需把可更换的客舱换成货架（3 个固定客舱位保留）。
 
 ### 运输配置建议
 - **最好有护盾！**——轨道建造工地在双星系统中可能存在极端轨道运动，高G行星着陆也威胁无护盾飞船
@@ -57,6 +60,7 @@ type: entity
 
 | 飞船                  | 货舱(最大)  | 满载跳跃（出厂） | 定位                                             |
 | --------------------- | ----------- | ---------------- | ------------------------------------------------ |
+| Lynx Highliner        | 142T        | 15.7 ly          | 0 Cr 预构舰；中型停机坪，开局攒钱（客舱换货架）   |
 | Type-6 Transporter    | 178T        | 10.1 ly          | 入门货船；小型停机坪                             |
 | Dolphin               | 88T         | 10.2 ly          | 走私专用（低热）                                 |
 | Type-7 Transporter    | 502T        | 10.6 ly          | 大型廉价过渡                                     |
@@ -68,7 +72,7 @@ type: entity
 | Panther Clipper Mk II | 1,238T      | 10.7 ly          | 终局大宗贸易；SCO 优化                           |
 | Imperial Cutter       | 794T        | 7.6 ly           | 不推荐作为运输目标；仍可作武装多用途             |
 
-> 表中跳跃为 EDSY 出厂配置满载（最大货舱）值，仅作横向参考；工程改造与 Guardian FSD Booster 会显著提高。升级顺序即上表自上而下：T6→T7→T8→T9→PC2；跨多个补给点的长途航线优先 Anaconda 或里海——前者 470T、跳跃与火力平衡，后者 434T、出厂跳跃最高。
+> 表中跳跃为 EDSY 出厂配置满载（最大货舱）值，仅作横向参考；工程改造与 Guardian FSD Booster 会显著提高。升级顺序即上表自上而下：Lynx→T6→T7→T8→T9→PC2；跨多个补给点的长途航线优先 Anaconda 或里海——前者 470T、跳跃与火力平衡，后者 434T、出厂跳跃最高。Lynx 的 0 Cr 为预构舰价，不是船厂船体价（见上）。
 
 ### 战斗船
 
@@ -163,7 +167,7 @@ type: entity
 | **Panther Clipper Mk II** | 巨型货船               | 大     | 1,238T 殖民运输王者，SCO 优化                  |
 | **Type-11 Prospector**    | 专属采矿               | 中     | Mining Volley Repeater + 5A Mk II 采矿无人机控制器，当前首选矿船 |
 | **Caspian Explorer**      | 大型探索/长途运输      | 大     | SCO 优化，中子星跳跃比其他所有船远50%；可装 434T 货舱 |
-| **Lynx Highliner**        | 中型客运               | 中     | SCO优化、3个固定客舱位、无默认货舱            |
+| **Lynx Highliner**        | 中型客运               | 中     | SCO优化、3个固定客舱位、最大142T货舱；Standard 预构舰 0 ARX 可免费起步 |
 | **Anaconda Mk II**        | 大型旗舰               | 大     | SCO优化、战机库、208T默认货舱、1341装甲，可装 Mining Volley Repeater（大型矿船首选） |
 
 ## 完整飞船属性参考

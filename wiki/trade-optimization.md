@@ -15,13 +15,16 @@ type: concept
 
 按价格从低到高，也是实际的升级顺序：
 
-1. **Type-6 Transporter**（~1.0M，178T）— 入门货船，小型停机坪，价格最低
-2. **Type-7 Transporter**（~17M，502T）— 大型廉价过渡，容量跳跃平衡
-3. **Type-8 Transporter**（~38M，406T）— 中型船首选，SCO 优化
-4. **Type-9 Heavy**（~77M，790T）— 大宗廉价过渡，无军衔要求，攒够钱换 PC2
-5. **Anaconda**（~147M，470T）— 长途运输，跳跃与火力平衡、可武装
-6. **Caspian Explorer（里海）**（~195M，434T）— 长途运输，SCO 优化、出厂跳跃最远
-7. **Panther Clipper Mk II**（~301M，1,238T）— 终局殖民运输，SCO 优化
+1. **Lynx Highliner**（0 Cr 预构舰，142T）— 官方 Standard 预构舰免费领取，中型停机坪；先用自带客舱/货舱跑任务攒启动资金，之后换 T6
+2. **Type-6 Transporter**（~1.0M，178T）— 首艘专属货船，小型停机坪，价格最低
+3. **Type-7 Transporter**（~17M，502T）— 大型廉价过渡，容量跳跃平衡
+4. **Type-8 Transporter**（~38M，406T）— 中型船首选，SCO 优化
+5. **Type-9 Heavy**（~77M，790T）— 大宗廉价过渡，无军衔要求，攒够钱换 PC2
+6. **Anaconda**（~147M，470T）— 长途运输，跳跃与火力平衡、可武装
+7. **Caspian Explorer（里海）**（~195M，434T）— 长途运输，SCO 优化、出厂跳跃最远
+8. **Panther Clipper Mk II**（~301M，1,238T）— 终局殖民运输，SCO 优化
+
+> **Lynx 的 0 Cr** 指官方 Pre-Built Ships 商店的 Standard 预构舰（0 ARX，需 Odyssey），不是船厂船体价（~69.3M Cr）；预构舰只有一份，毁后本体免费重新部署，后加模块按正常 rebuy 取回。最大 142T 需把可更换的客舱换成货架。
 
 > **Imperial Cutter** 不推荐作为运输目标：需公爵军衔，容量不如 PC2，长途不如 Anaconda/里海；已有船可继续用。
 
@@ -114,7 +117,7 @@ type: concept
 
 ### 贸易船升级路径
 
-Adder/Cobra MkIII (早期多功能) → Type-6 Transporter (首艘专属货船，船体~1M Cr) → Type-7 Transporter (~17M) → Type-8 Transporter (~38M) → Type-9 Heavy (廉价过渡~77M) → Panther Clipper Mk II (终局大宗运输~301M)；长途运输用 Anaconda 或 Caspian Explorer（里海）
+Lynx Highliner（0 Cr Standard 预构舰，142T）→ Type-6 Transporter（首艘专属货船，船体~1M Cr）→ Type-7 Transporter (~17M) → Type-8 Transporter (~38M) → Type-9 Heavy (廉价过渡~77M) → Panther Clipper Mk II (终局大宗运输~301M)；长途运输用 Anaconda 或 Caspian Explorer（里海）。如果不想用客船拉货，也可先用 Adder/Cobra MkIII 做任务攒钱。
 
 > 永远不要将超过50-60%的现金放在单次货运上——货物**不在保险范围内**。若船被击毁，货物全部丢失。
 
