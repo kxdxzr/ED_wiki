@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-17] celestial-bodies-glossary | 新建天体类型与探索词汇页
+
+**操作类型**: wiki 内容补充（探索 / 词汇表）
+
+**修改文件**:
+- `wiki/celestial-bodies.md` — 新建。光谱标识读法（G2 V）、恒星类别与占全部恒星比例（主序 77%、褐矮星 15%、中子星 4%、原恒星 2.4%、黑洞 0.41%、白矮星 0.36%、巨星 0.25%、碳星 0.08%、Wolf-Rayet 0.05%）；主序/巨星/原恒星/碳星/S/MS/WR/致密天体/褐矮星逐类表（可舀燃料、亚型占比）；类地行星与气巨全类型稀有度；行星特征（矮行星归类、潮汐锁定、稀薄大气、地球化候选、BEZ）；星带/行星环/拉格朗日点/非序列天体；稀有打卡（GGG、氦气巨、水巨、带环恒星、Sgr A*）与 NSP 分类。
+- `wiki/exploration.md` — 顶部导航与扫描价值表补 `[[celestial-bodies]]` 交叉引用，明确本页只列收益、类型词汇另见新页。
+- `wiki/abbreviations.md` — 天体与探索缩写新增 NS/WD/BH/NSP/TC，并指向 `[[celestial-bodies]]`。
+- `wiki/signal-sources.md` — 关联页补 `[[celestial-bodies]]`（NSP/拉格朗日云）。
+- `wiki/index.md` — 新增 `[[celestial-bodies]]` 摘要行。
+
+**备注**: 稀有度百分比为 Fandom Stars/Planets 社区样本统计（2026-11-17 抓取），不是官方生成率；NSP 分类来自 Fandom NSP 页，生成范围 10–1,000 ly。矮行星不是独立扫描类别，Sol 实测 Pluto=Rocky body、Eris/Haumea/Makemake=Icy body、Orcus/Salacia/Quaoar=Rocky Ice world。
+
 ## [2026-11-16] lynx-free-starter-hauler | 货船推荐补 Lynx 0 Cr 预构舰
 
 **操作类型**: wiki 内容补充（飞船 / 贸易）

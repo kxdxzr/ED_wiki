@@ -138,6 +138,7 @@ HGE 是刷 **G4/G5 制造材料**的核心信号源：威胁 0，现场只有漂
 - [[conflict-zones]] — CZ、AX CZ、战斗债券
 - [[anti-xeno]] — NHSS 与 Thargoid 威胁等级
 - [[exploration]] — Codex、Tourist Beacon、NSP
+- [[celestial-bodies]] — NSP、拉格朗日云与稀有天体分类
 - [[powerplay]] — 势力冲突区
 - [[ship-operations]] — 超巡航与信号源操作
 

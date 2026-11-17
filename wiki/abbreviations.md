@@ -89,6 +89,13 @@ date: 2026-11-11
 | R2R | Road to Riches | 致富之路，按高价值天体规划的探索路线 | [[exploration]]、[[galaxy-map]] |
 | DSSA | Deep Space Support Array | 深空支援阵列，社区航母补给网络 | [[exploration]]、[[fleet-carriers]] |
 | KGBFOAM | — | 可舀燃料的恒星光谱型口诀（O/B/A/F/G/K/M） | [[exploration]]、[[ship-operations]] |
+| NS | Neutron Star | 中子星 | [[celestial-bodies]]、[[fsd-technology]] |
+| WD | White Dwarf | 白矮星 | [[celestial-bodies]]、[[fsd-technology]] |
+| BH | Black Hole | 黑洞 | [[celestial-bodies]] |
+| NSP | Notable Stellar Phenomena | 显著星体现象（可扫 Codex 的持久信号源） | [[celestial-bodies]]、[[signal-sources]] |
+| TC | Terraforming Candidate | 地球化候选 | [[celestial-bodies]]、[[colonization]] |
+
+> 完整的天体类型中英对照、稀有度与可舀规则见 [[celestial-bodies]]。
 
 ## Powerplay 十二势力
 

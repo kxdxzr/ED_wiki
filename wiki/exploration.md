@@ -11,7 +11,7 @@ type: entity
 
 探索收入同时推进探索军衔、与地球化候选（[[colonization]]）、Codex 图鉴（[[galaxy]]）、外星生物学采样（[[exobiology]]，见该页）都有交叉。
 
-[[galaxy-map]] · [[ranks]] · [[ships]] · [[fleet-carriers]] · [[odyssey]] · [[colonization]] · [[ship-operations]]
+[[galaxy-map]] · [[celestial-bodies]] · [[ranks]] · [[ships]] · [[fleet-carriers]] · [[odyssey]] · [[colonization]] · [[ship-operations]]
 
 ## 探索军衔
 
@@ -101,6 +101,8 @@ Beyond 3.3 起探索工具统一在**分析模式**（Analysis Mode）下工作�
 - FSS = 仅 FSS 扫描；FSS+FD = 获得首发现；FSS+DSS = 测绘且达到效率目标但非首绘；FSS+FD+DSS = 首发现 + 首绘 + 效率目标全达成（收益最高组合）。
 - 恒星扫描、黑洞/中子星、信号源等另有独立数值；黑洞/中子星首发现收益显著高于普通恒星。
 - **GGG（Green Gas Giant，绿色气态巨行星）**：带绿色着色气巨的社区叫法。它是**视觉变体，不是独立天体类别**，扫描收益按对应气巨等级（Class I–V 或带生命/富氦）计算，不会因为是绿色而额外加成。
+
+> 恒星光谱型、行星/气巨全类型的中英对照与稀有度（含 Wolf-Rayet、碳星、氦气巨、水巨等稀有目标）见 [[celestial-bodies]]；本页只列收益。
 
 ## 选星技巧（高价值目标）
 
