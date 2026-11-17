@@ -103,7 +103,7 @@ type: entity
 | 表面扫描仪 (DSS) | 预改版本（Engineered Detailed Surface Scanner V1，人类科技商） | 常规蓝图只有一条，直接用预改 V1；**Merc 的 Long Range 版不要买**（升满效果相同但更贵）。数值、材料与对比见 [[modules-optional]] 的 DSS 段 |
 | 燃料勺 / 油勺 (Fuel Scoop) | 不必改 | 常规只有 Shielded（只加完整性、功耗翻倍，无意义）；只有 Merc 的 Scoop Rate Enhanced 能 +50% 加油速度，按需。详见 [[modules-optional]] 的 Fuel Scoop 段 |
 | 船体增强包 (HRP) | Heavy Duty + Deep Plating | 也可按特定抗性配 Deep Plating；特定抗性通常用**最小的 HRP**，用来平衡装甲抗性 |
-| 无人机控制器 (Limpet Controllers) | Lightweight | 可选，不完全必要 |
+| 无人机控制器 (Limpet Controllers) | Lightweight（仅基础四类） | 只有 Collector / Prospector / Fuel Transfer / Hatch Breaker 有工程改造，可选、不完全必要；**Repair / Decontamination / Recon / Research / Multi（含 Universal、Mk II Mining）不能魔改**。 |
 | FSD 拦截器 / AFMU / 精炼厂 / MRP | 不必魔改 | AFMU、精炼厂只有 Shielded（只加完整性、功耗翻倍，无意义）；详见 [[modules-optional]] 对应模块段 |
 
 > 燃料勺的 Scoop Rate Enhanced（`ifs_sre`）可直接用于普通燃料勺，消耗 Merc Coins；不存在需要另购的 Merc 燃料勺模块（用户更正）。本地 EDSY 数据中，MRP 的 Heavy Duty（`imrp_hd`）标注为仅 Merc 模块；DSS 的 Long Range（`iss_lrd`）标注为仅预改造变体，且只适用于 MercGear 的 Long Range DSS。人类科技商的 V1 是另一条固定双 G5 预改，不在 `iss_lrd` 蓝图内。

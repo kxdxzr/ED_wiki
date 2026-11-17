@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-17] multi-limpet-no-engineering | 修正无人机控制器可魔改范围
+
+**操作类型**: wiki 更正（工程 / 可选内部模块）
+
+**修改文件**:
+- `wiki/engineering.md` — 「其他 Optional 内部模块」表的无人机控制器一行：从笼统写 Lightweight 改为**仅 Collector / Prospector / Fuel Transfer / Hatch Breaker 四类基础控制器**可改；Repair / Decontamination / Recon / Research / Multi（含 Universal、Mk II Mining）不能魔改。
+- `wiki/engineering-blueprints.md` — 通用模块蓝图段新增「不适用」说明：多用途控制器与 Repair/Decon/Recon/Research 没有工程改造选项，Lightweight/Reinforced/Shielded 只适用于四种基础控制器。
+- `wiki/modules-optional.md` — Multi Limpet Controller 小节与「机制补充」的 Limpet Controller 条目同步该限制。
+- `wiki/index.md` — 工程摘要标注“仅四类基础控制器可改”。
+
+**备注**: 用户更正“通用/多用途无人机控制器不能魔改”。核对 Fandom：Repair、Decontamination、Recon、Research 页的 Engineering 均为 No；Collector、Fuel Transfer 页为 Yes（并列出 Lightweight/Reinforced/Shielded），EDSY `misc_lw` 的 appliedTo 也只含 Collection / Fuel Transfer / Hatch Breaker / Prospecting 四类。多用途控制器（Mining/Operations/Rescue/Xeno/Universal/Mk II Mining）为固定配置、无工程选项。
+
 ## [2026-11-17] plasma-slug-fuel-consumption | 补 Plasma Slug（油弹）耗油量
 
 **操作类型**: wiki 内容补充（工程 / 武器实验效果）

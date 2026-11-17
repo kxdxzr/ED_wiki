@@ -395,6 +395,8 @@ Multi-Cannon 另有 **Merc Coins 预改造变体 Rapid Phase**（`wpn_rp`）。�
 
 这一组蓝图可跨多个模块类型使用，具体适用模块见每条蓝图的“适用”行。
 
+> **不适用**：多用途无人机控制器（`imlc`，含 Mining / Operations / Rescue / Xeno / Universal / Mk II Mining）与 Repair、Decontamination、Recon、Research 控制器没有任何工程改造选项。上述通用蓝图只适用于 **Collector、Prospector、Fuel Transfer、Hatch Breaker** 四种基础控制器。
+
 ### Lightweight（轻型化）
 
 **蓝图 ID**：`misc_lw` ｜ **适用**：干扰箔发射器、ECM、散热片发射器、击杀令扫描仪、货单扫描仪、点防御、尾流扫描仪、生命维持、收集无人机控制器、燃料传输无人机控制器、货舱破门无人机控制器、勘探无人机控制器
