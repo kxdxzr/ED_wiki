@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-17] community-material-farming-spots | 补社区材料农场与 Jameson 坠机点
+
+**操作类型**: wiki 内容补充（工程 / 材料获取）
+
+**修改文件**:
+- `wiki/engineering.md` — 「飞船材料最佳获取点」顶部新增三条循环。编码段补 **Jameson 坠机点**：HIP 12099 1 B、初代《Elite》主角背景、9 个扫描点产出表、SRV 扫描与刷新流程。原始段根据用户提供的 `raw.jpg` 改为 Brain Trees 坐标农场：8 个点位，位于 Synuefe、HR 3230、35 G. Carinae，含 patch 坐标、方位角和图示产量；明确旧果子园水晶碎片是另一条历史路线，不再混称为新点。补 Flak + Collector 无人机流程与 HGE 主菜单刷新说明。
+- `wiki/materials-trading.md` — Raw 高效刷法补果子园。
+- `wiki/signal-sources.md` — 材料路线交叉引用补果子园水晶碎片。
+- `wiki/materials.md` — 概述补社区刷取点与坐标的指向。
+- `wiki/index.md` — 工程摘要补社区刷取点关键词。
+
+**备注**: Brain Trees 坐标与 patch 路线直接据用户提供的 `中队材料/关键词图片/raw.jpg` 转录；方位依图片中的 procedure 指示。旧果子园坐标另据巴哈姆特 2024 指南及 edmining.com / Fandom Crystalline Shard 页。Jameson 坐标为社区常用 -54.3803, -50.3575；9 个扫描点为 2024 年 18.08 更新后资料。社区路线与产量不是官方数据，patch 实际产量可能因游戏状态而异。
+
 ## [2026-11-17] multi-limpet-no-engineering | 修正无人机控制器可魔改范围
 
 **操作类型**: wiki 更正（工程 / 可选内部模块）
