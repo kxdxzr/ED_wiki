@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-19] community-service-sites | 补救援/反异形/开发社区站点
+
+**操作类型**: wiki 内容补充（工具与资源 / 玩家组织）
+
+**修改文件**:
+- `wiki/tools-and-resources.md` — 新增「救援、反异形与开发社区」表：Fuel Rats、Hull Seals、AXI（含 AXI Wiki）、EDCD GitHub。
+- `wiki/player-groups.md` — Fuel Rats、Hull Seals、Canonn、AXI 标题补官网链接；AXI Wiki 改为可点击链接。
+- `wiki/index.md` — tools 与 player-groups 摘要补对应关键词。
+
+**备注**: 链接于 2026-11-19 实测可访问（AXI 主站重定向至 antixenoinitiative.com）。
+
 ## [2026-11-19] common-web-pages | 补常用网页（EDSM、官方论坛、Galnet、Issue Tracker）
 
 **操作类型**: wiki 内容补充（工具与资源）

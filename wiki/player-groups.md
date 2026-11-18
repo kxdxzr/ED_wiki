@@ -17,7 +17,7 @@ Elite Dangerous 的玩家组织通常以 **Squadron（中队）** 的形式存�
 
 ## 救援组织
 
-### The Fuel Rats（燃料鼠）
+### [The Fuel Rats（燃料鼠）](https://fuelrats.com/)
 
 全银河最著名的**免费燃料救援**组织，专门营救耗尽燃料、无法自行加油的飞船。
 
@@ -26,7 +26,7 @@ Elite Dangerous 的玩家组织通常以 **Squadron（中队）** 的形式存�
 - 两个代表派系：**The Fuel Rats Mischief**（Fuelum，核心区）与 **The Fuel Rat Colony**（Rodentia，Colonia 区）
 - 呼叫方式：通过 Fuel Rats 官网或其 Discord/IRC 发出救援请求，报出星系与位置
 
-### Hull Seals（船体海豹）
+### [Hull Seals（船体海豹）](https://hullseals.space/)
 
 3305 年（2019 年）成立的**船体维修与救援**组织，与 Fuel Rats 互补。
 
@@ -37,7 +37,7 @@ Elite Dangerous 的玩家组织通常以 **Squadron（中队）** 的形式存�
 
 ## 科研与反异种
 
-### Canonn Interstellar Research Group（Canonn）
+### [Canonn Interstellar Research Group（Canonn）](https://canonn.science/)
 
 3301 年 4 月由 **Dr. Arcanonn** 创立，是 ED 最大的科研型玩家组织之一，成员约 **3,800**。
 
@@ -46,7 +46,7 @@ Elite Dangerous 的玩家组织通常以 **Squadron（中队）** 的形式存�
 - 总部：**Thompson Dock, Varati**（由社区投票选定）
 - 与 AXI 长期合作，很多 Thargoid/Guardian 发现由 Canonn 成员首先记录
 
-### Anti-Xeno Initiative（AXI）
+### [Anti-Xeno Initiative（AXI）](https://antixenoinitiative.com/)
 
 3303 年 11 月 15 日由 **CMDR Gluttony Fang** 创立，是 ED 最大的专职**反异种（AX）**中队，也是整个 AX 社区的枢纽。
 
@@ -55,7 +55,7 @@ Elite Dangerous 的玩家组织通常以 **Squadron（中队）** 的形式存�
 - 除 AX 飞行员外，还有专门的 PvP 队伍，用于阻止其他玩家干扰 AX 行动
 - 在第二次 Thargoid 战争中发挥关键作用，并参与协调 3311 年 1 月的 **HIP 22460 封锁**
 - 政治中立，不与任何势力/派系绑定；与 Canonn 是合作伙伴
-- 攻略与配装见 [[anti-xeno]]，AXI Wiki：`wiki.antixenoinitiative.com`
+- 攻略与配装见 [[anti-xeno]]，AXI Wiki：[wiki.antixenoinitiative.com](https://wiki.antixenoinitiative.com/)
 
 ## 贸易、海盗与势力组织
 

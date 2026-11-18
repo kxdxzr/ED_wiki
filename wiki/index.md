@@ -45,7 +45,7 @@ date: 2026-11-12
 | [[galaxy]] | 银河结构与著名星系——4000 亿恒星系、42 个 Galactic Regions、Bubble 与旧世界、Colonia/Pleiades/煤袋/女巫头星云；Sol、Achenar、Alioth、Shinrarta Dezhra、Lave、Maia、HIP 22460、Sgr A*、Beagle Point、Hutton Orbital 等；银河之巅（HIP 58832 / Rackham's Peak）、Great Annihilator、Collection of Wonders、Mitterand Hollow 等自然地标 |
 | [[celestial-bodies]] | 天体类型与探索词汇——光谱标识读法（G2 V）、恒星分类与占比（主序/巨星/原恒星/碳星/Wolf-Rayet/黑洞/中子星/白矮星/褐矮星）、KGBFOAM 可舀规则、类地行星与气巨全类型稀有度、行星特征（潮汐锁定/稀薄大气/地球化候选/BEZ）、星带/行星环/拉格朗日点、稀有打卡（GGG/氦气巨/水巨/带环恒星/Sgr A*）与 NSP 分类 |
 | [[squadrons]] | 中队系统——创建/加入、600 人上限、军衔与权限、排行榜、Vanguards 2.0、中队银行、Javelin 中队航母、17 项中队特长 |
-| [[player-groups]] | 玩家组织与知名中队——Fuel Rats、Hull Seals、Canonn、AXI、East India Company、Cosmic State、EG Pilots、Distant Worlds；PMF 母星系表与招募渠道 |
+| [[player-groups]] | 玩家组织与知名中队——Fuel Rats、Hull Seals、Canonn、AXI、East India Company、Cosmic State、EG Pilots、Distant Worlds；PMF 母星系表与招募渠道；主要组织附官网链接 |
 | [[odyssey]] | 奥德赛地面玩法——站点大厅、个人装备、外星生物学、地面冲突区域、定居点；套装/武器改装推荐图（关键词：地面装备） |
 | [[engineering]] | 工程改造——25位飞船工程师+13位地面工程师、材料系统（社区刷取点：Brain Trees 坐标农场（现版本按坐标直飞，Biological Signals 为旧版）、旧果子园水晶碎片、Jameson 坠机点 9 扫描点、HGE）、G1-G5改造等级、实验效果、各武器魔改推荐（用户口径 2026-11-10）、核心组件/装甲推荐（发电厂、传感器、生命维持、装甲，用户口径）、护盾电池/增强器推荐（用户口径）、Optional 内部模块推荐（DSS/燃料勺/HRP/无人机控制器——仅 Collector/Prospector/Fuel Transfer/Hatch Breaker 四类可改，用户口径）、Utility 推荐（Chaff/Heat Sink/Point Defence，用户口径）、Odyssey 套装/武器改装推荐图（关键词：地面装备）、Multi-Cannon Overcharged/Short Range 同级伤害加成对照（OC G1-G2略高、SRB G3-G5略高；EDSY 2026-10-21）、Fragment Cannon Double Screaming（红币 Merc 预改造 / 社区称“尖叫喷”，用户口径高爆发）、MercGear 红币价格速查（15 个武器条目的模组价格 + 魔改总消耗 = 合计，含小型/大型变体）；完整蓝图见 [[engineering-blueprints]]、实验效果见 [[engineering-experimental]] |
 | [[engineering-blueprints]] | 工程蓝图全表——87 条蓝图（62 常规 + 6 Merc + 14 预改造 + 4 装饰 + 1 不完整）的 G1-G5 属性修正与每次 roll 材料；含 MC Rapid Phase Merc 预改造、Fragment Cannon Double Screaming 与 MC 旧数据差异说明；Merc/预改造蓝图新增逐级红币成本、G2–G5 总消耗与“模组价格 + 魔改总消耗 = 合计” |
@@ -58,7 +58,7 @@ date: 2026-11-12
 | [[anti-xeno]] | 反异形战斗 (AX)——Thargoid Interceptor 全变体、Cold Orbiting 技术、Titan 轰炸、飞船配置、武器与装备完整指南 |
 | [[fleet-carriers]] | 舰队航母 (Drake-Class)——购买/服务/燃料/运营/退役完整指南。16停机坪、500ly跳跃、25,000t货舱的移动空间站 |
 | [[fsd-technology]] | 超光速引擎技术——FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）、双模式（高跳/低跳）、跳跃距离加成、SCO过充 |
-| [[tools-and-resources]] | 第三方工具与资源——Inara/EDMC/Spansh/EDSY、承包商社区、外交平台、常用网页（EDSM/官方论坛/Galnet/Issue Tracker）与参考站点汇总；工具条目附官网/GitHub 链接（含 EDCodex/EDAstro/Canonn） |
+| [[tools-and-resources]] | 第三方工具与资源——Inara/EDMC/Spansh/EDSY、承包商社区、救援/反异形社区（Fuel Rats/Hull Seals/AXI/EDCD）、外交平台、常用网页（EDSM/官方论坛/Galnet/Issue Tracker）与参考站点汇总；工具条目附官网/GitHub 链接（含 EDCodex/EDAstro/Canonn） |
 | [[exploration]] | 探索 (Exploration)——探索军衔利润表（Aimless→Elite V）、Honk/FSS/DSS 工具链、数据出售规则（20 ly 限制、首发现/首绘按出售判定、首绘 +50%）、扫描价值表（22 行中位值，Beyond 3.3 起）、可地球化倍率（WW ~2x/HMC ~6x/Rocky ~3x）、KGBFOAM 燃料舀取、DSSA 深空补给点、First Footfall |
 | [[exobiology]] | 外星生物学 (Exobiology)——Odyssey 采样职业：Artemis 套装 + Genetic Sampler 三样本流程、Vista Genomics 出售规则（首录 ×5）、高价值物种表（最高 19.01M/95.05M）、CCR 克隆群落距离、军衔阈值（Directionless→Elite V ~30.9B） |
 | [[supercruise-hyperspace]] | 超巡航与超空间跳跃——Low/High Wake 机制差异、超巡航速度与锁定范围表（2/2.5/5 km）、全舰 Mass Lock Factor 表（Carrier 未知→主力舰 100→小船 6）、MLF 只拖慢低跳充能（5 秒→30–80+ 秒）、高跳燃料公式与评级/等级常数、喷射锥助推（中子星 ×4/白矮 ×1.25）、FSD Injection 合成、拦截判定（逃生向量/投降规则）、Hyperdiction |

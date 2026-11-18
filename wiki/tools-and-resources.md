@@ -118,6 +118,15 @@ type: entity
 
 > 国内社区通过各大精英危险QQ/微信群发布承包商订单。中文社区承包商利润率约100,000-200,000 Cr/吨（基于实际贴吧数据，非此前估算的35,000-55,000）。英文社区PTN标准最低约为10,000 Cr/吨。利润率随供需大幅波动。
 
+## 救援、反异形与开发社区
+
+| 组织 | 服务 | 网址 |
+|:---|:---|:---|
+| **Fuel Rats** | 全银河免费燃料救援——耗尽燃料时按官网流程呼叫 | [fuelrats.com](https://fuelrats.com/) |
+| **Hull Seals** | 船体/座舱/SRV 维修救援，与 Fuel Rats 互补 | [hullseals.space](https://hullseals.space/) |
+| **AXI** (Anti-Xeno Initiative) | 反 Thargoid 战术、配装与社区枢纽 | [antixenoinitiative.com](https://antixenoinitiative.com/) · [AXI Wiki](https://wiki.antixenoinitiative.com/) |
+| **EDCD** (Elite Dangerous Community Developers) | EDMC、EDDI、EDDiscovery、EDDLite 等开源工具的 GitHub 组织 | [github.com/EDCD](https://github.com/EDCD) |
+
 ## BGS外交平台
 
 | 平台 | 用途 |
