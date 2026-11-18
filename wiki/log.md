@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-19] coordinate-only-material-farming | 材料农场改为坐标导航
+
+**操作类型**: wiki 更正（工程 / 材料获取）
+
+**修改文件**:
+- `wiki/engineering.md` — 「飞船材料最佳获取点」顶部明确 **Biological Signals 是旧版本机制**，地表材料点全部按坐标直飞；Jameson 坠机点去掉 DSS 定位步骤与 DSS 装备，改为直接飞坐标 -54.38, -50.36；Brain Trees 段落与流程强调现版本只能按坐标，旧 bio 信号不再显示；旧果子园把 bio 1/4 标为历史资料；Crashed Anaconda 表补 Koli Discii ~28.56/7.16、Orrere ~43.81/-173.97、HIP 16613 ~-11.02/-95.69（Live 4.0）坐标，流程改为按坐标飞。
+- `wiki/exobiology.md` — 采样流程后补充：材料农场点位不走 DSS 生物信号，现版本按坐标，见工程页。
+- `wiki/materials-trading.md`、`wiki/signal-sources.md`、`wiki/materials.md`、`wiki/index.md` — 同步“按坐标直飞、Biological Signals 为旧版”的说明。
+
+**备注**: 依据用户 2026-11-19 口径。Crashed Anaconda 坐标分别来自 Frontier 论坛 / EDUtilities（Koli Discii）、Fandom Shipwreck（Orrere）与 Canonn Codex（HIP 16613 Live 4.0）；均为社区常用值，可能有轻微偏差。
+
 ## [2026-11-17] community-material-farming-spots | 补社区材料农场与 Jameson 坠机点
 
 **操作类型**: wiki 内容补充（工程 / 材料获取）

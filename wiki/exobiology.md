@@ -28,6 +28,8 @@ type: entity
 3. **落地采样**：进战斗模式在蓝区内选平地落地（Nomad 除外）；下船对准个体按住采样；**同一物种需采 3 个样本**，样本间距离不得小于该物种的**克隆群落距离（CCR）**（100–1000 m 视属而定），太近报"insufficient diversity"
 4. **出售**：凑满 3 样本形成完整样本后到 Vista Genomics 出售；军衔按每笔交易的"Organic Data 利润"累计
 
+> 材料农场的 Brain Trees / 水晶碎片点位不靠 DSS 生物信号：**Biological Signals 是旧版本机制**，现版本按坐标直飞，见 [[engineering]] 的“飞船材料最佳获取点”。
+
 采样技巧：采样完成后等采样器替换动画结束再采下一个；部分物种（Bacterium）只有从空中/夜视才看得见，Bacterium 约在 200 m 处是暗色水洼、100 m 内显本色；Fungoida 长在高山侧面。**同一行星同一属（Genus）只能找到一种（Species）**。
 
 ## 物种查找

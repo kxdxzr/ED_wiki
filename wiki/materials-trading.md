@@ -151,7 +151,7 @@ type: entity
 
 | 类型 | 主要来源 | 高效刷法 |
 |------|----------|----------|
-| Raw | 地表勘探、采矿、任务奖励 | Brain Trees 坐标点（Synuefe / HR 3230 / 35 G. Carinae，Flak + 无人机）、旧果子园水晶碎片、Crashed Anaconda、SRV 探矿 |
+| Raw | 地表勘探、采矿、任务奖励 | Brain Trees 坐标点（Synuefe / HR 3230 / 35 G. Carinae，按坐标直飞，Flak + 无人机）、旧果子园水晶碎片（旧版路线，按坐标）、Crashed Anaconda、SRV 探矿 |
 | Manufactured | 残骸、信号源、任务奖励 | HGE（G4/G5）、Combat Aftermath；Dav's Hope 主要出 G1–G4 |
 | Encoded | 扫描数据点、尾流、任务奖励 | HIP 12099 1 B 的 Jameson 坠机点（9 个扫描点）、繁忙站点扫高能量尾流、Encoded Emissions |
 

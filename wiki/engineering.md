@@ -247,6 +247,8 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 社区把飞船材料刷取总结成三条循环：**原始 → Brain Trees 脑树点位**、**编码 → Jameson 坠机点**、**制造 → HGE 信号源**。思路都是先刷最丰产的一种 G4/G5，再找材料交易商向下或跨类兑换。
 
+> **现行版本**：下面所有地表材料点都按**坐标直飞**。**Biological Signals 是旧版本机制**，DSS 生物信号已不再用于定位这些刷取点；只有 HGE 等超巡信号源仍按信号找。
+
 | 类型 | 社区点位 | 核心产出 |
 |------|----------|----------|
 | 原始 Raw | **Brain Trees 新点位**：Synuefe、HR 3230、35 G. Carinae | G4 Polonium、Tellurium、Selenium、Technetium、Antimony、Ruthenium、Yttrium；有的点可同时刷两种 |
@@ -296,7 +298,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 这里是初代《Elite》（1984）玩家角色 **CMDR John Jameson** 的坠机点，社区称“前代主角坠机点”。残骸是一艘 Cobra Mk III（舷号 JJ-386），周围一圈通信控制点可扫描。
 
-**装备**: SRV + 行星车库、DSS（首次定位用）、SRV 自带的 Data Link Scanner。无需武器、货舱或无人机。
+**装备**: SRV + 行星车库、SRV 自带的 Data Link Scanner。无需武器、货舱或无人机，也不需要 DSS——现行版本按坐标直飞，旧版的 DSS 点位提示已不适用。
 
 **产出**: 2024 年 18.08 更新后由 4 个扫描点增加到 **9 个**，每个点约 30+ 单位：
 
@@ -308,7 +310,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | Modified Consumer Firmware | G2 | Encoded Firmware | 少量 |
 
 **流程**:
-1. 进入 HIP 12099，DSS 扫描 1 B，导航面板会出现 **Jameson Crash Site**；首次也可直接飞到坐标。
+1. 进入 HIP 12099，直接按坐标 **-54.38, -50.36** 飞往 1 B。旧版的 DSS 兴趣点/生物信号定位已不适用，现行版本只能按坐标接近；到地表后目视找 Cobra 残骸。
 2. 降落后把 SRV 停在船骸后方，炮塔模式基本能覆盖主集群；最远的几个点需要往前挪一点。
 3. 扫完 9 个点，出现“storage full”后退出到主菜单再进（不必退桌面），重复扫描。
 4. 在 **Diaguandri 的 Ray Gateway**（约 2 跳）找 Encoded 材料交易商，把多余的 Adaptive Encryptors Capture / Atypical Encryption Archives 换成缺的 G5。通常 1–2 轮即可把 G5/G4 刷满。
@@ -319,7 +321,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 #### 原始材料 (Raw) → Brain Trees 新点位（社区坐标图）
 
-> 这张社区整理的点位图给出的是 **Brain Tree 脑树农场**，不是“新果子园”或水晶碎片点。按坐标直接飞到树群，再按方位角在 patch 之间移动；不使用 DSS 的 Biological Signals 来定位。图中 8 个点位距 Sol 约 **418–461 ly**，可作为 HIP 36601 水晶碎片路线的近距离替代。
+> 这张社区整理的点位图给出的是 **Brain Tree 脑树农场**，不是“新果子园”或水晶碎片点。**Biological Signals 是旧版本机制**，现行版本不再通过 DSS 生物信号定位树群；按坐标直接飞到树群，再按方位角在 patch 之间移动。图中 8 个点位距 Sol 约 **418–461 ly**，可作为 HIP 36601 水晶碎片路线的近距离替代。
 
 | 材料 | 点位 | 星系 / 行星 | 起点坐标 | Patch 顺序（纬度, 经度） | 方位角 | 整片产量（约） |
 |------|------|--------------|----------|--------------------------|--------|----------------|
@@ -332,19 +334,19 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | Ruthenium | **Twin Peaks** | 35 G. Carinae / 2 c | -48.82, 2.72 | -48.82, 2.71 → -48.84, 3.10 → -48.86, 3.36 | 95° → 95° | 192 |
 | Yttrium | **Ostrich** | 35 G. Carinae / 2 d | 37.92, -136.93 | 37.92, -136.93 → 38.08, -136.90 → 38.17, -136.82 | 10° → 30° | 237 |
 
-**地形提示**（按热图 void 的形状找）:
-- **Cape Horn（Polonium）**：热图形状像南美洲；起点在小丘台地上，4 个 patch。旁边的坑还会掉 Tin、Molybdenum、Chromium、Zinc、Germanium。
-- **Snake Wizard（Tellurium / Selenium）**：热图像“蛇巫师”；Tellurium 从头部附近的重叠小坑起步，沿直线走到小丘后左转；Selenium 在靠 Tellurium 起点的小丘/小坑起步，3 个 patch。
+**地形提示**（按地表 void 的形状找）:
+- **Cape Horn（Polonium）**：void 形状像南美洲；起点在小丘台地上，4 个 patch。旁边的坑还会掉 Tin、Molybdenum、Chromium、Zinc、Germanium。
+- **Snake Wizard（Tellurium / Selenium）**：void 像“蛇巫师”；Tellurium 从头部附近的重叠小坑起步，沿直线走到小丘后左转；Selenium 在靠 Tellurium 起点的小丘/小坑起步，3 个 patch。
 - **Block Valley（Selenium + Technetium）**：大型山地陨石坑的对面，方形山谷旁；4 个 patch，可一次拿两种 G4。
 - **Goose（Antimony）**：星球上最大的“鹅形” void；起点在右翼下方的小坑边缘，5 个 patch。
 - **Beaver（Technetium）**：海狸形 void，起点在尾部下方、两个中等山丘旁；5 个 patch。
 - **Twin Peaks（Ruthenium）**：双峰 void，起点在三条陨石坑之间的狭窄山脉旁；3 个 patch 直线排列。
 - **Ostrich（Yttrium）**：鸵鸟形 void 覆盖极点，起点在头和眼上方；3 个 patch，近乎直线。
 
-**装备**: Flak Launcher（破片发射器）、Collector Limpet Controller（建议 4–8 架）、货舱与足量 limpets；SRV 可选。**不需要 DSS 生物信号**。
+**装备**: Flak Launcher（破片发射器）、Collector Limpet Controller（建议 4–8 架）、货舱与足量 limpets；SRV 可选。**不需要 DSS**；旧版的生物信号定位已失效，按坐标直飞即可。
 
 **流程**:
-1. 直接按起点坐标飞到树群上方/旁边；Brain Trees 是地表实体，靠近就能看到，不依赖 DSS 信号。
+1. 直接按起点坐标飞到树群上方/旁边；Brain Trees 是地表实体，靠近就能看到。**Biological Signals 只存在于旧版本，现行版本只能顺着坐标找。**
 2. 用 Flak 打树冠释放 Phloem Excretion；拉高到 **500 m 以上**再放 Collector 无人机，避免无人机撞树或地形。
 3. 按表中的方位角飞向下一个 patch（船或 SRV 对准角度，按坐标修正）；每个点位 3–5 个 patch。
 4. 拾完退出到主菜单重进刷新；G4 每种上限 **150**，表中“整片产量”是 patch 总量，不是必刷值。
@@ -352,19 +354,19 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 #### 旧果子园（HIP 36601 / Outotz LS-K D8-3，水晶碎片历史路线）
 
-> 这是 2020–2024 年流行的水晶碎片路线，距 Sol 约 1,500–1,800 ly。部分版本有点位缺失报告；本页另列的 Brain Trees 坐标图是不同类型的材料点，不能把两者混为一谈。
+> 这是 2020–2024 年流行的水晶碎片路线，距 Sol 约 1,500–1,800 ly。旧版靠 DSS 生物信号编号定位，**现行版本已不显示这些信号，只能按坐标**；部分版本有点位缺失报告。本页另列的 Brain Trees 坐标图是不同类型的材料点，不能把两者混为一谈。
 
 | 材料 | 星系 | 行星 | 参考坐标 | 备注 |
 |------|------|------|----------|------|
-| Polonium | HIP 36601 | C 1 A | -57.4599, 126.9543；或 -28.25, -2.54 | 全行星都有，对应 bio 1 |
+| Polonium | HIP 36601 | C 1 A | -57.4599, 126.9543；或 -28.25, -2.54 | 全行星都有；旧资料标 bio 1 |
 | Ruthenium | HIP 36601 | C 1 D | -24.6, 105.35；或 -51.2639, 14.7291 | 山谷内，低飞寻找 |
-| Tellurium | HIP 36601 | C 3 B | 67.00, 131.75；或 -17.6769, -55.1800 | 对应 bio 4 |
-| Technetium | HIP 36601 | C 5 A | 3.746, 78.68；或 3.55, 111.5415 | 对应 bio 1 |
+| Tellurium | HIP 36601 | C 3 B | 67.00, 131.75；或 -17.6769, -55.1800 | 旧资料标 bio 4 |
+| Technetium | HIP 36601 | C 5 A | 3.746, 78.68；或 3.55, 111.5415 | 旧资料标 bio 1 |
 | Yttrium | Outotz LS-K D8-3 | B 5 A | -1.9216, -145.7013 | — |
 | Antimony | Outotz LS-K D8-3 | B 5 C | -62.4905, 80.2426；或 -66.0147, 83.6553 | — |
 | Selenium | HR 3230 | 3 A A | 45.66, -30.49；或 52.6, -165.8786 | 也可直接用上面的 Block Valley 新点 |
 
-> 坐标是社区确认的其中一处；该表属于旧版水晶碎片资料。不要用 DSS 的 Biological Signals 作为这些新版 Brain Trees 坐标点位的导航依据。
+> 坐标是社区确认的其中一处；该表属于旧版水晶碎片资料，其中的 bio 编号也只是旧版 DSS 生物信号标注。**现行版本不再显示这些信号，导航只能按坐标。**
 
 #### 备选：坠毁 Anaconda（离 Bubble 近）
 
@@ -372,11 +374,11 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 | 星系 | 行星 | 备注 |
 |------|------|------|
-| **Koli Discii** | C 6 A | 平坦地形（推荐） |
-| **Orrere** | 2 B | 斜坡——材料会滚动 |
-| **HIP 16613** | 1 A | 另一个坠毁点 |
+| **Koli Discii** | C 6 A | ~28.56, 7.16；平坦地形（推荐） |
+| **Orrere** | 2 B | ~43.81, -173.97；斜坡——材料会滚动 |
+| **HIP 16613** | 1 A | ~-11.02, -95.69（Live 4.0）；另一个坠毁点 |
 
-**流程**: DSS 扫描行星 → 锁定"Crashed Ship"信号 → 用 SRV 射击货架并收集材料。适合不想跑 400 ly、或需要补低级材料时使用。
+**流程**: 按上表坐标直接飞到货架区（旧版的 DSS "Crashed Ship" 信号已不适用）→ 用 SRV 射击货架并收集材料。适合不想跑 400 ly、或需要补低级材料时使用。
 
 **交易商**: Solo Orbiter, Altair 星系（原始材料交易商）。
 

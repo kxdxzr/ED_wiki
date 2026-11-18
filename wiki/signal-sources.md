@@ -112,7 +112,7 @@ HGE 是刷 **G4/G5 制造材料**的核心信号源：威胁 0，现场只有漂
 | 数据点扫描（定居点/坠机点） | 编码数据 |
 | 高能量尾流扫描 | Wake Scans 类编码数据（如 Datamined Wake Exceptions） |
 
-更系统的材料刷取路线（HGE、Jameson 坠机点、Brain Trees 坐标农场、旧果子园水晶碎片、Crashed Anaconda）见 [[engineering]] 的“飞船材料最佳获取点”节；兑换规则见 [[materials-trading]]，完整材料目录见 [[materials]]。
+更系统的材料刷取路线见 [[engineering]] 的“飞船材料最佳获取点”节：HGE、Jameson 坠机点、Brain Trees 坐标农场（按坐标直飞）、旧果子园水晶碎片（旧版路线）、Crashed Anaconda；兑换规则见 [[materials-trading]]，完整材料目录见 [[materials]]。
 
 ## 任务、探索与 AX
 
