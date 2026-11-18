@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-19] common-web-pages | 补常用网页（EDSM、官方论坛、Galnet、Issue Tracker）
+
+**操作类型**: wiki 内容补充（工具与资源）
+
+**修改文件**:
+- `wiki/tools-and-resources.md` — 「实用参考站点」改为「常用网页与参考站点」，新增 EDSM、Inara、Spansh、Frontier Forums、Elite Dangerous 官网、Galnet、Frontier Issue Tracker；EDSM 探索工具行补星系搜索/路线规划/远征直达。
+- `wiki/index.md` — tools 摘要补常用网页关键词。
+
+**备注**: EDSM 对自动请求返回 403、官方论坛返回 202（反爬/队列），浏览器访问正常；其余新增链接实测 200。
+
 ## [2026-11-19] inara-spansh-deeplinks | Inara/Spansh 补常用直达链接
 
 **操作类型**: wiki 内容补充（工具与资源）

@@ -49,7 +49,7 @@ type: entity
 | **[Elite Observatory](https://observatory.xjph.net/)**（含 [BioInsights](https://edjp.colacube.net/observatory) 插件） | 外星生物学识别、高价值生物自动筛选 |
 | **[Exploration Buddy (EDEB)](https://www.panostrede.de/EDEB/)** | 探索辅助、首次发现追踪 |
 | **[EDDiscovery](https://github.com/EDDiscovery/EDDiscovery)** | 船长日志+3D星图。50+面板追踪旅行/战斗/贸易/等级。语音输出+识别 |
-| **[EDSM (Elite Dangerous Star Map)](https://www.edsm.net/)** | 星系数据库、远征日志、社区活动 |
+| **[EDSM (Elite Dangerous Star Map)](https://www.edsm.net/)**（[星系搜索](https://www.edsm.net/en/search/systems) / [路线规划](https://www.edsm.net/en/route) / [远征](https://www.edsm.net/en/expeditions)） | 星系数据库、远征日志、社区活动 |
 | **[EDISON](https://forums.frontier.co.uk/threads/e-d-i-s-o-n-orbital-and-surface-navigation-waypoints.372326/)**（论坛发布帖） | 行星坐标导航——精确着陆到指定经纬度 |
 
 ## 语音与 AI 助手
@@ -126,14 +126,21 @@ type: entity
 | **南境外交 (Southern Edge Diplomacy)** | 特定区域外交 |
 | **各势力Discord** | 势力范围内的派系协调 |
 
-## 实用参考站点
+## 常用网页与参考站点
 
 | 站点 | 内容 |
 |:---|:---|
+| **[EDSM](https://www.edsm.net/)** | 星系/站点数据库、路线规划、远征日志、社区活动 |
+| **[Inara](https://inara.cz/elite/)** | 综合数据库、贸易路线、工程师与材料查询（见上方必备工具） |
+| **[Spansh](https://spansh.co.uk/)** | 贸易/殖民/探索路线规划（见上方必备工具） |
 | **[Elite Dangerous Wiki (Fandom)](https://elite-dangerous.fandom.com/)** | 基础游戏信息 |
 | **[EDCodex](https://edcodex.info/)** | 第三方工具目录——按类别索引官网/GitHub 与下载链接 |
 | **[EDAstro](https://edastro.com/)** | 星系、探索路线与社区数据可视化 |
 | **[Canonn Research](https://canonn.science/)** | 外星生物、Thargoid、Guardian 研究数据库 |
+| **[Frontier Forums](https://forums.frontier.co.uk/)** | 官方论坛——公告、更新讨论、工具发布帖 |
+| **[Elite Dangerous 官网](https://www.elitedangerous.com/)** | 官方新闻、更新公告、购买入口 |
+| **[Galnet](https://www.elitedangerous.com/news/galnet)** | 官方新闻与银河事件 |
+| **[Frontier Issue Tracker](https://issues.frontierstore.net/)** | 官方问题追踪——提交/确认 bug |
 | **[Novaforce BGS](https://novaforce.com/guides/bgs/)** | BGS指南与冲突规则表 |
 | **[Remlok Industries](http://en.remlok-industries.fr/the-background-simulation-guide-elite-dangerous/)** | BGS状态参考 |
 | **[r/EliteDangerous](https://www.reddit.com/r/EliteDangerous/)** | Reddit主社区 |
