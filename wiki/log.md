@@ -16,6 +16,16 @@ type: log
 
 **备注**: 依据用户 2026-11-19 口径。Crashed Anaconda 坐标分别来自 Frontier 论坛 / EDUtilities（Koli Discii）、Fandom Shipwreck（Orrere）与 Canonn Codex（HIP 16613 Live 4.0）；均为社区常用值，可能有轻微偏差。
 
+## [2026-11-19] jameson-anaconda-keep-dss | 保留 Jameson 与坠毁 Anaconda 的 DSS 旧步骤
+
+**操作类型**: wiki 更正（工程 / 材料获取）
+
+**修改文件**:
+- `wiki/engineering.md` — 顶部说明改为仅 Brain Trees / 水晶碎片等原始材料点按坐标直飞；Jameson 坠机点恢复 DSS 扫描定位与 DSS 装备要求，坐标改为直飞备选；坠毁 Anaconda 恢复 DSS "Crashed Ship" 信号流程，表中坐标保留为备选。
+- `wiki/materials.md` — 同步区分：原始材料点按坐标，Jameson 与坠毁 Anaconda 用 DSS 旧步骤。
+
+**备注**: 用户 2026-11-19 口径：Biological Signals 只对 Brain Trees 等旧版生物信号点位失效；Jameson 与坠毁 Anaconda 仍按旧步骤。
+
 ## [2026-11-17] community-material-farming-spots | 补社区材料农场与 Jameson 坠机点
 
 **操作类型**: wiki 内容补充（工程 / 材料获取）

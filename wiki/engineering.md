@@ -247,7 +247,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 社区把飞船材料刷取总结成三条循环：**原始 → Brain Trees 脑树点位**、**编码 → Jameson 坠机点**、**制造 → HGE 信号源**。思路都是先刷最丰产的一种 G4/G5，再找材料交易商向下或跨类兑换。
 
-> **现行版本**：下面所有地表材料点都按**坐标直飞**。**Biological Signals 是旧版本机制**，DSS 生物信号已不再用于定位这些刷取点；只有 HGE 等超巡信号源仍按信号找。
+> **现行版本**：**Brain Trees / 水晶碎片等原始材料点按坐标直飞**——**Biological Signals 是旧版本机制**，DSS 生物信号已不再用于定位这些点。**Jameson 坠机点与坠毁 Anaconda 不受影响，仍可按旧步骤用 DSS 扫描定位**；HGE 等超巡信号源也照旧按信号找。
 
 | 类型 | 社区点位 | 核心产出 |
 |------|----------|----------|
@@ -298,7 +298,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 这里是初代《Elite》（1984）玩家角色 **CMDR John Jameson** 的坠机点，社区称“前代主角坠机点”。残骸是一艘 Cobra Mk III（舷号 JJ-386），周围一圈通信控制点可扫描。
 
-**装备**: SRV + 行星车库、SRV 自带的 Data Link Scanner。无需武器、货舱或无人机，也不需要 DSS——现行版本按坐标直飞，旧版的 DSS 点位提示已不适用。
+**装备**: SRV + 行星车库、DSS（首次定位用）、SRV 自带的 Data Link Scanner。无需武器、货舱或无人机。
 
 **产出**: 2024 年 18.08 更新后由 4 个扫描点增加到 **9 个**，每个点约 30+ 单位：
 
@@ -310,7 +310,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | Modified Consumer Firmware | G2 | Encoded Firmware | 少量 |
 
 **流程**:
-1. 进入 HIP 12099，直接按坐标 **-54.38, -50.36** 飞往 1 B。旧版的 DSS 兴趣点/生物信号定位已不适用，现行版本只能按坐标接近；到地表后目视找 Cobra 残骸。
+1. 进入 HIP 12099，DSS 扫描 1 B，导航面板会出现 **Jameson Crash Site**；也可直接按坐标 **-54.38, -50.36** 飞到残骸。
 2. 降落后把 SRV 停在船骸后方，炮塔模式基本能覆盖主集群；最远的几个点需要往前挪一点。
 3. 扫完 9 个点，出现“storage full”后退出到主菜单再进（不必退桌面），重复扫描。
 4. 在 **Diaguandri 的 Ray Gateway**（约 2 跳）找 Encoded 材料交易商，把多余的 Adaptive Encryptors Capture / Atypical Encryption Archives 换成缺的 G5。通常 1–2 轮即可把 G5/G4 刷满。
@@ -378,7 +378,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | **Orrere** | 2 B | ~43.81, -173.97；斜坡——材料会滚动 |
 | **HIP 16613** | 1 A | ~-11.02, -95.69（Live 4.0）；另一个坠毁点 |
 
-**流程**: 按上表坐标直接飞到货架区（旧版的 DSS "Crashed Ship" 信号已不适用）→ 用 SRV 射击货架并收集材料。适合不想跑 400 ly、或需要补低级材料时使用。
+**流程**: DSS 扫描行星 → 锁定"Crashed Ship"信号（也可按上表坐标直飞）→ 用 SRV 射击货架并收集材料。适合不想跑 400 ly、或需要补低级材料时使用。
 
 **交易商**: Solo Orbiter, Altair 星系（原始材料交易商）。
 
