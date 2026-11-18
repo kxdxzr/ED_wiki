@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-19] tools-links | 补全工具站官网与 GitHub 链接
+
+**操作类型**: wiki 内容补充（工具与资源）
+
+**修改文件**:
+- `wiki/tools-and-resources.md` — 探索、语音、工程、HUD、轻型、BGS、殖民与参考站点各表补全官网/GitHub/论坛发布帖链接；Coriolis 改为 `https://coriolis.io`（旧 `coriolis.edcd.io` 域名已失效）；Elite Observatory 补 BioInsights 插件页；EDEngineer 标注已归档；BGS-Tally 标注 EDMC 插件；SCCN / Operation Ida 改为官网链接，PTN 补官网、FCOC 补 r/FCOC；新增 EDCodex、EDAstro、Canonn Research 三个参考站。
+- `wiki/index.md` — tools 摘要注明条目附官网/GitHub 链接。
+
+**备注**: 链接于 2026-11-19 核实。Remlok 站点证书异常，保留 Fandom 使用的 http 链接；EliteBGS 偶发 500，链接仍为官网。
+
 ## [2026-11-19] coordinate-only-material-farming | 材料农场改为坐标导航
 
 **操作类型**: wiki 更正（工程 / 材料获取）

@@ -36,7 +36,7 @@ type: entity
   - **财富之路 (Road to Riches)**: 生成高价值探索路线——快速获取探索数据的首选工具
 
 ### Coriolis / EDSY
-- **网址**: https://coriolis.edcd.io（EDCD社区维护分支） / https://edsy.org
+- **网址**: https://coriolis.io / https://edsy.org（旧 `coriolis.edcd.io` 域名已失效）
 - **用途**: 飞船配置模拟器——在购买和改造前模拟飞船各项性能
 - EDSY提供更详细的能量/热量数值计算
 
@@ -44,75 +44,75 @@ type: entity
 
 | 工具 | 用途 |
 |:---|:---|
-| **Elite Observatory** (含BioInsights插件) | 外星生物学识别、高价值生物自动筛选 |
-| **Exploration Buddy (EDEB)** | 探索辅助、首次发现追踪 |
-| **EDDiscovery** | 船长日志+3D星图。50+面板追踪旅行/战斗/贸易/等级。语音输出+识别 |
-| **EDSM (Elite Dangerous Star Map)** | 星系数据库、远征日志、社区活动 |
-| **EDISON** | 行星坐标导航——精确着陆到指定经纬度 |
+| **[Elite Observatory](https://observatory.xjph.net/)**（含 [BioInsights](https://edjp.colacube.net/observatory) 插件） | 外星生物学识别、高价值生物自动筛选 |
+| **[Exploration Buddy (EDEB)](https://www.panostrede.de/EDEB/)** | 探索辅助、首次发现追踪 |
+| **[EDDiscovery](https://github.com/EDDiscovery/EDDiscovery)** | 船长日志+3D星图。50+面板追踪旅行/战斗/贸易/等级。语音输出+识别 |
+| **[EDSM (Elite Dangerous Star Map)](https://www.edsm.net/)** | 星系数据库、远征日志、社区活动 |
+| **[EDISON](https://forums.frontier.co.uk/threads/e-d-i-s-o-n-orbital-and-surface-navigation-waypoints.372326/)**（论坛发布帖） | 行星坐标导航——精确着陆到指定经纬度 |
 
 ## 语音与 AI 助手
 
 | 工具 | 用途 |
 |:---|:---|
-| **EDCoPilot** | 全功能虚拟助手——30+面板、书签管理、路线规划、VR支持(可在头显内固定UI) |
-| **COVAS:NEXT** | AI飞船电脑——视觉能力、持久记忆、LLM支持。TOS合规 |
-| **Voice Attack + HCS Voice Packs** | 语音控制飞船——专业语音包(William Shatner/Brent Spiner等) |
-| **EDDI** | 语音反馈+Inara/EDSM集成+游戏内事件响应 |
+| **[EDCoPilot](https://www.razzafrag.com/)** | 全功能虚拟助手——30+面板、书签管理、路线规划、VR支持(可在头显内固定UI) |
+| **[COVAS:NEXT](https://ratherrude.github.io/Elite-Dangerous-AI-Integration/)** | AI飞船电脑——视觉能力、持久记忆、LLM支持。TOS合规 |
+| **[Voice Attack](https://voiceattack.com/) + [HCS Voice Packs](https://www.hcsvoicepacks.com/)** | 语音控制飞船——专业语音包(William Shatner/Brent Spiner等) |
+| **[EDDI](https://github.com/EDCD/EDDI)** | 语音反馈+Inara/EDSM集成+游戏内事件响应 |
 
 ## 工程与材料工具
 
 | 工具 | 用途 |
 |:---|:---|
-| **EDEngineer** | 追踪飞船材料/数据/货物——工程升级管理 |
-| **Odyssey Materials Helper** | 追踪 Odyssey+Horizons 材料——套装/武器/工程师解锁/蓝图需求清单 |
-| **SRV Survey** | 探索辅助——表面元素追踪 |
+| **[EDEngineer](https://github.com/msarilar/EDEngineer)**（已归档） | 追踪飞船材料/数据/货物——工程升级管理 |
+| **[Odyssey Materials Helper](https://github.com/jixxed/ed-odyssey-materials-helper)** | 追踪 Odyssey+Horizons 材料——套装/武器/工程师解锁/蓝图需求清单 |
+| **[SRV Survey](https://github.com/njthomson/SrvSurvey)** | 探索辅助——表面元素追踪 |
 
 ## 视觉、HUD 与 VR
 
 | 工具 | 用途 |
 |:---|:---|
-| **EDHM UI** | 自定义 HUD 元素颜色（如夜视改为红色） |
-| **Touch Portal** | 将手机/平板当宏按键面板使用 |
-| **ICARUS Terminal** | 终端风格沉浸式仪表盘——JavaScript可定制 |
+| **[EDHM UI](https://github.com/BlueMystical/EDHM_UI)** | 自定义 HUD 元素颜色（如夜视改为红色） |
+| **[Touch Portal](https://www.touchportal.com/)** | 将手机/平板当宏按键面板使用 |
+| **[ICARUS Terminal](https://github.com/iaincollins/icarus)** | 终端风格沉浸式仪表盘——JavaScript可定制 |
 
 ## 轻型 / 配套工具
 
 | 工具 | 用途 |
 |:---|:---|
-| **EDDLite** | 轻型日志读取器——Inara/EDSM/EDDN 集成 |
-| **Trade Computer Extension Mk.II** | 多功能交易/探索 HUD 叠加层 |
-| **EliteMining** | 采矿伴侣——实时会话追踪+61,000+预载热点位置 |
-| **EDHM UI** | 自定义 HUD 元素颜色 |
+| **[EDDLite](https://github.com/EDDiscovery/EDDLite)** | 轻型日志读取器——Inara/EDSM/EDDN 集成 |
+| **[Trade Computer Extension Mk.II](https://forums.frontier.co.uk/threads/trade-computer-extension-mk-ii.223056/)**（论坛发布帖） | 多功能交易/探索 HUD 叠加层 |
+| **[EliteMining](https://github.com/Viper-Dude/EliteMining)** | 采矿伴侣——实时会话追踪+61,000+预载热点位置 |
+| **[EDHM UI](https://github.com/BlueMystical/EDHM_UI)** | 自定义 HUD 元素颜色 |
 
 ## BGS与势力工具
 
 | 工具 | 用途 |
 |:---|:---|
-| **EliteBGS** | BGS数据分析、派系追踪（注：Web版本核心仓库最后更新2023年11月，依赖已关闭的EDDB。考虑使用更活跃的**BGS-Tally**替代） |
-| **Colonia Census** | 详细的BGS行动效果数据库 (https://cdb.sotl.org.uk/) |
-| **Aussi's BGS Tally** | 个人BGS活动记录与汇报 |
-| **Novaforce BGS Guide** | BGS参考资源（原始域名已失效，现由 https://sinc.science/bgsguide.pdf 托管） |
-| **Remlok Industries BGS Guide** | BGS参考（最近更新2020年2月，缺乏Odyssey/PP2.0/殖民覆盖。建议补充使用sinc.science 2025版） |
+| **[EliteBGS](https://elitebgs.app/)** | BGS数据分析、派系追踪（注：Web版本核心仓库最后更新2023年11月，依赖已关闭的EDDB。考虑使用更活跃的**BGS-Tally**替代） |
+| **[Colonia Census](https://cdb.sotl.org.uk/)** | 详细的BGS行动效果数据库 |
+| **[BGS-Tally](https://github.com/aussig/BGS-Tally)**（Aussi's BGS Tally） | 个人BGS活动记录与汇报（EDMC 插件） |
+| **[Novaforce BGS Guide](https://novaforce.com/guides/bgs/)** | BGS参考资源（另有 [PDF 版](https://sinc.science/bgsguide.pdf)） |
+| **[Remlok Industries BGS Guide](http://en.remlok-industries.fr/the-background-simulation-guide-elite-dangerous/)** | BGS参考（最近更新2020年2月，缺乏Odyssey/PP2.0/殖民覆盖。建议补充使用sinc.science 2025版） |
 
 ## 殖民工具
 
 | 工具 | 用途 |
 |:---|:---|
-| **Raven Colonial** | 网页星系规划工具 (https://ravencolonial.com/) |
-| **DaftMav's Spreadsheet** | 殖民模拟电子表格 |
-| **Ian Doncaster's Hybrid Market Planner** | 复合经济市场规划 (https://cdb.sotl.org.uk/specialisation/hybrid) |
-| **殖民物流需求统计表** | 中文社区半自动建材规划 (https://www.kdocs.cn/l/ces2uv6wMNji) |
+| **[Raven Colonial](https://ravencolonial.com/)** | 网页星系规划工具 |
+| **[DaftMav's Spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y)** | 殖民模拟电子表格 |
+| **[Ian Doncaster's Hybrid Market Planner](https://cdb.sotl.org.uk/specialisation/hybrid)** | 复合经济市场规划 |
+| **[殖民物流需求统计表](https://www.kdocs.cn/l/ces2uv6wMNji)** | 中文社区半自动建材规划 |
 
 ## 承包商与货运社区
 
 | 组织 | 服务 | 平台 |
 |:---|:---|:---|
-| **SCCN** (System Colonization Contractors) | 殖民承包建设 | https://sccn.space/ |
+| **[SCCN](https://sccn.space/)** (System Colonization Contractors) | 殖民承包建设 | 官网 |
 | **F.R.E.I.G.H.T.** | 货运服务 | Discord |
-| **Operation Ida** | 大规模空间站修复/建设 | https://www.operationida.com/ |
+| **[Operation Ida](https://www.operationida.com/)** | 大规模空间站修复/建设 | 官网 |
 | **CTN** (Colonizers Trade Network) | 殖民贸易网络（公开文档有限，可能与SCCN重叠） | Discord |
-| **FCOC** (Fleet Carrier Owners Club) | 航母服务交易 | Discord |
-| **PTN** (Pilots Trade Network) | 贸易网络 | Discord |
+| **FCOC** (Fleet Carrier Owners Club) | 航母服务交易 | [r/FCOC](https://www.reddit.com/r/FCOC/) / Discord |
+| **[PTN](https://pilotstradenetwork.com/)** (Pilots Trade Network) | 贸易网络 | 官网 / Discord |
 
 > 国内社区通过各大精英危险QQ/微信群发布承包商订单。中文社区承包商利润率约100,000-200,000 Cr/吨（基于实际贴吧数据，非此前估算的35,000-55,000）。英文社区PTN标准最低约为10,000 Cr/吨。利润率随供需大幅波动。
 
@@ -128,12 +128,15 @@ type: entity
 
 | 站点 | 内容 |
 |:---|:---|
-| **精英危险维基百科 (Elite Dangerous Codex / Fandom)** | 基础游戏信息 |
-| **Novaforce BGS** | BGS指南与冲突规则表 |
-| **Remlok Industries** | BGS状态参考 |
-| **r/EliteDangerous** | Reddit主社区 |
-| **r/EliteMiners** | 采矿专版（采矿船配置与市场分析） |
-| **r/EliteOutfitters** | 飞船配置讨论 |
+| **[Elite Dangerous Wiki (Fandom)](https://elite-dangerous.fandom.com/)** | 基础游戏信息 |
+| **[EDCodex](https://edcodex.info/)** | 第三方工具目录——按类别索引官网/GitHub 与下载链接 |
+| **[EDAstro](https://edastro.com/)** | 星系、探索路线与社区数据可视化 |
+| **[Canonn Research](https://canonn.science/)** | 外星生物、Thargoid、Guardian 研究数据库 |
+| **[Novaforce BGS](https://novaforce.com/guides/bgs/)** | BGS指南与冲突规则表 |
+| **[Remlok Industries](http://en.remlok-industries.fr/the-background-simulation-guide-elite-dangerous/)** | BGS状态参考 |
+| **[r/EliteDangerous](https://www.reddit.com/r/EliteDangerous/)** | Reddit主社区 |
+| **[r/EliteMiners](https://www.reddit.com/r/EliteMiners/)** | 采矿专版（采矿船配置与市场分析） |
+| **[r/EliteOutfitters](https://www.reddit.com/r/EliteOutfitters/)** | 飞船配置讨论 |
 
 ## 相关页面
 
