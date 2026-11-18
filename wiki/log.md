@@ -5,6 +5,15 @@ type: log
 
 # 操作日志
 
+## [2026-11-19] inara-spansh-deeplinks | Inara/Spansh 补常用直达链接
+
+**操作类型**: wiki 内容补充（工具与资源）
+
+**修改文件**:
+- `wiki/tools-and-resources.md` — Inara.cz 补工程师/材料/贸易路线/星系搜索/中队直达；Spansh 补贸易/殖民/Road to Riches/舰队航母/星系搜索直达；必备工具区的 Inara、EDMC、Spansh、Coriolis/EDSY 网址改为可点击链接。
+
+**备注**: Spansh 直达页均已实测 200；Inara 对自动请求返回 503，但链接为其标准栏目路径。
+
 ## [2026-11-19] tools-links | 补全工具站官网与 GitHub 链接
 
 **操作类型**: wiki 内容补充（工具与资源）

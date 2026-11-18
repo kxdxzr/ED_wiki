@@ -12,7 +12,8 @@ type: entity
 ## 必备工具
 
 ### Inara.cz
-- **网址**: https://inara.cz
+- **网址**: [inara.cz/elite](https://inara.cz/elite/)
+- **常用直达**: [工程师](https://inara.cz/elite/engineers/) · [材料](https://inara.cz/elite/materials/) · [贸易路线](https://inara.cz/elite/trade-routes/) · [星系搜索](https://inara.cz/elite/starsystems/) · [中队](https://inara.cz/elite/squadrons/)
 - **用途**: 综合数据库——搜索星系、派系、商品、贸易路线、工程师需求、材料、中队管理
 - **核心功能**:
   - 派系概览与"快速变动者"列表（BGS日常扫描核心依据）
@@ -23,20 +24,21 @@ type: entity
   - 建议链接后设置隐私（航行日志/任务日志/战斗日志/当前位置 → 仅中队成员可见）
 
 ### ED Market Connector (EDMC)
-- **网址**: https://github.com/EDCD/EDMarketConnector
+- **网址**: [github.com/EDCD/EDMarketConnector](https://github.com/EDCD/EDMarketConnector)
 - **用途**: 自动将游戏内数据（市场、船坞、星系）实时上报到 Inara、EliteBGS、EDSM 等数据库
 - **配置**: 安装后在设置中填入 Inara API 密钥
 - **注意**: 部分秘密BGS行动可能要求暂停使用
 
 ### Spansh
-- **网址**: https://spansh.co.uk
+- **网址**: [spansh.co.uk](https://spansh.co.uk/)
+- **常用直达**: [贸易路线](https://spansh.co.uk/trade) · [殖民规划](https://spansh.co.uk/colonisation) · [Road to Riches](https://spansh.co.uk/riches) · [舰队航母路线](https://spansh.co.uk/fleet-carrier) · [星系搜索](https://spansh.co.uk/search)
 - **核心工具**:
   - **贸易路线规划**: 寻找当前最优贸易路线
   - **殖民搭桥规划 (Colonization Plotter)**: 设计向远方星系的搭桥链
   - **财富之路 (Road to Riches)**: 生成高价值探索路线——快速获取探索数据的首选工具
 
 ### Coriolis / EDSY
-- **网址**: https://coriolis.io / https://edsy.org（旧 `coriolis.edcd.io` 域名已失效）
+- **网址**: [coriolis.io](https://coriolis.io) / [edsy.org](https://edsy.org)（旧 `coriolis.edcd.io` 域名已失效）
 - **用途**: 飞船配置模拟器——在购买和改造前模拟飞船各项性能
 - EDSY提供更详细的能量/热量数值计算
 
