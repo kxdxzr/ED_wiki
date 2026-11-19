@@ -483,9 +483,9 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 > **改装推荐图**：套装与武器的改装搭配见整张图 `关键词图片/地面装备.jpg`（图片关键词：地面装备）。
 
-### 套装改装 (14种通用 + 2种专属)
+### 套装改装（14 种）
 
-所有套装（Maverick/Artemis/Dominator）可应用以下通用改装。Maverick 和 Artemis 各有一个专属改装。每件装备最多 **4个改装槽**。
+所有套装（Maverick/Artemis/Dominator）共用这 14 种改装。每件装备最多 **4 个改装槽**，随 G2→G5 解锁。逐项材料、信用点与可安装工程师见 [[odyssey-materials]]。
 
 | 改装 | 效果 | 理念 |
 |------|------|------|
@@ -501,26 +501,24 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | Increased Sprint Duration | +50% 冲刺时间 | Dynamic |
 | Night Vision | 目镜夜视 | Hybrid |
 | Quieter Footsteps | 缩小脚步声范围 | Hybrid |
-| Reduced Tool Battery Usage | -20% 工具电池消耗 | Strategic |
+| Reduced Tool Battery Consumption | -20% 工具电池消耗 | Strategic |
 | Enhanced Tracking | +50% 扫描范围与速度 | Strategic |
 
-Maverick 专属：**Improved Arc Cutter**（更快切割面板）
-Artemis 专属：**Improved Genetic Sampler**（更快基因采样）
+### 武器改装（11 种）
 
-### 武器改装 (13种)
+武器改装分两类：所有武器通用（8 种），以及按制造商（Karma / TK / Manticore）分别取值的 Greater Range、Headshot Damage、Improved Hip Fire Accuracy。逐项材料见 [[odyssey-materials]]。
 
 | 改装 | 效果 | 理念 |
 |------|------|------|
-| Accuracy / Higher Accuracy | +10%/+15% 精确度 | Dynamic |
 | Audio Masking | 室内开火不惊动室外敌人 | Strategic |
 | Faster Handling | +30% ADS/换弹/切换速度 | Dynamic |
 | Greater Range | +25% 有效射程 | Strategic |
 | Headshot Damage | +50% 爆头倍率 | Force |
-| Hip Fire Accuracy | +30% 腰射精确度 | Dynamic |
+| Improved Hip Fire Accuracy | +30% 腰射精确度 | Dynamic |
 | Magazine Size | +20% 弹匣容量 | Force |
 | Noise Suppressor | 消音器（射程128m, Patch 4.3.3.0） | Strategic |
 | Reload Speed | +15% 换弹速度 | Force |
-| Scope | +50% 瞄准距离（步枪专属） | Dynamic |
+| Scope | +50% 瞄准距离 | Dynamic |
 | Stability | +15% 稳定性 | Strategic |
 | Stowed Reloading | 武器收起时自动换弹 | Force |
 
@@ -533,7 +531,7 @@ Artemis 专属：**Improved Genetic Sampler**（更快基因采样）
 | **Dynamic** | Jude Navarro → Terra Velasquez → Oden Geiger | Baltanos | 移动/跳跃/冲刺/氧气/操作 |
 | **Hybrid** | — | Yi Shen (需完成前三位) | 夜视/轻步/爆头/掩蔽型消音 |
 
-> Odyssey 地面工程详情和逐级材料数据参见 `raw/engineering-manifest-5-odyssey.md`。
+> Odyssey 地面工程详情、逐级材料数据与工程师解锁链见 [[odyssey-materials]]。`raw/engineering-manifest-5-odyssey.md` 为旧版清单，升级数量与工程师分配已过时。
 
 ## 飞船改造蓝图详细参考
 

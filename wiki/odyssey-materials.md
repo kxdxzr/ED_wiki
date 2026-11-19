@@ -8,7 +8,7 @@ date: 2026-11-19
 
 ## 概述
 
-Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池。本页收录 **200 种可存储材料**：33 种 Assets（资产/组件）、44 种 Goods（物品）、123 种 Data（数据）；另有 6 种消耗品。材料用于套装/武器升级、改装、地面工程师解锁与推荐。
+Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池。本页收录 **200 种可存储材料**：33 种 Assets（资产/组件）、44 种 Goods（物品）、123 种 Data（数据）；另有 6 种消耗品。材料用于套装/武器升级、14 种套装改装与 11 种武器改装的消耗、以及地面工程师解锁与推荐。
 
 - 工程机制与改装效果见 [[engineering]]、[[engineering-blueprints]]
 - 地面玩法与套装/武器见 [[odyssey]]
@@ -30,11 +30,23 @@ Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池。�
 
 关键规则：
 
-- **背包与仓库分离**：套装背包只有 5–15 格（视套装而定），`Extra Backpack Capacity` 改装可 +50%；飞船材料仓库按类别各 1000 单位。
+- **背包与仓库分离**：套装背包按 Assets / Goods / Data 分别计容（见下表）；飞船材料仓库按 Assets / Goods / Data 各 1000 单位。
 - **Assets 可交换，Goods/Data 只能卖**：站点大厅的 Bartender（酒保）只在 Chemical / Circuit / Tech 各自类别内交换 Assets；Goods 与 Data 出售换信用点，不能互换。
 - **酒保按 barter 值折算**：每种 Asset 有独立的兑换值（见下表），跨级交换有损耗，向下兑换（高 value → 低 value）通常更划算。具体比例以游戏内为准。
 - **数据下载可能违法**：定居点数据端口中部分数据标为紫色，下载会触发警报与武装响应；白色数据可安全下载。
 - **材料可 relog 重置**：定居点储物柜、数据端口、Impact Site 数据点在重新登录后刷新，是社区主要刷取手段。
+
+套装背包基础容量：
+
+| 套装 | Assets | Goods | Data | 合计 |
+|------|---------|-------|------|------|
+| **Maverick** | 60 | 40 | 20 | 120 |
+| **Artemis** | 40 | 20 | 10 | 70 |
+| **Dominator** | 20 | 10 | 10 | 40 |
+
+> `Extra Backpack Capacity` 改装在上述基础上叠加增量（Maverick +60/+40/+20，Artemis +40/+20/+10，Dominator +20/+10/+10），但**不增加消耗品携带量**——尽管游戏内描述写成“consumable capacity”。
+>
+> 建筑代码：AGRI 农业、HAB 居住、LAB 实验室、SEC 安保、RES 研究、PROC 加工、STO 仓储、EXT 提取、PWR 能源、CMD 指挥、DORM 宿舍、OPR 运营、IND 工业。
 
 ## 升级材料 (G1→G5)
 
@@ -80,13 +92,60 @@ Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池。�
 | **Takeda (TK)** | Aphelion、Eclipse、Zenith | Ionised Gas | Microelectrode（Circuit） | Optical Fibre（Circuit） |
 | **Manticore** | Executioner、Intimidator、Oppressor、Tormentor | Ionised Gas | Chemical Superbase（Chemical） | Microelectrode（Circuit） |
 
-> TK 的信用点合计未在物品页完整列出，按同级别 Karma 估算约 12.4M；Manticore 合计以 Executioner 为例为 17.325M。实际数值以游戏内为准。
+> TK 页面缺失 G3/G5 信用点，按同制造商同级 Karma 数值（1.875M / 6.25M）补全后合计 12.375M；Manticore 合计以 Executioner 为例为 17.325M。实际数值以游戏内为准。
 
 ### 规划建议
 
 - **先升 1 套套装 + 1–2 把武器**，不要三套齐升；Graphene 与 Manufacturing Instructions 是共同瓶颈。
 - G3 预改造装备可直接从 G3 开始改装，**跳过 G2–G3 的材料**；每周四维护后检查高人口军事经济空间站的 Pioneer Supplies。
 - 多余 Assets 通过酒保同类别兑换，优先换成 Graphene、Weapon Component、Microelectrode 等通用高消耗项。
+
+## 改装材料 (Modifications)
+
+套装与武器各有 **4 个改装槽**，随 G2→G5 逐级解锁（G2 1 槽、G3 2 槽、G4 3 槽、G5 4 槽）。每次改装支付一次材料 + 信用点；同一改装不能重复安装。下表费用来自 Fandom 各改装页（2026-11-19 抓取）。
+
+### 套装改装（14 种）
+
+| 改装 | 效果 | 材料（数量） | 信用点 | 可安装工程师 |
+|------|------|--------------|--------|--------------|
+| Added Melee Damage | 提高近战伤害 | Epinephrine ×5、Micro Thrusters ×8、Combat Training Material ×5、Combatant Performance ×5 | 页面未列 | Eleanor Bresa、Jude Navarro、Kit Fowler |
+| Combat Movement Speed | 提高战斗状态移动速度 | Evacuation Protocols ×5、Genetic Research ×3、Epinephrine ×5、PH Neutraliser ×8 | 750,000 | Baltanos、Terra Velasquez、Yarden Bond |
+| Damage Resistance | 提高伤害抗性 | Titanium Plating ×3、Carbon Fibre Plating ×3、Epoxy Adhesive ×8、Weapon Inventory ×5、Ballistics Data ×5 | 750,000 | Eleanor Bresa、Jude Navarro、Uma Laszlo |
+| Enhanced Tracking | 增强目标追踪 | Transmitter ×3、Circuit Board ×3、Topographical Surveys ×5、Stellar Activity Logs ×5、Spectral Analysis Data ×5 | 750,000 | Domino Green、Oden Geiger、Rosa Dayette |
+| Extra Ammo Capacity | 增加弹药携带量 | Weapon Component ×3、Recycling Logs ×8、Weapon Test Data ×5、Production Reports ×5 | 750,000 | Eleanor Bresa、Jude Navarro、Kit Fowler |
+| Extra Backpack Capacity | 提高背包容量（见上方容量表） | Epoxy Adhesive ×5、Memory Chip ×3、Weapon Inventory ×5、Chemical Inventory ×5、Digital Designs ×5 | 750,000 | Domino Green、Rosa Dayette、Wellington Beck |
+| Faster Shield Regen | 提高护盾恢复速度 | Reactor Output Review ×5、Ion Battery ×3、Micro Transformer ×8、Electrical Wiring ×8 | 750,000 | Eleanor Bresa、Kit Fowler、Uma Laszlo |
+| Improved Battery Capacity | 提高电池容量 | Reactor Output Review ×5、Maintenance Logs ×8、Ion Battery ×3、Micro Supercapacitor ×5、Electrical Wiring ×5 | 750,000 | Oden Geiger、Rosa Dayette、Wellington Beck |
+| Improved Jump Assist | 增强跳跃/喷气背包辅助 | G-Meds ×5、Micro Thrusters ×3、Motor ×5、Topographical Surveys ×5 | 750,000 | Baltanos、Hero Ferrari、Yarden Bond |
+| Increased Air Reserves | 增加氧气储备 | Oxygenic Bacteria ×5、PH Neutraliser ×8、Pharmaceutical Patents ×3、Air Quality Reports ×8 | 750,000 | Baltanos、Hero Ferrari、Terra Velasquez |
+| Increased Sprint Duration | 延长冲刺时间 | Oxygenic Bacteria ×5、Chemical Catalyst ×8、Troop Deployment Records ×3、Gene Sequencing Data ×3、Clinical Trial Records ×3 | 750,000 | Baltanos、Hero Ferrari、Terra Velasquez |
+| Night Vision | 开启夜视 | Surveillance Equipment ×5、Surveillance Logs ×3、Radioactivity Data ×3、NOC Data ×3、Circuit Switch ×5 | 1,000,000 | Oden Geiger、Yi Shen |
+| Quieter Footsteps | 降低脚步声 | Settlement Assault Plans ×3、Tactical Plans ×5、Patrol Routes ×5、Micro Hydraulics ×3、Viscoelastic Polymer ×8 | 1,000,000 | Yarden Bond、Yi Shen |
+| Reduced Tool Battery Consumption | 降低工具耗电 | Electrical Fuse ×3、Micro Transformer ×5、Electrical Wiring ×8、Reactor Output Review ×5 | 500,000 | Domino Green、Rosa Dayette、Wellington Beck |
+
+### 武器改装（11 种，部分按制造商分列）
+
+| 改装 | 效果 | 适用 | 材料（数量） | 信用点 | 可安装工程师 |
+|------|------|------|--------------|--------|--------------|
+| Audio Masking | 声音掩蔽，降低射击声 | 全武器 | Audio Logs ×3、Patrol Routes ×5、Scrambler ×5、Transmitter ×8、Circuit Board ×3 | 1,000,000 | Yarden Bond、Yi Shen |
+| Faster Handling | 提高开镜/操作速度 | 全武器 | Viscoelastic Polymer ×3、Operational Manual ×5、Combatant Performance ×5、Combat Training Material ×5 | 500,000 | Baltanos、Hero Ferrari、Yarden Bond |
+| Greater Range | 增加射程 | Karma | Metal Coil ×10、RDX ×10、Weapon Component ×5、Ballistics Data ×10、Topographical Surveys ×10 | 500,000 | Domino Green、Rosa Dayette、Wellington Beck |
+| Greater Range | 增加射程 | TK | Optical Lens ×3、Micro Transformer ×8、Circuit Board ×3、Stellar Activity Logs ×5、Risk Assessments ×8 | 500,000 | Domino Green、Rosa Dayette、Wellington Beck |
+| Greater Range | 增加射程 | Manticore | Electromagnet ×10、Motor ×5、Electrical Fuse ×5、Chemical Formulae ×10、Mineral Survey ×15 | 500,000 | Domino Green、Rosa Dayette、Wellington Beck |
+| Headshot Damage | 提高爆头伤害 | Karma | Weapon Test Data ×10、Medical Records ×5、Chemical Catalyst ×10、RDX ×15、Weapon Component ×5 | 500,000 | Uma Laszlo、Yi Shen |
+| Headshot Damage | 提高爆头伤害 | TK | Spectral Analysis Data ×10、Biometric Data ×5、Ion Battery ×10、Optical Lens ×5、Scrambler ×10 | 750,000 | Uma Laszlo、Yi Shen |
+| Headshot Damage | 提高爆头伤害 | Manticore | Chemical Experiment Data ×10、Blood Test Results ×5、Ion Battery ×10、Electromagnet ×10、Micro Supercapacitor ×15 | 500,000 | Uma Laszlo、Yi Shen |
+| Improved Hip Fire Accuracy | 提高腰射精度 | Karma | Extraction Yield Data ×10、Biometric Data ×5、Combatant Performance ×10、Viscoelastic Polymer ×10、RDX ×10 | 500,000 | Baltanos、Terra Velasquez、Yarden Bond |
+| Improved Hip Fire Accuracy | 提高腰射精度 | TK | Radioactivity Data ×3、Combatant Performance ×5、Metal Coil ×5、Optical Lens ×3、Electrical Wiring ×8 | 500,000 | Baltanos、Terra Velasquez、Yarden Bond |
+| Improved Hip Fire Accuracy | 提高腰射精度 | Manticore | Chemical Patents ×5、Combatant Performance ×10、Chemical Catalyst ×10、Electromagnet ×10、Metal Coil ×10 | 500,000 | Baltanos、Terra Velasquez、Yarden Bond |
+| Magazine Size | 增加弹匣容量 | 全武器 | Weapon Component ×3、Tungsten Carbide ×3、Metal Coil ×5、Weapon Test Data ×5、Security Expenses ×3 | 750,000 | Eleanor Bresa、Jude Navarro、Kit Fowler |
+| Noise Suppressor | 加压环境消音 | 全武器 | Viscoelastic Polymer ×8、Weapon Component ×3、Atmospheric Data ×5、Mining Analytics ×5 | 1,000,000 | Baltanos、Hero Ferrari、Terra Velasquez |
+| Reload Speed | 提高换弹速度 | 全武器 | Micro Hydraulics ×5、Electromagnet ×5、Operational Manual ×5、Production Reports ×5、Combat Training Material ×5 | 500,000 | Eleanor Bresa、Jude Navarro、Uma Laszlo |
+| Scope | 增加或强化瞄准镜 | 全武器 | Spectral Analysis Data ×5、Biometric Data ×3、Optical Lens ×5、Optical Fibre ×3 | 500,000 | Oden Geiger、Rosa Dayette、Wellington Beck |
+| Stability | 提高稳定性 | 全武器 | Viscoelastic Polymer ×5、Micro Hydraulics ×5、Mining Analytics ×5、Risk Assessments ×8 | 500,000 | Domino Green、Oden Geiger、Rosa Dayette |
+| Stowed Reloading | 收起时自动换弹 | 全武器 | Digital Designs ×5、Operational Manual ×5、Production Schedule ×5、Circuit Board ×3、Encrypted Memory Chip ×8 | 1,000,000 | Eleanor Bresa、Kit Fowler、Uma Laszlo |
+
+> **费用核对提示**：`Added Melee Damage` 的 Fandom 页面未列信用点；其余条目均按页面原值。`Greater Range` / `Headshot Damage` / `Improved Hip Fire Accuracy` 的成本随武器制造商变化，因此分三行列出。改装效果与工程师可用性可能随补丁调整，以游戏内工程师界面为准。
 
 ## Assets 全表（33 种）
 
@@ -101,7 +160,7 @@ Assets（组件）是 Odyssey 的微材料，分为 Chemical / Circuit / Tech �
 | Chemical Superbase | 9 | 500 | 定居点储物柜 | Manticore 武器升级 |
 | Epinephrine | 5 | 300 | 定居点储物柜 | 近战伤害、战斗移动 |
 | Epoxy Adhesive | 5 | 300 | 定居点储物柜 | 伤害抗性、背包容量 |
-| Graphene | 23 | 1,300 | 农业/研究/安保储物柜 | 三套装升级 |
+| Graphene | 23 | 1,300 | AGRI/HAB/LAB/SEC/RES 建筑储物柜 | 三套装升级 |
 | Oxygenic Bacteria | 5 | 300 | 定居点储物柜 | 氧气储备、冲刺时间 |
 | PH Neutraliser | 5 | 300 | 定居点储物柜 | 战斗移动、氧气储备 |
 | RDX | 7 | 400 | 定居点储物柜 | 更大射程、爆头伤害、腰射精度 |
@@ -135,9 +194,9 @@ Assets（组件）是 Odyssey 的微材料，分为 Chemical / Circuit / Tech �
 | Memory Chip | 4 | 200 | 定居点储物柜 | 背包容量 |
 | Optical Lens | 9 | 500 | 定居点储物柜 | 更大射程、爆头伤害、腰射精度、瞄准镜 |
 | Scrambler | 5 | 300 | 定居点储物柜 | 声音掩蔽、爆头伤害 |
-| Titanium Plating | 11 | 600 | 工业储物柜 | Dominator 套装升级、伤害抗性 |
+| Titanium Plating | 11 | 600 | Industrial/Tourism 定居点；PROC/PWR 建筑工业储物柜 | Dominator 套装升级、伤害抗性 |
 | Transmitter | 5 | 300 | 定居点储物柜 | 声音掩蔽、增强追踪 |
-| Tungsten Carbide | 11 | 600 | 工业储物柜、研究储物柜 | Karma 武器升级、弹匣容量 |
+| Tungsten Carbide | 11 | 600 | Industrial 定居点；EXT/LAB/PROC/STO 建筑工业/研究储物柜 | Karma 武器升级、弹匣容量 |
 | Weapon Component | 18 | 1,000 | 定居点储物柜 | Karma 武器升级、额外弹药、更大射程、爆头伤害、弹匣容量、消音器 |
 
 > 用途列来自 Fandom 物品页，部分页面未列全；套装/武器升级必用项已在上方升级表单列。Assets 的“常见容器”只列已确认的容器类型，未列出的按“定居点储物柜”通用处理。
@@ -150,13 +209,13 @@ Goods 多为任务目标、工程师推荐材料或高价值战利品；只有 7
 
 | 材料 | 售价 (Cr) | 常见来源 | 用途 |
 |------|-----------|----------|------|
-| Compression-Liquefied Gas | 35,000 | 通用储物柜 | Karma 武器升级 |
+| Compression-Liquefied Gas | 35,000 | 多类型建筑储物柜（RES/PWR/IND/EXT/AGRI） | Karma 武器升级 |
 | G-Meds | 10,000 | 储物柜、任务奖励 | 跳跃辅助 |
-| Health Monitor | 10,000 | 通用储物柜 | 三套装升级 |
+| Health Monitor | 10,000 | 工业定居点储物柜（IND） | 三套装升级 |
 | Ionised Gas | 35,000 | 储物柜、任务奖励 | TK / Manticore 武器升级 |
-| Suit Schematic | 50,000 | 建筑 CMD、PWR | 三套装升级 |
+| Suit Schematic | 50,000 | High Tech/Industrial 定居点；CMD、PWR 建筑 | 三套装升级 |
 | Surveillance Equipment | 10,000 | 储物柜、任务奖励 | 夜视 |
-| Weapon Schematic | 35,000 | 通用储物柜 | 全武器升级 |
+| Weapon Schematic | 35,000 | High Tech/Industrial/Military 定居点；CMD、PWR、STO 建筑 | 全武器升级 |
 
 > **Power Regulator 不是升级材料**：它用于定居点反应堆供电/窃取任务，不能用于套装升级。旧清单把它列入套装升级材料是错误的，已在本页更正。
 
@@ -168,7 +227,7 @@ Goods 多为任务目标、工程师推荐材料或高价值战利品；只有 7
 | Lazarus | 125,000 | 储物柜、任务奖励 |
 | Genetic Repair Meds | 100,000 | 工业储物柜、研究储物柜 |
 | Synthetic Genome | 100,000 | 储物柜、任务奖励 |
-| Californium | 100,000 | 通用储物柜 |
+| Californium | 100,000 | Extraction 定居点 Habitat/Storage 储物柜 |
 | True Form Fossil | 100,000 | 储物柜、任务奖励 |
 | Mutagenic Catalyst | 75,000 | 储物柜、任务奖励 |
 | Synthetic Pathogen | 75,000 | 研究储物柜 |
@@ -189,10 +248,10 @@ Goods 多为任务目标、工程师推荐材料或高价值战利品；只有 7
 | Ship Schematic | 25,000 | 储物柜、任务奖励 |
 | Deep Mantle Sample | 25,000 | 储物柜、任务奖励 |
 | InSight Data Bank | 25,000 | 储物柜、任务奖励 |
-| Push | 25,000 | 货箱、通用储物柜 |
+| Push | 25,000 | High Tech 定居点 DORM 建筑；货箱/储物柜 |
 | Microbial Inhibitor | 20,000 | 储物柜、任务奖励 |
 | InSight Entertainment Suite | 20,000 | 储物柜、任务奖励 |
-| Degraded Power Regulator | 15,000 | 反应堆储物柜 |
+| Degraded Power Regulator | 15,000 | 所有类型定居点；PWR 建筑反应堆储物柜 |
 | Personal Computer | 15,000 | 储物柜、任务奖励 |
 | InSight | 15,000 | 储物柜、任务奖励 |
 | Universal Translator | 10,000 | 储物柜、任务奖励 |
@@ -203,10 +262,12 @@ Goods 多为任务目标、工程师推荐材料或高价值战利品；只有 7
 | Genetic Sample | — | 储物柜、任务奖励 |
 
 > 工程师推荐用 Goods：Push（Domino → Kit）、Surveillance Equipment（Kit → Yarden）、Genetic Repair Meds（Jude → Terra）、InSight Entertainment Suite（Wellington → Uma）。详见下方“工程师解锁与推荐”。
+>
+> 来源列优先采用 Fandom 物品页的 settlement / building / container 字段；标为“储物柜、任务奖励”的条目在该页没有更细来源，按通用来源处理，不代表只能从这两处获得。
 
 ## Data 全表（123 种）
 
-Data 从定居点数据端口下载，或在任务中作为目标/奖励获得；**不能与酒保交换**，只能出售。紫色标记的数据属于非法下载，会触发警报。
+Data 从定居点数据端口下载，或在任务中作为目标/奖励获得；**不能与酒保交换**，只能出售。部分数据属于非法下载（如 Spyware、Virus），下载会触发警报与武装响应。
 
 ### 升级/改装用 Data（43）
 
@@ -222,6 +283,7 @@ Data 从定居点数据端口下载，或在任务中作为目标/奖励获得�
 | Medical Records | 19,000 | 定居点数据端口 | 爆头伤害 |
 | Surveillance Logs | 19,000 | 定居点数据端口 | 夜视 |
 | Blood Test Results | 18,000 | 定居点数据端口 | 爆头伤害 |
+| Tactical Plans | 18,000 | 定居点数据端口 | 轻脚步 |
 | Audio Logs | 17,000 | 定居点数据端口 | 声音掩蔽 |
 | Gene Sequencing Data | 17,000 | 定居点数据端口 | 冲刺时间 |
 | Radioactivity Data | 16,000 | 各类型定居点数据端口 | 腰射精度、夜视 |
@@ -254,7 +316,6 @@ Data 从定居点数据端口下载，或在任务中作为目标/奖励获得�
 | Maintenance Logs | 2,000 | 定居点数据端口 | 电池容量 |
 | Recycling Logs | 2,000 | Tourist 数据端口 | 额外弹药 |
 | Risk Assessments | 2,000 | 定居点数据端口 | 更大射程、稳定性 |
-| Tactical Plans | 18,000 | 定居点数据端口 | 轻脚步 |
 
 > `Manufacturing Instructions` 是最关键的通用数据：每件装备从 G2 升到 G5 共需 12 个，且 Rosa Dayette → Yi Shen 的推荐还要 10 个。优先刷 Industrial/Extraction 定居点数据端口与行星表面的 Impact Site。
 
@@ -269,8 +330,10 @@ Powerplay 2.0 任务数据，不参与地面工程；主要用于势力任务与
 | Power Association Data | 18,000 | Agriculture 数据端口 |
 | Power Industrial Data | 17,000 | 定居点数据端口 |
 | Power Political Data | 12,000 | 定居点数据端口 |
-| Power Injection Malware | — | 定居点数据端口 |
-| Power Tracker Malware | — | 定居点数据端口 |
+| Power Injection Malware | — | Power 联系人（Fortified/Stronghold）；用于 Acquisition 系统数据端口 |
+| Power Tracker Malware | — | Power 联系人（Fortified/Stronghold）；用于 Undermining 系统数据端口 |
+
+> 这两种 Malware 不是定居点随机掉落：从本方 Power 联系人处领取，随后分别上传到 Acquisition / Undermining 系统的定居点数据端口。它们服务于 Powerplay 2.0，不参与地面工程。
 
 ### 其他 Data（73）
 
@@ -350,7 +413,7 @@ Powerplay 2.0 任务数据，不参与地面工程；主要用于势力任务与
 | Crop Yield Analysis | — | 定居点数据端口 |
 | Security Plans | — | 定居点数据端口 |
 | Spyware | — | 定居点数据端口 |
-| Virus | — | 定居点数据端口 |
+| Virus | — | 仅特定地面任务（非法上传，耗时 90 秒） |
 
 ## 消耗品（6 种）
 
@@ -378,7 +441,7 @@ Powerplay 2.0 任务数据，不参与地面工程；主要用于势力任务与
 
 | 材料 | 类型 | 数量 | 用途 | 获取提示 |
 |------|------|------|------|----------|
-| Push | Goods | 5 | Domino Green → Kit Fowler 推荐 | 货箱、通用储物柜 |
+| Push | Goods | 5 | Domino Green → Kit Fowler 推荐 | High Tech 定居点 DORM 建筑；货箱/储物柜 |
 | Surveillance Equipment | Goods | 5 | Kit Fowler → Yarden Bond 推荐 | 储物柜、任务奖励 |
 | Settlement Defence Plans | Data | 5 | Hero Ferrari → Wellington Beck 推荐 | 高安保定居点数据端口 |
 | InSight Entertainment Suite | Goods | 5 | Wellington Beck → Uma Laszlo 推荐 | 储物柜、任务奖励 |
@@ -426,6 +489,26 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 
 > Colonia 工程师通常比 Bubble 对应工程师更容易解锁：不要求罕见的 Opinion Polls、Smear Campaign Plans 等。但位于 Colonia（约 22,000 ly），适合长期驻扎该区域的玩家。
 
+### 工程师 → 提供改装
+
+按“想装的改装”反查工程师；与上方改装表互为索引。
+
+| 工程师 | 套装改装 | 武器改装 |
+|--------|----------|----------|
+| **Domino Green** | Enhanced Tracking、Extra Backpack Capacity、Reduced Tool Battery Consumption | Greater Range、Stability |
+| **Kit Fowler** | Added Melee Damage、Extra Ammo Capacity、Faster Shield Regen | Magazine Size、Stowed Reloading |
+| **Yarden Bond** | Combat Movement Speed、Improved Jump Assist、Quieter Footsteps | Audio Masking、Faster Handling、Improved Hip Fire Accuracy |
+| **Hero Ferrari** | Improved Jump Assist、Increased Air Reserves、Increased Sprint Duration | Faster Handling、Noise Suppressor |
+| **Wellington Beck** | Extra Backpack Capacity、Improved Battery Capacity、Reduced Tool Battery Consumption | Greater Range、Scope |
+| **Uma Laszlo** | Damage Resistance、Faster Shield Regen | Headshot Damage、Reload Speed、Stowed Reloading |
+| **Jude Navarro** | Added Melee Damage、Damage Resistance、Extra Ammo Capacity | Magazine Size、Reload Speed |
+| **Terra Velasquez** | Combat Movement Speed、Increased Air Reserves、Increased Sprint Duration | Improved Hip Fire Accuracy、Noise Suppressor |
+| **Oden Geiger** | Enhanced Tracking、Improved Battery Capacity、Night Vision | Scope、Stability |
+| **Baltanos** | Combat Movement Speed、Improved Jump Assist、Increased Air Reserves、Increased Sprint Duration | Faster Handling、Improved Hip Fire Accuracy、Noise Suppressor |
+| **Eleanor Bresa** | Added Melee Damage、Damage Resistance、Extra Ammo Capacity、Faster Shield Regen | Magazine Size、Reload Speed、Stowed Reloading |
+| **Rosa Dayette** | Enhanced Tracking、Extra Backpack Capacity、Improved Battery Capacity、Reduced Tool Battery Consumption | Greater Range、Scope、Stability |
+| **Yi Shen** | Night Vision、Quieter Footsteps | Audio Masking、Headshot Damage |
+
 ## 获取路线
 
 ### 1. 定居点储物柜（Assets / Goods）
@@ -437,7 +520,7 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 
 ### 2. 数据端口（Data）
 
-- 用 **Profile Analyzer** 下载数据；白色数据安全，紫色数据非法（触发警报与武装响应）。
+- 用 **Profile Analyzer** 下载数据；普通数据可安全下载，非法数据（如 Spyware、Virus、部分 Powerplay 相关数据）会触发警报与武装响应。
 - 数据端口在 relog 后重置；高价值数据集中在对应经济类型：Military（战斗/情报）、High Tech（生物/基因）、Industrial（工业/势力）、Tourist（舆论/娱乐）。
 - 需要特定工程师解锁数据时，优先找对应经济类型的定居点，不要盲目刷。
 
@@ -445,7 +528,7 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 
 - 行星表面的 **Impact Site**（坠毁卫星/探测器）有多个数据点，可 relog 反复刷。
 - 是 **Manufacturing Instructions** 最稳定的来源之一；也会出其他 Data 与 Goods。
-- 用 DSS 扫描行星定位信号，或按社区坐标直飞；降落後步行扫描数据点。
+- 用 DSS 扫描行星定位信号，或按社区坐标直飞；降落后步行扫描数据点。
 
 ### 4. 任务奖励
 
@@ -496,7 +579,8 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 
 ## 来源
 
-- Fandom ED Wiki：`Assets`、`Goods`、`Data` 分类页；各物品页 `OdysseyItemInfobox`；`Maverick Suit`、`Artemis Suit`、`Dominator Suit`、`Karma AR-50`、`TK Aphelion`、`Manticore Executioner` 升级表；13 位地面工程师页（2026-11-19 抓取）。
+- Fandom ED Wiki：`Assets`、`Goods`、`Data` 分类页；各物品页 `OdysseyItemInfobox`；`Maverick Suit`、`Artemis Suit`、`Dominator Suit`、`Karma AR-50`、`TK Aphelion`、`Manticore Executioner` 升级表；25 个套装/武器改装页的 Modification Cost 与可安装工程师；`Extra Backpack Capacity` 容量表；13 位地面工程师页（2026-11-19 抓取）。
+- Inara Engineers 列表（2026-11-19 抓取）：核对 13 位地面工程师的基地/星系、会面/推荐条件与可提供改装，和 Fandom 交叉验证。
 - `raw/engineering-manifest-5-odyssey.md`（2026-07-23）：工程师位置、旧版材料清单与获取指南；升级数量与工程师分配已按物品页更正。
 - EDOMH（ED Odyssey Materials Helper）本地化表：消耗品中文名与分类。
 - 社区口径：酒保兑换、relog 刷取、Impact Site、Pioneer Supplies 刷新规则；具体数值以游戏内为准。
