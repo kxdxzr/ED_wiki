@@ -65,6 +65,12 @@ date: 2026-11-12
 | [[supercruise-hyperspace]] | 超巡航与超空间跳跃——Low/High Wake 机制差异、超巡航速度与锁定范围表（2/2.5/5 km）、全舰 Mass Lock Factor 表（Carrier 未知→主力舰 100→小船 6）、MLF 只拖慢低跳充能（5 秒→30–80+ 秒）、高跳燃料公式与评级/等级常数、喷射锥助推（中子星 ×4/白矮 ×1.25）、FSD Injection 合成、拦截判定（逃生向量/投降规则）、Hyperdiction |
 | [[guardian-technology]] | 守护者技术 (Guardian)——Tech Broker 解锁机制、23 项解锁材料总表（Module/Weapon/Vessel 蓝图线）、FSD Booster C1–C5 +4/6/7.75/9.25/10.5 ly（EDSY 2026-10-21）、HRP/MRP/SRP 数值表（E/D 双评级 + 腐蚀抗）、Guardian 武器 DPS（Gauss 48.2/84.3）、Nanite Torpedo、材料获取流程与 Anti-Guardian Zone |
 
+## 背景设定（世界观与历史）
+
+| 页面 | 摘要 |
+|------|------|
+| [[lore]] | 世界观与历史——Elite 系列前传、守护者与 Thargoid 远古史（Monolith Network / Constructs / 守护者灭绝）、三大超级大国、第一次与第二次 Thargoid 战争（3111–3151、3303–3310）、The Club 与 Project Dynasty、Salvation/Azimuth 与 Project Seraph、Colonia 建国（Jaques 误跳 / 八月大迁徙 / Colonia Bridge）、战后重建（3311–3312）、关键人物、术语与 FTL 世代 |
+
 ## 概念页（策略与模式）
 
 | 页面 | 摘要 |
@@ -88,7 +94,7 @@ date: 2026-11-12
 
 | 文件 | 摘要 |
 |------|------|
-| `raw/game_lore.md` | 完整世界观与历史背景——Elite系列前传、守护者与Thargoid远古史、三大超级大国历史、Thargoid战争全记录(3303-3310)、战后重建时代(3311+)、秘密组织与关键人物、**超光速引擎技术演进史（第十三章）** |
+| `raw/game_lore.md` | 完整世界观与历史背景——Elite系列前传、守护者与Thargoid远古史、三大超级大国历史、Thargoid战争全记录(3303-3310)、战后重建时代(3311+)、秘密组织与关键人物、**超光速引擎技术演进史（第十三章）**；已整理为 [[lore]] |
 | `raw/engineers-database.md` | 全工程师原始数据库——25位飞船工程师+13位地面工程师的完整位置/解锁/专长 |
 | `raw/engineering-manifest-{1-5}.md` | 工程改造完整清单（5卷）——G1-G5逐级材料/效果数据（旧存档，MC 段已被 EDSY 更正） |
 | `raw/engineering/edsy-engineering.json` | EDSY 工程数据机器可读提取——87 蓝图 + 86 实验效果的 ID/名称/中译/属性/材料/适用模块 |

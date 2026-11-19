@@ -183,6 +183,7 @@ type: entity
 - [[conflict-management]] — 冲突管理
 - [[diplomacy]] — 外交策略
 - [[powerplay]] — 势力玩法
+- [[lore]] — 三大超级大国与 Thargoid 战争的历史背景
 - [[security]] — 政府类型决定治安特性（黑市、非法任务概率）
 
 ## 来源

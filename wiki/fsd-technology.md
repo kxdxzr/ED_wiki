@@ -24,7 +24,7 @@ Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五
 
 > 世代计数从亚光速世代飞船起算；FSD 为第五代，SCO FSD 为第六代。
 
-完整演进史参见 `raw/game_lore.md` 第十三章。
+完整演进史参见 [[lore]] 的「超光速引擎与世界观」与 `raw/game_lore.md` 第十三章。
 
 ## FSD 双模式
 

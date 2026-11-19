@@ -213,6 +213,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 ## 相关页面
 
 - [[engineering]] — 工程改造与守护者模块解锁
+- [[lore]] — 守护者/Thargoid 远古史与两次 Thargoid 战争
 - [[signal-sources]] — NHSS 类型与威胁等级
 - [[conflict-zones]] — AX 冲突区机制与 Thargoid 债券数值
 - [[modules]] — Guardian/AX 武器与功能模块的 stock 数值

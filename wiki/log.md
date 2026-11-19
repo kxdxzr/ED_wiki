@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-19] lore-page | 新增世界观与历史页
+
+**操作类型**: wiki 内容补充（背景设定）
+
+**修改文件**:
+- `wiki/lore.md` — 新建：Elite 系列前传；守护者社会、Monolith Network、Constructs、守护者-Thargoid 战争与自我灭绝；Thargoid 生物学、Barnacles/Meta-Alloys、Oresrians vs Klaxians；三大超级大国与当代领袖；第一次 Thargoid 战争与 INRA/mycoid；The Club 与 Project Dynasty/*Zurara*；第二次 Thargoid 战争全史（3303–3310，含 Proteus Wave 与 8 艘 Titan）；Salvation/Azimuth 与 Project Seraph/Nemesis；Colonia 建国与 Colonia Bridge；战后重建（3311–3312）；关键人物、术语与 FTL 世代总结。
+- `wiki/index.md` — 新增「背景设定（世界观与历史）」分组与 [[lore]] 条目。
+
+**备注**: 以 `raw/game_lore.md` 为底稿，按 Fandom `Second Thargoid War`、`Thargoid Titan`、`Thargoid Maelstrom`、`Colonia`、`Salvation` 与 GalNet 3310-12 条目校对。Cocijo 采用 GalNet 日期：3310-12-17 进入熔毁、12-18 确认摧毁（旧页 `colonization.md` 的 12-17 为战役结算日，未回改）。The Club、Oresrians/Klaxians、守护者内战细节来自小说与解密日志，已在页首标注推断口径。
+
 ## [2026-11-19] community-service-sites | 补救援/反异形/开发社区站点
 
 **操作类型**: wiki 内容补充（工具与资源 / 玩家组织）
