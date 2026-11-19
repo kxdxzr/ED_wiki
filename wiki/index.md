@@ -55,7 +55,7 @@ date: 2026-11-12
 | [[commodities]] | 标准商品目录——261 种标准商品，按 15 个类型分组，含 GAP、生产/消费经济、英文原文与游戏内中文描述 |
 | [[rare-commodities]] | 稀有商品目录——143 种稀有商品，含中文译名、已知销售点、GAP 与英文背景描述 |
 | [[materials]] | 材料目录——146 种工程材料，按 Raw/Manufactured/Encoded 分组，含等级、工程/合成/SRV 用途、来源与描述 |
-| [[odyssey-materials]] | Odyssey 材料全表——200 种可存储材料（33 Assets + 44 Goods + 123 Data）+ 6 消耗品；套装/武器 G1→G5 升级数量与信用点、酒保 barter 值、来源容器/数据端口、Bubble 9 + Colonia 4 工程师解锁与推荐材料、获取路线与刷取优先级 |
+| [[odyssey-materials]] | Odyssey 材料全表——200 种可存储材料（33 Assets + 44 Goods + 123 Data）+ 6 消耗品；套装/武器 G1→G5 升级数量与信用点、14 种套装 + 11 种武器改装的材料/信用点/可安装工程师、酒保 barter 值、来源容器/数据端口、Bubble 9 + Colonia 4 工程师解锁与推荐、获取路线与刷取优先级 |
 | [[anti-xeno]] | 反异形战斗 (AX)——Thargoid Interceptor 全变体、Cold Orbiting 技术、Titan 轰炸、飞船配置、武器与装备完整指南 |
 | [[fleet-carriers]] | 舰队航母 (Drake-Class)——购买/服务/燃料/运营/退役完整指南。16停机坪、500ly跳跃、25,000t货舱的移动空间站 |
 | [[fsd-technology]] | 超光速引擎技术——FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）、双模式（高跳/低跳）、跳跃距离加成、SCO过充 |
