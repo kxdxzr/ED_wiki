@@ -1,17 +1,39 @@
 ---
 tags: [entity, mining, trade, bgs]
 type: entity
+date: 2026-11-20
 ---
 
 # 采矿 (Mining)
 
 ## 概述
 
-采矿是精英：危险中获取矿物和金属的核心活动，同时也是BGS贸易桶的重要组成部分。采矿分为两大流派：**激光采矿**（表面矿物）和**核心爆破采矿**（深层矿物）。采矿是一种稳定的信用币来源，也用于获取工程改造材料（原始类）。
+采矿是精英：危险中获取矿物和金属的核心活动，同时也是BGS贸易桶的重要组成部分。当前版本有两条并行的采矿线：
 
-BGS中，采矿活动属于贸易桶，可在当地产生影响力效应。参见 [[bgs-manipulation]]。
+- **太空采矿**：飞船在行星环或小行星带作业，分 **激光**（表面矿床）、**次表层导弹**、**核心爆破** 三种取矿方式。
+- **地表热点采矿**：4.4.1.0（2026-09-02）随 **Rhino SRV** 加入，用轨道 DSS 找地表矿点，部署 **Mining Rig** 自动抽取，再用 Rhino 的货舱与精炼厂回收。
+
+采矿是一种稳定的信用币来源，也用于获取工程改造材料（原始类）。BGS 中采矿活动属于贸易桶，可在当地产生影响力效应。参见 [[bgs-manipulation]]。
 
 商品价格与矿物类型速查见 [[commodities]]（261 种标准商品）与 [[rare-commodities]]（143 种稀有商品），总览见 [[commodities-and-materials]]；`raw/commodities/_index.json` 收录全部 404 种商品。
+
+## 矿床类型与工具
+
+| 矿床 | 位置 | 对应工具 | 要点 |
+|------|------|----------|------|
+| **表面矿床 (Surface Deposit)** | 小行星表面 | Mining Laser / Mining Volley Repeater | 最基础、最稳定的取矿方式；碎片用货舱勺或收集无人机回收 |
+| **次表层矿床 (Sub-surface Deposit)** | 小行星浅层 | Sub-surface Displacement Missile | 导弹钻入后按住扳机，在界面提示的最佳时机释放；C1 弹药少，优先 C2 |
+| **深层核心 (Deep Core)** | 小行星核心 | Seismic Charge Launcher + Abrasion Blaster | 向裂缝装药并调到最佳当量后引爆；裂开后用磨料爆破器打掉表面矿床 |
+| **地表热点 (Surface Deposit)** | 可着陆行星表面 | Rhino + Mining Rig | 轨道 DSS 发现紫色信号；部署钻机自动抽取，Rhino 回收并精炼 |
+
+辅助装备：
+
+- **Detailed Surface Scanner (DSS)**：向行星环发射探针可显示热点；对可着陆行星扫描可发现地表采矿信号。
+- **Pulse Wave Analyser**：在环带中脉冲扫描，高亮有可采矿床（尤其核心）的小行星。
+- **Prospector Limpet**：查看小行星成分与矿床位置；勘探过的岩石产量翻倍。
+- **Collector Limpet**：自动收集碎片，是吨/小时的关键。
+- **Refinery**：把碎片精炼成商品；高级精炼厂最多 10 个料仓，可同时处理多种矿。
+- **Cargo Scoop / Cargo Rack**：收集碎片与装载成品。
 
 ## 采矿方式
 
@@ -21,20 +43,129 @@ BGS中，采矿活动属于贸易桶，可在当地产生影响力效应。参�
 - **最佳地点**: 铂金重叠热点(Platinum Hotspot Overlap)
 - **效率**: 约5000万Cr/小时（Python 配置；Type-11 Prospector 可进一步提高）
 
+### 次表层采矿 (Sub-surface Mining)
+- 用 **Sub-surface Displacement Missile** 打击岩石上标记的次表层矿床。
+- 命中后界面会出现一条能量/进度条，按住扳机让导弹在岩石内推进，在最佳区间释放才能取得完整碎片；过早或过晚都会减产。
+- 适合在环带中遇到高价值次表层矿（如 icy 环的 Tritium、LTD）时补充收益，不必只盯着核心。
+
 ### 核心爆破采矿 (Core Mining)
 - **适用矿物**: 虚空蛋白石(Void Opals)、低温钻石(LTDs)、铝榴石(Alexandrite)等
 - **必需装备**: 脉冲波分析仪(Pulse Wave Analyser)、地震炸药(Seismic Charge Launcher)、磨料爆破器(Abrasion Blaster)
 - **流程**:
   1. 使用脉冲波分析仪扫描小行星带 → 寻找发亮目标
   2. 探测无人机附着小行星 → 确认核心裂隙
-  3. 在裂隙中放置地震炸药 → 引爆
-  4. 用磨料爆破器收集裸露的矿物碎片
+  3. 在裂隙中放置地震炸药 → 调到最佳当量后引爆
+  4. 用磨料爆破器打掉裂开后暴露的表面矿床，收集碎片
 - **最佳飞船**: **Type-11 Prospector**（激光/核心/次表层不换装，机动性足以穿梭碎块堆）；预算有限或偏好小型船时用 Python
 
-### 托瓦尔型改造采矿激光 (Torval Modified Mining Laser)
-- 无需工程改造即可使用的强力采矿激光
-- 能耗更低、射程更长
-- 解锁方式: 在EGM 559星系与Torval Mining Ltd派系达成同盟 → 获取LTT 198许可 → 收集材料 → 在Zetian's Recall巨型飞船的Human Tech Broker兑换
+### 地表热点采矿（Rhino，4.4.1.0）
+- **前置**：Odyssey + **Rhino SRV**（Vodel，60,387 Cr）与 **Mk II Large Planetary Vehicle Hangar**（大型舰）。
+- **找矿**：轨道上用 DSS 扫描可着陆行星，行星表面会出现新的采矿信号；在轨道巡航中选中信号，可在左侧 Contacts 面板看到该点的具体矿物与材料。
+- **部署**：飞船降到离地约 30 m 内投放 Rhino；驶入目标区后开启 **Planetary Mineral Scanner**，地面矿床以紫色高亮。
+- **放钻机**：把车停在矿床上方，用次要射击键（钻机舱）**按住**部署 Mining Rig；同一矿点可间隔放置多台。
+- **回收**：钻机自动工作并装满内部存储（每台 12 单位）；在 Contacts 中选择钻机 → **Prepare for mineral collection**，钻机折叠后把车开到其正上方回收，矿石进入 Rhino 的机载精炼厂。
+- **转运**：Rhino 货舱 **72 t**，可召回母船后把成品转移至飞船货架。
+
+| Rhino / Mining Rig 数据 | 数值 |
+|------------------------|------|
+| Rhino 价格 / 座位 | 60,387 Cr / 3 人（支持 multicrew） |
+| Rhino 货舱 | 72 t |
+| Rhino 极速 / 装甲 / 护盾 | 45 m/s / 324 / 80 |
+| 随车钻机总数 | 12 台 |
+| 同时部署上限 | 6 台 |
+| 单台钻机内部存储 | 12 单位 |
+| 热点耗尽后补给 | 约 2 周 |
+
+> 地表热点与环带热点一样会被采空；2026-09 的社区测试确认地表矿床约两周刷新。钻机可现场 synth 补充。
+
+## 环带矿物表
+
+下表列出可在行星环中采到的 30 种商品、是否存在 **热点**，以及四种环类型各自支持的矿床。**★ = 可形成热点**；**核 = 核心爆破**；**激 = 激光 / 磨料 / 次表层**；**核+激 = 两种矿床都有**；**— = 无**。
+
+| 商品 | 类型 | 银河均价 (Cr) | 热点 | Rocky | Metal Rich | Metallic | Icy |
+|------|------|--------------:|:----:|:-----:|:----------:|:--------:|:---:|
+| Hydrogen Peroxide | Chemicals | 3,160 | — | — | — | — | 激 |
+| Water | Chemicals | 278 | — | — | — | — | 激 |
+| Cobalt | Metals | 3,762 | — | 激 | — | — | — |
+| Gold | Metals | 47,610 | — | — | 激 | 激 | — |
+| Osmium | Metals | 45,198 | — | — | 激 | 激 | — |
+| Palladium | Metals | 50,639 | — | — | — | 激 | — |
+| Platinum | Metals | 58,263 | ★ | — | 核 | 核+激 | — |
+| Praseodymium | Metals | 8,620 | — | — | 激 | 激 | — |
+| Samarium | Metals | 25,852 | — | 激 | 激 | 激 | — |
+| Silver | Metals | 37,223 | — | — | 激 | 激 | — |
+| Alexandrite | Minerals | 217,277 | ★ | 核 | 核 | — | 核 |
+| Bauxite | Minerals | 1,140 | — | 激 | — | — | — |
+| Benitoite | Minerals | 149,395 | ★ | 核 | — | — | — |
+| Bertrandite | Minerals | 18,817 | — | — | 激 | 激 | — |
+| Bromellite | Minerals | 30,424 | ★ | — | — | — | 核+激 |
+| Coltan | Minerals | 6,163 | — | 激 | 激 | — | — |
+| Gallite | Minerals | 11,915 | — | 激 | 激 | 激 | — |
+| Grandidierite | Minerals | 197,292 | ★ | — | — | — | 核 |
+| Indite | Minerals | 11,389 | — | 激 | 激 | 激 | — |
+| Lepidolite | Minerals | 771 | — | 激 | 激 | — | — |
+| Lithium Hydroxide | Minerals | 5,673 | — | — | — | — | 激 |
+| Low Temperature Diamonds | Minerals | 106,353 | ★ | — | — | — | 核+激 |
+| Monazite | Minerals | 200,975 | ★ | 核 | 核 | 核 | — |
+| Musgravite | Minerals | 198,613 | ★ | 核 | — | — | — |
+| Painite | Minerals | 53,016 | ★ | — | 核 | 核+激 | — |
+| Rhodplumsite | Minerals | 176,839 | ★ | 核 | 核 | 核 | — |
+| Rutile | Minerals | 2,083 | — | 激 | — | — | — |
+| Serendibite | Minerals | 172,711 | ★ | 核 | 核 | 核 | — |
+| Uraninite | Minerals | 2,957 | — | 激 | 激 | — | — |
+| Void Opals | Minerals | 135,214 | ★ | — | — | — | 核 |
+
+> **口径提醒**：环带表来自 Fandom `Miner`（2026-11-20 抓取，原表更新不频繁），与商品库 `producer` 字段对个别商品的口径可能不同（例如 Diamond 在商品库标为 Surface Mining only，环带表未列）。实际矿床以游戏内 DSS / 勘探无人机读数为准。Alexandrite 的 Rocky 环同时标有核心与激光，属于原表数据，遇到时以勘探结果确认。
+
+## 地表热点矿物表
+
+下表是 Rhino 地表热点可采的商品、出现的地体类型，以及社区统计的卖价。**HMC = High Metal Content World，MR = Metal Rich Body，Rocky = Rocky Body，岩冰 = Rocky Ice World，Icy = Icy Body**。
+
+| 商品 | 类型 | 银河均价 (Cr) | HMC | Metal Rich | Rocky | 岩冰 | Icy | 表内均价 / 最高 (Cr) |
+|------|------|--------------:|:---:|:----------:|:-----:|:----:|:---:|---------------------:|
+| Helium | Chemicals | 73,920 | ✔ | ✔ | ✔ | ✔ | — | 102,861 / 591,360 |
+| Helium-3 | Chemicals | 76,079 | — | — | — | — | ✔ | 96,223 / 553,040 |
+| Tritium | Chemicals | 51,707 | — | — | — | — | ✔ | 53,311 / 61,894 |
+| Gold | Metals | 47,610 | ✔ | ✔ | ✔ | — | — | 48,005 / 282,678 |
+| Iridium | Metals | 129,763 | ✔ | ✔ | ✔ | — | — | 208,463 / 1,038,104 |
+| Lithium | Metals | 1,772 | ✔ | ✔ | ✔ | — | — | 2,099 / 2,892 |
+| Osmium | Metals | 45,198 | ✔ | ✔ | ✔ | — | — | 56,471 / 273,000 |
+| Palladium | Metals | 50,639 | ✔ | ✔ | ✔ | ✔ | — | 52,167 / 302,136 |
+| Platinum | Metals | 58,263 | ✔ | ✔ | ✔ | — | — | 70,998 / 333,030 |
+| Samarium | Metals | 25,852 | ✔ | ✔ | ✔ | — | — | 28,362 / 154,266 |
+| Silver | Metals | 37,223 | ✔ | ✔ | ✔ | — | — | 37,743 / 219,318 |
+| Tantalum | Metals | 4,044 | ✔ | ✔ | ✔ | — | — | 14,360 / 15,582 |
+| Thorium | Metals | 11,317 | ✔ | ✔ | ✔ | — | — | 12,297 / 12,917 |
+| Titanium | Metals | 1,208 | ✔ | ✔ | ✔ | — | — | 4,800 / 5,865 |
+| Uranium | Metals | 2,869 | ✔ | ✔ | ✔ | — | — | 7,599 / 8,587 |
+| Alexandrite | Minerals | 217,277 | — | — | ✔ | — | — | 229,207 / 714,088 |
+| Bastnasite | Minerals | 66,401 | — | — | ✔ | — | — | 78,583 / 531,208 |
+| Deuterium | Minerals | 34,171 | — | — | ✔ | ✔ | ✔ | 40,762 / 273,368 |
+| Diamond | Minerals | 90,081 | ✔ | ✔ | ✔ | — | — | 134,784 / 720,648 |
+| Grandidierite | Minerals | 197,292 | — | — | ✔ | — | — | 213,547 / 571,800 |
+| Haematite | Minerals | 1,791 | ✔ | ✔ | ✔ | ✔ | — | 2,800 / 10,044 |
+| Jadeite | Minerals | 42,383 | — | — | ✔ | — | — | 42,770 / 179,421 |
+| Low Temperature Diamonds | Minerals | 106,353 | — | — | ✔ | ✔ | ✔ | 130,184 / 384,562 |
+| Magnesite | Minerals | 31,985 | — | — | ✔ | — | — | 38,198 / 255,880 |
+| Monazite | Minerals | 200,975 | — | — | ✔ | — | — | 268,661 / 865,908 |
+| Olivine | Minerals | 26,242 | — | — | ✔ | ✔ | — | 31,417 / 209,936 |
+| Periclase Dunite | Minerals | 129,763 | — | — | ✔ | — | — | 204,168 / 1,038,104 |
+| Quartz Pyroxenite | Minerals | 39,009 | — | — | ✔ | — | — | 46,469 / 312,072 |
+| Rhodplumsite | Minerals | 176,839 | ✔ | — | ✔ | — | — | 187,921 / 826,249 |
+| Ruby | Minerals | 73,655 | ✔ | ✔ | ✔ | — | — | 110,381 / 589,240 |
+| Sapphire | Minerals | 81,044 | ✔ | ✔ | ✔ | — | — | 128,050 / 648,352 |
+| Serendibite | Minerals | 172,711 | — | — | ✔ | — | — | 188,438 / 570,948 |
+| Thortveitite | Minerals | 129,763 | — | — | ✔ | — | — | 203,892 / 1,038,104 |
+| Uraninite | Minerals | 2,957 | — | — | ✔ | — | — | 3,006 / 17,166 |
+
+> 地表表来自 Frontier 论坛 `Rhino Surface Hotspot list`（Connor11223，2026-09-04），经 Fandom `Miner` 转载；**表内均价/最高是社区统计的成交价，不是银河均价**，会随经济类型、需求与 BGS 状态大幅波动。最高价常见于需求叠加（Investment / Civil Liberty / Pirate Attack 等）或偏远高价站。
+
+## 价格与收益观察
+
+- **环带高价值核心矿**：Alexandrite（217,277）、Monazite（200,975）、Musgravite（198,613）、Grandidierite（197,292）、Rhodplumsite（176,839）、Serendibite（172,711）、Benitoite（149,395）、Void Opals（135,214）、LTD（106,353）。
+- **地表高价值矿**：Monazite（表内均价 268,661）、Alexandrite（229,207）、Grandidierite（213,547）、Iridium（208,463）、Periclase Dunite（204,168）、Thortveitite（203,892）、Serendibite（188,438）、Rhodplumsite（187,921）。
+- 同一商品在环带表与地表表中的价格不可直接比较：前者是商品库**银河均价**，后者是社区统计**卖价**；实际交易看 Inara / Spansh 的实时需求。
+- 地表 Rhino 的优势是**单人并行**：6 台钻机同时工作，适合在等待核心刷新或跑图途中顺路开采；缺点是部署/回收流程繁琐，单位时间收益未必超过成型的环带矿船。
 
 ## 采矿船推荐
 
@@ -94,7 +225,7 @@ BGS中，采矿活动属于贸易桶，可在当地产生影响力效应。参�
 | Type-9 | 预算大型 | 货舱大但慢、怕海盗 |
 | Type-10 | 重装防御 | 可在 Haz RES 长时间生存边打边挖 |
 
-> 配置模板见 [[source-ed-bgs-guide]] 的采矿船配置表。Corsair 等中型新船在 Type-11 面前已无效率优势。
+> 配置模板见 [[source-ed-bgs-guide]] 的采矿船配置表。Corsair 等中型新船在 Type-11 面前已无效率优势。Rhino 需要大型舰的 **Mk II Large Planetary Vehicle Hangar**，选船时记得预留槽位。
 
 ## 采矿与BGS
 
@@ -141,6 +272,8 @@ BGS中，采矿活动属于贸易桶，可在当地产生影响力效应。参�
 
 - [[ships]] — 飞船全属性表与采矿船摘要
 - [[modules]] — 采矿激光、勘探/收集无人机控制器与精炼机数值
+- [[commodities]] — 全部标准商品与价格
+- [[materials]] — 原材料与工程材料
 - [[bgs-manipulation]] — 采矿在BGS贸易桶中的作用
 - [[economy-types]] — 提取/精炼/工业经济链
 - [[trade-optimization]] — 矿物贸易与运输
@@ -152,3 +285,6 @@ BGS中，采矿活动属于贸易桶，可在当地产生影响力效应。参�
 
 - [[source-ed-steam-beginner-guide]] — Steam 新手教学 2026 版（第53-55章）
 - [[source-ed-bgs-guide]] — BGS 指南（采矿船配置、采矿与贸易桶）
+- Fandom ED Wiki：`Miner`（环带矿床表、地表热点表、Rhino 流程，2026-11-20 抓取）、`Rhino`、`Mining Rig`、`Alexandrite`、`Painite`、`Low Temperature Diamonds`、`Void Opals` 等商品页。
+- Frontier Forums：`Rhino Surface Hotspot list`（Connor11223，2026-09-04）；Reddit：地表矿床约两周刷新（2026-09-19）。
+- `raw/commodities/_index.json` — 商品类型与银河均价（404 种商品）。
