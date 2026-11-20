@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-外星生物学是 Odyssey 实装的 Pilots Federation 认可职业（见 [[ranks]]）：穿 **Artemis 套装**（唯一可装 Genetic Sampler 的套装）用**基因采样器（Genetic Sampler）**在行星表面采集外星物种样本，卖给 **Vista Genomics**（Pioneer Supplies 所在站/哨站的 Vista Genomics Lab 售卖柜台）换信用点。高风险高回报高投入的远程玩法，与星图探索（[[exploration]]）配套：**详细地表扫描器（DSS）**是找到生物信号的前提。
+外星生物学是 Odyssey 实装的 Pilots Federation 认可职业（见 [[ranks]]）：穿 **Artemis 套装**（唯一可装 Genetic Sampler 的套装）用**基因采样器（Genetic Sampler）**在行星表面采集外星物种样本，卖给 **Vista Genomics**（Pioneer Supplies 所在站/哨站的 Vista Genomics Lab 售卖柜台）换信用点。高风险高回报高投入的远程玩法，与星图探索（[[exploration]]）配套：**详细地表扫描器（DSS）**是找到生物信号的前提。完整 22 属 121 种目录见 [[alien-species]]。
 
 风险提示：**舰船被毁 = 未售出的全部外生物数据与探索数据清零**，可能损失数天/数周进度；舰船被毁前务必先回有人空间出售。Solo/私人群组可避免玩家拦截（NPC 拦截见 [[supercruise-hyperspace]]）。
 
@@ -59,8 +59,8 @@ type: entity
 | Stratum Cucumisis | 16,202,800 | 81,014,000 | 500 | — |
 | Fonticulua Fluctus | *16,777,215 | *83,886,075 | 500 | — |
 | Concha Biconcavis | *16,777,215 | *83,886,075 | 150 | — |
-| Recepta Conditivus | 14,313,700 | 70,568,500 | 150 | — |
-| Tussock Virgam | 14,313,700 | 70,568,500 | 200 | H2O |
+| Recepta Conditivus | 14,313,700 | 71,568,500 | 150 | — |
+| Tussock Virgam | 14,313,700 | 71,568,500 | 200 | H2O |
 
 ### 各属价值范围（选取常见/代表性属）
 
@@ -88,7 +88,7 @@ type: entity
 | Tussock | 1.00M–19.01M | 200 | 平原/山地小草簇 |
 | Thargoid（Spires / Mega Barnacles / Coral Tree / Coral Root） | 1.90M–2.31M | 100 | Thargoid Spire |
 
-（完整逐物种表见 Fandom "Exobiology Sample Values and Details" 页。）
+（完整逐物种表见 [[alien-species]]，原始数值见 Fandom "Exobiology Sample Values and Details" 页。）
 
 ## 探索军衔（Exobiologist 军衔）
 

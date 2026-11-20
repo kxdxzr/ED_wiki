@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-20] alien-species | 新增外星生物全物种表
+
+**操作类型**: wiki 内容补充（外星生物 / 图鉴）
+
+**修改文件**:
+- `wiki/alien-species.md` — 新建：智慧物种（人类/Thargoid/守护者/Constructs/Mudlark/未知痕迹）；Thargoid 社会阶层、4 级 12 变体舰船（Scout/Hunter/Interceptor/Titan）、4 种无人机（Banshee/Revenant/Scavenger/Thargon）、Barnacle/Matrix/Spire/Surface Site/Egg/Heart；Guardian Constructs 与 Sentinel；行星可采样 22 属 121 种全表（基础价值/首录×5/CCR/环境）；太空软体动物 11 属 38 型；荚/树/水晶 20 属 70 型；能量异常 6 类 53 型；稀有、特有与已灭绝物种。
+- `wiki/index.md` — 新增 [[alien-species]] 条目，并给 [[exobiology]] 摘要补全物种表链接。
+- `wiki/exobiology.md` — 补全物种表链接；修正 Recepta Conditivus、Tussock Virgam 的首录值（70,568,500 → 71,568,500，按基础值×5）。
+- `wiki/anti-xeno.md`、`wiki/lore.md`、`wiki/guardian-technology.md` — 补 [[alien-species]] 互链。
+
+**备注**: 物种数据来自 Fandom `Species` 与 `Exobiology Sample Values and Details`（2026-06-21 修订，2026-11-20 抓取）。可采样物种按脚本校验为 22 属 121 种、无重复、全部首录值 = 基础值×5；太空生物变体按各属页面列出的型名计数，Ice Crystal/Silicate Crystal 按实际列表 7/8 型（Fandom 正文误写 6 型）。
+
 ## [2026-11-19] lore-page | 新增世界观与历史页
 
 **操作类型**: wiki 内容补充（背景设定）

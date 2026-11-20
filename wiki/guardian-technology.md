@@ -146,7 +146,7 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 - **地点**：Guardian 遗迹分两类——**Ancient Ruins**（古代遗迹群，多处分布于 Bubble 以远 600–1500 ly 的球状区域）与 **Guardian Structure**（守护者建筑，结构化遗迹）。星系图无内置搜索，推荐用 Canonn/EDSM/Spansh 查具体坐标（见 [[tools-and-resources]]）。
 - **柱碑数据（Pattern Alpha–Epsilon Obelisk Data）**：在遗迹内用 SRV 对准柱碑（Obelisk），**消耗对应的 Ancient 物品**（Urn/Totem/Orb/Tablet/Casket/Relic 等，遗迹现场可拾取的商品类残骸）激活后下载对应 Pattern 数据；同一柱碑组同一 Pattern 只能领一次，需在多个柱碑组间轮换。
 - **蓝图碎片**：Module/Weapon/Vessel Blueprint Fragment 从遗迹的特定柱碑组激活获得（Very Rare 材料）。
-- **Sentinel 卫兵**：所有遗迹有 Sentinel 无人机巡逻（主动攻击 SRV）；摧毁后掉落 Sentinel Weapon Parts / Wreckage Components，附近也可扫到 Power Cell、Technology Component 等材料。遗迹交战注意弹药与 SRV 血量，必要时用舰载武器支援。
+- **Sentinel 卫兵**：所有遗迹有 Sentinel 无人机巡逻（主动攻击 SRV）；摧毁后掉落 Sentinel Weapon Parts / Wreckage Components，附近也可扫到 Power Cell、Technology Component 等材料。遗迹交战注意弹药与 SRV 血量，必要时用舰载武器支援。Sentinel 与守护者 Constructs 的生物分类见 [[alien-species]]。
 - 战斗机（XG7/XG8/XG9）需要 **Vessel 蓝图碎片**，只在极少数遗迹出产，是整条线里最难凑的部分；解锁后还需舰船装有 **Guardian Fighter Hangar**（C5–C7，仅大型舰可用）。
 
 ## Anti-Guardian Zone（泰坦系统限制）
