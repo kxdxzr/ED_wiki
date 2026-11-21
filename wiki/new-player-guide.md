@@ -143,6 +143,7 @@ Community Goals (CG) 是全体玩家合作的游戏级事件——**每周四开
 
 ## 相关页面
 
+- [[version-history]] — 版本分支、更新历史与回坑常见问题
 - [[ship-operations]] — 飞船基本操作
 - [[odyssey]] — 奥德赛地面玩法详解
 - [[ships]] — 飞船型号与配置推荐

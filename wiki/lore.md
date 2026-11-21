@@ -388,7 +388,7 @@ Cocijo 的毁灭终结了 Titan 级存亡威胁。Frontier 宣布人类进入**�
 | **Kestrel Mk II** | 3312-02 | — | 小型战斗船 |
 | **Lynx Highliner** | 3312-04 | — | 225 名乘客的客运船 |
 | **Operations** | 3312-06 | — | 1–4 人 PvE 多阶段副本 |
-| **Nomad** | 3312-06 | — | SLF 探索辅助 |
+| **Nomad** | 3312-06 | — | SLV 探索辅助（Ship-Launched Vessel） |
 
 ### 开放问题
 
@@ -484,6 +484,7 @@ Cocijo 的毁灭终结了 Titan 级存亡威胁。Frontier 宣布人类进入**�
 - [[fsd-technology]] — FTL 世代、双模式与 SCO 机制
 - [[colonization]] — Trailblazers 殖民系统与“Unbounded”时代
 - [[operations]] — 3312 年上线的 1–4 人 PvE 副本
+- [[version-history]] — 游戏版本分支与 2014–2026 更新时间线
 - [[abbreviations]] — 中英术语与社区昵称
 
 ## 来源

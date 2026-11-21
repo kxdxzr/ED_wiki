@@ -1,7 +1,7 @@
 ---
 tags: [index]
 type: index
-date: 2026-11-12
+date: 2026-11-22
 ---
 
 # LLM-WIKI 索引：精英：危险 知识库
@@ -72,6 +72,7 @@ date: 2026-11-12
 | 页面 | 摘要 |
 |------|------|
 | [[lore]] | 世界观与历史——Elite 系列前传、守护者与 Thargoid 远古史（Monolith Network / Constructs / 守护者灭绝）、三大超级大国、第一次与第二次 Thargoid 战争（3111–3151、3303–3310）、The Club 与 Project Dynasty、Salvation/Azimuth 与 Project Seraph、Colonia 建国（Jaques 误跳 / 八月大迁徙 / Colonia Bridge）、战后重建（3311–3312）、关键人物、术语与 FTL 世代 |
+| [[version-history]] | 版本与更新历史——Live 4.0 / Legacy 3.8 / Horizons / Odyssey 分支差异；2014–2026 更新时间线（1.0→4.4.2.1）；2024–2026 新船与载具首发表；当前 4.4.2.1、2026-12 Law & Disorder 预告；ARX 抢先、主机版与回坑常见问题 |
 
 ## 概念页（策略与模式）
 

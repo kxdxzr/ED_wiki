@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-22] version-history | 新增版本与更新历史页
+
+**操作类型**: wiki 内容补充（版本史 / 更新记录）
+
+**修改文件**:
+- `wiki/version-history.md` — 新建：Live 4.0 / Legacy 3.8 / Horizons / Odyssey 分支差异；2014–2021、2022–2024、2024–2026 三段更新时间线；2024–2026 新船与载具表（13 项）；当前版本 4.4.2.1（2026-10-23）、2026-12 Law & Disorder 预告；ARX 抢先、主机版与回坑常见问题。
+- `wiki/index.md` — 新增 [[version-history]] 条目并更新日期。
+
+**备注**: 版本号与日期以 Frontier 官方更新说明为主，Fandom `Content update history` 与 SteamDB 交叉核对（2026-11-22 抓取）。Fandom 的 Ascendancy（2024-10-22）与 Trailblazers（2025-02-27）各比官方早一天，本页按官方 2024-10-31 / 2025-02-26。脚本校验：5 张表列数一致、14 个 wiki 链接均存在、无重复行。Rhino 新增商品按官方 4.4.1.0 列表为 13 种。
+
 ## [2026-11-21] alien-sites | 新增外星遗迹与站点页
 
 **操作类型**: wiki 内容补充（Thargoid / Guardian 站点导航）
