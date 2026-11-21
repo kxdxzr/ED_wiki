@@ -153,8 +153,18 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 
 在 Thargoid 泰坦所在星系等 "Anti-Guardian Zone" 内，Guardian 系装备会被强制失效；用 **Tactical Core Chip**（击杀 Revenant/Banshee 掉落，见 [[materials]]）走 **Anti-Guardian Zone Resistance** 蓝图（G1–G5，见 [[engineering-blueprints]]）改造 Guardian 模块后可在区域内正常工作。
 
+> **3312 年状态**：随着 8 艘 Titan 全部被毁、HIP 22460 于 3311-01-16 被 AXI/XSF 清除，人类空间内已无已知的活跃 Anti-Guardian Zone。AGZR 改造目前主要是历史配置；若 Thargoid 再次建立据点，该机制会重新变得关键。
+
 ## 版本历史
 
 - Horizons 2.4 "The Return"（2017-09）：Guardian 遗迹、Sentinel 卫兵、Technology Broker 与首批 Guardian 武器/战斗机实装。
 - Beyond 3.0（2018-02）：Guardian 模块线（HRP/MRP/SRP/Hybrid PP/PD/FSD Booster）实装。
 - 泰坦战争期间（2022 起）：Nanite Torpedo 实装用于 Titan 轰炸；同期限定泰坦系统的 Anti-Guardian Zone 与 AGZR 改造。
+
+## 相关页面
+
+- [[alien-sites]] — Guardian Ancient Ruins、小型/大型结构、Beacon 坐标与刷取路线
+- [[alien-species]] — Guardian Constructs、Sentinel 与外星生物分类
+- [[anti-xeno]] — Thargoid 变体、AX 武器与 Titan 战法
+- [[engineering]] — 工程改造与 Guardian 模块解锁
+- [[materials]] — Guardian 材料、Sentinel 掉落与编码材料

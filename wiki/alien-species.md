@@ -370,6 +370,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 - [[exobiology]] — 采样流程、价值、军衔与装备
 - [[anti-xeno]] — Thargoid 变体、AX 武器与 Titan 战法
 - [[guardian-technology]] — 守护者遗迹、Sentinel、材料与 Tech Broker
+- [[alien-sites]] — Thargoid/Guardian 站点坐标、掉落与推荐路线
 - [[lore]] — 守护者/Thargoid 远古史与两次 Thargoid 战争
 - [[odyssey]] — 地面玩法、套装与手持装备
 - [[signal-sources]] — NHSS、AX 冲突区与信号类型

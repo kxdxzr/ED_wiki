@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-21] alien-sites | 新增外星遗迹与站点页
+
+**操作类型**: wiki 内容补充（Thargoid / Guardian 站点导航）
+
+**修改文件**:
+- `wiki/alien-sites.md` — 新建：站点速查与找点方法；Thargoid Surface Site（10 处坐标、Device 三件套、Scavenger、数据/材料）、Barnacle 与 Matrix（Pleiades/Witch Head/California/Coalsack 集群）、45 处休眠 Spire（10 处坐标）、8 艘 Titan 墓地与掉落、HIP 22460（Proteus Wave 与 3311 清除）；Guardian Ancient Ruins（Alpha/Beta/Gamma、101 条数据、Ram Tah 1.11 亿）、小型结构（17 处模块蓝图 + 5 处武器站点）、Guardian Beacon→大型结构 30 组中的 10 组（Vessel 蓝图）、Sentinel 战法与两条推荐路线。
+- `wiki/index.md` — 新增 [[alien-sites]] 条目。
+
+**备注**: 站点状态按 3312 年口径：Titan 全毁、Spire 全部休眠、Maelstrom 腐蚀云散去、HIP 22460 于 3311-01-16 被 AXI/XSF 清除。位置表来自 Fandom `Thargoid Surface Site`、`Thargoid Barnacle`、`Thargoid Spire`、`Thargoid Titan`、`Guardian Structure`、`Guardian Beacon`、`Ancient Ruins`、`HIP 22460`（2026-11-20 抓取）；武器蓝图站点为社区整理并已在页内标注。脚本校验：9 个 wiki 链接均存在、全部表格列数一致、速查 8 行、Surface Site 10 行、Barnacle 10 行、Spire 10 行、Titan 8 行、Ancient Ruins 8 行、模块蓝图 17 行、Beacon 10 行。
+
 ## [2026-11-20] mining | 扩充采矿矿物表与地表采矿
 
 **操作类型**: wiki 内容补充（采矿 / 商品数据）

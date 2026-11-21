@@ -479,6 +479,7 @@ Cocijo 的毁灭终结了 Titan 级存亡威胁。Frontier 宣布人类进入**�
 - [[powerplay]] — 十二位势力领袖与当代政治玩法
 - [[anti-xeno]] — Thargoid 变体、AX 装备与 Titan 战法（历史参考）
 - [[alien-species]] — 外星生物全物种表（Thargoid 阶层/舰船、Guardian Constructs、行星与太空生物）
+- [[alien-sites]] — Thargoid/Guardian 遗迹、Spire、Titan 墓地与 HIP 22460 站点导航
 - [[guardian-technology]] — 守护者遗迹、材料与 Tech Broker
 - [[fsd-technology]] — FTL 世代、双模式与 SCO 机制
 - [[colonization]] — Trailblazers 殖民系统与“Unbounded”时代
