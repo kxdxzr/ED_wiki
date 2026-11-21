@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-《精英：危险 奥德赛》(Odyssey)扩展引入了步行探索、地面战斗、外星生物学采集和地面社交空间等玩法。本页面覆盖地面核心机制。殖民中的地面设施（聚居地、枢纽、行星港口）参见 [[facilities]]。
+《精英：危险 奥德赛》(Odyssey)扩展引入了步行探索、地面战斗、外星生物学采集和地面社交空间等玩法。社区常把步行战斗称为**“腿子”**，其套装/手持武器工程材料见 [[odyssey-materials]]。本页面覆盖地面核心机制。殖民中的地面设施（聚居地、枢纽、行星港口）参见 [[facilities]]。
 
 ## 站点大厅 (Station Concourse)
 
@@ -155,6 +155,7 @@ type: entity
 - [[bgs-manipulation]] — 地面战斗与定居点破坏的BGS应用
 - [[factions]] — 派系声望（含外星生物学恢复声望）
 - [[engineering]] — 套装与武器的工程改造（含Odyssey改装完整列表）
+- [[odyssey-materials]] — 步战/腿子材料全表（Assets / Goods / Data 与消耗品）
 - [[security]] — ATR/恶名度/治安系统
 - [[source-ed-steam-beginner-guide]] — 原始资料来源
 

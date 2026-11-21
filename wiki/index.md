@@ -46,7 +46,7 @@ date: 2026-11-22
 | [[celestial-bodies]] | 天体类型与探索词汇——光谱标识读法（G2 V）、恒星分类与占比（主序/巨星/原恒星/碳星/Wolf-Rayet/黑洞/中子星/白矮星/褐矮星）、KGBFOAM 可舀规则、类地行星与气巨全类型稀有度、行星特征（潮汐锁定/稀薄大气/地球化候选/BEZ）、星带/行星环/拉格朗日点、稀有打卡（GGG/氦气巨/水巨/带环恒星/Sgr A*）与 NSP 分类 |
 | [[squadrons]] | 中队系统——创建/加入、600 人上限、军衔与权限、排行榜、Vanguards 2.0、中队银行、Javelin 中队航母、17 项中队特长 |
 | [[player-groups]] | 玩家组织与知名中队——Fuel Rats、Hull Seals、Canonn、AXI、East India Company、Cosmic State、EG Pilots、Distant Worlds；PMF 母星系表与招募渠道；主要组织附官网链接 |
-| [[odyssey]] | 奥德赛地面玩法——站点大厅、个人装备、外星生物学、地面冲突区域、定居点；套装/武器改装推荐图（关键词：地面装备） |
+| [[odyssey]] | 奥德赛地面玩法（社区称“腿子”）——站点大厅、个人装备、外星生物学、地面冲突区域、定居点；套装/武器改装推荐图（关键词：地面装备） |
 | [[engineering]] | 工程改造——25位飞船工程师+13位地面工程师、材料系统（社区刷取点：Brain Trees 坐标农场（现版本按坐标直飞，Biological Signals 为旧版）、旧果子园水晶碎片、Jameson 坠机点 9 扫描点、HGE）、G1-G5改造等级、实验效果、各武器魔改推荐（用户口径 2026-11-10）、核心组件/装甲推荐（发电厂、传感器、生命维持、装甲，用户口径）、护盾电池/增强器推荐（用户口径）、Optional 内部模块推荐（DSS/燃料勺/HRP/无人机控制器——仅 Collector/Prospector/Fuel Transfer/Hatch Breaker 四类可改，用户口径）、Utility 推荐（Chaff/Heat Sink/Point Defence，用户口径）、Odyssey 套装/武器改装推荐图（关键词：地面装备）、Multi-Cannon Overcharged/Short Range 同级伤害加成对照（OC G1-G2略高、SRB G3-G5略高；EDSY 2026-10-21）、Fragment Cannon Double Screaming（红币 Merc 预改造 / 社区称“尖叫喷”，用户口径高爆发）、MercGear 红币价格速查（15 个武器条目的模组价格 + 魔改总消耗 = 合计，含小型/大型变体）；完整蓝图见 [[engineering-blueprints]]、实验效果见 [[engineering-experimental]] |
 | [[engineering-blueprints]] | 工程蓝图全表——87 条蓝图（62 常规 + 6 Merc + 14 预改造 + 4 装饰 + 1 不完整）的 G1-G5 属性修正与每次 roll 材料；含 MC Rapid Phase Merc 预改造、Fragment Cannon Double Screaming 与 MC 旧数据差异说明；Merc/预改造蓝图新增逐级红币成本、G2–G5 总消耗与“模组价格 + 魔改总消耗 = 合计” |
 | [[engineering-experimental]] | 实验效果全表——86 条按适用模块分组，含属性修正、安装材料与适用武器；武器效果的触发条件、时长与叠加规则补充；Plasma Slug（油弹）油耗 0.022 t/发（约 45 发/吨）与每吨伤害表 |
@@ -55,7 +55,7 @@ date: 2026-11-22
 | [[commodities]] | 标准商品目录——261 种标准商品，按 15 个类型分组，含 GAP、生产/消费经济、英文原文与游戏内中文描述 |
 | [[rare-commodities]] | 稀有商品目录——143 种稀有商品，含中文译名、已知销售点、GAP 与英文背景描述 |
 | [[materials]] | 材料目录——146 种工程材料，按 Raw/Manufactured/Encoded 分组，含等级、工程/合成/SRV 用途、来源与描述 |
-| [[odyssey-materials]] | Odyssey 材料全表——200 种可存储材料（33 Assets + 44 Goods + 123 Data）+ 6 消耗品；套装/武器 G1→G5 升级数量与信用点、14 种套装 + 11 种武器改装的材料/信用点/可安装工程师、酒保 barter 值、来源容器/数据端口、Bubble 9 + Colonia 4 工程师解锁与推荐、获取路线与刷取优先级 |
+| [[odyssey-materials]] | Odyssey 材料（步战/腿子材料）全表——200 种可存储材料（33 Assets + 44 Goods + 123 Data）+ 6 消耗品；套装/武器 G1→G5 升级数量与信用点、14 种套装 + 11 种武器改装的材料/信用点/可安装工程师、酒保 barter 值、来源容器/数据端口、Bubble 9 + Colonia 4 工程师解锁与推荐、获取路线与刷取优先级 |
 | [[anti-xeno]] | 反异形战斗 (AX)——Thargoid Interceptor 全变体、Cold Orbiting 技术、Titan 轰炸、飞船配置、武器与装备完整指南 |
 | [[fleet-carriers]] | 舰队航母 (Drake-Class)——购买/服务/燃料/运营/退役完整指南。16停机坪、500ly跳跃、25,000t货舱的移动空间站 |
 | [[fsd-technology]] | 超光速引擎技术——FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）、双模式（高跳/低跳）、跳跃距离加成、SCO过充 |

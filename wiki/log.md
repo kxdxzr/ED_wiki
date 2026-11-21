@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-22] terminology | 明确“腿子/步战材料”口径
+
+**操作类型**: 术语与交叉链接修正
+
+**修改文件**:
+- `wiki/abbreviations.md` — 新增“腿子”与“步战材料 / 奥德赛材料”两条：腿子 = Odyssey 步行战斗；奥德赛材料 = 套装/手持武器工程材料，不用于飞船。
+- `wiki/odyssey-materials.md` — 概述标明“步战材料 / 腿子材料”，新增术语澄清框，并与飞船材料 [[materials]] 明确区分。
+- `wiki/odyssey.md` — 简介补充“腿子”说法；相关页面新增 [[odyssey-materials]]。
+- `wiki/index.md` — 更新 [[odyssey]] 与 [[odyssey-materials]] 摘要。
+
+**备注**: 按用户口径：腿子 = 步战；奥德赛材料 = 步战的材料。材料页原有分类与数量不变（200 种 + 6 消耗品）。
+
 ## [2026-11-22] version-history | 新增版本与更新历史页
 
 **操作类型**: wiki 内容补充（版本史 / 更新记录）
