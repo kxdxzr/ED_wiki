@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-22] materials-audit | 补全材料页缺失信息
+
+**操作类型**: wiki 内容审计与补全（飞船材料 + Odyssey 材料）
+
+**修改文件**:
+- `wiki/materials.md` — 新增日期与 4.4.2.1 口径；补 G1–G5 等级分布/存储上限表；新增 Guardian/Thargoid 材料专节（来源、Tech Broker 与合成区分、3312 年 Titan/Maelstrom 绝版清单）；补 18 条来源与 2 条用途（Sensor Fragment → Palin/Sedesi；Hardened Surface Fragments → Anti-Guardian Zone Resistance）；明确与 Odyssey 材料隔离。
+- `wiki/odyssey-materials.md` — 消耗品表新增价格（E-Breach 仅无政府 Pioneer Supplies）；Impact Site 补 Threat 1–3 内容；新增按经济类型找数据速查；修正“非法下载”表述为端口权限/任务标记；标注“—”价格为 Fandom 未记录。
+- `wiki/index.md` — 更新两页摘要。
+
+**备注**: 审计确认 146 种飞船材料与 200 种 Odyssey 材料数量、分类无缺漏；Fandom 原缺的 18 条材料来源已按物品页正文补全并标 †；10 条无已知用途的材料保留“—”。脚本校验：`materials.md` 8 张表、`odyssey-materials.md` 24 张表列数一致，wiki 链接均存在。
+
 ## [2026-11-22] terminology | 明确“腿子/步战材料”口径
 
 **操作类型**: 术语与交叉链接修正

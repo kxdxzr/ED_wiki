@@ -1,7 +1,7 @@
 ---
 tags: [entity, odyssey, engineering, materials, catalog]
 type: entity
-date: 2026-11-19
+date: 2026-11-22
 ---
 
 # Odyssey 材料全表 (Odyssey Materials Catalog)
@@ -269,7 +269,7 @@ Goods 多为任务目标、工程师推荐材料或高价值战利品；只有 7
 
 ## Data 全表（123 种）
 
-Data 从定居点数据端口下载，或在任务中作为目标/奖励获得；**不能与酒保交换**，只能出售。部分数据属于非法下载（如 Spyware、Virus），下载会触发警报与武装响应。
+Data 从定居点数据端口下载，或在任务中作为目标/奖励获得；**不能与酒保交换**，只能出售。下载是否违法取决于端口权限与任务标记：私有/受限端口、Virus 上传等会触发警报与武装响应；普通公开端口可安全下载。
 
 ### 升级/改装用 Data（43）
 
@@ -417,18 +417,32 @@ Powerplay 2.0 任务数据，不参与地面工程；主要用于势力任务与
 | Spyware | — | 定居点数据端口 |
 | Virus | — | 仅特定地面任务（非法上传，耗时 90 秒） |
 
+### 按经济类型找数据（速查）
+
+| 定居点经济 | 常见数据端口 | 代表数据 |
+|------------|--------------|----------|
+| **Agricultural** | AGRI | Production Schedule、Plant Growth Charts、Power Association Data |
+| **Extraction** | EXT | Topographical Surveys、Manufacturing Instructions、Atmospheric Data、Propaganda、Exploration Journals |
+| **Industrial** | IND | Genetic Research、Manufacturing Instructions、Enhanced Interrogation Recordings、Espionage Material、Virology Data |
+| **High Tech** | LAB | Biometric Data、Genetic Research、Topographical Surveys、Employee Genetic Data |
+| **Military** | SEC / CMD | Combat Training Material、Kompromat、Smear Campaign Plans、Census Data、Union Membership |
+| **Tourist** | HAB / CMD | Air Quality Reports、Recycling Logs、Faction Donator List、Political Affiliations、Opinion Polls、Classic Entertainment |
+| **Mining** | EXT | Chemical Inventory |
+
+> 只列本页“已知产地”中已确认的经济类型；同一数据也可能在其他经济类型出现，刷取前以游戏内数据端口为准。表中价格为 Fandom 记录值，“—”表示该页未给出售价，不代表游戏内为 0。
+
 ## 消耗品（6 种）
 
-| 消耗品 | 中文 | 用途 |
-|--------|------|------|
-| Energy Cell | 能量电池 | 恢复套装电池（工具、护盾、喷气背包） |
-| Medkit | 医疗包 | 恢复生命值 |
-| Frag Grenade | 破片手榴弹 | 范围杀伤 |
-| Shield Disruptor | 护盾干扰器 | EMP，破坏护盾 |
-| Shield Projector | 护盾投射器 | 部署临时护盾 |
-| E-Breach | 电子骇入器 | 绕过电子锁与安保（非法） |
+| 消耗品 | 中文 | 用途 | 价格 (Cr) |
+|--------|------|------|----------:|
+| Energy Cell | 能量电池 | 恢复套装电池（工具、护盾、喷气背包） | 1,000 |
+| Medkit | 医疗包 | 恢复生命值 | 1,000 |
+| Frag Grenade | 破片手榴弹 | 范围杀伤 | 2,000 |
+| Shield Disruptor | 护盾干扰器 | EMP，破坏护盾 | 2,000 |
+| Shield Projector | 护盾投射器 | 部署临时护盾 | 2,000 |
+| E-Breach | 电子骇入器 | 绕过电子锁与安保（非法） | 25,000 |
 
-> 消耗品在 Pioneer Supplies 购买、定居点拾取或任务奖励获得；不占飞船材料仓库。
+> 消耗品在 Pioneer Supplies 购买、定居点拾取或任务奖励获得；不占飞船材料仓库。价格为 Pioneer Supplies 参考价（2026-11-22 核对）。E-Breach 属非法物品，只在无政府派系控制的站点 Pioneer Supplies 出售；其他消耗品在多数 Pioneer Supplies 有售。
 
 ## 工程师解锁与推荐
 
@@ -528,9 +542,17 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 
 ### 3. Impact Site（撞击点）
 
-- 行星表面的 **Impact Site**（坠毁卫星/探测器）有多个数据点，可 relog 反复刷。
-- 是 **Manufacturing Instructions** 最稳定的来源之一；也会出其他 Data 与 Goods。
-- 用 DSS 扫描行星定位信号，或按社区坐标直飞；降落后步行扫描数据点。
+**Impact Site** 是行星表面的随机 POI，用 DSS 扫描行星后出现，不是固定坐标；降落后步行或开 SRV 搜刮。威胁等级决定内容：
+
+| Threat | 现场 | 主要产出 |
+|--------|------|----------|
+| **1** | 坠毁卫星；维护面板可用 Arc Cutter 切开 | Assets；上部数据端口可下载 Data / Data Point Intel Package |
+| **2** | 坠毁导航信标；可能有派系守卫，Conflict 星系更常见 | Data / Assets |
+| **3** | 坠毁卫星；5 名罪犯守卫 | 战斗 + Data / Assets |
+
+- 有多个数据点，可 relog 反复刷；是 **Manufacturing Instructions** 最稳定的来源之一。
+- 也会出其他 Data 与 Goods；Threat 3 需要先清掉守卫。
+- 具体点位随实例变化，社区坐标只能作为“该行星有 Impact Site”的参考，不能保证每次同一位置。
 
 ### 4. 任务奖励
 
