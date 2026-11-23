@@ -32,8 +32,8 @@ date: 2026-11-11
 | BGS | Background Simulation | 背景模拟，银河系派系、经济与状态的底层模拟系统。 | [[bgs]] |
 | AX | Anti-Xeno | 反异形战斗，专指对抗 Thargoid（八角）。 | [[anti-xeno]] |
 | AXI | Anti-Xeno Initiative | 反异形倡议组织，AX 配装与战术的社区权威。 | [[anti-xeno]]、[[player-groups]] |
-| CZ | Conflict Zone | 冲突区，War / Civil War 状态下的太空或地面战场。 | [[conflict-zones]]、[[conflict-management]] |
-| RES | Resource Extraction Site | 资源开采点，小行星带内的赏金狩猎信号源；HazRES = Hazardous RES（危险难度）。 | [[missions]]、[[mining]] |
+| CZ | Conflict Zone | 冲突区，War / Civil War 状态下的太空或地面战场。官方全称是 **Conflict Zone**；社区口语有时误称 Combat Zone。 | [[conflict-zones]]、[[conflict-management]] |
+| RES | Resource Extraction Site | 资源开采点（Resource Extraction Site），行星环内的持久赏金狩猎信号源；按强度分 Low / High / Hazardous RES（HazRES）。 | [[missions]]、[[mining]] |
 | CNB | Compromised Nav Beacon | 受干扰导航信标，高密度海盗刷新区。 | [[missions]]、[[security]] |
 | NAV | Nav Beacon | 导航信标，扫描可获取星系星图数据，也刷新海盗。 | [[exploration]]、[[galaxy-map]] |
 | USS | Unidentified Signal Source | 不明信号源，超巡航中随机出现的信号点统称。 | [[ship-operations]]、[[materials]] |
@@ -51,6 +51,43 @@ date: 2026-11-11
 | KWS | Kill Warrant Scanner | 击杀授权扫描仪，扫描目标以获取其他星系的赏金。 | [[modules-utility]]、[[security]] |
 | 园艺 | planting | 社区黑话：以敌方飞船的 Power Plant（动力装置）子系统为主要攻击目标，击毁该模块以使敌船爆炸；因 plant 一词戏称“园艺”。 | [[ship-operations]]、[[bounty-hunting]]、[[conflict-zones]] |
 | CP | Construction Point | 殖民建筑点：T1 设施产出 T2 CP、T2 产出 T3 CP，用于建造更高级设施。 | [[colonization]]、[[colonization-planning]] |
+
+## 战斗、犯罪与任务（补充）
+
+| 术语 | 英文 | 说明 | 相关页面 |
+|------|------|------|----------|
+| 战斗债券 | Combat Bond | 在冲突区击毁敌方派系飞船获得的兑换券，在空间站兑现并计入当日战争胜负。 | [[conflict-zones]]、[[bgs]] |
+| 赏金凭证 | Bounty Voucher | 击毁通缉船获得的赏金兑换券，在签发赏金的派系站点兑现。 | [[bounty-hunting]] |
+| 恶名度 | Notoriety | 谋杀清白目标的惩罚值（0–10）；大于 0 时不能在星际代理人处洗白。 | [[crime-and-punishment]]、[[security]] |
+| 罚款 / 赏金 | Fine / Bounty | 轻微违规与严重犯罪的两种法律后果；罚款可在本地支付，赏金需在签发辖区或星际代理人处处理。 | [[crime-and-punishment]] |
+| 热船 / 热模块 | Hot Ship / Hot Module | 带有未清除赏金或罚款的飞船/模块；转卖价降低，热模块不能安装到干净飞船。 | [[crime-and-punishment]] |
+| 星际代理人 | Interstellar Factor (IF) | 低治安/无政府站点服务，可匿名支付罚款与赏金，收取 25% 手续费。 | [[crime-and-punishment]]、[[security]] |
+| 拘留中心 | Detention Centre | 带赏金被击毁或自首后的重生监狱设施。 | [[crime-and-punishment]] |
+| 先进战术反应部队 | Advanced Tactical Response (ATR) | 高恶名或连环谋杀后出动的强力执法部队。 | [[security]]、[[crime-and-punishment]] |
+| 任务板 | Mission Board | 空间站、前哨站和地面港接取任务的界面。 | [[missions]] |
+
+## 殖民与设施（补充）
+
+| 术语 | 英文 | 说明 | 相关页面 |
+|------|------|------|----------|
+| 星系架构师 | System Architect | 殖民星系的拥有者/管理者，负责放置建造指令与查看链接。 | [[colonization]]、[[colonization-planning]] |
+| 殖民联系人 | Colonisation Contact | 已居住星系中处理殖民宣称申请的 NPC 联系人。 | [[colonization]] |
+| 殖民信标 | Colonisation Beacon | 宣称星系后需在 24 小时内部署到目标星系的信标。 | [[colonization]] |
+| 主港口 | Primary Port | 殖民星系第一个建造、不可拆除的港口。 | [[colonization]]、[[facilities]] |
+| 前哨站 | Outpost | T1 空间站，仅有小/中型停机坪；分平民、商业、工业、海盗、科学、军事六种变体。 | [[facilities]] |
+| 行星港口 | Planetary Port | 行星表面的港口；T1 只有中型停机坪，T3 有大型停机坪。 | [[facilities]] |
+| 枢纽 | Hub | T2 行星设施，9 种类型，提供 1:1 的 T2→T3 CP 转换。 | [[facilities]] |
+| 轨道设施 | Orbital Installation | 不可停靠的太空设施，13 种类型，提供弱链与特定服务解锁条件。 | [[facilities]] |
+| 强链 / 弱链 | Strong Link / Weak Link | 同一天体港口与支援设施的高强度经济链接 / 跨天体的低强度经济链接。 | [[strong-weak-links]]、[[colonization-planning]] |
+
+## 材料与工程（补充）
+
+| 术语 | 英文 | 说明 | 相关页面 |
+|------|------|------|----------|
+| 原始 / 制造 / 编码材料 | Raw / Manufactured / Encoded Materials | 飞船工程的三大材料类别。 | [[materials]]、[[engineering]] |
+| 材料商人 | Material Trader | 按类别与等级兑换材料的站点服务。 | [[materials-trading]] |
+| 科技经纪人 | Technology Broker | 用材料解锁特殊或守护者模块的站点 NPC。 | [[guardian-technology]]、[[engineering]] |
+| 酒保 | Bartender | Odyssey 站点服务，用资产、商品或数据兑换材料。 | [[odyssey-materials]] |
 
 ## Thargoid（八角）
 
