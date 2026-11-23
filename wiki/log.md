@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-11-22] guide-links | 攻略列表链接与内容入库
+
+**操作类型**: 外部链接与社区攻略入库
+
+**修改文件**:
+- `wiki/guide-links.md` — 新建：收录《攻略列表》全部 8 项链接及入库状态；整理 YN Steam 图文、YN Bilibili 14 集旧视频目录、稀有商品刷功勋路线、模组简称来源；索引 SMTF 中队资料整合表（4 个页签）、Discord 与 WMM 内循环星系维护方案。
+- `wiki/powerplay.md` — 新增“5. 功勋获取：稀有商品长途贸易（社区方法）”：Ngurii/Soontill Relics 买货、200 ly 外 Acquisition 星系卖货、−35% Reinforcement 惩罚、收益参考与飞船配置。
+- `wiki/rare-commodities.md` — 新增“稀有商品与 Powerplay 功勋”小节，标注 Soontill Relics 货源与航母限制。
+- `wiki/abbreviations.md` — 补充模组/武器简写来源（Bilibili 专栏，2025-07-17）。
+- `wiki/new-player-guide.md` — 新增“教程与资料”表，并在相关页面加入 [[guide-links]]。
+- `wiki/index.md` — 新增“链接与索引”章节；更新 powerplay/new-player-guide/rare-commodities/abbreviations 摘要。
+- `raw/community-posts/` — 归档两篇 Bilibili 专栏正文（稀有商品刷功勋、模组简称）与 YN 视频系列目录。
+
+**备注**: Bilibili 专栏正文经 opus API 提取，视频目录经 series API 核对（14 条，含时长/发布日期）；腾讯文档只索引不复制正文，资料整合表页签来自页面预载数据，WMM 文档标题来自页面元数据。原文时效性与“可能失效”提示已保留。脚本校验：新增/修改页面的 wiki 链接、表格列数与 frontmatter 格式均通过。
+
 ## [2026-11-22] materials-audit | 补全材料页缺失信息
 
 **操作类型**: wiki 内容审计与补全（飞船材料 + Odyssey 材料）

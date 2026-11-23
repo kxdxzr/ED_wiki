@@ -35,8 +35,8 @@ date: 2026-11-22
 | [[signal-sources]] | 信号源——System Signal Source 与 USS 类型（Degraded/Encoded/Combat Aftermath/HGE/Convoy/Distress/Weapons Fire/NHSS）、Deep Space/Shipping Lane/SOI 刷新、HGE 材料表与刷法、固定/事件信号 |
 | [[materials-trading]] | 材料交易——三类 Material Trader 与经济/治安/人口条件、G1–G5 存储上限、同类别/跨类别兑换率（1:3 / 1:6 / 6:1）、类别表、刷材料与兑换策略 |
 | [[permits]] | 许可系统——许可锁星系、联邦/帝国军衔、Alioth/Shinrarta/CQC/工程师相关许可、独立派系邀请任务、不可进入区域与地方天体许可、航母限制 |
-| [[powerplay]] | 势力玩法 2.0——十二大势力中英文名、简称与中文昵称速查（公主/女皇/阿彻/海盗王等；ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG；福利数值及宣誓、等级、地点条件待逐项核实）、新手宣誓与军衔门槛、Power Contact、星系图筛选、强化与削弱、与 BGS 的战略交互、势力模块解锁顺序（12 势力 × 12 模块等级表） |
-| [[new-player-guide]] | 新玩家入门指南——游戏版本、货币系统、核心游戏循环、基本工具推荐 |
+| [[powerplay]] | 势力玩法 2.0——十二大势力中英文名、简称与中文昵称速查（公主/女皇/阿彻/海盗王等；ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG；福利数值及宣誓、等级、地点条件待逐项核实）、新手宣誓与军衔门槛、Power Contact、星系图筛选、强化与削弱、与 BGS 的战略交互、势力模块解锁顺序（12 势力 × 12 模块等级表）、稀有商品刷功勋路线（Ngurii → 200 ly 外 Acquisition 星系） |
+| [[new-player-guide]] | 新玩家入门指南——游戏版本、货币系统、核心游戏循环、基本工具推荐；教程资源（Steam 2026 图文 / Bilibili 旧视频 / 攻略链接库） |
 | [[missions]] | 任务系统——任务板、8 类飞船/SRV 任务、威胁等级、非法/走私、队伍任务、VIP/散客客运、搜索救援、Odyssey 地面任务类别（递送/采购/回收/供电重启/盗窃/抢劫/入侵/刺杀/突袭/破坏/防守/定居点争夺战）与 BGS 关系 |
 | [[ranks]] | 军衔系统——Pilots Federation 六类军衔（Combat/Trade/Explorer/CQC/Mercenary/Exobiologist）与 Elite I-V、Triple Elite、Elite 特权；联邦/帝国海军各 14 级军衔与飞船/许可解锁 |
 | [[operations]] | 小队行动（Operations）——Odyssey 1–4 人 PvE 多阶段副本；入口与匹配、Operation Runner 部署/重生/补给、8 种行动的缩写（BT/FR/FA/RR/RP/TT/TP/US）、逐阶段流程与装备要求、Mercenary/Powerplay 模式、Merc Coins 奖励与每周软上限 |
@@ -53,7 +53,7 @@ date: 2026-11-22
 | [[mining]] | 采矿——激光/次表层/核心爆破三种太空取矿方式、4.4.1.0 新增 Rhino 地表钻机采矿（12 台钻机/6 台并行/72 t 货舱）、**30 种环带矿物表**与 **34 种地表热点矿物表**（含热点、环类型、地体、银河均价、社区卖价）、托瓦尔型采矿激光、**采矿船推荐（Type-11 Prospector 为首选）**、与BGS贸易桶的关系 |
 | [[commodities-and-materials]] | 商品与材料总览——404 种商品（261 标准 + 143 稀有）、146 种工程材料；含类型/等级/用途/来源与 BGS/贸易/工程交叉索引 |
 | [[commodities]] | 标准商品目录——261 种标准商品，按 15 个类型分组，含 GAP、生产/消费经济、英文原文与游戏内中文描述 |
-| [[rare-commodities]] | 稀有商品目录——143 种稀有商品，含中文译名、已知销售点、GAP 与英文背景描述 |
+| [[rare-commodities]] | 稀有商品目录——143 种稀有商品，含中文译名、已知销售点、GAP 与英文背景描述；附 Soontill Relics 刷功勋货源说明 |
 | [[materials]] | 飞船材料目录——146 种工程材料，按 Raw/Manufactured/Encoded 分组，含等级分布与 G1–G5 存储上限、工程/合成/SRV 用途、来源与描述；Guardian/Thargoid 材料专节与 3312 年 Titan/Maelstrom 绝版说明；与 Odyssey 步战材料明确区分 |
 | [[odyssey-materials]] | Odyssey 材料（步战/腿子材料）全表——200 种可存储材料（33 Assets + 44 Goods + 123 Data）+ 6 消耗品；套装/武器 G1→G5 升级数量与信用点、14 种套装 + 11 种武器改装的材料/信用点/可安装工程师、酒保 barter 值、来源容器/数据端口、按经济类型找数据、Impact Site 三档、消耗品价格、Bubble 9 + Colonia 4 工程师解锁与推荐、获取路线与刷取优先级 |
 | [[anti-xeno]] | 反异形战斗 (AX)——Thargoid Interceptor 全变体、Cold Orbiting 技术、Titan 轰炸、飞船配置、武器与装备完整指南 |
@@ -91,7 +91,13 @@ date: 2026-11-22
 
 | 页面 | 摘要 |
 |------|------|
-| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations、八角=Thargoid）、玩法与信号缩写（BGS/AX/AXI/CZ/RES/CNB/NAV/USS/NHSS/HGE/CG/PMF/MF/SRV/SLF/SLV/SCB/KWS/CP）、Thargoid 专名汉化（拦截者/侦察者/Cyclops/Basilisk/Medusa/Hydra/Orthrus、Titan/Maelstrom/Spire、Glaive/Scythe/Banshee/Revenant、Caustic=腐蚀）、探索天体缩写（ELW/WW/AW/HMC/MR/GG/FD/FM/FF/R2R/DSSA/KGBFOAM）、Powerplay 十二势力简称（ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG）、BGS 状态与 Powerplay 等级中英对照、Odyssey 套装与地点（探索甲/工程甲/战斗甲、Pioneer/Vista/Apex/Frontline）、飞船昵称与简称（可儿/安娜/卡特/卡卡鲸/里海/帝国鹰/隼/滚船、FDL/DBX/AspX/FAS/FDS/FGS/T6–T10/iCourier/iClipper/iCutter、响尾蛇/眼镜蛇/蟒蛇/金环蛇/秃鹫等）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面 |
+| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations、八角=Thargoid）、玩法与信号缩写（BGS/AX/AXI/CZ/RES/CNB/NAV/USS/NHSS/HGE/CG/PMF/MF/SRV/SLF/SLV/SCB/KWS/CP）、Thargoid 专名汉化（拦截者/侦察者/Cyclops/Basilisk/Medusa/Hydra/Orthrus、Titan/Maelstrom/Spire、Glaive/Scythe/Banshee/Revenant、Caustic=腐蚀）、探索天体缩写（ELW/WW/AW/HMC/MR/GG/FD/FM/FF/R2R/DSSA/KGBFOAM）、Powerplay 十二势力简称（ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG）、BGS 状态与 Powerplay 等级中英对照、Odyssey 套装与地点（探索甲/工程甲/战斗甲、Pioneer/Vista/Apex/Frontline）、飞船昵称与简称（可儿/安娜/卡特/卡卡鲸/里海/帝国鹰/隼/滚船、FDL/DBX/AspX/FAS/FDS/FGS/T6–T10/iCourier/iClipper/iCutter、响尾蛇/眼镜蛇/蟒蛇/金环蛇/秃鹫等）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面；模组/武器简写部分参考 Bilibili 专栏《简写注释①》（2025-07-17） |
+
+## 链接与索引
+
+| 页面 | 摘要 |
+|------|------|
+| [[guide-links]] | 攻略与资料链接库——《攻略列表》全部链接的入库状态与摘要：EDSM、YN Steam 图文、YN Bilibili 14 集旧视频教程、稀有商品刷功勋、模组简称、SMTF 中队资料整合表（4 个页签）、Discord、WMM 内循环星系维护方案 |
 
 ## 参考资料
 

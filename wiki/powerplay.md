@@ -273,6 +273,17 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 4. 所有势力最终都能解锁全部 PP 模块，只是顺序不同
 5. 不要频繁跳槽——转投会清空功勋进度
 
+### 5. 功勋获取：稀有商品长途贸易（社区方法）
+
+> 来源：[Bilibili 专栏《Elite Dangerous (精英危险) 稀有商品获取功勋》](https://www.bilibili.com/opus/1095775431451213833)，作者“看戏的戏中人”，2025-07-31 发布、2026-01-28 勘误。Powerplay 规则会调整，方法可能失效；完整步骤、飞船配置与时效说明见 [[guide-links#稀有商品刷功勋]]。
+
+- **买货**：在 **Ngurii** 的 **Cheranovsky City** 买入本地稀有商品 **Soontill Relics**；当地控制派系处于 Boom 等状态时，单次供应可达 **400–600 t**。
+- **卖货**：运到 **200 ly 以外**、属于自己势力的 **Acquisition（获取）** 星系出售。可获取状态包括 **Unoccupied、Expansion、Contest**；可用 Inara 的最近站点搜索筛选。
+- **减益**：**Reinforcement（强化）** 活动有 **−35%** 减益；卖到 **Undermining（削弱/敌方区域）** 不加功勋，因此选择 **Acquisition（获取）** 星系。
+- **限制**：稀有商品**不能存放在舰队航母上**，否则失去功勋资格。
+- **收益参考**：400 t 运 200 ly 约 **15,000 功勋**；有贸易加成的派系约 **23,000**；作为对比，普通 Powerplay 任务约 **2,000**。
+- **飞船**：推荐 Anaconda（400 t）或 Imperial Cutter（688 t）；长途运输必须带油勺（Fuel Scoop），配置链接见 [[guide-links#稀有商品刷功勋]]。
+
 ## 与BGS的交互
 
 ### 强化 (Reinforcing)

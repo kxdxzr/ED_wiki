@@ -19,6 +19,17 @@ type: entity
 
 可在 Steam 或 Frontier 官方网站购买。ARX 为游戏内高级货币（现实货币购买），用于购买飞船涂装、套装外观、空间站命名权、空间站涂装等。
 
+## 教程与资料
+
+| 资源 | 内容 | 入口 |
+|------|------|------|
+| **YN Steam 图文教程 2026** | 零基础图文教学，60+ 章、500+ 张截图，繁体中文；最后更新 2026-07-04 | [[source-ed-steam-beginner-guide]] |
+| **YN Bilibili 视频教程（旧）** | 14 集基础教学：飞行驾照、起降、超巡航、高跳、地表降落、SRV、Inara 等；多数为 Horizon 时代界面 | [[guide-links#YN-视频教程（旧）]] |
+| **稀有商品刷功勋** | Powerplay 功勋路线：Ngurii 买 Soontill Relics，运到 200 ly 外的 Acquisition 星系出售 | [[guide-links#稀有商品刷功勋]] |
+| **模组简称速查** | 社区黑话与模组/武器缩写 | [[abbreviations]] |
+
+> 全部外部链接、入库状态与中队腾讯文档入口见 [[guide-links]]。
+
 ## 游戏模式
 
 - **开放模式 (Open)**: 所有玩家可见，可进行 PvP
@@ -151,5 +162,6 @@ Community Goals (CG) 是全体玩家合作的游戏级事件——**每周四开
 - [[colonization]] — 殖民系统（核心终局内容）
 - [[factions]] — 派系与声望
 - [[tools-and-resources]] — 第三方工具汇总
+- [[guide-links]] — 攻略与资料链接库（视频教程、中队文档、社区攻略）
 - [[engineering]] — 飞船与装备工程改造
 - [[source-ed-steam-beginner-guide]] — 本页面的原始资料来源
