@@ -182,6 +182,13 @@ type: entity
 | Yaso Kondi Leaf（亚索康迪叶） | 合法药物 | 12,171 | Wheeler Market, Yaso Kondi | A native plant that exhibits similar properties to tobacco, but without the harmful effects. Discovered through observing its effects on the local fauna. |
 | Zeessze Ant Grub Glue（泽斯蚁蛆胶） | 消费品 | 8,161 | Nicollier Hanger, Zeessze | Stick anything to everything with this natural glue, made from the cocoons of indigenous insects. It is non-toxic and can be easily removed using a resin secreted by the queen ant. |
 
+## 稀有商品与 Powerplay 功勋
+
+- **Soontill Relics**（Ngurii / Cheranovsky City）是社区“稀有商品刷功勋”路线的主要货源；当地控制派系处于 Boom 等状态时，单次供应可达 **400–600 t**。
+- 把稀有商品卖到 **200 ly 以外**、自己势力的 **Acquisition（获取）** 星系可换取 Powerplay 功勋；Reinforcement 活动有 −35% 减益，卖到 Undermining 不加功勋。
+- 稀有商品**不能存放在舰队航母上**，否则失去功勋资格。
+- 完整路线、收益参考与飞船配置见 [[powerplay]] 的“功勋获取”小节，以及 [[guide-links#稀有商品刷功勋]]。
+
 ## 数据说明
 
 - 个别稀有商品没有 `location` 或 `GAP`，字段显示为“—”。

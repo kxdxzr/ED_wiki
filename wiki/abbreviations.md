@@ -242,5 +242,6 @@ date: 2026-11-11
 ## 来源与维护
 
 - 本页由管理员整理，术语以中文玩家社区通用叫法和 Wiki 页面写法为准。
+- 模组与武器简写（M-、G-/瓜、PP、PD、DSS、FSS、MRP、HRP、FSDB、AFM、推子、公主盾、点防、盾扩、帽贝、MC、PA、APA、瓜PA、RG、喷子、总统喷、瓜喷、李狗蛋、和谐炮）参考 Bilibili 专栏《[Elite Dangerous (精英危险) 简写注释①模组与武器](https://www.bilibili.com/opus/1090467027967016997)》（作者“看戏的戏中人”，2025-07-17）；本页已补充数值、歧义说明与相关页面。
 - 简写对应的详细数值应再读相应 Wiki 页面；舰船/模块精确参数可查 ED/raw/ship 与 ED/raw/module 的结构化 JSON。
 - 新增简写时同步更新本页与 `index.md`。
