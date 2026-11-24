@@ -89,6 +89,17 @@ date: 2026-11-11
 | 科技经纪人 | Technology Broker | 用材料解锁特殊或守护者模块的站点 NPC。 | [[guardian-technology]]、[[engineering]] |
 | 酒保 | Bartender | Odyssey 站点服务，用资产、商品或数据兑换材料。 | [[odyssey-materials]] |
 
+## 船体与防御（补充）
+
+| 术语 | 英文 | 说明 | 相关页面 |
+|------|------|------|----------|
+| 船体结构完整度 | Ship Integrity | 日常飞行累积的隐藏磨损值；0% 时船体耐久上限降至 70%，需在站点 Advanced Maintenance 单独修复。 | [[ship-operations]] |
+| 船体耐久度 | Hull Strength / Hull Integrity | 战斗中的船体血量，HUD 显示为红色百分比；归零飞船被摧毁。 | [[ship-operations]]、[[modules-core]] |
+| 模块完整度 | Module Integrity | 单个模块自身的耐久；被穿透命中时受损，不等于船体耐久。 | [[modules-core]]、[[modules-optional]] |
+| 船体装甲 | Bulkheads | 决定船体基础耐久与抗性的核心模块。 | [[modules-core]] |
+| 装甲硬度 | Armour Hardness | 由船型决定的船体抗穿透能力；武器穿透低于它时船体伤害衰减。 | [[modules-core]]、[[modules-weapons]] |
+| 穿透评级 | Armour Pierce Rating | 武器穿透装甲的能力，与装甲硬度比较后决定船体伤害。 | [[modules-weapons]]、[[modules-core]] |
+
 ## Thargoid（八角）
 
 | 名称 | 中文 | 说明 |

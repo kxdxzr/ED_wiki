@@ -230,6 +230,8 @@ type: entity
 
 > 注：EDSY 已采用 2026-10-20 平衡调整后的船体质量；Frontier 商店页的部分派生数值（如 Type-7 的护盾/跳跃）可能仍按调整前质量显示。
 
+> 表中“装甲”是出厂 **Hull Strength（船体耐久）**，含默认轻质合金、不含 HRP 与工程改造；它不同于日常磨损的 **Ship Integrity（船体结构完整度）**。两者与模块完整度的区别见 [[ship-operations#船体、完整度与维修]]。
+
 > Fandom 描述性补充：`raw/ship/_fandom_supplement.json` 收录 49 艘船的制造商、生产年份、尺寸、座位数、SCO 优化和游戏内描述；Fandom 的速度/护盾/跳跃/货舱数值不导入，仍以本表 EDSY 数据为准。详见 `raw/ship/FANDOM-SUPPLEMENT.md`。
 
 > 模块与槽位：完整的 965 个模块变体（核心/可选/功能/武器）见 [[modules]]；本表只列飞船层面的默认配置与理论最大货舱。
