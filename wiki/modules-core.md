@@ -365,6 +365,8 @@ type: entity
 | Mk II Ablative Military Grade Composite | 1 | A | 250 | -20.0% | 0.0% | -40.0% | 90.0% |
 | Mk II Ablative Mirrored Surface Composite | 1 | A | 250 | -75.0% | 50.0% | -50.0% | 90.0% |
 
+> 表中“船体耐久”是安装该 Bulkheads 后的 Hull Strength，不含 HRP 与工程改造。它与日常磨损的 **船体结构完整度（Ship Integrity）**、逐模块计算的 **模块完整度（Module Integrity）** 是三项不同数值，区别与维修方式见 [[ship-operations#船体、完整度与维修]]。
+
 ### 各船装甲价格
 
 > 装甲与船体绑定，同一型号在不同船上价格不同。下表为 EDSY `eddb.js`（Last-Modified 2026-11-11）的整件购入价，单位 Cr；未计 Li Yong-Rui 等折扣，也未计以旧换新的折抵。**Lightweight Alloy 为随船默认装甲（0 Cr，已含在船价内）**，不单列。

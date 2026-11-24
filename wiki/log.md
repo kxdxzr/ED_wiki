@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-24] hull-integrity | 补充船体与完整度说明
+
+**操作类型**: 机制补充与术语澄清
+
+**修改文件**:
+- `wiki/ship-operations.md` — 新增“船体、完整度与维修”：区分 Ship Integrity（船体结构完整度）、Hull Strength（船体耐久度）与 Module Integrity（模块完整度）；补充护盾/装甲硬度/穿透评级、伤害来源及站点、Repair Limpet、AFMU、Reboot/Repair、Hull Seals 的维修范围。
+- `wiki/abbreviations.md` — 新增“船体与防御（补充）”术语表。
+- `wiki/modules-core.md` — Bulkheads 表后注明船体耐久不含 HRP/工程，并链接新章节。
+- `wiki/ships.md` — 属性表注脚说明“装甲”列是 Hull Strength，不是 Ship Integrity。
+- `wiki/index.md` — 更新 ship-operations 摘要。
+
+**备注**: 船体结构完整度 0% 时船体耐久上限降至 70% 的说法来自 Steam 新手图文指南（2026 版）与社区测试，未在游戏内 UI 直接标出；普通 Repair All 不修复该值，需在站点 Advanced Maintenance 单独处理。
+
 ## [2026-11-22] guide-links | 攻略列表链接与内容入库
 
 **操作类型**: 外部链接与社区攻略入库
