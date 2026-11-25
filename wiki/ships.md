@@ -19,7 +19,7 @@ type: entity
 | 4    | **Python**                       | ~57M              | 中停机坪万能船     | 经典核心采矿船+全能BGS任务船                       |
 | 5    | **Anaconda / Cutter / Corvette** | 146M+             | 终局大型船         | 需军衔(Cutter=帝国公爵, Corvette=联邦Rear Admiral) |
 
-> 核心采矿在小型船中即可高效运行(Adder→Cobra→Asp)，之后可直接升级 Type-11 Prospector；激光采矿在 Asp 以上开始有利可图。贸易推荐 **Lynx Highliner（0 Cr 预构舰，142T）→ Type-6→Type-7→Type-8→Type-9（廉价过渡）→Panther Clipper Mk II（终局）**；长途运输选 Anaconda 或 Caspian Explorer（里海）。探索推荐 Cobra→AspX→Krait Phantom→Mandalay(最远跳跃)。参见 [[mining]]、[[engineering]]、[[fsd-technology]]、[[factions#海军军衔-Naval-Rank]]。
+> 核心采矿在小型船中即可高效运行(Adder→Cobra→Asp)，之后可直接升级 Type-11 Prospector；激光采矿在 Asp 以上开始有利可图。贸易推荐 **Lynx Highliner（0 Cr 预构舰，142T）→ Type-6→Type-7→Type-8→Type-9（廉价过渡）→Panther Clipper Mk II（终局）**；长途运输选 Anaconda 或 Caspian Explorer（里海）。探索推荐 Cobra→AspX→Krait Phantom→Mandalay(最远跳跃)。参见 [[mining]]、[[engineering]]、[[fsd-technology]]、[[factions#海军军衔 (Naval Rank)]]。
 
 ## 货船与殖民运输船
 
@@ -231,6 +231,8 @@ type: entity
 > 注：EDSY 已采用 2026-10-20 平衡调整后的船体质量；Frontier 商店页的部分派生数值（如 Type-7 的护盾/跳跃）可能仍按调整前质量显示。
 
 > 表中“装甲”是出厂 **Hull Strength（船体耐久）**，含默认轻质合金、不含 HRP 与工程改造；它不同于日常磨损的 **Ship Integrity（船体结构完整度）**。两者与模块完整度的区别见 [[ship-operations#船体、完整度与维修]]。
+
+> 表中“战斗舱”列表示该船可安装 **Vessel Hangar**（舰载机/小艇库）；可装机库级别受内部槽限制。SLF/SLV 型号、机库容量与共乘机制见 [[ship-operations#组队、共乘与舰载机]]。
 
 > Fandom 描述性补充：`raw/ship/_fandom_supplement.json` 收录 49 艘船的制造商、生产年份、尺寸、座位数、SCO 优化和游戏内描述；Fandom 的速度/护盾/跳跃/货舱数值不导入，仍以本表 EDSY 数据为准。详见 `raw/ship/FANDOM-SUPPLEMENT.md`。
 

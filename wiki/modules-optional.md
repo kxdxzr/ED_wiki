@@ -665,20 +665,22 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 ## Vessel Hangar（ifh）— 12 个变体
 
-| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 机库数 |
-|------|------|------|------|------|------|------|
-| Vessel Hangar | 5 | D | 0 | 20.0 | 0.25 | 6 |
-| Mk II Vessel Hangar | 5 | D | 0 | 10.0 | 0.25 | 6 |
-| Vessel Hangar | 5 | D | 575,650 | 20.0 | 0.25 | 6 |
-| Mk II Vessel Hangar | 5 | D | 794,390 | 10.0 | 0.25 | 6 |
-| Vessel Hangar | 6 | D | 0 | 40.0 | 0.35 | 8 |
-| Mk II Vessel Hangar | 6 | D | 0 | 20.0 | 0.35 | 8 |
-| Vessel Hangar | 6 | D | 1,869,340 | 40.0 | 0.35 | 8 |
-| Mk II Vessel Hangar | 6 | D | 2,579,690 | 20.0 | 0.35 | 8 |
-| Vessel Hangar | 7 | D | 0 | 60.0 | 0.35 | 30 |
-| Mk II Vessel Hangar | 7 | D | 0 | 30.0 | 0.35 | 30 |
-| Vessel Hangar | 7 | D | 2,369,320 | 60.0 | 0.35 | 30 |
-| Mk II Vessel Hangar | 7 | D | 3,269,660 | 30.0 | 0.35 | 30 |
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 机库位 | 总补充次数 |
+|------|------|------|------|------|------|------|------|
+| Vessel Hangar | 5 | D | 0 | 20.0 | 0.25 | 1 | 6 |
+| Mk II Vessel Hangar | 5 | D | 0 | 10.0 | 0.25 | 1 | 6 |
+| Vessel Hangar | 5 | D | 575,650 | 20.0 | 0.25 | 1 | 6 |
+| Mk II Vessel Hangar | 5 | D | 794,390 | 10.0 | 0.25 | 1 | 6 |
+| Vessel Hangar | 6 | D | 0 | 40.0 | 0.35 | 2 | 16 |
+| Mk II Vessel Hangar | 6 | D | 0 | 20.0 | 0.35 | 2 | 16 |
+| Vessel Hangar | 6 | D | 1,869,340 | 40.0 | 0.35 | 2 | 16 |
+| Mk II Vessel Hangar | 6 | D | 2,579,690 | 20.0 | 0.35 | 2 | 16 |
+| Vessel Hangar | 7 | D | 0 | 60.0 | 0.35 | 2 | 30 |
+| Mk II Vessel Hangar | 7 | D | 0 | 30.0 | 0.35 | 2 | 30 |
+| Vessel Hangar | 7 | D | 2,369,320 | 60.0 | 0.35 | 2 | 30 |
+| Mk II Vessel Hangar | 7 | D | 3,269,660 | 30.0 | 0.35 | 2 | 30 |
+
+> **机库位**是可同时存放/部署的机库数；**总补充次数**是两库合计可 3D 打印的架数（C6 = 8×2，C7 = 15×2）。每架被击毁后需 **80 秒** 重新打印；回站 **Restock** 以 **1,030 Cr/架** 补满次数。Mk II 版本质量为普通版一半、容量相同。Vessel Hangar 同时搭载 SLF 与 SLV（Nomad），Guardian 战斗机也用普通 Vessel Hangar。部署规则见 [[ship-operations#组队、共乘与舰载机]]。
 
 ## Docking Computer / Supercruise Assist（ifa）— 3 个变体
 
@@ -704,7 +706,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 - **Limpet Controller**：class 决定同时控制的 limpet 数量，rating 影响控制距离与寿命；limpet 是占用货舱的消耗品，可在空间站补充或合成。工程改造只适用于 **Collector / Prospector / Fuel Transfer / Hatch Breaker** 四种基础控制器；Repair、Decontamination、Recon、Research 与所有 Multi（含 Universal、Mk II Mining）都没有改造选项。各类型功能见上文“无人机控制器功能总览”。
 - **Passenger Cabin**：Economy / Business / First / Luxury 四档；VIP 占整间客舱，普通乘客按座位；Luxury 只能装在 Dolphin、Orca、Beluga Liner；客舱不能装 Military 槽。
 - **Planetary Vehicle Hangar**：只提供车库，不包含 SRV；需在行星表面或 Surface Port 部署。
-- **Vessel Hangar**：仅部分舰船可装，搭载 SLF；被击落的战斗机可在战斗中自动补充。
+- **Vessel Hangar**：仅部分舰船可装，搭载 SLF/SLV；被击落的舰载机可在战斗中自动补充（80 秒/架，受总补充次数限制），回站 Restock 以 1,030 Cr/架补满次数。
 - **Docking Computer / Supercruise Assist**：Standard Docking Computer 只自动 docking，Advanced 还自动起飞；SCA 部分自动化 supercruise 航行。
 - **Detailed Surface Scanner**：发射无限量探针，扫描行星/环带获取详细地图与成分。
 - **Refinery**：把采集的碎片精炼为商品；bin 数量决定可同时处理的矿物种类。
