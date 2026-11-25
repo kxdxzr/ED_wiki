@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-11-24] crew-and-fighters | 补全组队、共乘、NPC 船员与舰载机
+
+**操作类型**: 机制补全与数据修正
+
+**修改文件**:
+- `wiki/ship-operations.md` — 扩写“组队、共乘与舰载机”：Team 赏金全额/战斗债券分摊/5% 贸易分红与 Nav-Lock；Multicrew 座位上限、远程投影与肉身登船、三职位、额外 PIP、双 SLF；NPC Crew 雇佣费/抽成表、训练曲线、inactive 抽成、母船被毁保险；Vessel Hangar 容量、80 秒补充、1,030 Cr 补充、30 km 限制、6 种 SLF、指令表；Nomad SLV。
+- `wiki/modules-optional.md` — 修正 Vessel Hangar 表：区分机库位与总补充次数（C6 16、C7 30），补充 80 秒/1,030 Cr/Guardian 战斗机说明。
+- `wiki/guardian-technology.md` — 修正“Guardian Fighter Hangar 仅大型舰”说法：Guardian 战斗机使用普通 Vessel Hangar。
+- `wiki/abbreviations.md` — 更新 SLF 定义，新增 Team/Multicrew/NPC Crew/Vessel Hangar 术语。
+- `wiki/ships.md` — 注明“战斗舱”列含义并链接机制页。
+- `wiki/index.md` — 更新 ship-operations 摘要。
+
+**备注**: 共乘上限按 Odyssey Update 8 后“船主 + 3 Crew（共 4 人）”；Krait Mk II 仍为 3 座。NPC 抽成为直接雇佣 2%/4%/6%/9%/12%，从 Harmless 培养每级 +1%（Elite 10%），直接雇 Expert 练到 Elite 为 15%。旧页“NPC 母船被毁永久死亡”已按 2026 版 Steam 指南与 2020 保险救援更新修正。
+
 ## [2026-11-24] hull-integrity | 补充船体与完整度说明
 
 **操作类型**: 机制补充与术语澄清

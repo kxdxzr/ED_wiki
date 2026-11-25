@@ -408,36 +408,129 @@ type: entity
 
 ## 组队、共乘与舰载机
 
-### Wing / Team（编队）— 最多 4 人
+| 系统 | 人数 | 关键限制 |
+|------|------|----------|
+| **Team / Wing（小队）** | 最多 4 人 | 同一游戏模式；Solo 不能组队；可肉身登船，但不能同时开远程 Multicrew |
+| **Multicrew（远程共乘）** | 船主 + 最多 3 名 Crew（受座位限制） | 需要额外座位；与 Team 互斥 |
+| **NPC Crew（NPC 船员）** | 最多雇 3 人，同时 1 人上岗 | 只驾驶 SLF，或在你开 SLF 时接管母船 |
 
-> Odyssey 后 Wing 改称 **Team**；组队任务见 [[missions#队伍任务 (Team Missions)]]。
+### Team / Wing（小队）— 最多 4 人
 
-- 通讯面板 → Social → Invite to Wing
-- Wing 成员共享**贸易利润的 5%**（自动分红）
-- Wing 成员共享**赏金和战斗债券**（全员在击杀时在场即每人全额获得）
-- Wing 导航：锁定 Wingmate 的 Wake 跟随跳跃。Nav-Lock（导航锁定）可自动跟随 leader 进入超巡航/跳跃——但社区普遍反映速度慢且Bug多（手动协调通常更快）
+> Odyssey 后 UI 称 **Team**，社区仍常用 **Wing**；组队任务见 [[missions#队伍任务 (Team Missions)]]。
 
-### Multicrew（共乘）— 最多 2 名 Crew
+- **前提**：所有人在同一模式（Open 或同一个 Private Group）；Solo 不能组队。
+- **邀请**：通讯面板（`2`）→ Social → 选择玩家 → **Invite to Team**。
+- **队友 HUD**：屏幕上方显示队友名字、护盾、船体、所在位置或当前目标；目标旁会标出锁定它的队友。
+- **快速锁定**：`7`/`8`/`9` 选队友，`0` 锁定该队友的目标（Ship Controls → Targeting 可改键）。
+- **Nav-Lock（导航锁定）**：锁定队友后按 `-`，或通讯面板 → **Engage Teammate Nav-Lock**。队友启动超巡航/跃迁时你会自动跟随，也能直接脱离进入队友所在实例；社区反映容易出 Bug（反复进出超巡航），必要时手动关闭。
+- **赏金凭证**：对目标**至少命中 1 下**的队员，在目标被击毁时**每人拿全额**（不是平分）。
+- **战斗债券**：与赏金不同，CZ 债券按参与击毁的队员分摊；具体结算见 [[conflict-zones]]。
+- **贸易分红**：队友卖货时，在站内或附近普通空间的队员获得**利润 5%** 的 Trade Dividend 兑换券，需在站点联系人处兑换成 Cr。
+- **小队任务**：任务图标左下带蓝色漩涡的是 Team Mission；接取后可分享给队员，击杀/运货要求更高、奖励也更高。
 
-- ⚠️ **已在 Wing 中不能启动 Multicrew**——二选一
-- 通讯面板 → Social → Multicrew → Invite。Crew 瞬间传送至船主飞船（忽略距离）
-- Crew 离开或被踢后返回自己的原飞船和位置——完全 Drop-in/Drop-out
+### Multicrew（共乘）与肉身登船
 
-| 职位                            | 控制                                                                                          |
-| ------------------------------- | --------------------------------------------------------------------------------------------- |
-| **Helm（船主）**                | 飞行、Fixed/Gimballed武器、配电、导航、合成、**NPC舰载机**                                    |
-| **Gunner（炮手）**              | 全部 Turret 武器(第三人称界面)、360°传感器、KWS/扫描仪、导弹任意方向发射、2个自定义快捷火力槽 |
-| **Fighter Con（舰载机驾驶员）** | 驾驶一艘 Ship-Launched Fighter (SLF)                                                          |
+- **座位决定人数**：只有带额外座位的船能共乘。Odyssey Update 8 后上限为 **船主 + 3 名 Crew（共 4 人）**；Krait Mk II 仍为 3 座（2 名 Crew）。
 
-> Helm 已有 NPC 驾驶 SLF 时仍可让 Crew 担任 Fighter Con——**两架 SLF 可同时飞行**。两 Crew 都选 Fighter Con = Helm + 2 架 SLF 同时作战。
+| 额外座位 | 代表飞船 |
+|----------|----------|
+| +1 | Keelback、Vulture、Fer-de-Lance、Mamba、Python、Asp Explorer、Cobra Mk III/IV、Federal Gunship/Dropship/Assault Ship、Alliance Chieftain/Challenger、Imperial Clipper、Orca、Krait Phantom、Mandalay、Adder 等 |
+| +2 | Cobra Mk V、Krait Mk II、Type-11 Prospector |
+| +3 | Alliance Crusader、Anaconda、Beluga Liner、Caspian Explorer、Federal Corvette、Imperial Cutter、Panther Clipper Mk II、Type-9 Heavy、Type-10 Defender |
 
-### Ship-Launched Fighter (SLF) 与 NPC 乘员
+- **两种上船方式**（远程 Multicrew / 肉身 Team）：
+  - **远程投影（Telepresence，Multicrew）**：通讯面板 → 队友 → **Invite to Crew**；或通讯面板顶部 **TELEPRESENCE** → Find Telepresence Crew / Join Another Ship，可按活动类型匹配陌生人。瞬间上船，忽略距离。
+  - **肉身登船（Odyssey，Team 功能）**：先组成 Team，在空间站电梯选择对方飞船，或在行星表面直接登船。肉身船员可下船、开 SRV；远程投影不能离船。
+- **互斥**：Team 与远程 Multicrew 不能同时开启；肉身登船本身就是 Team 功能，登船后不要再开远程共乘。
+- **额外 PIP（远程 Multicrew）**：每名 Crew 获得 **1 个额外蓝色 PIP**，可自行分配到 SYS/ENG/WEP 的空余槽位（例如凑出 4-2-4）。Crew 自身飞船完全安全，不承担母船爆船风险。
+- **犯罪中断**：远程共乘中，船主进行非法活动会立即中断共乘。
+- **Helm 限制**：远程 Multicrew 期间 Helm 不能亲自换乘 SLF；肉身 Team 登船不受此限——Helm 和队友都可上 SLF，母船交给 NPC/自动驾驶。
 
-- 需安装 **Fighter Hangar**（可选内部模块，Class 5/6/7）
-- 在站点的 **Crew Lounge** 雇佣 NPC 飞行员（分成从 2% 到 10% 不等——等级越高分成越高。从 Harmless 开始训练比直接雇 Elite 省更多）
-- SLF 类型：F63 Condor (联邦)、Gu-97 (帝国)、Taipan (独立)、Guardian Lance/Javelin/Trident (AX)
-- NPC 飞行员在母船被毁时**永久死亡**——失去所有训练等级
-- Helm 可随时下令：攻击目标/防守/跟随/返回
+远程 Multicrew 的三个职位：
+
+| 职位 | 控制 |
+|------|------|
+| **Helm（船主）** | 飞行、Fixed/Gimballed 武器、配电、导航、合成、模块开关、NPC 舰载机 |
+| **Gunner（炮手）** | 全部 Turret 武器（第三人称 360° 视角）、传感器、KWS/扫描仪、导弹任意方向发射、2 个自定义快捷火力槽；同一时间只能有 1 名 Gunner |
+| **Fighter Con（舰载机驾驶员）** | 驾驶 1 架 SLF；即使 Helm 已放出 NPC 驾驶的 SLF，仍可再放 1 架——**最多 2 架 SLF 同时在外** |
+
+### NPC Crew（NPC 船员）
+
+- 在站点 **Crew Lounge** 雇佣/管理；最多同时雇 **3 人**，但每次只能 **1 人 Active** 随船。
+- 雇佣等级为 Harmless–Expert；等级越高，雇佣费与抽成越高：
+
+| 雇佣等级 | 雇佣费 (Cr) | 抽成 |
+|----------|------------:|-----:|
+| Harmless | 15,000 | 2% |
+| Mostly Harmless | 30,000 | 4% |
+| Novice | 55,000 | 6% |
+| Competent | 90,000 | 9% |
+| Expert | 150,000 | 12% |
+
+- **从 Harmless 自己练更省**：每升 1 级抽成 +1%，练到 Expert 只抽 6%、Elite 10%。直接雇 Expert 再练到 Elite 会到 **15%**。
+- **不上岗也抽成**：所有已雇船员按各自比例从你的**全部收入**中抽成，无论是否 Active。雇 3 个 Expert 会长期损失 36%，通常只保留 1 人。
+- **战斗经验**：NPC 参与击杀会分走部分 Combat 经验，但不影响贸易/探索经验。
+- **母船被毁**：NPC 不会永久死亡；可在保险/重生界面支付 **2 万–225 万 Cr**（按等级）重新聘回，放弃则失去该船员。
+- **角色面板**：按 `3` 查看船员与舰载机；NPC 不会出现在驾驶舱里。
+
+### Ship-Launched Fighter（SLF，舰载战斗机）
+
+- **机库**：需要 **Vessel Hangar**（旧称 Fighter Hangar，C5–C7，仅部分船能装），同时可装 SLF 与 SLV（Nomad）。详细规格见 [[modules-optional]]。
+
+| 机库 | 机库位 | 总补充次数 | 备注 |
+|------|-------:|-----------:|------|
+| C5 Vessel Hangar | 1 | 6 | 最便宜；Keelback 即可用 |
+| C6 Vessel Hangar | 2 | 16（每库 8） | 一库炸了可立刻放另一库 |
+| C7 Vessel Hangar | 2 | 30（每库 15） | 续航最长 |
+
+- **补充**：战斗机被击毁后，机库用 **80 秒** 3D 打印一架；C6/C7 有 2 个机库位，可轮流部署。回站 **Restock** 按 **1,030 Cr/架** 补满次数（不是 Outfitting）。
+- **部署限制**：
+  - 通常只能放出 **1 架**；有共乘 Crew 时最多 **2 架**（第二架必须由玩家 Fighter Con 驾驶）。
+  - 活动范围母船 **30 km**；超出后 10 秒倒计时，未回库即自爆。
+  - SLF **不能超巡航**；母船启动 FSD 时，未回库的 SLF 直接自毁。
+  - 离行星表面过近、站内/禁火区、母船正在着陆/停靠时不能部署；SLF 在外时母船不能着陆或停靠。
+- **生存**：SLF 采用 Telepresence 远程临场，被击毁不会杀死玩家或 NPC；只有母船被毁才会触发船员救援/保险流程。
+- **型号**：3 种常规 + 3 种 Guardian 混合型；常规型号各有 5–6 种预配置（武器/功能不同），在机库里选择。
+
+| 型号 | 来源 | 特点 |
+|------|------|------|
+| Taipan | Lakon | 防御/耐久最高 |
+| F63 Condor | Core Dynamics / 联邦 | 速度最快 |
+| Gu-97 | Gutamaya / 帝国 | 机动性与火力最高 |
+| XG7 Trident | Ram Tah / Guardian | 等离子炮，对单船强 |
+| XG8 Javelin | Ram Tah / Guardian | Shard Cannon |
+| XG9 Lance | Ram Tah / Guardian | Gauss Cannon |
+
+> Guardian 战斗机在 Technology Broker 用 Vessel 蓝图碎片等解锁，**装在普通 Vessel Hangar 即可**，不需要专门机库。解锁材料见 [[guardian-technology]]。
+
+- **指令**：默认小键盘 `0`–`6`，可在 Options → Ship Controls → Fighter Orders 改键。
+
+| 指令 | 键 | 行为 |
+|------|----|------|
+| Recall Fighter | 0 | 召回入舱 |
+| Defend | 1 | 母船受攻击时反击 |
+| Fire at Will | 2 | 攻击任何敌对目标 |
+| Attack Target | 3 | 只攻击 Helm 锁定的目标 |
+| Maintain Formation | 4 | 无视攻击保持队形 |
+| Hold Position | 5 | 原地待命 |
+| Follow Me | 6 | 跟随玩家 |
+| Switch | — | 与 NPC 交换母船/SLF 控制 |
+
+### Nomad（SLV，舰载小艇）
+
+2026-06-30 随 Operations 更新推出，存放在 Vessel Hangar。与战斗型 SLF 不同，Nomad 主要用于**地表外星生物采样**：
+
+- 自带 **Mk II Biological Scanner**，功能类似 Artemis 套装的基因采样器（Genetic Sampler），可扫描开放采样的生物并显示采集状态。
+- 可直接降落在地表几乎任何地点（SLF 不能着陆）。
+- 有可进入的内部空间，可通过座椅交互上下船。
+- **仅船主本人可驾驶**，共乘 Crew 不能开。
+
+### 实战建议
+
+- 最便宜的 SLF 平台是 **Keelback**；中型首选 **Krait Mk II**（2 个 Crew 座位 + C6 机库）；大型/反异形常用 **Anaconda、Type-10、Federal Corvette、Imperial Cutter**。
+- NPC 船员从 **Harmless** 雇起自己练，长期最省；不要同时养 3 个。
+- SLF 不要正面硬拼：利用速度和机动绕到目标盲区，母船负责拉仇恨。
+- 共乘最实用的组合是 **Helm + Gunner + Fighter Con**；Gunner 的 360° 炮塔视角能覆盖 Helm 看不到的角度。
 
 ## 推荐按键绑定
 

@@ -43,7 +43,7 @@ date: 2026-11-11
 | PMF | Player Minor Faction | 玩家小派系（玩家申请创建的 NPC 派系）。 | [[factions]]、[[bgs]] |
 | MF | Minor Faction | 小派系，星系内除超级势力外的本地派系。 | [[factions]] |
 | SRV | Surface Recon Vehicle | 地面侦察车，从 SRV 舱部署，用于采集、扫描与地面战斗。 | [[ship-operations]]、[[materials]] |
-| SLF | Ship-Launched Fighter | 舰载战斗机，从 Fighter Hangar 部署，可由 NPC 驾驶。 | [[ships]]、[[modules-optional]] |
+| SLF | Ship-Launched Fighter | 舰载战斗机，从 **Vessel Hangar**（旧称 Fighter Hangar）部署，可由 NPC 或共乘 Crew 驾驶。 | [[ships]]、[[modules-optional]]、[[ship-operations]] |
 | SLV | Ship-Launched Vessel | 舰载载具（如 Nomad），从 Vessel Hangar 部署。 | [[exobiology]]、[[ships]] |
 | 腿子 | legs / on-foot combat | 社区黑话：指 Odyssey 的**步行战斗**（地面 CZ、定居点突袭、Operations 步战段），不是飞船或 SRV 战；相关材料见 [[odyssey-materials]]。 | [[odyssey]]、[[conflict-zones]]、[[operations]] |
 | 步战材料 / 奥德赛材料 | Odyssey materials | 套装与手持武器工程使用的独立材料池（Assets / Goods / Data），**不用于飞船模块**；俗称“腿子材料”。 | [[odyssey-materials]]、[[engineering]] |
@@ -51,6 +51,17 @@ date: 2026-11-11
 | KWS | Kill Warrant Scanner | 击杀授权扫描仪，扫描目标以获取其他星系的赏金。 | [[modules-utility]]、[[security]] |
 | 园艺 | planting | 社区黑话：以敌方飞船的 Power Plant（动力装置）子系统为主要攻击目标，击毁该模块以使敌船爆炸；因 plant 一词戏称“园艺”。 | [[ship-operations]]、[[bounty-hunting]]、[[conflict-zones]] |
 | CP | Construction Point | 殖民建筑点：T1 设施产出 T2 CP、T2 产出 T3 CP，用于建造更高级设施。 | [[colonization]]、[[colonization-planning]] |
+
+## 多人、船员与舰载机（补充）
+
+| 术语 | 英文 | 说明 | 相关页面 |
+|------|------|------|----------|
+| 小队 / 编队 | Team / Wing | 最多 4 人；赏金每人全额、战斗债券按参与分摊；另有 5% 贸易分红；与远程共乘互斥。 | [[ship-operations]]、[[missions]] |
+| 共乘 / 远程共乘 | Multicrew | 以投影方式登上他人飞船担任 Helm/Gunner/Fighter Con；每名 Crew 多 1 个蓝色 PIP。 | [[ship-operations]] |
+| 肉身登船 | Physical boarding | 先组 Team，在站台电梯或地表登上队友飞船；可下船、开 SRV。 | [[ship-operations]] |
+| NPC 船员 | NPC Crew | Crew Lounge 雇佣，最多 3 人、1 人上岗；按等级抽成，不上岗也抽。 | [[ship-operations]] |
+| 舰载机库 | Vessel Hangar | C5–C7，装载 SLF/SLV；旧称 Fighter Hangar。 | [[modules-optional]]、[[ship-operations]] |
+| 舰载小艇 | SLV | Ship-Launched Vessel，如 Nomad；从 Vessel Hangar 部署。 | [[exobiology]]、[[ship-operations]] |
 
 ## 战斗、犯罪与任务（补充）
 
