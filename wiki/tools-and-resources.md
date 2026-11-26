@@ -51,7 +51,7 @@ type: entity
 | **[EDDiscovery](https://github.com/EDDiscovery/EDDiscovery)** | 船长日志+3D星图。50+面板追踪旅行/战斗/贸易/等级。语音输出+识别 |
 | **[SRV Survey](https://github.com/njthomson/SrvSurvey)** | 地表探索叠加层——有机体扫描位置与下次采样距离、经纬度目标导航、Guardian 遗迹/建筑的物品与已访问区域追踪 |
 | **[EDSM (Elite Dangerous Star Map)](https://www.edsm.net/)**（[星系搜索](https://www.edsm.net/en/search/systems) / [路线规划](https://www.edsm.net/en/route) / [远征](https://www.edsm.net/en/expeditions)） | 星系数据库、远征日志、社区活动 |
-| **[EDISON](https://forums.frontier.co.uk/threads/e-d-i-s-o-n-orbital-and-surface-navigation-waypoints.372326/)**（论坛发布帖） | 行星坐标导航——精确着陆到指定经纬度 |
+| **[EDISON](https://forums.frontier.co.uk/threads/e-d-i-s-o-n-orbital-and-surface-navigation-waypoints.372326/)**（[EDCodex](https://edcodex.info/?m=tools&entry=431)，论坛发布帖） | 行星坐标导航——读取 Journal 的坐标/朝向/高度，计算到 waypoint 的轨道或地表航线；语音播报+游戏内 overlay，可导入坐标表。Horizons 时代工具（v5.1，2019），新版本兼容性需自行验证 |
 
 ## 语音与 AI 助手
 
@@ -60,7 +60,7 @@ type: entity
 | **[EDCoPilot](https://www.razzafrag.com/)** | 全功能虚拟助手——30+面板、书签管理、路线规划、VR支持(可在头显内固定UI) |
 | **[COVAS:NEXT](https://ratherrude.github.io/Elite-Dangerous-AI-Integration/)** | AI飞船电脑——视觉能力、持久记忆、LLM支持。TOS合规 |
 | **[Voice Attack](https://voiceattack.com/) + [HCS Voice Packs](https://www.hcsvoicepacks.com/)** | 语音控制飞船——专业语音包(William Shatner/Brent Spiner等) |
-| **[EDDI](https://github.com/EDCD/EDDI)** | 语音反馈+Inara/EDSM集成+游戏内事件响应 |
+| **[EDDI](https://github.com/EDCD/EDDI)** | 事件语音播报（跳跃/停靠/探索/任务等）、TTS 语音与人格脚本、VoiceAttack 集成；监控材料/货舱/任务/航母/导航，并向 EDDN/EDSM/Inara 上报。5.x 需 VoiceAttack 2 |
 
 ## 工程与材料工具
 
@@ -73,7 +73,7 @@ type: entity
 
 | 工具 | 用途 |
 |:---|:---|
-| **[EDHM UI](https://github.com/BlueMystical/EDHM_UI)** | 自定义 HUD 元素颜色（如夜视改为红色） |
+| **[EDHM UI](https://github.com/BlueMystical/EDHM_UI)** | EDHM HUD 颜色模组的图形界面——内置最新 EDHM、社区主题、Horizons/Odyssey 兼容，可按元素调色（夜视/护盾/热信号等） |
 | **[Touch Portal](https://www.touchportal.com/)** | 将手机/平板当宏按键面板使用 |
 | **[ICARUS Terminal](https://github.com/iaincollins/icarus)** | 终端风格沉浸式仪表盘——JavaScript可定制 |
 
@@ -84,7 +84,6 @@ type: entity
 | **[EDDLite](https://github.com/EDDiscovery/EDDLite)** | 轻型日志读取器——Inara/EDSM/EDDN 集成 |
 | **[Trade Computer Extension Mk.II](https://forums.frontier.co.uk/threads/trade-computer-extension-mk-ii.223056/)**（论坛发布帖） | 多功能交易/探索 HUD 叠加层 |
 | **[EliteMining](https://github.com/Viper-Dude/EliteMining)** | 采矿伴侣——实时会话追踪+61,000+预载热点位置 |
-| **[EDHM UI](https://github.com/BlueMystical/EDHM_UI)** | 自定义 HUD 元素颜色 |
 
 ## BGS与势力工具
 

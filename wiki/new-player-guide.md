@@ -119,6 +119,8 @@ type: entity
 | **EDOMH** | Odyssey 材料追踪——套装/武器改装、工程师解锁与材料需求 | https://edomh.nl |
 | **SRV Survey** | 地表探索叠加层——有机体扫描、经纬度导航、Guardian 遗迹 | https://github.com/njthomson/SrvSurvey |
 
+> 语音播报（EDDI）、HUD 改色（EDHM UI）、行星坐标导航（EDISON）等可选工具见 [[tools-and-resources]]。
+
 ## 社区目标 (Community Goals)
 
 Community Goals (CG) 是全体玩家合作的游戏级事件——**每周四开始**，持续一周。这是新手赚取**首晚大额信用币**最可靠的途径。
