@@ -220,13 +220,15 @@ Lynx Highliner（0 Cr Standard 预构舰，142T）→ Type-6 Transporter（首�
 | 组织 | 服务 |
 |------|------|
 | [SCCN](https://sccn.space/) | 系统殖民承包商 |
-| [F.R.E.I.G.H.T.](https://discord.gg/freight) | 货运服务 |
+| [F.R.E.I.G.H.T.](https://discord.gg/freight) | 货运服务（Discord） |
 | [Operation Ida](https://www.operationida.com/) | 大规模建设 |
-| PTN (Pilots Trade Network) | 交易网络（CTN/Colonial Trade Network 未经验证，可能为PTN之误） |
+| [PTN](https://pilotstradenetwork.com/) | 交易网络；货运/承包订单主要在其 [Discord](https://discord.gg/ptn) 频道发布（CTN/Colonial Trade Network 未经验证，可能为PTN之误） |
+
+> **找单渠道**：玩家雇佣运殖民建材的订单主要来自 PTN 等组织的 **Discord 频道**，不是普通游戏内任务板；先加入组织 Discord 再看货运/承包频道。国内社区则多用 QQ/微信群。
 
 ### 国内社区
-- 各大精英危险QQ/微信群
-- 普遍利润率: **100,000-200,000 Cr/吨**（基于实际贴吧数据，随供需波动）
+- 各大精英危险QQ/微信群；玩家雇佣订单也常见于 PTN 等组织的 Discord（[PTN Discord](https://discord.gg/ptn)）
+- 普遍利润率：常见 **20,000–100,000 Cr/吨**，按距离浮动；**上限最多约 100,000 Cr/吨**（旧记录写 10万–20万，但用户更正 20万 到不了）
 - 装满一艘航母需准备**24-48亿**利润预算
 
 ## 相关页面
