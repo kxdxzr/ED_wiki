@@ -5,6 +5,43 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] rank-terminology | 统一「飞行员等级 / 海军军衔」术语
+
+**操作类型**: 术语统一
+
+**修改文件**:
+- `wiki/ranks.md` — 标题改为“飞行员等级与海军军衔”；新增术语说明（Pilots Federation Rank = 飞行员等级；Naval Rank = 海军军衔）；正文统一用“等级”指六类飞行员等级，海军部分保留“军衔”；修正列表段落空行。
+- `wiki/exploration.md` — 探索军衔→探索等级；表头、Elite 解锁与进度表述同步。
+- `wiki/exobiology.md` — 探索军衔→外星生物学等级；表头、升衔、阈值与版本历史同步。
+- `wiki/powerplay.md` — 势力军衔→势力等级；初始任务、门槛表、奖励包与路线建议同步。
+- `wiki/squadrons.md` — CQC/PF/NPC Crew/贸易/战斗相关“军衔”→等级；中队内部五级军衔保留；申请信息改为“最高飞行员等级”。
+- `wiki/permits.md`、`wiki/new-player-guide.md`、`wiki/missions.md`、`wiki/operations.md`、`wiki/bounty-hunting.md`、`wiki/crime-and-punishment.md`、`wiki/anarchy-factions.md`、`wiki/lore.md`、`wiki/alien-species.md`、`wiki/galaxy.md`、`wiki/index.md` — 按同一规则替换；海军军衔与“无军衔要求”等表述保留。
+
+**备注**: 规则：单独说“军衔”指联邦/帝国海军；Combat/Trade/Explorer/CQC/Mercenary/Exobiologist 及 Elite 称“等级”。`log.md` 历史记录不改写。`wiki/ranks.md` 的改动为会话中已有的用户编辑，本次一并纳入提交。
+
+## [2026-11-26] planet-atmosphere-landing | 补全行星档案、大气与可着陆条件
+
+**操作类型**: 机制补全与数据统计
+
+**修改文件**:
+- `wiki/celestial-bodies.md` — 新增“行星档案字段（System Map）”：质量/半径/重力/温度/气压/火山/轨道/自转/轴倾角/固体成分/大气/地表材料及单位；新增“大气与可着陆条件”：0.1 atm 硬上限、Odyssey/Advanced Planetary Approach Suite 条件、可着陆天体类型限制、大气前缀命名（Thin/Hot thin/Hot/Thick/Hot thick）、可着陆稀薄大气的抽样占比/气压/成分/常见天体、`-rich` 标签不代表主成分、大气对天空颜色与生物的影响；修正 Tenuous atmosphere 与 Landable 两行。
+- `wiki/index.md` — 更新 celestial-bodies 摘要。
+- `wiki/ship-operations.md` — 行星登陆节链接可着陆条件。
+- `wiki/exploration.md` — 相关页面链接行星大气节。
+
+**数据**: Spansh `bodies/search` 2026-11-26 抽样（9,500 可着陆 + 9,500 不可着陆）；可着陆带大气 825 个（8.7%），气压 0.001–0.0987 atm；类型以 HMC 375 / Rocky 330 / Icy 112 / Rocky Ice 8 为主；Thin CO2 37.3%、SO2 27.9%、NH3 15.2%。示例成分来自 EDSM Sol（Earth/Venus/Titan）。大气颜色参考 Élite Dangereuse。占比只代表抽样，不是全银河生成率。
+
+## [2026-11-26] multi-limpet-details | 补全多用途无人机控制器功能与属性
+
+**操作类型**: 机制补全
+
+**修改文件**:
+- `wiki/modules-optional.md` — Multi Limpet Controller 节新增“功能矩阵”（Mining/Operations/Rescue/Xeno/Universal 各自支持功能与在飞上限）、“工作机制”（射击组选功能、单架单功能、所有功能共享在飞上限、启动 6 s、不可工程改造）、“选型建议”（T11 Mk II、Universal、Operations、Xeno、纯采矿）；补表注（EDSY 2026-10-21、Mk II 仅 T11）。
+- `wiki/modules-optional.md` — “机制补充”的 Limpet Controller 条目同步“每次发射前选功能、共享在飞上限”。
+- `wiki/abbreviations.md` — Anaconda 条目补 Anna/Ann 别名。
+
+**备注**: 多用途控制器在普通舾装以 credits 出售，不需要 Tech Broker 解锁；表中 `—` 表示该列不适用于该功能或数据未提供。
+
 ## [2026-11-24] crew-and-fighters | 补全组队、共乘、NPC 船员与舰载机
 
 **操作类型**: 机制补全与数据修正

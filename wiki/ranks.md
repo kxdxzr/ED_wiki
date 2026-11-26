@@ -3,11 +3,13 @@ tags: [entity, ranks, progression, navy, pilots-federation]
 type: entity
 ---
 
-# 军衔 (Ranks)
+# 飞行员等级与海军军衔 (Ranks)
 
-## 概述
+术语：**Pilots Federation Rank = 飞行员等级；Naval Rank = 海军军衔**。单独说「军衔」指联邦或帝国海军；战斗、贸易等类别及 Elite 属于飞行员等级。
 
-Elite Dangerous 的军衔由 **Pilots Federation（飞行员联邦）** 统一管理，所有独立飞行员都是其持证成员。军衔通过完成对应活动积累，共 **6 类**：
+## 飞行员等级
+
+**Pilots Federation（飞行员联邦）** 管理飞行员等级。所有独立飞行员都是其持证成员，通过相应活动提升等级，共 **6 类**：
 
 - **Combat（战斗）**
 - **Trade（贸易）**
@@ -16,11 +18,12 @@ Elite Dangerous 的军衔由 **Pilots Federation（飞行员联邦）** 统一�
 - **Mercenary（佣兵）**
 - **Exobiologist（外星生物学）**
 
-军衔本身不会下降；死亡后军衔也会保留（见 [[new-player-guide]] 的 Rebuy 规则）。高军衔可解锁：
+飞行员等级不会下降，死亡后也会保留（见 [[new-player-guide]] 的 Rebuy 规则）。提升飞行员等级可解锁：
 
 - 船体/套装贴花与套装外观
 - 星系许可（Permit）
-- 海军专属飞船与任务
+
+海军专属飞船与任务属于下文的海军军衔系统。
 
 > Pilots Federation 还运营 **Rescue Rangers**：飞行员重伤或失去飞船时，由其免费回收并送入 Redeployment。
 
@@ -35,7 +38,7 @@ Elite Dangerous 的军衔由 **Pilots Federation（飞行员联邦）** 统一�
 
 > 也就是说，想进 Jameson Memorial 买船，只需要任意一类 Elite，不必 Triple Elite。
 
-## 六类军衔对照
+## 六类飞行员等级对照
 
 | 级 | Combat | Trade | Explorer | CQC | Mercenary | Exobiologist |
 |----|--------|-------|----------|-----|-----------|--------------|
@@ -58,14 +61,14 @@ Elite Dangerous 的军衔由 **Pilots Federation（飞行员联邦）** 统一�
 
 | 类别 | 如何积累 | 关键门槛 |
 |------|----------|----------|
-| **Combat** | 击毁飞船和 Skimmer 获得经验；目标军衔相对你越高，收益越大 | Mostly Harmless = 25 个 Harmless 击杀；Elite 总经验未公开 |
+| **Combat** | 击毁飞船和 Skimmer 获得经验；目标战斗等级相对你越高，收益越大 | Mostly Harmless = 25 个 Harmless 击杀；Elite 总经验未公开 |
 | **Trade** | 卖商品、走私、货运任务、批量客运的利润 | Elite 10 亿 Cr；Elite V 约 58 亿 Cr |
 | **Explorer** | 向 Universal Cartographics 出售星图数据；SRV、材料、VIP 客运也有帮助 | Elite 3.2 亿 Cr；Elite V 约 18.84 亿 Cr |
 | **CQC** | 在 CQC 比赛中获得经验 | Elite 368.5 万经验；Elite V 2,211 万 |
 | **Mercenary** | 地面战斗/潜入任务、击杀定居点人员、Frontline Solutions 战斗债券 | Elite 15.5 亿 Cr；Elite V 81.18 亿 Cr |
 | **Exobiologist** | 向 Vista Genomics 出售完整生物样本 | Elite 84.25 亿 Cr；Elite V 约 305.5 亿 Cr |
 
-> Combat 的经验值与目标军衔相关：Harmless 击杀 Elite 收益很大，Deadly 击杀低于 Expert 的目标则没有收益；因此低军衔飞行员挑战强敌升级更快。
+> Combat 的经验值与目标战斗等级相关：Harmless 击杀 Elite 收益很大，Deadly 击杀低于 Expert 的目标则没有收益；因此战斗等级较低的飞行员挑战强敌升级更快。
 
 ### Trade / Explorer / CQC 门槛
 
@@ -120,7 +123,7 @@ Elite Dangerous 的军衔由 **Pilots Federation（飞行员联邦）** 统一�
 
 ## CQC 竞技等级与 Prestige
 
-CQC 除了计入 Pilots Federation 的 CQC 军衔外，还有独立的竞技等级（1-50）：
+CQC 除了计入 Pilots Federation 的 CQC 等级外，还有独立的竞技等级（1-50）：
 
 - 达到 **50 级** 后可选择重置回 1 级，获得一层 **Prestige**
 - 第一次 Prestige 会获得 **CD-43 11917** 星系许可，其中的 **Attilius Orbital** 提供武器、模块和小/中型战斗船 **20-30% 折扣**
@@ -214,8 +217,8 @@ Fandom 列出的常见方式：
 - [[permits]] — 军衔、声望与许可星系的完整清单
 - [[engineering]] — 工程师邀请与解锁条件
 - [[odyssey]] — Mercenary/Exobiologist 的地面活动
-- [[operations]] — Merc Coins 与 Mercenary 军衔是两套独立进度
-- [[powerplay]] — 势力军衔（与 Pilots Federation 军衔不同）
+- [[operations]] — Merc Coins 与佣兵等级是两套独立进度
+- [[powerplay]] — 势力等级（独立于飞行员等级和海军军衔）
 - [[security]] — 犯罪与恶名度对进度的影响
 
 ## 来源

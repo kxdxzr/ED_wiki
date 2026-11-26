@@ -339,6 +339,8 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 ## Cargo Rack（icr）— 17 个变体
 
+**耐腐蚀货舱 / 抗腐蚀货架**（Corrosion Resistant Cargo Rack，EDSY 数据名称 Anti-Corrosion Cargo Rack）是一类特殊货架，用于安全运输 Thargoid Sensor、Probe 等腐蚀性货物；不是普通扩容货舱或工程蓝图。旧术语资料记载可通过科技经纪商限量获得，具体型号、获取条件与当前供应需以游戏内为准。下表是 EDSY 模块记录，并非购买渠道或当前库存证明。
+
 | 名称 | 级别 | 评级 | 价格 (Cr) | 容量 (t) |
 |------|------|------|------|------|
 | Cargo Rack (Cap: 2) | 1 | E | 1,000 | 2 |
@@ -594,7 +596,33 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 ## Multi Limpet Controller（imlc）— 11 个变体
 
-> **功能组合**：Mining = Collector + Prospector；Operations = Collector + Hatch Breaker + Recon；Rescue = Fuel Transfer + Hatch Breaker + Repair；Xeno = Decontamination + Repair + Research；Universal 覆盖全部八种。Mk II Mining 是 Type-11 Prospector 专属的强化采矿版（14 架无人机）。**所有多用途控制器都不能做工程改造**（没有 Lightweight / Reinforced / Shielded 选项）；只有 Collector / Prospector / Fuel Transfer / Hatch Breaker 四种基础控制器可改。
+> Odyssey Update 9（2021-12-09）加入 **Mining / Operations / Rescue / Universal / Xeno** 五个系列；Mk II Mining 是 Type-11 Prospector 的专属强化采矿版。多用途控制器在**普通舾装用 credits 出售**，不需要 Tech Broker 解锁；**全部不能工程改造**（没有 Lightweight / Reinforced / Shielded，只有 Collector / Prospector / Fuel Transfer / Hatch Breaker 四种基础控制器可改）。
+
+### 功能矩阵
+
+| 系列 | 支持的功能 | 同时活动上限 | 典型场景 |
+|------|------------|--------------|----------|
+| Mining | Collector + Prospector | C3：4；Mk II C5：14 | 采矿：一台模块同时补收集与勘探 |
+| Operations | Collector + Hatch Breaker + Recon | 4 | Odyssey 行动/据点：捡货、开舱、黑数据点 |
+| Rescue | Fuel Transfer + Hatch Breaker + Repair | 4 | 救援：输油、修船体、顺手开舱 |
+| Xeno | Decontamination + Repair + Research | 4 | AX：去污、修船体、取样本 |
+| Universal | 全部 8 种（上述所有功能） | 8 | 一槽通吃，但单项性能并非全部最强 |
+
+### 工作机制
+
+- **每次发射前选功能**：把模块绑到射击组后，可在射击组里切换或分别绑定它支持的 limpet 类型；**每架 limpet 只执行一种功能**，发射后不能中途改职。
+- **共享活动上限**：`最大无人机` 是该模块所有功能合计的在飞数量。例：Mk II Mining 的 14 架包含所有 Prospector；Operations 的 4 架由 Collector / Hatch Breaker / Recon 共用。
+- **共用一套飞行参数**：活动范围、寿命、速度由模块决定；维修容量、燃料传输量、破解时间等功能参数另列。表中 `—` 表示该列不适用于此功能或数据未提供。
+- **启动 6 秒**：所有多用途控制器的 boot time 均为 6 s；被击毁或断电后重新上电需要等待。
+- **不能改**：无工程改造；需要单项极限性能时仍应选专用控制器。
+
+### 选型建议
+
+- **T11 采矿**：Mk II Mining（5A，14 架，9,100 m）是专属槽位的默认答案；14 架要同时分给勘探与收集，不要全压收集。
+- **通用大型船**：Universal C7 A 一台覆盖 8 种功能，适合探索/救援/多角色船；维修容量 310（专用 C7 A Repair 为 450）、燃料 1 t、破解 5 s（比专用 C3 A 的 7 s 更快），用一槽换覆盖面。
+- **Odyssey 行动**：Operations C3 的 4 架共享，Collector / Hatch / Recon 要按任务阶段分配；C 级破解 16 s，B 级范围更大（3,100 m）但破解更慢（22 s）、寿命更短（420 s vs 510 s）。
+- **AX 支援**：Xeno 提供去污 + 维修 + 研究，维修容量 70；需要更强维修时带专用 Repair。
+- **纯采矿**：Mining C3 的 4 架与“C3 专用 Collector + C3 专用 Prospector”总数相同，但只占一个槽；代价是不能工程改造，活动范围/寿命也按模块固定。
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 多目标速度 (m/s) | 维修容量 | 燃料传输 (t) | 破解时间 (s) | 多用途类型 |
 |------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
@@ -609,6 +637,8 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Mk II Mining Multi-Limpet Controller | 5 | A | 2,332,800 | 64.0 | 1.40 | 14 | 9,100 | — | 200 | 176 | — | — | — | 采矿 |
 | Universal Multi-Limpet Controller | 7 | C | 4,000,000 | 125.0 | 0.80 | 8 | 6,500 | — | 500 | 60 | 310 | 1 | 8 | 通用 |
 | Universal Multi-Limpet Controller | 7 | A | 8,000,000 | 140.0 | 1.10 | 8 | 9,100 | — | 500 | 60 | 310 | 1 | 5 | 通用 |
+
+> 表中数值为 EDSY 2026-10-21 的 `imlc` 数据；所有型号启动时间 6 s、均无工程改造。Mk II Mining 的 `reserved` 槽位只允许 Type-11 Prospector，其他船不能安装。
 
 ## Passenger Cabin（ipc）— 23 个变体
 
@@ -703,7 +733,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 - **Meta-Alloy HRP**：只提供 caustic 抗性，不提供动能/热能/爆炸抗性，用于 Thargoid 武器或 Enzyme Missile 环境。
 - **Fuel Scoop**：只在 supercruise 中靠近可 scoop 的恒星时工作；scoop 率随级别/评级提高，同时受飞船散热能力限制。
 - **FSD Interdictor**：只能在 supercruise 使用；tether 最大时长 3–16 s（随 class/rating），有效距离 = 时长 × 速度；默认有效角度 50°。目标逃脱或遇到天体遮挡会中断。
-- **Limpet Controller**：class 决定同时控制的 limpet 数量，rating 影响控制距离与寿命；limpet 是占用货舱的消耗品，可在空间站补充或合成。工程改造只适用于 **Collector / Prospector / Fuel Transfer / Hatch Breaker** 四种基础控制器；Repair、Decontamination、Recon、Research 与所有 Multi（含 Universal、Mk II Mining）都没有改造选项。各类型功能见上文“无人机控制器功能总览”。
+- **Limpet Controller**：class 决定同时控制的 limpet 数量，rating 影响控制距离与寿命；limpet 是占用货舱的消耗品，可在空间站补充或合成。工程改造只适用于 **Collector / Prospector / Fuel Transfer / Hatch Breaker** 四种基础控制器；Repair、Decontamination、Recon、Research 与所有 Multi（含 Universal、Mk II Mining）都没有改造选项。多用途控制器每次发射前选功能，所有功能共享同一个在飞上限。各类型功能见上文“无人机控制器功能总览”与“Multi Limpet Controller”一节。
 - **Passenger Cabin**：Economy / Business / First / Luxury 四档；VIP 占整间客舱，普通乘客按座位；Luxury 只能装在 Dolphin、Orca、Beluga Liner；客舱不能装 Military 槽。
 - **Planetary Vehicle Hangar**：只提供车库，不包含 SRV；需在行星表面或 Surface Port 部署。
 - **Vessel Hangar**：仅部分舰船可装，搭载 SLF/SLV；被击落的舰载机可在战斗中自动补充（80 秒/架，受总补充次数限制），回站 Restock 以 1,030 Cr/架补满次数。

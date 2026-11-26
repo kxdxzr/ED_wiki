@@ -235,6 +235,8 @@ date: 2026-11-11
 
 | 简写 | 英文全称 | 含义 | 相关页面 |
 |------|----------|------|----------|
+| 耐腐蚀货舱 | Anti-Corrosion Cargo Rack | 又称抗腐蚀货架、Corrosion Resistant Cargo Rack，用于运输腐蚀性货物；不是扩容货舱。 | [[modules-optional]] |
+| 抗腐蚀货架 | Anti-Corrosion Cargo Rack | 又称耐腐蚀货舱、Corrosion Resistant Cargo Rack。 | [[modules-optional]] |
 | PP | Power Plant / PowerPlay | 两种含义：Power Plant 指发电厂，为飞船提供电力；武器的 **Power Draw（MW）** 是 PP 的功率负载。PowerPlay 指权力游戏，具体含义取决于语境。 | [[engineering]]、[[powerplay]]、[[modules-weapons]] |
 | PD | Power Distributor | 配电器，调节 SYS（护盾）、ENG（推进器）、WEP（武器）三个子系统间的电力分配并管理电容；武器的 **Distributor Draw** 消耗 WEP 电容（EDSY 按每发计，光束按每秒计），与 Power Draw（PP 的 MW 负载）是不同属性，不能混称或视为相同数值。 | [[engineering]]、[[ship-operations]]、[[modules-weapons]] |
 | DSS | Detailed Surface Scanner | 详细表面扫描仪，向行星/环带发射探针进行测绘，揭示生物信号、资源热点与地表兴趣点；探索/外生物学常用。 | [[ship-operations]]、[[mining]]、[[exobiology]] |
@@ -273,7 +275,7 @@ date: 2026-11-11
 | 简写 | 英文全称 | 含义 | 相关页面 |
 |------|----------|------|----------|
 | 可儿 | Federal Corvette | 联邦海军重型战斗船（中文名“联邦护卫舰”），需联邦海军军衔 **Rear Admiral** 解锁；社区简称“可儿”。 | [[ships]]、[[ranks]] |
-| 安娜 | Anaconda | Faulcon DeLacy 的大型多用途船（中文名“水蟒”），可兼顾战斗、贸易与探索；社区简称“安娜”。 | [[ships]] |
+| 安娜 / Anna / Ann | Anaconda | Faulcon DeLacy 的大型多用途船（中文名“水蟒”），可兼顾战斗、贸易与探索；社区简称“安娜”，英文社区常写 Anna/Ann。 | [[ships]] |
 | 卡特 | Imperial Cutter | 帝国重型多用途船（中文名“帝国切割者”），需帝国海军军衔 **Duke** 解锁；社区简称“卡特”。 | [[ships]]、[[ranks]] |
 | 卡卡鲸 | Beluga Liner | Saud Kruger 的大型客运船（中文名“白鲸”），可装 Luxury 客舱，主打观光与客运；社区昵称“卡卡鲸”。 | [[ships]]、[[missions]] |
 | 里海 | Caspian Explorer | 大型探索船，中子星跳跃距离比其他飞船远约 50%；社区昵称“里海”。 | [[ships]]、[[fsd-technology]] |
