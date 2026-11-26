@@ -32,7 +32,7 @@ type: entity
 | Type-7 Transporter    | T7   |  17,472,250 | 502T        | 大型廉价过渡；跳跃与容量平衡                             |
 | Type-8 Transporter    | T8   |  38,453,970 | 406T        | 中型大宗贸易首选；SCO 优化                               |
 | Type-9 Heavy          | T9   |  76,555,840 | 790T        | 大宗廉价过渡；无军衔、货舱大，攒够钱换 PC2               |
-| Anaconda              | 安娜 | 146,969,450 | 470T        | 长途大型运输；跳跃与火力平衡，可武装                     |
+| Anaconda              | 安娜 | 146,969,450 | 470T        | 大型多用途（长途运输常用）；跳跃与火力平衡，可武装   |
 | Caspian Explorer      | 里海 | 194,861,290 | 434T        | 长途大型运输；SCO 优化、出厂跳跃最远                     |
 | Panther Clipper Mk II | PC2  | 301,348,585 | 1,238T      | 终局殖民运输；货舱最大                                   |
 | Imperial Cutter       | 卡特 | 208,969,450 | 794T        | 不推荐作为运输目标：公爵门槛；容量不如 PC2，长途不如 Anaconda/里海 |
@@ -67,12 +67,14 @@ type: entity
 | Type-8 Transporter    | 406T        | 17.5 ly          | 中型大宗贸易；SCO 优化                           |
 | Python                | 294T        | 7.4 ly           | 中型多用途贸易                                   |
 | Type-9 Heavy          | 790T        | 6.7 ly           | 大宗廉价过渡；短途大宗                           |
-| Anaconda              | 470T        | 8.5 ly           | 长途大型贸易；可武装                             |
+| Anaconda              | 470T        | 8.5 ly           | 大型多用途（长途贸易常用）；可武装               |
 | Caspian Explorer      | 434T        | 20.8 ly          | 长途大型贸易；SCO 优化                           |
 | Panther Clipper Mk II | 1,238T      | 10.7 ly          | 终局大宗贸易；SCO 优化                           |
 | Imperial Cutter       | 794T        | 7.6 ly           | 不推荐作为运输目标；仍可作武装多用途             |
 
 > 表中跳跃为 EDSY 出厂配置满载（最大货舱）值，仅作横向参考；工程改造与 Guardian FSD Booster 会显著提高。升级顺序即上表自上而下：Lynx→T6→T7→T8→T9→PC2；跨多个补给点的长途航线优先 Anaconda 或里海——前者 470T、跳跃与火力平衡，后者 434T、出厂跳跃最高。Lynx 的 0 Cr 为预构舰价，不是船厂船体价（见上）。
+
+> **Anaconda 不是专用货船**：它是 Faulcon DeLacy 的大型多用途船，货舱、火力与跳跃都不错，因此常被拿来跑长途贸易；纯堆货量仍应选 T9 / PC2。
 
 ### 战斗船
 
