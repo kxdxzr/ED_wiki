@@ -41,7 +41,7 @@ date: 2026-11-12
 | Incendiary Rounds（燃烧弹） | 部分伤害转为热能；连发间隔 +5.3%、热负荷 +200%、动能占比 10%、热能占比 90% | Burst Interval（连发间隔） +5.26%；Thermal Load（热负荷） +200%；Kinetic Damage（动能伤害占比） 设为 10%；Thermal Damage（热能伤害占比） 设为 90% | 5× Heat Conduction Wiring、5× Phosphorus、5× Sulphur、3× Phase Alloys | 破片炮、多管炮；采矿/磨蚀工具为预改造变体 |
 | Inertial Impact（惯性冲击） | 伤害 +50%、动能/热能占比各 50%、散射 +3° | Damage（伤害） +50%；Kinetic Damage（动能伤害占比） 设为 50%；Thermal Damage（热能伤害占比） 设为 50%；Jitter（散射角） +3° | 5× Flawed Focus Crystals、5× Distorted Shield Cycle Recordings、5× Atypical Disrupted Wake Echoes | 爆裂激光 |
 | Ion Disruption（离子干扰） | 命中后目标推进器强制重启，期间无法加速/机动，也无法启动 FSD | — | 5× Sulphur、5× Phosphorus、3× Chemical Distillery、3× Electrochemical Arrays | 地雷 |
-| Mass Lock Munition（质量锁定弹药） | 命中后一段时间内大幅降低目标 FSD 充能速度（质量锁定），延缓其超巡逃逸 | — | 5× Mechanical Equipment、3× High Density Composites、3× Aberrant Shield Pattern Analysis | 鱼雷 |
+| Mass Lock Munition（质量锁定弹药） | 鱼雷挂架实验效果，命中后一段时间内大幅降低目标 FSD 充能速度、延缓超巡逃逸；**不同于靠同级/更重船体产生的普通 Mass Lock** | — | 5× Mechanical Equipment、3× High Density Composites、3× Aberrant Shield Pattern Analysis | 鱼雷 |
 | Multi-Servos（多伺服） | 功耗 +5%、连发间隔 -2.9% | Power Draw（功耗） +5%；Burst Interval（连发间隔） -2.91% | 5× Mechanical Scrap、4× Focus Crystals、2× Conductive Polymers、2× Configurable Components | 爆裂激光、加农炮、破片炮、导弹、多管炮、等离子加速器、脉冲激光、磁轨炮 |
 | Overload Munitions（过载弹药） | 热能/爆炸伤害占比各 50% | Thermal Damage（热能伤害占比） 设为 50%；Explosive Damage（爆炸伤害占比） 设为 50% | 5× Filament Composites、4× Tagged Encryption Codes、2× Aberrant Shield Pattern Analysis、3× Germanium | 地雷、导弹 |
 | Oversized（超大化） | 功耗 +5%、伤害 +3% | Power Draw（功耗） +5%；Damage（伤害） +3% | 5× Mechanical Scrap、3× Mechanical Components、1× Ruthenium | 全部常规武器 |
@@ -94,7 +94,7 @@ EDSY 的文字说明通常只有一句，上表已把可确认的触发条件、
 ### 推进与 FSD
 
 - **Drag Munitions（拖拽弹药）**：不是直接扣速度，而是让目标 ENG 分配器的额外推力失效（例如 4 PIP 引擎不生效），持续数秒。
-- **Mass Lock Munition / FSD Interrupt / Shift-Lock Canister / Ion Disruption**：分别造成 FSD 充能减速、FSD 强制重启、区域 FSD 重启、推进器重启；推进器重启期间目标也无法启动 FSD。FSD 重启类效果主要用于阻止目标逃脱，不造成额外伤害。
+- **Mass Lock Munition / FSD Interrupt / Shift-Lock Canister / Ion Disruption**：分别造成 FSD 充能减速、FSD 强制重启、**地雷爆炸范围内 FSD 重启**、推进器重启（Ion Disruption 用在地雷上，推进器重启期间目标也无法启动 FSD）。FSD 重启类效果主要用于阻止目标逃脱，不造成额外伤害。
 
 ### 友军、弹药与燃料消耗
 
