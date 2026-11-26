@@ -13,7 +13,7 @@ type: log
 - `wiki/pvp.md` — 用户规则补“禁用追踪导弹（Seeker / Pack-Hound）”；新增“PvP 逃生基础”（Cerberus 指南：投降、4 PIP SYS/2 ENG、boost 规避、Plot Next System、高跳离开）；新增“阻止逃脱的手段与应对（PvP 视角）”表（质量锁、质量锁定弹药、FSD Interrupt/FSDI、Shift-Lock/Ion Disruption、FSD Interdictor）。
 - `wiki/ship-operations.md` — “推荐按键绑定”新增“PvP / 逃生专用绑定”表（Plot Next System、高跳分离、Submit、Boost、FA、Chaff/Heat Sink/ECM/SCB、Silent Running）。
 
-**备注**: 反逃脱机制的数值细节已存在于 [[supercruise-hyperspace]]、[[engineering-experimental]]、[[modules-weapons]]、[[ship-operations]]，PvP 页只保留应对要点并链接过去，避免重复。术语按用户口径统一：超空间跃迁（Hyperspace，原“高跳”）、超巡（Supercruise，原“低跳”）；ECM 在玩家 PvP 中很少使用，主要靠 **boost + 侧推** 规避与重启后跃迁；进入 Open 要做好随时被拦截的准备。Chaff 只干扰万向/炮塔锁定，不能干扰导弹；Heat Sink 只在导弹发射前投放可打断热锁定，发射后无效；质量锁由同级/更重船体造成，Mass Lock Munition 是鱼雷实验效果；Shift-Lock Canister / Ion Disruption 是地雷效果。
+**备注**: 反逃脱机制的数值细节已存在于 [[supercruise-hyperspace]]、[[engineering-experimental]]、[[modules-weapons]]、[[ship-operations]]，PvP 页只保留应对要点并链接过去，避免重复。术语按用户口径统一：超空间跃迁（Hyperspace，原“高跳”）、超巡（Supercruise，原“低跳”）；ECM 在玩家 PvP 中很少使用，主要靠 **boost + 侧推** 规避与重启后跃迁；进入 Open 要做好随时被拦截的准备，且一切逃脱的基础是船况（护盾/船体完整度/模块损伤）、配置与 rebuy 都提前备好。Chaff 只干扰万向/炮塔锁定，不能干扰导弹；Heat Sink 只在导弹发射前投放可打断热锁定，发射后无效；质量锁由同级/更重船体造成，Mass Lock Munition 是鱼雷实验效果；Shift-Lock Canister / Ion Disruption 是地雷效果。
 
 ## [2026-11-26] laser-mining-sites | 补全激光采矿找点知识
 
