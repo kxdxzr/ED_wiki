@@ -69,6 +69,16 @@ type: entity
 | **[Odyssey Materials Helper (EDOMH)](https://github.com/jixxed/ed-odyssey-materials-helper)**（[官网](https://edomh.nl)） | 读取 Journal 实时追踪 Odyssey+Horizons 材料——套装/武器改装需求、工程师解锁、蓝图/任务/定居点掉落；支持配装模拟、航母订单与库存、EDSY wishlist 导入、数据终端 overlay |
 | **[EDEngineer](https://github.com/msarilar/EDEngineer)**（已归档） | 追踪飞船材料/数据/货物——工程升级管理 |
 
+## 战斗与任务工具
+
+| 工具 | 用途 |
+|:---|:---|
+| **[OD Elite Tracker](https://github.com/WarmedxMints/ODEliteTracker)** | 战斗/任务追踪——Pirate Massacre、贸易任务、殖民仓库进度、BGS、Powerplay、采矿会话与航母。是 **ODMissionStacker / Massacre Stack Manager** 的继任者（旧项目 2025-10-23 归档） |
+| **[EDTools PvE](https://edtools.cc/pve)** | 查询只向单一目标星系发布海盗 Massacre 任务的源星系，按参考星系与半径筛选，规划叠任务 |
+| **[I.N.T.R.A.](https://iniv.space/intra/)**（[EDCodex](https://edcodex.info/?m=tools&entry=571)） | 赏金猎人任务/目标星系配对——按有用派系数、超巡距离、CNB/RES 与 Powerplay 效果排序；含 EDMC 插件与赏金统计 |
+
+> Massacre 叠任务的机制（击杀优先计入最早接受的任务）见 [[missions#暗杀与屠杀]]；猎场与赏金见 [[bounty-hunting]]。
+
 ## 视觉、HUD 与 VR
 
 | 工具 | 用途 |

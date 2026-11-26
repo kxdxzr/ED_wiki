@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] od-elite-tracker | 新增战斗/任务工具与 Massacre 叠任务入口
+
+**操作类型**: 工具条目补充
+
+**修改文件**:
+- `wiki/tools-and-resources.md` — 新增“战斗与任务工具”节：OD Elite Tracker、EDTools PvE、I.N.T.R.A.；注明 ODMissionStacker / Massacre Stack Manager 已由 OD Elite Tracker 取代（旧仓库 2025-10-23 归档），并链接 Massacre 机制与赏金页。
+- `wiki/bounty-hunting.md` — “叠加 Massacre 任务”条目补充 EDTools PvE / I.N.T.R.A. 找任务源与 OD Elite Tracker 追踪进度，链接工具页。
+
+**备注**: ODMissionStacker 仓库 README 明确 discontinued，继任者为 OD Elite Tracker（追踪 Pirate Massacre、贸易任务、殖民仓库、BGS、Powerplay、采矿与航母）。EDTools PvE 为 CMDR VicTic 的网页工具（v0.06，2026-02-04）；I.N.T.R.A. 由 INIV 维护，含 EDMC Agent 与赏金统计。
+
 ## [2026-11-26] tools-edison-eddi-edhm | 补全 EDISON、EDDI 与 EDHM UI 条目
 
 **操作类型**: 工具条目修正
