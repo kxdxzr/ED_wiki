@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] source-gap-followup | 补全来源指南遗留缺口
+
+**操作类型**: 来源对照补全
+
+**修改文件**:
+- `wiki/tools-and-resources.md` — Inara 节新增账号配置步骤：注册/链接 Frontier 账号/导入数据、四项隐私设为仅中队成员可见（航行日志/任务日志/战斗日志/当前位置）、生成 API 密钥并在 EDMC 中配置、秘密行动暂停上报。
+- `wiki/new-player-guide.md` — 游戏模式改为表格并补 BGS/Powerplay 社区规范（开放模式优先、PG/Solo 影响外交）；新增“快速赚取信用币（社区口径）”表（AX、外星生物学、团队采矿任务、高利润贸易、铂金激光采矿）与 rebuy 第一法则。
+- `wiki/colonization.md` — FAQ 补 4 问：拆除视图查确切设施类型、好星系槽位数、运输任务生成时机、理论最大人口。
+- `wiki/index.md` — 更新 new-player-guide 摘要。
+
+**备注**: 对照 [[source-ed-bgs-guide]] 与 [[source-ed-colonization-guide]] 的遗留缺口；赚钱数值为 2024 版指南社区口径，仅作量级参考。
+
 ## [2026-11-26] unlockables-index | 新建解锁装备总表
 
 **操作类型**: 解锁物品补全与新页面
