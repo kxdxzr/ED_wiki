@@ -62,6 +62,8 @@ type: entity
 
 ## PvP 逃生基础
 
+> **进入 Open 就要做好随时被人拦截的准备**：不要假设自己是安全的；把逃生键位、rebuy 和高跳目标提前准备好。
+
 > 摘自 Cerberus Syndicate《NEW PIRATE INITIATIVE GUIDE TO PVP & PVE》：被拦截且处于劣势时的标准逃生流程。机制见 [[supercruise-hyperspace]]、[[ship-operations]]。
 
 **事前准备**：
@@ -74,7 +76,7 @@ type: entity
 
 1. **投降**：油门归零（Submit），缩短 FSD 冷却时间。
 2. **配电**：4 PIP 给 SYS、2 PIP 给 ENG——护盾强度约 ×2.5，同时保留推进器 boost。
-3. **规避**：持续 boost，做 180° 转向或不规则机动；用横向推进躲部分火力，尤其是会让你进冷却、无法重启 FSD 的 FSD Reboot 导弹。
+3. **规避（核心手段：boost + 侧推）**：持续 boost 并做 180° 转向或不规则机动；同时用**横向推进（侧推）**横向平移躲开部分火力，尤其是会让你进冷却、无法重启 FSD 的 FSD Reboot 导弹。
 4. **锁目标**：按 Plot Next System in Route 锁定超空间跃迁目的地。
 5. **超空间跃迁**：FSD 就绪后对准目标星系按 Hyperspace 超空间跃迁离开；若对方可能追尾流，**落地后立刻再超空间跃迁一次**。
 6. **修复**：到最近的星系或舰队航母修船。
@@ -89,7 +91,7 @@ type: entity
 |------|---------------|------|
 | 质量锁（Mass Lock） | 由**同级或更重船体**造成（MLF 相当或更高），拖慢超巡（Supercruise）充能；超空间跃迁免疫 | 直接超空间跃迁（Submit 缩冷却）或 boost 脱离范围 |
 | Mass Lock Munition（鱼雷挂架实验效果） | 命中后延缓 FSD 充能，**不是**靠船体质量产生的质量锁 | 超空间跃迁或拉开距离，不在超巡里硬充 |
-| FSD Interrupt / FSDI 导弹 | 强制 FSD 重启，短时间无法跃迁 | **实战中 ECM 很少有人用**；主要靠 boost / 横向推进躲弹，重启期间 4 PIP SYS 保盾，恢复后立即超空间跃迁（ECM 理论上可对抗 FSD 重启导弹，但不是主流做法） |
+| FSD Interrupt / FSDI 导弹 | 强制 FSD 重启，短时间无法跃迁 | **实战中 ECM 很少有人用**；主要靠 **boost + 侧推** 躲弹，重启期间 4 PIP SYS 保盾，恢复后立即超空间跃迁（ECM 理论上可对抗 FSD 重启导弹，但不是主流做法） |
 | Shift-Lock Canister / Ion Disruption | **地雷**实验效果：Shift-Lock 让爆炸范围内所有 FSD 重启；Ion Disruption 让目标推进器重启（期间也无法启动 FSD） | 避开雷区、别穿过地雷；被命中后扛过重启，推进器恢复即 boost + 超空间跃迁 |
 | FSD Interdictor | 把目标从超巡拉出 | 超空间跃迁免疫；被拉出后 Submit + 超空间跃迁 |
 

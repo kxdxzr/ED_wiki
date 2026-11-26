@@ -567,6 +567,7 @@ type: entity
 | Hyperspace（与 Supercruise 分离） | 单独键 | 超空间跃迁逃生；默认 `J` 混用两者会误事 |
 | 0% 油门 / Submit | `X` | 投降，缩短 FSD 冷却 |
 | Boost | 单独键 | 逃生时持续 boost 规避；配合 4 PIP SYS / 2 PIP ENG |
+| 横向推进 / 侧推（Lateral Thrust） | 单独顺手键（默认多在方向键区域） | **躲避攻击的核心手段**：boost + 侧推横向平移，让对方预瞄落空；见 [[pvp]] |
 | FA Toggle | `Z` | FA-OFF 漂移/规避 |
 | Chaff / Heat Sink / Shield Cell Bank | 各自独立顺手键 | Chaff 干扰**万向/炮塔武器锁定**（对导弹无效）；Heat Sink 降温，且在导弹**发射前**投放可打断热锁定（发射后无效）；SCB 回盾 |
 | ECM | 可选 | 玩家 PvP 中很少用；AX 对抗 Scythe 的 FSD 重启导弹时才常见（见 [[anti-xeno]]） |
