@@ -114,7 +114,7 @@ type: entity
 - **Chaff Launcher**：干扰万向/炮塔的锁定，对固定武器无效；多台会轮流发射以延长覆盖；目标可在干扰结束后重新锁定。
 - **ECM**：按住蓄力可把作用范围扩大到 3 km；能打断 Seeker、Torpedo 与 Hatch Breaker limpet。Seeker 直接失效，Torpedo 短暂失控后重新锁定；10 s 冷却；Thargoid caustic missile 不受影响。
 - **Point Defence**：2.5 km 内自动拦截导弹、鱼雷、地雷与 Hatch Breaker limpet，只有视线内有效；每夹 4 组三连发，散布较大，远距离精度低。
-- **Heat Sink Launcher**：每台 3 发，瞬间排热；部署中的 heatsink 还会给 WEP 电容 +2.0 MJ/s（可叠加），常用于 SCB 或持续激光输出。
+- **Heat Sink Launcher**：每台 3 发，瞬间排热；部署中的 heatsink 还会给 WEP 电容 +2.0 MJ/s（可叠加），常用于 SCB 或持续激光输出。**对热追踪导弹**：在对方完成锁定并发射前及时投放，可降低自身热信号/用抛出的散热片诱骗，打断锁定；**导弹一旦发射，再投放散热片无效**。
 - **Xeno Scanner**：只能在**常规空间**对 Thargoid 目标使用；500 m / 10 s；Enhanced 版 2,000 m；扫描后高亮 Interceptor 的心脏，便于瞄准。
 - **Pulse Wave Xeno Scanner**：结合 Pulse Wave Analyser 与 Xeno Scanner，用于定位 Titan 的 limpet 采样点、sub-surface storage chamber 与人类生命信号；不装备也能锁定 Titan 的热排气口。
 - **Shutdown Field Neutraliser**：提前充能，在 Thargoid Interceptor 的 shutdown field 命中时保护飞船；没有工程改造选项。
