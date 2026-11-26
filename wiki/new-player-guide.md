@@ -116,6 +116,8 @@ type: entity
 | **Spansh** | 贸易路线规划、殖民搭桥规划、"财富之路"探索路线 | https://spansh.co.uk |
 | **Coriolis / EDSY** | 飞船配置模拟器 | https://coriolis.io / https://edsy.org |
 | **Elite Observatory** | 探索辅助(含外星生物学识别插件) | https://github.com/Xjph/ObservatoryCore |
+| **EDOMH** | Odyssey 材料追踪——套装/武器改装、工程师解锁与材料需求 | https://edomh.nl |
+| **SRV Survey** | 地表探索叠加层——有机体扫描、经纬度导航、Guardian 遗迹 | https://github.com/njthomson/SrvSurvey |
 
 ## 社区目标 (Community Goals)
 
