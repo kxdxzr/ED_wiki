@@ -10,9 +10,11 @@ type: log
 **操作类型**: 来源对照补全
 
 **修改文件**:
-- `wiki/tools-and-resources.md` — Inara 节新增账号配置步骤：注册/链接 Frontier 账号/导入数据、四项隐私设为仅中队成员可见（航行日志/任务日志/战斗日志/当前位置）、生成 API 密钥并在 EDMC 中配置、秘密行动暂停上报。
-- `wiki/new-player-guide.md` — 游戏模式改为表格并补 BGS/Powerplay 社区规范（开放模式优先、PG/Solo 影响外交）；新增“快速赚取信用币（社区口径）”表（AX、外星生物学、团队采矿任务、高利润贸易、铂金激光采矿）与 rebuy 第一法则。
+- `wiki/tools-and-resources.md` — Inara 节新增账号配置步骤：注册/链接 Frontier 账号/导入数据、四项隐私设为仅中队成员可见（航行日志/任务日志/战斗日志/当前位置）、生成 API 密钥并在 EDMC 中配置、秘密行动暂停上报；承包商与货运社区补 [PTN Discord](https://discord.gg/ptn) 接单渠道，报价改为常见 **2万–10万 Cr/吨**、**上限最多 10万**（用户更正旧 10万–20万 的 20万上限到不了）。
+- `wiki/new-player-guide.md` — 游戏模式改为表格；社区规范按用户 2026-11-26 更正：旧指南“多数团体要求 Open”已过时，现在基本无人强制完全 Open（至少其所在中队不要求），以所在团体规则为准；新增“快速赚取信用币（社区口径）”表（AX、外星生物学、团队采矿任务、承接玩家雇佣运殖民建材、高利润贸易、T11 铂金激光采矿）与 rebuy 第一法则。
 - `wiki/colonization.md` — FAQ 补 4 问：拆除视图查确切设施类型、好星系槽位数、运输任务生成时机、理论最大人口。
+- `wiki/trade-optimization.md` — 外网/国内承包商社区补 PTN Discord 接单渠道与 2万–10万 Cr/吨（上限 10万）报价。
+- `wiki/mining.md`、`wiki/ships.md` — 按用户口径清理过时 Python 采矿推荐：T11 为现役最佳，Python 仅为预算/廉价选择。
 - `wiki/index.md` — 更新 new-player-guide 摘要。
 
 **备注**: 对照 [[source-ed-bgs-guide]] 与 [[source-ed-colonization-guide]] 的遗留缺口；赚钱数值为 2024 版指南社区口径，仅作量级参考。

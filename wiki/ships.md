@@ -16,7 +16,7 @@ type: entity
 | 1    | **Sidewinder**                   | 0 (初始)          | 教程、数据快递     | 熟悉基础操作                                       |
 | 2    | **Cobra Mk III**                 | ~5M (D级挖矿配置) | 核心爆破采矿       | 首个"像样的飞船"；一次好矿即回本                   |
 | 3    | **Asp Explorer**                 | ~6.6M (基础)      | 激光采矿/探索/通勤 | 两次核心矿石即可购入；首个多用途平台               |
-| 4    | **Python**                       | ~57M              | 中停机坪万能船     | 经典核心采矿船+全能BGS任务船                       |
+| 4    | **Python**                       | ~57M              | 中停机坪万能船     | 预算型采矿/多用途船；T11 出现后不再是采矿首选，仍是全能 BGS 任务船 |
 | 5    | **Anaconda / Cutter / Corvette** | 146M+             | 终局大型船         | 需军衔(Cutter=帝国公爵, Corvette=联邦Rear Admiral) |
 
 > 核心采矿在小型船中即可高效运行(Adder→Cobra→Asp)，之后可直接升级 Type-11 Prospector；激光采矿在 Asp 以上开始有利可图。贸易推荐 **Lynx Highliner（0 Cr 预构舰，142T）→ Type-6→Type-7→Type-8→Type-9（廉价过渡）→Panther Clipper Mk II（终局）**；长途运输选 Anaconda 或 Caspian Explorer（里海）。探索推荐 Cobra→AspX→Krait Phantom→Mandalay(最远跳跃)。参见 [[mining]]、[[engineering]]、[[fsd-technology]]、[[factions#海军军衔 (Naval Rank)]]。
