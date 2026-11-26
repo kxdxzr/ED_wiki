@@ -306,7 +306,7 @@ type: entity
 | Thargoid Technology Samples | 39,930 | — | A bio-mechanical canister containing Thargoid technological samples. This material plays a part in the construction of Thargoid structures and ships. | 一个装有塔族技术样本的生物机械容器。这种材料常用于塔族建筑和飞船的建造中。 |
 | Time Capsule | 4,201 | 生产：Salvage | These canisters are of historical interest and highly collectable although sometimes the contents have turned to dust with age. | 这些储藏罐具有历史价值和极高的收藏意义，尽管有时其中物品会因年代久远而化为尘埃。 |
 | Titan Deep Tissue Sample | 496,635 | — | — | 从塔族泰坦采集的高品质生物机械组织样本，含有难以使用研究无人机获取的材料。 |
-| Titan Drive Component | 339,264 | — | A component of a large Thargoid propulsion drive found in the wreckage of a Titan. | 在泰坦残骸中发现的大型 Thargoid 推进驱动器部件。 |
+| Titan Drive Component | 339,264 | — | A component of a large Thargoid propulsion drive found in the wreckage of a Titan. | 在泰坦残骸中发现的大型 Thargoid 推进驱动器部件；腐蚀性货物，需耐腐蚀货架，用于人类科技经纪商兑换预改造 SCO FSD（PESCO，见 [[fsd-technology]]）。 |
 | Titan Maw Deep Tissue Sample | 607,825 | — | A high-quality tissue sample taken from the cavernous, maw-like feature of a Thargoid Titan. This material is less frequently obtained by research limpets. | 从塔族泰坦洞穴般的巨口状结构中采集的高品质生物机械组织样本，含有难以使用研究无人机获取的材料。 |
 | Titan Maw Partial Tissue Sample | 271,074 | — | A low-quality tissue sample taken from the cavernous, maw-like feature of a Thargoid Titan. This sample is mostly comprised of dense surface material. | 从塔族泰坦洞穴般的巨口状结构中采集的低品质生物机械组织样本，该样本主要由致密的表层物质构成。 |
 | Titan Maw Tissue Sample | 405,824 | — | A typical sample of bio-mechanical tissue taken from a Thargoid Titan maw. | 从塔族泰坦巨口中采集的常规生物机械组织样本。 |

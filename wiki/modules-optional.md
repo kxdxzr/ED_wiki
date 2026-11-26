@@ -339,7 +339,9 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 ## Cargo Rack（icr）— 17 个变体
 
-**耐腐蚀货舱 / 抗腐蚀货架**（Corrosion Resistant Cargo Rack，EDSY 数据名称 Anti-Corrosion Cargo Rack）是一类特殊货架，用于安全运输 Thargoid Sensor、Probe 等腐蚀性货物；不是普通扩容货舱或工程蓝图。旧术语资料记载可通过科技经纪商限量获得，具体型号、获取条件与当前供应需以游戏内为准。下表是 EDSY 模块记录，并非购买渠道或当前库存证明。
+### 耐腐蚀货舱 / 抗腐蚀货架
+
+**耐腐蚀货舱 / 抗腐蚀货架**（Corrosion Resistant Cargo Rack，EDSY 数据名称 Anti-Corrosion Cargo Rack）是一类特殊货架，用于安全运输 Thargoid Sensor、Probe、Titan Drive Component 等腐蚀性货物；不是普通扩容货舱或工程蓝图。旧术语资料记载可通过科技经纪商限量获得，具体型号、获取条件与当前供应需以游戏内为准。下表是 EDSY 模块记录，并非购买渠道或当前库存证明。
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 容量 (t) |
 |------|------|------|------|------|

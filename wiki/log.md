@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] pesco-tdc | 补全预改造 SCO FSD 与 Titan Drive Component
+
+**操作类型**: 解锁物品补全
+
+**修改文件**:
+- `wiki/fsd-technology.md` — 新增“V1 预改造 SCO FSD（PESCO）”：Class 2A–7A 各自的科技经纪商材料表（TDC、Datamined Wake Exceptions、Tellurium、Electrochemical Arrays、Chemical Processors、Propulsion Elements）、内置 G5 Increased Range + Faster Boot 且可再加 Mass Manager、非 SCO 5A 预改说明；新增 TDC 获取与风险（Titan 残骸打捞、腐蚀性货物、耐腐蚀货架、Caustic Sink/Collector）。
+- `wiki/modules-optional.md` — Cargo Rack 节新增“耐腐蚀货舱 / 抗腐蚀货架”三级标题，并补 TDC 示例。
+- `wiki/materials.md` — Propulsion Elements 用途补 PESCO FSD（每级 4–12 个）与 Titan 残骸来源。
+- `wiki/commodities.md` — TDC 中文描述补 PESCO 用途与腐蚀性风险。
+- `wiki/abbreviations.md` — 新增 PESCO、TDC 两个简写。
+- `wiki/index.md` — 更新 fsd-technology 摘要。
+
+**数据来源**: INARA Technology Broker（2026-11-26），各级预改造 SCO FSD 材料清单；Fandom Titan Drive Component 与社区口径（TDC 仅出自死亡 Titan 残骸、腐蚀性伤害）。PESCO 航程优势随船而异，不写固定数值。
+
 ## [2026-11-26] permit-reasons | 补充区域许可要求与不可获得原因
 
 **操作类型**: 机制补全

@@ -244,6 +244,8 @@ date: 2026-11-11
 | MRP | Module Reinforcement Package | 模组强化包，给模组提供减伤；多个 MRP 可以一定程度上叠加，每个吸收一部分模块伤害，剩余伤害才传递给模块或下一个 MRP。 | [[engineering]] |
 | HRP | Hull Reinforcement Package | 船壳强化包，增加船壳血量和抗性。 | [[engineering]] |
 | FSD | Frame Shift Drive | 时空系切换引擎，第五代超光速引擎，融合超巡航（系内）与超空间跳跃（跨星系）两种模式；平时也直接指这个核心内部模块。 | [[fsd-technology]]、[[engineering]]、[[modules-core]] |
+| PESCO | Pre-Engineered SCO Frame Shift Drive (V1) | 人类科技经纪商用 Titan Drive Component 等材料兑换的预改造 SCO FSD；自带 G5 Increased Range + Faster Boot，可再加 Mass Manager，同级跳跃最远。 | [[fsd-technology]]、[[engineering]] |
+| TDC | Titan Drive Component | 死亡 Titan 残骸打捞的腐蚀性商品，用于兑换 PESCO FSD；需耐腐蚀货架。 | [[commodities]]、[[fsd-technology]]、[[alien-sites]] |
 | FSDB | Frame Shift Drive Booster | 守护者装备，提供额外固定数值的 FSD 跳跃距离加成。 | [[fsd-technology]]、[[engineering]] |
 | AFM | Auto Field-Maintenance Unit | 用于在不停靠的情况下维修模组，常用于探索船与甲抗船。 | [[engineering]]、[[fleet-carriers]] |
 | 推子 | Thrusters | 给飞船提供推力，影响速度、机动性和转向。 | [[ships]]、[[ship-operations]] |
