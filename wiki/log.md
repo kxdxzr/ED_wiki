@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] anaconda-multirole | 明确 Anaconda 为大型多用途船
+
+**操作类型**: 定位修正
+
+**修改文件**:
+- `wiki/ships.md` — 货船升级表与贸易船表中 Anaconda 的定位由“长途大型运输/贸易”改为“大型多用途（长途运输/贸易常用）”；贸易船表后新增说明：Anaconda 是大型多用途船，不是专用货船，纯堆货量应选 T9 / PC2。
+- `wiki/trade-optimization.md` — 运输船选择第 6 条同步为“大型多用途船，长途运输常用”。
+- `wiki/index.md` — ships 摘要注明 Anaconda 为大型多用途船。
+- `wiki/abbreviations.md` — Anaconda 条目补“不是专用货船”。
+
+**备注**: 官方描述为 versatile，可运货也可战斗；放在货船/贸易表中仅因为它常被用于长途运输，不代表船型分类是货船。
+
 ## [2026-11-26] rank-terminology | 统一「飞行员等级 / 海军军衔」术语
 
 **操作类型**: 术语统一

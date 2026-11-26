@@ -20,7 +20,7 @@ type: concept
 3. **Type-7 Transporter**（~17M，502T）— 大型廉价过渡，容量跳跃平衡
 4. **Type-8 Transporter**（~38M，406T）— 中型船首选，SCO 优化
 5. **Type-9 Heavy**（~77M，790T）— 大宗廉价过渡，无军衔要求，攒够钱换 PC2
-6. **Anaconda**（~147M，470T）— 长途运输，跳跃与火力平衡、可武装
+6. **Anaconda**（~147M，470T）— 大型多用途船，长途运输常用；跳跃与火力平衡、可武装
 7. **Caspian Explorer（里海）**（~195M，434T）— 长途运输，SCO 优化、出厂跳跃最远
 8. **Panther Clipper Mk II**（~301M，1,238T）— 终局殖民运输，SCO 优化
 
