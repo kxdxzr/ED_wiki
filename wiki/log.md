@@ -13,7 +13,7 @@ type: log
 - `wiki/ships.md` — 全量 49 艘的“机动评分”改为 5 项加权：`0.35×俯仰/50 + 0.25×滚转/120 + 0.10×偏航/33 + 0.10×极速/320 + 0.20×boost覆盖率`；三轴合计 70% 主导（俯仰 > 滚转 > 偏航），极速 10%、boost 20%。**boost 覆盖率改用 EDSY `boostint`（充能间隔）倒数归一化**（最短 4 s 记满分），使 **Kestrel Mk II（隼）93 分排第一**，Cobra Mk V 92、Eagle 91。49 行分数全部重算。
 - `wiki/log.md` — 记录公式。
 
-**备注**: “隼”指 **Kestrel Mk II**，不是 Eagle；原始数据来自 `raw/ship/_index.json`（EDSY 2026-10-21）。
+**备注**: “隼”指 **Kestrel Mk II**，不是 Eagle；原始数据来自 `raw/ship/_index.json`（EDSY 2026-10-21）。boost 覆盖率使用 stock PD 的 `boostint`；换最大 A 级 PD 可把 ENG 充能率提高约 1.45–1.54 倍，但受船体最大 PD 槽位级别限制，评分是 stock 基线而非改装上限。
 
 ## [2026-11-26] stale-info-screening | 制定过时信息筛查方法
 
