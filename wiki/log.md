@@ -20,7 +20,7 @@ type: log
 **操作类型**: 新页面与机制补充
 
 **修改文件**:
-- `wiki/pvp.md` — **新建**：区分 Open 随机 PvP 与双方约定的切磋；整理社区约架常见规则（禁 Drag / 奶光、配装与场地约定、不攻击旁观者等），明确只适用于约架双方而非游戏强制规则。
+- `wiki/pvp.md` — **新建**：区分 Open 随机 PvP 与双方约定的切磋；整理社区约架常见规则（禁 Drag / 奶光、不能倒车、配装与场地约定），并补 Cerberus / PVP Hub 的 Fight Rules（禁高级弹药、禁 combat log、禁治疗/SLF、高跳不回场、默认中型船等）与推荐约定、通用礼仪。
 - `wiki/new-player-guide.md` — 游戏模式节链接约架规则，并说明切磋与 Open 随机 PvP 不同。
 - `wiki/index.md` — 新增 pvp 摘要。
 
