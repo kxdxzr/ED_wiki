@@ -251,22 +251,50 @@ date: 2026-11-20
 | **Haz RES** | 极高 | 很高 | **无** | 无安保——20km内产出翻倍。出港后让海盗扫描你（空仓=安全）再开始采矿 |
 | **热点重叠区** | 不定 | **最高** | 不定 | 2-3个 Platinum 热点重叠=最佳收益 |
 
-### 激光采矿最佳地点
+### 激光采矿找点与效率（社区口径）
 
-使用 DSS（详细表面扫描仪）扫描行星环寻找 **Platinum 热点**。推荐重叠 2-3 个 Platinum 热点。
+> 激光铂金是目前主流采矿玩法，但效率**高度依赖选点**：同样的船，在错误环里或单热点里可能只有正确重叠点的几分之一收益。以下为 SiriusCorp《Laser Mining Guide – Platinum Meta》（2026-01）与社区口径；数据会随版本/市场变化。
 
-| 星系 | 位置 | 特点 |
-|------|------|------|
-| **Omicron Capricorni B** | B1 Ring A | 稳定推荐 (~130ly from Sol) |
-| **Algol** | Metallic ring | 壮丽景观 |
-| **Macua** | Metallic ring + Haz RES | RES 20km 内碎片产出翻倍 |
-| **LHS 3388** | Haz RES/hotspot 组合 | 同上 |
+**1. 矿种与环类型（最容易踩的坑）**
 
-> 出售: 用 **Inara.cz** 找购买 Platinum 250k-300k+ Cr/吨的空间站。不要一次供应超过站需求量的 10%（避免价格暴跌）。**Osmium** 常在 Platinum 旁边一起挖到——保留供给派系任务（~360k Cr/吨）。**Gold/Silver/Palladium/Painite** 同样有价值。
+- **Platinum 只能从 Metallic（金属）环激光开采**；Metal-rich（富金属）环里即使显示 Platinum 热点，也只能出核心矿，不能激光采。别看到 “Hotspot” 就下矿。
+- 若天体有两个环，**靠内的 Ring A 才是 Metallic**（Ring 命名由内向外 A/B/C）。
+- 激光采矿矿种：Platinum ⭐、Painite、Osmium（常与 Pt 伴生）；LTD 已被重削，不推荐。核心矿另见 [[mining#采矿方式]]。
+
+**2. 热点与重叠**
+
+- 用 **DSS** 探测行星环，寻找 **Platinum 热点**；**2–3 个热点重叠**是收益最高的点，重叠虽被削弱但仍明显优于单热点。
+- 找最近重叠用 **Miner's Tool**（https://edtools.cc/miner）；社区汇总的知名重叠：
+  - **Omicron Capricorni B** B1 Ring A（2× Pt 重叠，约 130 ly from Sol，有社区映射）
+  - **Col 285 Sector KM-V d2-106** Planet 5 Ring A（2× Pt 重叠）
+  - **Hyades Sector DB-X d1-112** Planet 2 Ring A（Pt/Painite 重叠）、**HIP 100449** Planet 5 Ring A（Pt/Painite）
+  - **GCRV 1568** AB1 Ring A（2× Painite）
+- 进入重叠区时往黄/橙圈叠加处下环；看不到圈时按 waypoint 中间下，或重登客户端。下降别太快，避免紧急制动损伤。
+
+**3. RES 与海盗**
+
+- **Haz RES 20 km 内产出翻倍**但无安保；Low / Medium / High RES 有安保巡逻、产出依次提高。
+- 进环后先等约 **2 分钟**让 NPC 海盗 scan 你，扫完不会再刷；若 5 分钟无人则可开工。空仓时扫描通常安全。
+- **不要为多装货拆护盾**；意外一次就可能损失数小时收益。
+
+**4. 装备细节**
+
+- **Prospector 必须 A 级**：等级越高，单块岩石出的碎片越多；**Multi Limpet Controller 不要当 Prospector 用**（C 级会显著减少碎片），只拿它当 collector 可以。
+- **T11 专属**：Mining Volley Repeater 自带额外碎片，不要再装普通采矿激光；瞄准避免打碎碎片或打到自己，也不建议带战斗机/武器。
+- 把搜集的碎片加入 Ignore 列表，避免精炼槽被不想要的矿堵住。
+
+**5. 卖点与航行**
+
+- 市场是动态的：用 **Inara** 查 Platinum，以当前星系为参考，筛卖价与停机坪；**只选 1 小时内更新**的站，老数据往往需求已被别人吃满。
+- 站需求至少是你货量的 **4 倍**，否则触发 Bulk Tax 压低单价；也可卖给本星系正在收购的**舰队航母**（价略低但省路）。
+- 在矿点附近站存一份 **Fuel Scoop + FSD Booster**，卖货航程把 Collector 控制器换下来。
+- 常见卖价约 **250k–300k+ Cr/吨**；Osmium 常与 Pt 一起挖到（约 360k Cr/吨），Gold/Silver/Palladium/Painite 也有价值。一次别供应超过站需求 10%。
+
+> 更高阶的效率来自 **Mapped Mining（映射采矿）**：记住高产小行星的精确位置形成固定开采序列（见下节）。
 
 ### Mapped Mining（映射采矿）
 
-最高效率——提前记忆高产小行星的精确位置形成开采序列，跳过找矿探测时间。检查社区 YouTube 获取 Haz RES/hotspot 重叠区的当前映射路线。
+最高效率——提前记忆高产小行星的精确位置形成开采序列，跳过找矿探测时间。社区映射路线见 r/EliteMiners 的汇总帖；常见映射点如 Omicron Capricorni B B1 Ring A。映射会随版本/热点调整失效，出发前核对最近更新。
 
 ## 相关页面
 
