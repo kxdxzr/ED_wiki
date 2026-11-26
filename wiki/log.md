@@ -20,7 +20,7 @@ type: log
 **操作类型**: 新页面与机制补充
 
 **修改文件**:
-- `wiki/pvp.md` — **新建**：区分 Open 随机 PvP 与双方约定的切磋；明确下列规则均为**参考规则、实际由双方自行商议**；补开场流程（双方间隔约 10 km 对冲、交错后开战）、禁 Drag / 奶光、不能倒车、配装与场地约定，并补 Cerberus / PVP Hub 的 Fight Rules（禁高级弹药、禁 combat log、禁治疗/SLF、高跳不回场、默认中型船等）与推荐约定、通用礼仪。
+- `wiki/pvp.md` — **新建**：区分 Open 随机 PvP 与双方约定的切磋；明确下列规则均为**参考规则、实际由双方自行商议**；补开场流程（双方间隔约 10 km 对冲、交错后开战、关闭犯罪/通缉报警避免安保介入）、禁 Drag / 奶光、不能倒车、配装与场地约定，并补 Cerberus / PVP Hub 的 Fight Rules（禁高级弹药、禁 combat log、禁治疗/SLF、高跳不回场、默认中型船等）与推荐约定、通用礼仪。
 - `wiki/new-player-guide.md` — 游戏模式节链接约架规则，并说明切磋与 Open 随机 PvP 不同。
 - `wiki/index.md` — 新增 pvp 摘要。
 
