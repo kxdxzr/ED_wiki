@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] tools-edison-eddi-edhm | 补全 EDISON、EDDI 与 EDHM UI 条目
+
+**操作类型**: 工具条目修正
+
+**修改文件**:
+- `wiki/tools-and-resources.md` — EDISON 补 EDCodex 链接与完整用途（读取 Journal 坐标/朝向/高度、轨道与地表 waypoint 航线、语音与 overlay、坐标表导入；标注 Horizons 时代 v5.1）；EDDI 补事件语音、TTS/人格脚本、VoiceAttack 2、材料/货舱/任务/航母监控与 EDDN/EDSM/Inara 上报；EDHM UI 补内置 EDHM、社区主题、Horizons/Odyssey 兼容与按元素调色；删除“轻型/配套工具”中重复的 EDHM UI 行。
+- `wiki/new-player-guide.md` — 工具表后加注：EDDI、EDHM UI、EDISON 等可选工具见 [[tools-and-resources]]。
+
+**备注**: 三个工具此前均已在 `tools-and-resources.md` 入库，本次只补描述与入口说明。EDISON 依据 EDCodex 条目（v5.1，2019-01-08，Horizons 时代）；EDDI 依据 GitHub README（5.x 需 VoiceAttack 2）；EDHM UI 依据其 GitHub README（内置 EDHM、社区主题、Horizons/Odyssey）。
+
 ## [2026-11-26] common-tools-edomh-srvsurvey | 补强 EDOMH 与 SRV Survey 条目
 
 **操作类型**: 工具条目修正与入口补充
