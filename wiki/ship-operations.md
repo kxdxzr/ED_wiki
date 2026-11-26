@@ -568,7 +568,7 @@ type: entity
 | 0% 油门 / Submit | `X` | 投降，缩短 FSD 冷却 |
 | Boost | 单独键 | 逃生时持续 boost 规避；配合 4 PIP SYS / 2 PIP ENG |
 | FA Toggle | `Z` | FA-OFF 漂移/规避 |
-| Chaff / Heat Sink / Shield Cell Bank | 各自独立顺手键 | Chaff 干扰**万向/炮塔武器锁定**（对导弹无效）；Heat Sink 降温；SCB 回盾 |
+| Chaff / Heat Sink / Shield Cell Bank | 各自独立顺手键 | Chaff 干扰**万向/炮塔武器锁定**（对导弹无效）；Heat Sink 降温，且在导弹**发射前**投放可打断热锁定（发射后无效）；SCB 回盾 |
 | ECM | 可选 | 玩家 PvP 中很少用；AX 对抗 Scythe 的 FSD 重启导弹时才常见（见 [[anti-xeno]]） |
 | Silent Running | 单独键 | 降低热信号，但注意热量管理（约架中常被禁用，见 [[pvp]]） |
 
