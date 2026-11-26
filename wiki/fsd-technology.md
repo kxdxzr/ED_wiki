@@ -119,6 +119,7 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，社�
 ## 相关页面
 
 - [[engineering]] — FSD工程改造详解
+- [[unlockables]] — 解锁装备总表（PESCO 与其他科技经纪商装备）
 - [[ship-operations]] — FSD操作、超巡航/超空间跳跃
 - [[ships]] — 各船型的FSD数据与SCO优化状态
 - [[security]] — High Wake/Low Wake 在PvP逃生中的应用

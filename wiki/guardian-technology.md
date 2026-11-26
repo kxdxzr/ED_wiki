@@ -167,4 +167,5 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 - [[alien-species]] — Guardian Constructs、Sentinel 与外星生物分类
 - [[anti-xeno]] — Thargoid 变体、AX 武器与 Titan 战法
 - [[engineering]] — 工程改造与 Guardian 模块解锁
+- [[unlockables]] — 解锁装备总表（人类科技经纪商、Powerplay、CG 等渠道）
 - [[materials]] — Guardian 材料、Sentinel 掉落与编码材料

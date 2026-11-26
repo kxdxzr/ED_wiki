@@ -683,6 +683,8 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 - [[ship-operations]] — FSD改造对跳跃距离和操作效率的影响
 - [[odyssey]] — 地面套装与武器的工程改造
 - [[new-player-guide]] — 新手入门路径（含材料与工程入门）
+- [[guardian-technology]] — 守护者模块/武器/舰载机解锁
+- [[unlockables]] — 解锁装备总表（科技经纪商、Powerplay、CG 等材料与条件）
 - [[tools-and-resources]] — 用于查询工程师需求和材料的工具
 
 ## 来源
