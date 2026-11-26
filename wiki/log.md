@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] pvp-duel-rules | 新建 PvP 与约架页
+
+**操作类型**: 新页面与机制补充
+
+**修改文件**:
+- `wiki/pvp.md` — **新建**：区分 Open 随机 PvP 与双方约定的切磋；整理社区约架常见规则（禁 Drag / 奶光、配装与场地约定、不攻击旁观者等），明确只适用于约架双方而非游戏强制规则。
+- `wiki/new-player-guide.md` — 游戏模式节链接约架规则，并说明切磋与 Open 随机 PvP 不同。
+- `wiki/index.md` — 新增 pvp 摘要。
+
+**备注**: 规则来自用户 2026-11-26 口径（“切磋约架不能用 drag、奶光”），不同组织具体规则不同；“奶光”按 [[engineering-experimental]] 中的 Regeneration / Concordant Sequence（仅对 Wing 友军生效）解释。
+
 ## [2026-11-26] source-gap-followup | 补全来源指南遗留缺口
 
 **操作类型**: 来源对照补全
