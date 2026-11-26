@@ -38,6 +38,7 @@ type: entity
 | Ross 128 | Social Ross 128 Coalition | **Ensign**（7 级） | Warren Prison Mine | 10.94 |
 | Exbeur | Workers of Exbeur Democrats | **Lieutenant**（8 级） | — | 56.07 |
 | Hors | Clan of Hors | **Post Commander**（10 级） | Clan of Hors、Brightlight Training 总部 | 57.06 |
+| HIP 54530 | Silver Legal Group | 与派系 Allied 后接邀请任务（Malchiodi Plant / Ts'ao Tach 的 Grasp of Unity） | 游戏内仍可能显示“no permits are currently issued”；实际可通过邀请任务取得；FSD Injection 材料齐全的绿色星系 | 130.98 |
 
 ## 帝国军衔许可
 
@@ -99,6 +100,20 @@ Bleia 1–5、Bovomit、Col 70 Sector、Col 97 Sector、Col 121 Sector、Cone Se
 
 > 这些“Unknown Permit”多为叙事占位或早期内容预留；Col 70、Cone Sector 等区域的封锁与后续剧情/活动安排有关。不要相信“某处能买到 Unknown Permit”的传言。
 
+## 为什么拿不到许可
+
+| 情况 | 例子 | 说明 |
+|------|------|------|
+| 只有 Unknown Permit，未公开发放渠道 | Bleia 1–5、Praei 1–6、Bovomit、Col 97/121、Dryman、Froadik、Hyponia、IC 4673、M41、NGC 1647/2286/3603、Sidgoir 等区域；Alpha Hydri、Polaris、Ross 354 等星系 | 没有发放派系或邀请任务，与派系声望/军衔无关；多为早期区域划分或剧情内容预留 |
+| 剧情/事件封锁 | Col 70 Sector、Cone Sector、Regor Sector、Horsehead Dark Region、NGC 2264 Sector | 官方未公布解锁条件。Col 70 与 Salome / Premonition 剧情相关（社区口径），Cone Sector 与 3304 年 Gnosis 事件相关；其余多被认为与 Thargoid / Guardian 叙事预留有关 |
+| 设计上永不发放 | 4 Sextantis | Frontier 表示“永远不会发放许可”，无任务、无活动渠道 |
+| 限时 / 绝版 | 部分 CG / 活动许可 | 活动结束即停发，错过只能等官方复刻 |
+| 版本限制 | HIP 54530 | 邀请任务可在 Malchiodi Plant（Horizons）或 Ts'ao Tach 的 Grasp of Unity（Odyssey）接取；旧版有切回 Horizons 后许可被撤销的记录，以当前游戏内为准 |
+| 新手区一次性 | Pilots' Federation District | 取得任意 Pilots Federation 等级并在区外站点停靠后永久撤销，无法再次进入 |
+| 已默认开放 | HIP 22460 | Proteus Wave 事件后所有指挥官默认持有，不再需要扫描信标 |
+
+> 除 4 Sextantis 的“永不发放”外，其余“为什么”多为官方未公开 + 社区推测，不等于官方确认。
+
 ## 地方天体许可
 
 以下**行星/卫星**本身被许可锁定，在系统图中显示为**红色半圆**（普通可着陆天体是蓝色）。许可条件多数未公开：
@@ -117,7 +132,7 @@ Bleia 1–5、Bovomit、Col 70 Sector、Col 97 Sector、Col 121 Sector、Cone Se
 ## 注意事项
 
 - **舰队航母不能进入任何许可锁定星系**，即使船主持有许可。
-- **HIP 54530** 的邀请任务只在 **Odyssey** 中可用；取得许可后切回 Horizons 会**撤销**许可。
+- **HIP 54530**：游戏内文案仍称“no permits are currently issued”，实际可找 Silver Legal Group 接邀请任务；旧版有切回 Horizons 后许可被撤销的记录（见“为什么拿不到许可”表）。
 - **4 Sextantis** 的邀请任务按 Frontier 说法“永远不会发放许可”，属于设计上不可进入的星系。
 - 部分许可通过 **CG/限时活动**发放，可能绝版；错过后只能等复刻。
 - 许可星系内的折扣/工程师/科技代理商可能随 BGS 或更新变化，出发前用 Inara/EDSM 核对。
