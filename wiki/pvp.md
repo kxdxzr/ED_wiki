@@ -87,10 +87,10 @@ type: entity
 
 | 手段 | 对 PvP 的影响 | 应对 |
 |------|---------------|------|
-| 质量锁（Mass Lock） | 拖慢低跳充能；超空间跃迁免疫 | 直接超空间跃迁（Submit 缩冷却）或 boost 脱离范围 |
-| 质量锁定弹药 | 延缓 FSD 充能 | 超空间跃迁或拉开距离，不在低跳里硬充 |
+| 质量锁（Mass Lock） | 由**同级或更重船体**造成（MLF 相当或更高），拖慢超巡（Supercruise）充能；超空间跃迁免疫 | 直接超空间跃迁（Submit 缩冷却）或 boost 脱离范围 |
+| Mass Lock Munition（鱼雷挂架实验效果） | 命中后延缓 FSD 充能，**不是**靠船体质量产生的质量锁 | 超空间跃迁或拉开距离，不在超巡里硬充 |
 | FSD Interrupt / FSDI 导弹 | 强制 FSD 重启，短时间无法跃迁 | **实战中 ECM 很少有人用**；主要靠 boost / 横向推进躲弹，重启期间 4 PIP SYS 保盾，恢复后立即超空间跃迁（ECM 理论上可对抗 FSD 重启导弹，但不是主流做法） |
-| Shift-Lock / Ion Disruption | 区域 FSD 重启 / 推进器重启 | 脱离影响区域、扛过重启后超空间跃迁 |
+| Shift-Lock Canister / Ion Disruption | **地雷**实验效果：Shift-Lock 让爆炸范围内所有 FSD 重启；Ion Disruption 让目标推进器重启（期间也无法启动 FSD） | 避开雷区、别穿过地雷；被命中后扛过重启，推进器恢复即 boost + 超空间跃迁 |
 | FSD Interdictor | 把目标从超巡拉出 | 超空间跃迁免疫；被拉出后 Submit + 超空间跃迁 |
 
 > 约架中是否允许这些手段应按上方“参考规则”事先商议。
