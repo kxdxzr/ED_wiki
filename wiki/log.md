@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] unlockables-index | 新建解锁装备总表
+
+**操作类型**: 解锁物品补全与新页面
+
+**修改文件**:
+- `wiki/unlockables.md` — **新建**：人类科技经纪商解锁装备总表（Sirius AX Missile Rack、Azimuth Enhanced AX Multi-cannon、Bobblehead、Corrosion Resistant Cargo Rack、Engineered DSS V1、Enzyme Missile Rack、Engineered FSD 5A、PESCO FSD、Sirius Heat Sink Launcher、Meta Alloy HRP、Modified Mining Laser、Remote Release Flechette、Engineered Seeker Missile Rack、Shock Cannon）及逐级材料；守护者/Powerplay/军衔/CG/红币渠道索引。
+- `wiki/index.md` — 新增 unlockables 摘要。
+- `wiki/engineering.md`、`wiki/guardian-technology.md`、`wiki/fsd-technology.md` — 相关页面链接新总表。
+
+**备注**: 此前 Sirius AX Missile Rack、Azimuth 强化 AX 多管炮、Bobblehead、Modified Mining Laser、Engineered Seeker Missile Rack、Sirius Heat Sink 的名称与解锁材料均未入库；本次以 INARA Technology Broker（2026-11-26）为准集中补齐。材料数量是解锁条件，不是库存证明。
+
 ## [2026-11-26] pesco-tdc | 补全预改造 SCO FSD 与 Titan Drive Component
 
 **操作类型**: 解锁物品补全
