@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] laser-mining-sites | 补全激光采矿找点知识
+
+**操作类型**: 机制补全
+
+**修改文件**:
+- `wiki/mining.md` — 原“激光采矿最佳地点”扩为“激光采矿找点与效率（社区口径）”：Metallic 环限制（Metal-rich 的 Pt 热点不能激光采、双环内侧 Ring A）、DSS 探热点与 2–3 重叠、Miner's Tool 与知名重叠表、Haz RES 20km 产出翻倍与海盗扫描等待、A 级 Prospector / Multi 控制器不可当 Prospector、T11 Volley Repeater 不加普通激光、卖点 Inara 时效与需求 ≥4×、附近存油勺/FSD Booster、社区映射采矿。
+- `wiki/index.md` — 更新 mining 摘要。
+
+**备注**: 依据 SiriusCorp《Laser Mining Guide – Platinum Meta》（2026-01）与社区口径；市场/热点数据会随版本变化，以实时工具为准。铂金激光收益估计 1亿–1.5亿 Cr/h 已写入 [[new-player-guide]]。
+
 ## [2026-11-26] pvp-duel-rules | 新建 PvP 与约架页
 
 **操作类型**: 新页面与机制补充
