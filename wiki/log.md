@@ -11,6 +11,8 @@ type: log
 
 **修改文件**:
 - `wiki/trade-optimization.md` — 承包商系统节残留的“中文社区 10万–20万 Cr/吨”改为常见 2万–10万、上限最多 10万；装满 24,000 t 成本同步改为 4.8亿–24亿。
+- `wiki/data-freshness.md` — **新建**：数据源时效表、已知过时/已修正清单、无日期断言的筛查与复核规则。
+- `wiki/index.md` — 新增 data-freshness 摘要。
 - `wiki/log.md` — 记录筛查方法与结果。
 
 **方法**（两步扫描，均排除 log / version-history / index / source-* 等历史页）：
