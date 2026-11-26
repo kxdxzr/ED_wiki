@@ -38,7 +38,7 @@ type: log
 **修改文件**:
 - `wiki/modules-optional.md` — Multi Limpet Controller 节新增“功能矩阵”（Mining/Operations/Rescue/Xeno/Universal 各自支持功能与在飞上限）、“工作机制”（射击组选功能、单架单功能、所有功能共享在飞上限、启动 6 s、不可工程改造）、“选型建议”（T11 Mk II、Universal、Operations、Xeno、纯采矿）；补表注（EDSY 2026-10-21、Mk II 仅 T11）。
 - `wiki/modules-optional.md` — “机制补充”的 Limpet Controller 条目同步“每次发射前选功能、共享在飞上限”。
-- `wiki/abbreviations.md` — Anaconda 条目补 Anna/Ann 别名。
+- `wiki/abbreviations.md` — Anaconda 条目补 Ana/Anna/Ann 别名。
 
 **备注**: 多用途控制器在普通舾装以 credits 出售，不需要 Tech Broker 解锁；表中 `—` 表示该列不适用于该功能或数据未提供。
 

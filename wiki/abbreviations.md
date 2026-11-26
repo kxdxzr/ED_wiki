@@ -275,7 +275,7 @@ date: 2026-11-11
 | 简写 | 英文全称 | 含义 | 相关页面 |
 |------|----------|------|----------|
 | 可儿 | Federal Corvette | 联邦海军重型战斗船（中文名“联邦护卫舰”），需联邦海军军衔 **Rear Admiral** 解锁；社区简称“可儿”。 | [[ships]]、[[ranks]] |
-| 安娜 / Anna / Ann | Anaconda | Faulcon DeLacy 的大型多用途船（中文名“水蟒”），可兼顾战斗、贸易与探索；社区简称“安娜”，英文社区常写 Anna/Ann。 | [[ships]] |
+| 安娜 / Ana / Anna / Ann | Anaconda | Faulcon DeLacy 的大型多用途船（中文名“水蟒”），可兼顾战斗、贸易与探索；社区简称“安娜”，英文社区常写 Ana/Anna/Ann。 | [[ships]] |
 | 卡特 | Imperial Cutter | 帝国重型多用途船（中文名“帝国切割者”），需帝国海军军衔 **Duke** 解锁；社区简称“卡特”。 | [[ships]]、[[ranks]] |
 | 卡卡鲸 | Beluga Liner | Saud Kruger 的大型客运船（中文名“白鲸”），可装 Luxury 客舱，主打观光与客运；社区昵称“卡卡鲸”。 | [[ships]]、[[missions]] |
 | 里海 | Caspian Explorer | 大型探索船，中子星跳跃距离比其他飞船远约 50%；社区昵称“里海”。 | [[ships]]、[[fsd-technology]] |
