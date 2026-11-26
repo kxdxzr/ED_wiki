@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] community-goals-page | 新建社区目标专页
+
+**操作类型**: 新页面
+
+**修改文件**:
+- `wiki/community-goals.md` — **新建**：CG 周期、SIGN UP 与 Transactions 追踪、五类目标与上交地点、贡献档位（Top 100%→Top 10）、个人/全球奖励、两周领取规则（信用币自动入账、其它奖励需到 CG 站领）、新手技巧。
+- `wiki/new-player-guide.md` — CG 简介节链接专页。
+- `wiki/index.md` — 新增 community-goals 摘要。
+
+**备注**: 依据 Fandom Community Goals（2026-11-26）与 [[new-player-guide]] 既有口径；非信用币奖励逾期是否失效以游戏内提示为准。
+
 ## [2026-11-26] pvp-evasion-controls | 补 PvP 逃生、反逃脱与控制绑定
 
 **操作类型**: 机制补充与去重

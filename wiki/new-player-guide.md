@@ -141,7 +141,7 @@ type: entity
 
 ## 社区目标 (Community Goals)
 
-Community Goals (CG) 是全体玩家合作的游戏级事件——**每周四开始**，持续一周。这是新手赚取**首晚大额信用币**最可靠的途径。
+Community Goals (CG) 是全体玩家合作的游戏级事件——**每周四开始**，持续一周。这是新手赚取**首晚大额信用币**最可靠的途径。完整规则见 [[community-goals]]。
 
 ### 如何参与
 
