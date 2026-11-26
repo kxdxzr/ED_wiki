@@ -5,6 +5,15 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] permit-reasons | 补充区域许可要求与不可获得原因
+
+**操作类型**: 机制补全
+
+**修改文件**:
+- `wiki/permits.md` — 联邦军衔许可表补 HIP 54530（Silver Legal Group，Allied 后邀请任务，距 Sol 130.98 ly）；新增“为什么拿不到许可”表：未公开 Unknown Permit、剧情/事件封锁（Col 70/Cone/Regor/Horsehead/NGC 2264）、4 Sextantis 永不发放、CG 限时绝版、HIP 54530 版本限制、新手区永久撤销、HIP 22460 默认开放；修正注意事项中 HIP 54530 的旧说法。
+
+**备注**: 剧情封锁原因除 4 Sextantis 外均为官方未公开，表内社区口径已明确标注，不作为官方确认。HIP 54530 邀请地点据 Fandom Permits/Federation 与 Frontier 论坛指南（Malchiodi Plant / Grasp of Unity）。
+
 ## [2026-11-26] server-maintenance | 补充服务器维护时间与时长
 
 **操作类型**: 机制补全
