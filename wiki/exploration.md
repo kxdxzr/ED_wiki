@@ -7,19 +7,19 @@ type: entity
 
 ## 概述
 
-探索是 Pilots Federation 认可的飞行员职业之一：驾驶舰船前往有人空间（Bubble）之外，扫描星系并出售星图数据赚取信用点与 Pilots Federation 军衔。核心工具链是**发现扫描器（Discovery Scanner）→ 全光谱星系扫描器（FSS）→ 详细地表扫描器（DSS）**，出售对象是 Universal Cartographics（空间站服务）或特定**舰队航母**的 Cartographics 服务。
+探索是 Pilots Federation 认可的飞行员职业之一：驾驶舰船前往有人空间（Bubble）之外，扫描星系并出售星图数据赚取信用点与 Pilots Federation 探索等级。核心工具链是**发现扫描器（Discovery Scanner）→ 全光谱星系扫描器（FSS）→ 详细地表扫描器（DSS）**，出售对象是 Universal Cartographics（空间站服务）或特定**舰队航母**的 Cartographics 服务。
 
-探索收入同时推进探索军衔、与地球化候选（[[colonization]]）、Codex 图鉴（[[galaxy]]）、外星生物学采样（[[exobiology]]，见该页）都有交叉。
+探索收入同时推进探索等级、与地球化候选（[[colonization]]）、Codex 图鉴（[[galaxy]]）、外星生物学采样（[[exobiology]]，见该页）都有交叉。
 
 [[galaxy-map]] · [[celestial-bodies]] · [[ranks]] · [[ships]] · [[fleet-carriers]] · [[odyssey]] · [[colonization]] · [[ship-operations]]
 
-## 探索军衔
+## 探索等级
 
-军衔按**出售星图数据的累计利润**计算（另计：远离 Sol 驾驶 SRV、发现新材料、完成 VIP 客运任务等也有少量进度）。以下利润阈值为社区统计估算，官方未公开精确数字。Elite I–V 威望等级为 Odyssey 时代新增（Horizons/Odyssey v4.0+ 客户端均可推进）。
+等级按**出售星图数据的累计利润**计算（另计：远离 Sol 驾驶 SRV、发现新材料、完成 VIP 客运任务等也有少量进度）。以下利润阈值为社区统计估算，官方未公开精确数字。Elite I–V 威望等级为 Odyssey 时代新增（Horizons/Odyssey v4.0+ 客户端均可推进）。
 
 > 来源：Fandom Explorer 页（2026-11-11 抓取）。
 
-| 军衔 | 累计利润要求 (Cr) |
+| 等级 | 累计利润要求 (Cr) |
 |------|------------------|
 | Aimless | 0 |
 | Mostly Aimless | 40,000 |
@@ -36,7 +36,7 @@ type: entity
 | Elite IV | 1,570,000,000 |
 | Elite V | 1,884,000,000 |
 
-每级附带专属舰船/套装贴花（Decal）。探索 Elite 军衔解锁 Shinrarta Dezhra 许可（与全职业 Elite 共享，见 [[ranks]]）。
+每级附带专属舰船/套装贴花（Decal）。探索 Elite 等级解锁 Shinrarta Dezhra 许可（与全职业 Elite 共享，见 [[ranks]]）。
 
 ## 扫描工具链（Analysis Mode）
 
@@ -142,7 +142,8 @@ Beyond 3.3 起探索工具统一在**分析模式**（Analysis Mode）下工作�
 
 ## 与其他系统的关系
 
-- **VIP 客运任务**：完成 VIP 观光任务计入探索军衔进度（见 [[missions]]）。
+- **VIP 客运任务**：完成 VIP 观光任务计入探索等级进度（见 [[missions]]）。
+- **行星与大气**：行星档案字段、大气类型/成分与可着陆条件见 [[celestial-bodies#大气与可着陆条件]]。
 - **地球化候选**：探索发现的 Terraforming Candidate 星系是殖民扩张的目标池（见 [[colonization]]、[[colonization-planning]]）。
 - **外星生物学**：Odyssey 的太空生物采样出售给 Vista Genomics，独立于 Universal Cartographics（见 [[exobiology]]）。
 - **探索船推荐**：见 [[ships]]（探索船分类与 SCO 优化船）。

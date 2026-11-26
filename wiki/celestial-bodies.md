@@ -163,12 +163,94 @@ Journal 文档还列有 `Exotic`、`Nebula`、`Rogue Planet`、`Stellar Remnant 
 | Moon / Natural satellite | 卫星 | 绕行星运行；无/稀薄大气时通常可着陆、可首足，扫描价值按自身类型计算 |
 | Binary planet | 双行星 | 质心位于两颗行星之外时，两者都算行星 |
 | Tidally locked | 潮汐锁定 | 自转周期与公转同步，一面永昼一面永夜；稀有特征 |
-| Tenuous atmosphere | 稀薄大气 | 约 0.01–0.10 atm；需 **Advanced Planetary Approach Suite** 才能降落 |
-| Landable | 可着陆 | 无大气或稀薄大气天体；首次踏足获得 First Footfall |
+| Tenuous atmosphere | 稀薄大气 | 约 0.001–0.099 atm（游戏内显示 Thin / Hot thin）；仅 Odyssey 可降落，需 **Advanced Planetary Approach Suite**（Odyssey 下新购船默认自带） |
+| Landable | 可着陆 | 限 Rocky / HMC / Icy / Rocky Ice（及无大气 Metal-rich）；无大气或 ≤0.1 atm 稀薄大气；首次踏足获得 First Footfall |
 | Terraforming Candidate | 地球化候选 | 位于宜居带、可被改造；殖民选系的重要目标池 |
 | Volcanism | 火山/地质活动 | 岩石岩浆（Rocky Magma）、水岩浆（Water Magma）、水汽喷泉（Water Geysers）、甲烷岩浆（Methane Magma）等；与地表材料/生物分布相关 |
 | Thick fog | 浓雾 | 极稀有视觉效果：岩体水大气在食区内的气溶胶雾（如 HIP 87621 2 B B） |
 | Body Exclusion Zone (BEZ) | 天体禁区 | 超巡撞上会被强制退出并受损；Y 型褐矮星与白矮星最容易误判 |
+
+## 行星档案字段（System Map）
+
+选中天体后，右侧面板分 **Summary / Planetary Information / Features** 三块。FSS 只给类型与轨道；DSS 测绘后才显示表面细节与材料。常用字段与单位：
+
+| 字段 | 单位 | 含义 | 读法/用途 |
+|------|------|------|-----------|
+| Earth Masses | M⊕（地球质量） | 质量 | 与半径一起决定表面重力；气巨可达数百 M⊕ |
+| Radius | km | 半径 | 决定地表面积与着陆点选择 |
+| Gravity | g | 表面重力 | 1 g = 地球；高重力着陆/起飞更费推力，步行跳跃更低、坠落伤害更高 |
+| Surface Temperature | K | 表面温度 | 273.15 K = 0 °C；决定天空颜色、生物与地质类型 |
+| Surface Pressure | atm | 表面气压 | 1 atm ≈ 地球海平面；**≤0.1 atm 才可着陆**（见下节） |
+| Volcanism | — | 火山/地质活动 | No volcanism、Rocky Magma、Water Magma、Water Geysers、Methane Magma 等；影响地表材料与生物 |
+| Orbital Period | d | 公转周期 | 与 Rotational Period 相同 → 潮汐锁定 |
+| Semi Major Axis | AU | 轨道半长轴 | 决定所在温度带（热/宜居/冷） |
+| Orbital Eccentricity | — | 轨道离心率 | 0 = 正圆；越大冷热变化越大 |
+| Orbital Inclination | ° | 轨道倾角 | 相对系统参考面 |
+| Arg of Periapsis | ° | 近点幅角 | 轨道朝向参数，主要用于定位 |
+| Rotational Period | d | 自转周期 | 与公转相同 = 潮汐锁定；极短 = 快速自转 |
+| Axial Tilt | ° | 转轴倾角 | 决定季节与极昼/极夜范围 |
+| Composition | % Rock / Ice / Metal | 固体成分 | 决定矿物种类与扫描价值 |
+| Atmosphere Type | — | 大气类型 | 见下节；无大气显示 No atmosphere |
+| Atmosphere | % 各气体 | 大气成分 | 各项占比合计 100%；微量气体可能显示 0.0 |
+| Planet Materials | % | 地表 raw 材料 | 8–11 种；SRV 采集与工程材料来源 |
+
+> 单位说明：System Map 的轨道/自转周期以**天**显示，半长轴以 **AU** 显示；温度用 **K**，气压用 **atm**。EDSM/Spansh 的 API 字段名与单位相同，可直接对照。行星材料是**地表可采集的 raw 材料**，与“固体成分（Rock/Ice/Metal）”不是同一项。
+
+## 大气与可着陆条件
+
+### 能不能降落
+
+| 天体/大气 | 气压 | 可着陆 | 条件与说明 |
+|-----------|------|--------|------------|
+| 无大气（Rocky / HMC / Icy / Rocky Ice / Metal-rich） | ≈0 | ✅ | 基础游戏/Horizons 即可；用 Planetary Approach Suite |
+| 稀薄大气（Thin / Hot thin） | 0.001–0.099 atm | ✅ | **仅 Odyssey**；Advanced Planetary Approach Suite（Odyssey 下新购船默认自带） |
+| 厚大气（无前缀 / Thick / Hot / Hot thick） | ≥0.1 atm | ❌ | 只能飞越、扫描；星系图蓝晕随气压变厚 |
+| Water world / Ammonia world / Earth-like world | 通常 ≥0.1 atm | ❌ | **天体类型本身不可着陆**，即使气压很低也不行 |
+| 气态巨行星 / 恒星 / 褐矮星 | — | ❌ | 无地表 |
+
+> **0.1 atm 是硬上限**：Spansh 2026-11-26 抽样的 9,500 个可着陆天体中，带大气者的气压全部 ≤0.0987 atm；9,500 个不可着陆天体中则出现 0.1–1.1 亿 atm 的厚大气。无大气天体的气压显示为 0.000–0.001 atm，按无大气处理。
+
+### 大气类型命名
+
+| 显示前缀 | 气压 | 温度 | 可着陆 | 说明 |
+|----------|------|------|--------|------|
+| No atmosphere | ≈0 | — | 是 | 无大气 |
+| Thin X | <0.1 atm | 较冷 | 是（Odyssey） | 稀薄大气 |
+| Hot thin X | <0.1 atm | 高 | 是（Odyssey） | 靠近恒星的稀薄大气 |
+| X | 0.1–5 atm | 较冷 | 否 | 无前缀大气 |
+| Hot X | 0.1–5 atm | 高 | 否 | 高温版 |
+| Thick X | ≥5 atm | 较冷 | 否 | 厚大气 |
+| Hot thick X | ≥5 atm | 高 | 否 | 如金星 93 atm CO2 |
+| Suitable for water-based life | ≈1 atm | 宜居 | 否 | Earth-like world 专用显示 |
+
+> 0.1 / 5 atm 的分界是按 Spansh 抽样归纳的显示规律，不是官方文档；具体天体以星系图显示为准。这里的 X 是主成分或分类名（Carbon dioxide、Sulphur dioxide、Ammonia、Argon、Nitrogen、Methane、Neon、Water、Oxygen、Helium、Silicate vapour 等）。
+
+### 可着陆的稀薄大气类型
+
+> 下表按 Spansh 2026-11-26 抽样的 825 个“可着陆且有大气”天体统计；占比只在抽样内有效，不是全银河生成率。
+
+| 大气类型 | 抽样占比 | 气压 (atm) | 典型主成分 | 常见天体 |
+|----------|----------|------------|------------|----------|
+| Thin Carbon dioxide | 37.3% | 0.001–0.099 | CO2 ~95%、SO2 ~4% | HMC、Rocky |
+| Thin Sulphur dioxide | 27.9% | 0.001–0.097 | SO2 ~98%、CO2 ~2% | HMC、Rocky |
+| Thin Ammonia | 15.2% | 0.001–0.013 | NH3 ~99% | Rocky、HMC |
+| Thin Argon | 7.5% | 0.001–0.075 | Ar ~99% | Icy、Rocky Ice |
+| Thin Nitrogen | 2.4% | 0.001–0.079 | N2 ~100% | Icy、Rocky、HMC |
+| Thin Methane | 2.1% | 0.001–0.091 | CH4 ~100% | Icy |
+| Thin Neon | 1.9% | 0.001–0.004 | Ne ~100% | Icy |
+| Thin Neon-rich | 1.6% | 0.006–0.090 | N2 ~87%、He ~7%、Ne ~5% | Icy |
+| Thin Argon-rich | 1.6% | 0.007–0.091 | N2 ~83%、Ar ~9%、O2 ~8% | Icy、Rocky Ice |
+| Thin Water | 0.8% | 0.073–0.098 | H2O ~100% | Rocky |
+| 其他（CO2-rich / O2 / CH4-rich / He / Hot thin） | 1.7% | 0.012–0.075 | 见行星档案 | Rocky、Icy |
+
+> **“-rich”不是“主成分”**：例如 Titan 的 `Thick Methane-rich` 实际成分是 N2 98.4% + CH4 1.6%；`Thin Neon-rich` 的主成分也常是 N2。标签表示该气体相对同类天体富集，具体占比必须看 Atmosphere 栏。
+
+### 大气对玩法的影响
+
+- **气压决定能否降落**：>0.1 atm 只能飞越与扫描；星系图中的蓝色大气晕随气压变厚，可作为粗略提示。
+- **成分决定天空颜色**：颜色来自 Rayleigh/Mie 散射；社区记录约 16 类精细大气（含颜色变体约 20 种），如 Ammonia、Argon、CO2、SO2、Water、Methane、Neon、Nitrogen、Oxygen、Silicate vapour 等。
+- **成分影响外星生物学**：不同物种只出现在特定大气/重力/温度组合；见 [[exobiology]]。无大气天体没有大气依赖物种，但可能有地质特征与材料。
+- **重力与温度影响地表行动**：高重力下落伤害更高、跳跃更低；极端温度主要影响天空外观与生物分布。以高速进入大气会产生热负荷，Mk II Ablative 装甲允许更陡、更快的进入（见 [[modules]]）。
 
 ## 小天体与轨道结构
 
@@ -233,6 +315,10 @@ Journal 文档还列有 `Exotic`、`Nebula`、`Rogue Planet`、`Stellar Remnant 
 
 - 恒星分类、各类占比与可舀规则来自 Fandom ED Wiki **Stars** 页（2026-11-17 抓取）；占比为社区样本统计，不是官方生成率。
 - 行星/气巨分类与稀有度来自 Fandom ED Wiki **Planets** 页（2026-11-17 抓取）；“Helium gas giant 极稀有、建议上报”同源。
+- 行星档案字段来自 Fandom ED Wiki **System Map** 页（2026-11-26 抓取）；可着陆规则结合 Fandom **Atmospheric Landing**、**Advanced Planetary Approach Suite** 与游戏内 0.1 atm 上限。
+- 大气类型、气压与成分统计来自 Spansh `bodies/search` 抽样（2026-11-26，9,500 个可着陆 + 9,500 个不可着陆天体）；占比只代表该抽样，不是全银河生成率。
+- 大气颜色分类参考 Élite Dangereuse《Odyssey's Fine Atmospheres Colours》（3310-01-12，16 类/约 20 种色相）。
+- 示例成分来自 EDSM `api-system-v1/bodies?systemName=Sol`（Earth / Venus / Titan，2026-11-26）。
 - NSP 分类与生成规则来自 Fandom ED Wiki **Notable Stellar Phenomena** 页（2026-11-17 抓取）。
 - 矮行星归类示例来自 EDSM `api-system-v1/bodies?systemName=Sol` 实测（2026-11-17）：Pluto=Rocky body、Eris/Haumea/Makemake=Icy body、Orcus/Salacia/Quaoar=Rocky Ice world。
 - 收益数值与首发现/首绘倍率见 [[exploration]]；本页只做类型词汇与稀有度，不重复计算。

@@ -72,7 +72,7 @@ type: entity
 
 | 项目 | 规则 |
 |------|------|
-| **保留** | credits、已存储的飞船/模块、材料、军衔 |
+| **保留** | credits、已存储的飞船/模块、材料、飞行员等级与海军军衔 |
 | **失去** | 货舱货物、未出售的探索数据、未兑现的赏金/战斗债券；当前活跃任务视为失败 |
 | **保险** | Pilots Federation 覆盖至少 **95%** 船价——你支付约 **5%** 的 rebuy 费用 |
 
@@ -84,7 +84,7 @@ type: entity
 
 资金不足时：
 
-- 可向 **Bank of Zaonce** 贷款；额度取决于最高的 [[ranks|Pilots Federation 军衔]]（Harmless/Penniless 等最低档 **10 万 Cr** → Elite **1,000 万 Cr**）
+- 可向 **Bank of Zaonce** 贷款；额度取决于最高的 [[ranks|Pilots Federation 等级]]（Harmless/Penniless 等最低档 **10 万 Cr** → Elite **1,000 万 Cr**）
 - 贷款从后续收入中**自动扣除 10%** 偿还；未还贷款占用下一次贷款额度
 - 仍付不起时，可选择一艘**已存储的飞船**；否则只能接受免费 Sidewinder
 

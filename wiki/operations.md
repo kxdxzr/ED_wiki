@@ -223,7 +223,7 @@ Merc Coins 的用途：
 
 - 最多持有 **9,999**
 - 每周获取上限 **1,000**，为**软上限**；达到后仍可继续获得，但单次收益降低
-- Merc Coins 是货币，与 [[ranks]] 的 **Mercenary 军衔**是两套独立进度
+- Merc Coins 是货币，与 [[ranks]] 的 **Mercenary 等级**是两套独立进度
 
 MercGear：
 
@@ -261,7 +261,7 @@ Frontier 技术主管 Roger 在 2026-07-30 的开发者日志中给出：
 - [[engineering]] — MercGear 清单、套装/武器改造
 - [[engineering-blueprints]] — Merc 蓝图与预改造数值
 - [[missions]] — 任务板任务（与 Operations 不同）
-- [[ranks]] — Mercenary 军衔（与 Merc Coins 分开）
+- [[ranks]] — Mercenary 等级（与 Merc Coins 分开）
 - [[powerplay]] — Powerplay 模式与 Merits
 - [[squadrons]] — Squadron（玩家公会，不要与 4 人 squad 混淆）
 - [[ships]] — 行动用飞船与配置

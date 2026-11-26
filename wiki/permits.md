@@ -21,7 +21,7 @@ type: entity
 
 | 方式 | 说明 |
 |------|------|
-| 职业军衔 | Pilots Federation 任一领域 Elite、CQC Prestige、联邦/帝国海军军衔 |
+| 飞行员等级与海军军衔 | Pilots Federation 任一领域 Elite、CQC Prestige、联邦/帝国海军军衔 |
 | 派系声望 | 与许可持有派系达到 Allied，在附近星系/常驻巨型飞船接**邀请任务**，完成即可 |
 | 限时活动 | 社区目标（CG）或特定活动，可能永久或临时发放 |
 
@@ -112,7 +112,7 @@ Bleia 1–5、Bovomit、Col 70 Sector、Col 97 Sector、Col 121 Sector、Cone Se
 
 ## Pilots' Federation District
 
-新手起始区 **Pilots' Federation District** 是一个半径约 **8 ly** 的许可区域（距 Sol 约 57.9 ly）。新飞行员选择在 Dromi 开始时自动获得许可；一旦获得任意 Pilots Federation 军衔并在区域外站点停靠，许可**永久撤销**，无法再次进入。
+新手起始区 **Pilots' Federation District** 是一个半径约 **8 ly** 的许可区域（距 Sol 约 57.9 ly）。新飞行员选择在 Dromi 开始时自动获得许可；一旦获得任意 Pilots Federation 等级并在区域外站点停靠，许可**永久撤销**，无法再次进入。
 
 ## 注意事项
 
@@ -125,7 +125,7 @@ Bleia 1–5、Bovomit、Col 70 Sector、Col 97 Sector、Col 121 Sector、Cone Se
 
 ## 相关页面
 
-- [[ranks]] — Pilots Federation 与联邦/帝国海军军衔
+- [[ranks]] — Pilots Federation 等级与联邦/帝国海军军衔
 - [[galaxy]] — Sol、Achenar、Alioth、Shinrarta Dezhra 等著名星系
 - [[factions]] — 派系声望、邀请任务、PMF
 - [[engineering]] — 许可星系内的工程师（Bris Dekker、Tiana Fortune、Bill Turner、Marco Qwent）

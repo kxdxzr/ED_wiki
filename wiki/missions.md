@@ -255,7 +255,7 @@ Odyssey 的多数步行任务不在飞船任务板上，而是在站点/地面�
 ### 接取与报酬
 
 - 本地任务发布者可以谈判报酬；影响力方面，终端上常见 3 点任务，面对面最高可拿到 4 点
-- 所有地面任务都计入 **Mercenary** 军衔
+- 所有地面任务都计入 **Mercenary** 等级
 - 可通过 **Frontline Solutions** 接受定居点争夺战任务，战斗债券也计入 Mercenary 进度
 - 部分任务有 **Team** 变体，可在队伍内分享（最多 4 人）
 - 任务板上的分类只是筛选，具体玩法以合同目标为准；同一目标可能因派系状态被包装成不同标题
@@ -319,7 +319,7 @@ BGS 的完整运作见 [[bgs]]、[[bgs-manipulation]] 和 [[influence-management
 - [[bgs-manipulation]] — 用任务操纵影响力的策略
 - [[influence-management]] — 声望与影响力日常维护
 - [[system-states]] — 饥荒、内战、战争等状态与任务的关系
-- [[ranks]] — 任务与六类飞行员军衔、海军军衔
+- [[ranks]] — 任务与六类飞行员等级、海军军衔
 - [[odyssey]] — 地面任务、定居点与潜行
 - [[operations]] — Odyssey 1–4 人 PvE 行动（独立于任务板）
 - [[ships]] — 客运船与任务用船数值

@@ -73,7 +73,7 @@ date: 2026-11-19
 | **Frontier: First Encounters** | 1995 | 3250–3255 | 首次手写剧情与游戏内新闻；Thargoid 任务三部曲；首次暗示 INRA |
 | **Elite Dangerous** | 2014 | 3300 起 | Kickstarter 重生；多人模式、1:1 银河系；延续 Thargoid 叙事 |
 
-> 初代主角名为 **Commander Peter Jameson**——首位获得 Pilots Federation “Elite” 军衔的飞行员。《Elite Dangerous》中执行 mycoid 投送任务的 **CMDR John Jameson** 是他的后代，也是工程师 **Lori Jameson** 的曾祖父；John 于 3151 年失踪，坠机点 3303 年在 **HIP 12099 1 B** 被发现，现为著名材料点，见 [[engineering]]。
+> 初代主角名为 **Commander Peter Jameson**——首位获得 Pilots Federation “Elite” 等级的飞行员。《Elite Dangerous》中执行 mycoid 投送任务的 **CMDR John Jameson** 是他的后代，也是工程师 **Lori Jameson** 的曾祖父；John 于 3151 年失踪，坠机点 3303 年在 **HIP 12099 1 B** 被发现，现为著名材料点，见 [[engineering]]。
 
 ## 远古银河
 
@@ -402,7 +402,7 @@ Cocijo 的毁灭终结了 Titan 级存亡威胁。Frontier 宣布人类进入**�
 
 | 人物 | 时代 | 身份 |
 |------|------|------|
-| **Commander Peter Jameson** | ~3100 | 首位获得 “Elite” 军衔的飞行员；初代 Elite 主角；Jameson 家族始祖 |
+| **Commander Peter Jameson** | ~3100 | 首位获得 “Elite” 等级的飞行员；初代 Elite 主角；Jameson 家族始祖 |
 | **CMDR John Jameson** | 3125–3151 | 独立飞行员；执行 mycoid 投送后失踪；Lori Jameson 的曾祖父；坠机点 3303 年在 HIP 12099 1 B 被发现 |
 | **Dr. Caleb Wycherley / “The Witch” / Salvation** | 3125–3308 | Azimuth 副总裁 → INRA mycoid 合作者 → 200 年寿命延长 → Salvation → Proteus Wave 死亡；Nemesis Protocol 可能使其意识存活 |
 | **Seo Jin-ae / Subject D-2** | 3303–至今 | Project Seraph 唯一幸存者；大脑植入体使她听见 Thargoid 蜂巢；正在追查 Nemesis Protocol |

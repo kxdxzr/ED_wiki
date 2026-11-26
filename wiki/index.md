@@ -35,7 +35,7 @@ date: 2026-11-22
 | [[signal-sources]] | 信号源——System Signal Source 与 USS 类型（Degraded/Encoded/Combat Aftermath/HGE/Convoy/Distress/Weapons Fire/NHSS）、Deep Space/Shipping Lane/SOI 刷新、HGE 材料表与刷法、固定/事件信号 |
 | [[materials-trading]] | 材料交易——三类 Material Trader 与经济/治安/人口条件、G1–G5 存储上限、同类别/跨类别兑换率（1:3 / 1:6 / 6:1）、类别表、刷材料与兑换策略 |
 | [[permits]] | 许可系统——许可锁星系、联邦/帝国军衔、Alioth/Shinrarta/CQC/工程师相关许可、独立派系邀请任务、不可进入区域与地方天体许可、航母限制 |
-| [[powerplay]] | 势力玩法 2.0——十二大势力中英文名、简称与中文昵称速查（公主/女皇/阿彻/海盗王等；ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG；福利数值及宣誓、等级、地点条件待逐项核实）、新手宣誓与军衔门槛、Power Contact、星系图筛选、强化与削弱、与 BGS 的战略交互、势力模块解锁顺序（12 势力 × 12 模块等级表）、稀有商品刷功勋路线（Ngurii → 200 ly 外 Acquisition 星系） |
+| [[powerplay]] | 势力玩法 2.0——十二大势力中英文名、简称与中文昵称速查（公主/女皇/阿彻/海盗王等；ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG；福利数值及宣誓、等级、地点条件待逐项核实）、新手宣誓与势力等级门槛、Power Contact、星系图筛选、强化与削弱、与 BGS 的战略交互、势力模块解锁顺序（12 势力 × 12 模块等级表）、稀有商品刷功勋路线（Ngurii → 200 ly 外 Acquisition 星系） |
 | [[new-player-guide]] | 新玩家入门指南——游戏版本、货币系统、核心游戏循环、基本工具推荐；教程资源（Steam 2026 图文 / Bilibili 旧视频 / 攻略链接库） |
 | [[missions]] | 任务系统——任务板、8 类飞船/SRV 任务、威胁等级、非法/走私、队伍任务、VIP/散客客运、搜索救援、Odyssey 地面任务类别（递送/采购/回收/供电重启/盗窃/抢劫/入侵/刺杀/突袭/破坏/防守/定居点争夺战）与 BGS 关系 |
 | [[ranks]] | 飞行员等级与海军军衔——联邦/帝国海军各 14 级军衔及飞船/许可解锁；Pilots Federation 六类飞行员等级（Combat/Trade/Explorer/CQC/Mercenary/Exobiologist）、Elite I–V、Triple Elite 与 Elite 特权 |
@@ -43,7 +43,7 @@ date: 2026-11-22
 | [[ship-operations]] | 飞船基本操作——起飞停靠、超巡航/超空间跃迁、SCO引擎、油勺、行星登陆、船体结构与完整度维修、热管理、空间站服务与规则、组队/共乘/NPC 船员/舰载机与 Nomad 小艇、模块评级、武器瞄准方式、合成系统、SRV 入门、Mass Lock 与 Low/High Wake 逃生、FSS/DSS 探索、Thargoid Hyperdiction、小队 Operations 摘要 |
 | [[galaxy-map]] | 星系图——Info/Navigation/Bookmarks/View/Options 五标签页、Display Options 图标开关、Economical/Fastest 路线规划与 FSD Boost、KGBFOAM 恒星过滤器、中子星 Jet Cone Boost、200 个人书签 + 100 中队书签、任务路线与数据购买 |
 | [[galaxy]] | 银河结构与著名星系——4000 亿恒星系、42 个 Galactic Regions、Bubble 与旧世界、Colonia/Pleiades/煤袋/女巫头星云；Sol、Achenar、Alioth、Shinrarta Dezhra、Lave、Maia、HIP 22460、Sgr A*、Beagle Point、Hutton Orbital 等；银河之巅（HIP 58832 / Rackham's Peak）、Great Annihilator、Collection of Wonders、Mitterand Hollow 等自然地标 |
-| [[celestial-bodies]] | 天体类型与探索词汇——光谱标识读法（G2 V）、恒星分类与占比（主序/巨星/原恒星/碳星/Wolf-Rayet/黑洞/中子星/白矮星/褐矮星）、KGBFOAM 可舀规则、类地行星与气巨全类型稀有度、行星特征（潮汐锁定/稀薄大气/地球化候选/BEZ）、星带/行星环/拉格朗日点、稀有打卡（GGG/氦气巨/水巨/带环恒星/Sgr A*）与 NSP 分类 |
+| [[celestial-bodies]] | 天体类型与探索词汇——光谱标识读法（G2 V）、恒星分类与占比（主序/巨星/原恒星/碳星/Wolf-Rayet/黑洞/中子星/白矮星/褐矮星）、KGBFOAM 可舀规则、类地行星与气巨全类型稀有度、行星档案字段（质量/半径/重力/温度/气压/轨道/成分/材料）、大气类型与成分（Thin/Thick/Hot、-rich 含义）、可着陆判定（≤0.1 atm、仅 Odyssey、限 Rocky/HMC/Icy/Rocky Ice）、行星特征（潮汐锁定/地球化候选/BEZ）、星带/行星环/拉格朗日点、稀有打卡（GGG/氦气巨/水巨/带环恒星/Sgr A*）与 NSP 分类 |
 | [[squadrons]] | 中队系统——创建/加入、600 人上限、军衔与权限、排行榜、Vanguards 2.0、中队银行、Javelin 中队航母、17 项中队特长 |
 | [[player-groups]] | 玩家组织与知名中队——Fuel Rats、Hull Seals、Canonn、AXI、East India Company、Cosmic State、EG Pilots、Distant Worlds；PMF 母星系表与招募渠道；主要组织附官网链接 |
 | [[odyssey]] | 奥德赛地面玩法（社区称“腿子”）——站点大厅、个人装备、外星生物学、地面冲突区域、定居点；套装/武器改装推荐图（关键词：地面装备） |
@@ -60,8 +60,8 @@ date: 2026-11-22
 | [[fleet-carriers]] | 舰队航母 (Drake-Class)——购买/服务/燃料/运营/退役完整指南。16停机坪、500ly跳跃、25,000t货舱的移动空间站 |
 | [[fsd-technology]] | 超光速引擎技术——FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）、双模式（高跳/低跳）、跳跃距离加成、SCO过充 |
 | [[tools-and-resources]] | 第三方工具与资源——Inara/EDMC/Spansh/EDSY、承包商社区、救援/反异形社区（Fuel Rats/Hull Seals/AXI/EDCD）、外交平台、常用网页（EDSM/官方论坛/Galnet/Issue Tracker）与参考站点汇总；工具条目附官网/GitHub 链接（含 EDCodex/EDAstro/Canonn） |
-| [[exploration]] | 探索 (Exploration)——探索军衔利润表（Aimless→Elite V）、Honk/FSS/DSS 工具链、数据出售规则（20 ly 限制、首发现/首绘按出售判定、首绘 +50%）、扫描价值表（22 行中位值，Beyond 3.3 起）、可地球化倍率（WW ~2x/HMC ~6x/Rocky ~3x）、KGBFOAM 燃料舀取、DSSA 深空补给点、First Footfall |
-| [[exobiology]] | 外星生物学 (Exobiology)——Odyssey 采样职业：Artemis 套装 + Genetic Sampler 三样本流程、Vista Genomics 出售规则（首录 ×5）、高价值物种表（最高 19.01M/95.05M）、CCR 克隆群落距离、军衔阈值（Directionless→Elite V ~30.9B）；完整 22 属 121 种见 [[alien-species]] |
+| [[exploration]] | 探索 (Exploration)——探索等级利润表（Aimless→Elite V）、Honk/FSS/DSS 工具链、数据出售规则（20 ly 限制、首发现/首绘按出售判定、首绘 +50%）、扫描价值表（22 行中位值，Beyond 3.3 起）、可地球化倍率（WW ~2x/HMC ~6x/Rocky ~3x）、KGBFOAM 燃料舀取、DSSA 深空补给点、First Footfall |
+| [[exobiology]] | 外星生物学 (Exobiology)——Odyssey 采样职业：Artemis 套装 + Genetic Sampler 三样本流程、Vista Genomics 出售规则（首录 ×5）、高价值物种表（最高 19.01M/95.05M）、CCR 克隆群落距离、等级阈值（Directionless→Elite V ~30.9B）；完整 22 属 121 种见 [[alien-species]] |
 | [[alien-species]] | 外星生物全物种表——智慧物种（人类/Thargoid/守护者/Constructs/Mudlark）、Thargoid 阶层与 4 级 12 变体舰船、4 种无人机、Spire/Barnacle/Surface Site、Guardian Sentinel；行星可采样 22 属 121 种（价值/首录/CCR）；11 属 38 型太空软体动物、20 属 70 型荚/树/水晶、6 类 53 型能量异常；稀有/特有/已灭绝物种 |
 | [[alien-sites]] | 外星遗迹与站点导航——Thargoid Surface Site 10 处坐标与 Device 激活、Barnacle/Matrix、45 处休眠 Spire（10 处坐标）、8 艘 Titan 墓地与掉落、HIP 22460；Guardian Ancient Ruins 8 系统（Ram Tah 1.11 亿任务）、小型结构 17 处模块蓝图 + 武器站点、30 组 Beacon→大型结构（Vessel 蓝图）、Sentinel 战法与推荐路线 |
 | [[supercruise-hyperspace]] | 超巡航与超空间跳跃——Low/High Wake 机制差异、超巡航速度与锁定范围表（2/2.5/5 km）、全舰 Mass Lock Factor 表（Carrier 未知→主力舰 100→小船 6）、MLF 只拖慢低跳充能（5 秒→30–80+ 秒）、高跳燃料公式与评级/等级常数、喷射锥助推（中子星 ×4/白矮 ×1.25）、FSD Injection 合成、拦截判定（逃生向量/投降规则）、Hyperdiction |
