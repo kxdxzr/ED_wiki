@@ -10,7 +10,7 @@ type: log
 **操作类型**: 解锁物品补全
 
 **修改文件**:
-- `wiki/fsd-technology.md` — 新增“V1 预改造 SCO FSD（PESCO）”：Class 2A–7A 各自的科技经纪商材料表（TDC、Datamined Wake Exceptions、Tellurium、Electrochemical Arrays、Chemical Processors、Propulsion Elements）、内置 G5 Increased Range + Faster Boot 且可再加 Mass Manager、非 SCO 5A 预改说明；新增 TDC 获取与风险（Titan 残骸打捞、腐蚀性货物、耐腐蚀货架、Caustic Sink/Collector）。
+- `wiki/fsd-technology.md` — 新增“V1 预改造 SCO FSD（PESCO）”：Class 2A–7A 各自的科技经纪商材料表（TDC、Datamined Wake Exceptions、Tellurium、Electrochemical Arrays、Chemical Processors、Propulsion Elements）、内置 G5 Increased Range + Faster Boot 且可再加 Mass Manager、非 SCO 5A 预改说明；新增 TDC 获取与风险（Titan 残骸打捞、腐蚀性货物、耐腐蚀货架、Caustic Sink/Collector），并补用户口径建议打法（高速小船 + RG 清无用掉落、点防拦截海盗破舱无人机）。
 - `wiki/modules-optional.md` — Cargo Rack 节新增“耐腐蚀货舱 / 抗腐蚀货架”三级标题，并补 TDC 示例。
 - `wiki/materials.md` — Propulsion Elements 用途补 PESCO FSD（每级 4–12 个）与 Titan 残骸来源。
 - `wiki/commodities.md` — TDC 中文描述补 PESCO 用途与腐蚀性风险。
