@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] pvp-evasion-controls | 补 PvP 逃生、反逃脱与控制绑定
+
+**操作类型**: 机制补充与去重
+
+**修改文件**:
+- `wiki/pvp.md` — 用户规则补“禁用追踪导弹（Seeker / Pack-Hound）”；新增“PvP 逃生基础”（Cerberus 指南：投降、4 PIP SYS/2 ENG、boost 规避、Plot Next System、高跳离开）；新增“阻止逃脱的手段与应对（PvP 视角）”表（质量锁、质量锁定弹药、FSD Interrupt/FSDI、Shift-Lock/Ion Disruption、FSD Interdictor）。
+- `wiki/ship-operations.md` — “推荐按键绑定”新增“PvP / 逃生专用绑定”表（Plot Next System、高跳分离、Submit、Boost、FA、Chaff/Heat Sink/ECM/SCB、Silent Running）。
+
+**备注**: 反逃脱机制的数值细节已存在于 [[supercruise-hyperspace]]、[[engineering-experimental]]、[[modules-weapons]]、[[ship-operations]]，PvP 页只保留应对要点并链接过去，避免重复。术语按用户口径统一用“超空间跃迁（Hyperspace）”而非“高跳”；ECM 在玩家 PvP 中很少使用，主要靠机动规避与重启后跃迁。
+
 ## [2026-11-26] laser-mining-sites | 补全激光采矿找点知识
 
 **操作类型**: 机制补全

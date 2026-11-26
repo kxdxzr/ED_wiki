@@ -559,6 +559,21 @@ type: entity
 | 战斗   | 展开/收起硬点(`U`)、Heatsink、Chaff、Shield Cell Bank |
 | 工具   | Landing Gear、Cargo Scoop(`Home`)、Night Vision       |
 
+### PvP / 逃生专用绑定
+
+| 功能 | 建议 | 用途 |
+|------|------|------|
+| Target / Plot Next System in Route | 单独顺手键（见上方必改绑定） | 被拦截时一键锁定超空间跃迁目标，见 [[pvp]] |
+| Hyperspace（与 Supercruise 分离） | 单独键 | 超空间跃迁逃生；默认 `J` 混用两者会误事 |
+| 0% 油门 / Submit | `X` | 投降，缩短 FSD 冷却 |
+| Boost | 单独键 | 逃生时持续 boost 规避；配合 4 PIP SYS / 2 PIP ENG |
+| FA Toggle | `Z` | FA-OFF 漂移/规避 |
+| Chaff / Heat Sink / Shield Cell Bank | 各自独立顺手键 | 干扰导弹、降温、回盾 |
+| ECM | 可选 | 玩家 PvP 中很少用；AX 对抗 Scythe 的 FSD 重启导弹时才常见（见 [[anti-xeno]]） |
+| Silent Running | 单独键 | 降低热信号，但注意热量管理（约架中常被禁用，见 [[pvp]]） |
+
+> 完整逃生流程见 [[pvp]] 的“PvP 逃生基础”节；约架规则也见 [[pvp]]。
+
 > ⚠️ 自定义绑定文件路径: `C:\Users\[用户]\AppData\Local\Frontier Developments\Elite Dangerous\Options\Bindings\`。**备份此文件夹**——游戏更新可能重置绑定。
 
 ## 合成系统 (Synthesis)
