@@ -49,6 +49,7 @@ type: entity
 | **[Elite Observatory](https://observatory.xjph.net/)**（含 [BioInsights](https://edjp.colacube.net/observatory) 插件） | 外星生物学识别、高价值生物自动筛选 |
 | **[Exploration Buddy (EDEB)](https://www.panostrede.de/EDEB/)** | 探索辅助、首次发现追踪 |
 | **[EDDiscovery](https://github.com/EDDiscovery/EDDiscovery)** | 船长日志+3D星图。50+面板追踪旅行/战斗/贸易/等级。语音输出+识别 |
+| **[SRV Survey](https://github.com/njthomson/SrvSurvey)** | 地表探索叠加层——有机体扫描位置与下次采样距离、经纬度目标导航、Guardian 遗迹/建筑的物品与已访问区域追踪 |
 | **[EDSM (Elite Dangerous Star Map)](https://www.edsm.net/)**（[星系搜索](https://www.edsm.net/en/search/systems) / [路线规划](https://www.edsm.net/en/route) / [远征](https://www.edsm.net/en/expeditions)） | 星系数据库、远征日志、社区活动 |
 | **[EDISON](https://forums.frontier.co.uk/threads/e-d-i-s-o-n-orbital-and-surface-navigation-waypoints.372326/)**（论坛发布帖） | 行星坐标导航——精确着陆到指定经纬度 |
 
@@ -65,9 +66,8 @@ type: entity
 
 | 工具 | 用途 |
 |:---|:---|
+| **[Odyssey Materials Helper (EDOMH)](https://github.com/jixxed/ed-odyssey-materials-helper)**（[官网](https://edomh.nl)） | 读取 Journal 实时追踪 Odyssey+Horizons 材料——套装/武器改装需求、工程师解锁、蓝图/任务/定居点掉落；支持配装模拟、航母订单与库存、EDSY wishlist 导入、数据终端 overlay |
 | **[EDEngineer](https://github.com/msarilar/EDEngineer)**（已归档） | 追踪飞船材料/数据/货物——工程升级管理 |
-| **[Odyssey Materials Helper](https://github.com/jixxed/ed-odyssey-materials-helper)** | 追踪 Odyssey+Horizons 材料——套装/武器/工程师解锁/蓝图需求清单 |
-| **[SRV Survey](https://github.com/njthomson/SrvSurvey)** | 探索辅助——表面元素追踪 |
 
 ## 视觉、HUD 与 VR
 

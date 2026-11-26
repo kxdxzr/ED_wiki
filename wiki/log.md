@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-26] common-tools-edomh-srvsurvey | 补强 EDOMH 与 SRV Survey 条目
+
+**操作类型**: 工具条目修正与入口补充
+
+**修改文件**:
+- `wiki/tools-and-resources.md` — EDOMH 条目补官网与完整用途（Journal 实时追踪、套装/武器改装、工程师解锁、蓝图/任务/定居点掉落、配装模拟、航母订单/库存、EDSY wishlist 导入、数据终端 overlay）；SRV Survey 从“工程与材料工具”移到“探索工具”，描述由“表面元素追踪”修正为有机体扫描位置/采样距离、经纬度导航、Guardian 遗迹与建筑追踪。
+- `wiki/new-player-guide.md` — “最重要的工具”表新增 EDOMH 与 SRV Survey。
+
+**备注**: 两个工具此前已在 `tools-and-resources.md` 入库，本次是修正描述并补充新手页入口。SRV Survey 依据其 GitHub README（2026-11-26）：三大功能为 organic scans、ground target tracking、Guardian sites。
+
 ## [2026-11-26] anaconda-multirole | 明确 Anaconda 为大型多用途船
 
 **操作类型**: 定位修正
