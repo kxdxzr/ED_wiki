@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-27] t11-mgpc | 补 T11 作为 MGPC 载体的说明
+
+**操作类型**: 机制补充
+
+**修改文件**:
+- `wiki/mining.md` — Type-11 专属优势新增：C7 配电在中型船里相对宽裕，是 **MGPC（Modified Guardian Plasma Charger，预改造守护者等离子充能器）** 不错的载体；链接 [[anti-xeno]]。
+- `wiki/abbreviations.md` — 新增 MGPC 缩写条目。
+
 ## [2026-11-27] mining-res-context | 澄清 RES 的战斗与采矿语境
 
 **操作类型**: 表述修正
