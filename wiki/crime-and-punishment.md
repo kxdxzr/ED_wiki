@@ -9,7 +9,7 @@ type: entity
 
 犯罪与惩罚是 Elite Dangerous 对“违法行为”的整套法律反馈：轻罪记**罚款（Fine）**，重罪记**赏金（Bounty）**，同时累积**恶名度（Notoriety）**。被通缉的飞船会变成**热船（Hot Ship）**，服务受限、转卖贬值；被安保、ATR 或其他玩家击毁后会被送进**拘留中心（Detention Centre）**，强制结清罚款/赏金并支付 rebuy。恶名归零后，才可以用**星际代理人（Interstellar Factors）**远程洗白。
 
-> **版本提示**：Frontier 已宣布 **Law & Disorder** 更新（2026-12）将重构犯罪系统：恶名度从玩家身上移除并改为与舰船关联，Interstellar Factors 将被移除，有人居住的无政府星系改称 **Criminal**，**Anarchy** 标签保留给无权威响应的无人星系。以下为当前版本（2026-11）机制，更新后以游戏内为准。
+> **版本提示**：Frontier 已宣布 **Law & Disorder** 更新（2026-12）将重构犯罪系统：恶名度从玩家身上移除并改为与舰船关联，Interstellar Factors 将被移除，有人居住的无政府星系改称 **Criminal**，**Anarchy** 标签保留给无权威响应的无人星系。以下为当前版本（2026-11）机制，更新后以游戏内为准；完整前瞻见 [[upcoming]]。
 
 本页与 [[security]]（星系治安、ATR、BGS 治安滑块）互补：[[security]] 讲“星系怎么执法”，本页讲“玩家犯法后会发生什么”。
 
