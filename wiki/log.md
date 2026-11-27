@@ -10,7 +10,7 @@ type: log
 **操作类型**: 机制补充
 
 **修改文件**:
-- `wiki/mining.md` — T11 的 Mk II Mining Multi-Limpet Controller（5A，14 架）明确为相比 Anaconda Mk II 的核心优势：Ana2 没有该控制器，只能用多台 3C（每台 4 架）凑收集量，难以匹配 2 门 Mining Volley Repeater 的碎片产出；Ana2 段落也补对应说明。
+- `wiki/mining.md` — T11 的 Mk II Mining Multi-Limpet Controller（5A，14 架）明确为相比 Anaconda Mk II 的核心优势：Ana2 装不了 T11 专属控制器（EDSY `reserved` 仅 T11），只能用普通控制器（C3 Mining 多用途 4 架、7C/A Universal 8 架、Class 5/7 专用收集 3/4 架）拼收集量，难以匹配 2 门 Mining Volley Repeater 的碎片产出；删除“只能用多台 3C（每台 4 架）”的错误说法。
 
 ## [2026-11-27] abbreviations-gaps | 补常见缺失缩写
 
