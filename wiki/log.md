@@ -5,6 +5,13 @@ type: log
 
 # 操作日志
 
+## [2026-11-27] t11-vs-ana2-controller | 补 T11 对 Ana2 的核心优势
+
+**操作类型**: 机制补充
+
+**修改文件**:
+- `wiki/mining.md` — T11 的 Mk II Mining Multi-Limpet Controller（5A，14 架）明确为相比 Anaconda Mk II 的核心优势：Ana2 没有该控制器，只能用多台 3C（每台 4 架）凑收集量，难以匹配 2 门 Mining Volley Repeater 的碎片产出；Ana2 段落也补对应说明。
+
 ## [2026-11-27] abbreviations-gaps | 补常见缺失缩写
 
 **操作类型**: 缩写补全
