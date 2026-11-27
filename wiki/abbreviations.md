@@ -46,6 +46,7 @@ date: 2026-11-11
 | NHSS | Non-Human Signal Source | 非人类信号源，Thargoid 相关信号（含 AX CZ、Titan 等）。 | [[anti-xeno]] |
 | HGE | High Grade Emissions | 高等级排放信号，高等级工程材料的主要来源之一。 | [[materials]]、[[engineering]] |
 | CG | Community Goal | 社区目标，全服共同推进的限时活动，按贡献发奖励。 | [[community-goals]] |
+| CQC | Close Quarters Combat | **近距离战斗竞技场**（1.4 更新加入）——独立匹配对战，无 NPC 补位；也是 Pilots Federation 六类等级之一，另有独立竞技等级 1–50 / Prestige 与 CD-43 11917 许可。 | [[ranks]]、[[permits]]、[[version-history]] |
 | Open / PG / Solo | Open / Private Group / Solo | 三种游戏模式：开放、私密组、单机；BGS 社区规范以所在团体规则为准。 | [[new-player-guide]]、[[pvp]] |
 | NEWP | New Pilots Initiative | 新手玩家组织，带新人入门与 BGS。 | [[player-groups]]、[[new-player-guide]] |
 | PTN | Pilots Trade Network | 玩家贸易/承包组织，订单主要在其 Discord 发布。 | [[tools-and-resources]]、[[trade-optimization]] |
