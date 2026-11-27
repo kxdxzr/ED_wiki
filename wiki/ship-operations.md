@@ -229,6 +229,19 @@ type: entity
 
 > 被通缉时进入站点会强制**Anonymous Mode**——除Interstellar Factors、Security Contact、Black Market外所有服务封锁。
 
+## 涂装与外观（Livery）
+
+> 所有**不影响游戏功能**的外观都要用 **ARX** 购买（可直接充值，也可通过游戏内活动获取，**每周最多免费获取 400 ARX**）。已拥有物品显示橘色框，未拥有显示浅蓝框；多数是整包出售，通常不能只买其中一种颜色。详见 [[settings]] 与 [[new-player-guide]] 的 ARX 说明。
+
+| 类别 | 内容 | 入口 |
+|------|------|------|
+| **CMDR 外观** | 体型、脸型、发型、发色、饰品；服装外观（飞行服/战斗服/搜刮服/探索服，部分配件通用且无实际效果） | 站点终端 **HOLO-ME**；飞船 4 号面板左侧；装备配置页 **SUIT COSMETICS**（见 [[new-player-guide]] 的改名与外观） |
+| **载具外观** | 涂装（Paint Job）、外部挂饰、名牌、激光武器颜色（Weapon Detailing）、推进器火焰（Engine Detailing）、驾驶舱摆设（Dashboard）、座舱 AI 语音（Vessel Voice） | 站点大厅终端或空间站服务界面右下角 **VEHICLE EXTRAS** |
+| **飞船名称与 ID** | 在载具外观界面右下角 **CHANGE NAME AND ID-PLATE** 自由更改；配合名牌贴纸在飞船不同位置显示 | 同上 |
+| **其他外观** | 母舰外观、殖民空间站外观、步行武器涂装 | 相应商店/管理界面 |
+
+> FMOD/EDHM 等外部 HUD 改色工具见 [[tools-and-resources]]。
+
 ## 功能部件 (Utility Modules)
 
 所有功能部件安装在独立的 Utility 槽位，通常为 **Class 0**、质量约 0.5-1.3 吨；Shield Booster 有 E-A 评级并可叠加。完整数值见 [[modules-utility]]。

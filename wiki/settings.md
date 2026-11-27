@@ -42,6 +42,13 @@ type: entity
 - 自定义绑定文件路径：`C:\Users\[用户]\AppData\Local\Frontier Developments\Elite Dangerous\Options\Bindings\`；**更新前备份该文件夹**。
 - PvP / 逃生专用绑定与键位建议见 [[pvp]] 与 [[ship-operations#推荐按键绑定]]。
 
+## 外部摄影机与自由视角
+
+- **开启**：默认 `Ctrl + Alt + Space`；此时操作信息极少，不适合作为主视角，仅用于拍照。
+- **外部摄影机**：`←/→` 切换固定机位；`左 Ctrl` 隐藏 UI；下方说明之外的按键仍可操作飞船。
+- **自由视角**：在外部摄影机下按小键盘 `0`，进入后左上显示 `CAMERA CONTROL`，操作完全切换为镜头控制（`Q/E` 翻滚、`R/F` 上下、`A/S/D/W` 平移）。`SHIP CONTROLS` 切回飞船操作；`DETACH CAMERA` 让镜头脱离飞船固定在某处；`Backspace` 回外部摄影机；再按 `Ctrl + Alt + Space` 完全关闭。
+- **自定义**：Options → Controls → General Controls 中的 **Camera Suite / Free Camera** 可改键位。
+
 ## 注意
 
 - 设置随版本、平台与硬件变化；本页只给方向，不列“最佳数值”。
