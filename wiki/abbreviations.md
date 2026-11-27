@@ -24,6 +24,12 @@ date: 2026-11-11
 | Ops / 行动 | Operations | Odyssey 的 1–4 人多阶段 PvE 行动，混合步行与太空战斗；这里的 squad 是临时小队，不是 Squadron（中队）。 | [[operations]]、[[ship-operations]] |
 | 八角 | Thargoid | 异形种族 Thargoid 的中文社区简称（也作“八角怪”）；相关战斗玩法见反异形（AX）页。 | [[anti-xeno]] |
 | 油勺 | Fuel Scoop | 燃料勺（Fuel Scoop）的社区简称，从 KGBFOAM 类恒星大气采集氢燃料；0 吨、不影响跳跃距离。 | [[modules-optional]]、[[exploration]]、[[ship-operations]] |
+| FC | Fleet Carrier | 舰队航母（德雷克级），可移动基地；社区也用“航母”简称。 | [[fleet-carriers]] |
+| EDDN | Elite Dangerous Data Network | 玩家数据上报网络，EDMC 等工具把市场/星系数据传到 Inara、EDSM、EliteBGS 等。 | [[tools-and-resources]]、[[community-goals]] |
+| EDDI | Elite Dangerous Data Interface | 语音伴随工具，事件播报与 VoiceAttack 集成。 | [[tools-and-resources]]、[[settings]] |
+| EDHM / EDHM UI | Elite Dangerous HUD Mod | 改 HUD 配色的外部工具（EDHM UI 是其图形界面）。 | [[tools-and-resources]] |
+| EDEB | Exploration Buddy | 探索辅助工具，追踪首次发现与高价值天体。 | [[tools-and-resources]]、[[exobiology]] |
+| Miner's Tool | Miner's Tool | 采矿工具站（edtools.cc/miner），查最近的矿种热点重叠。 | [[tools-and-resources]]、[[mining]] |
 
 ## 玩法与信号（Gameplay & Signals）
 
@@ -39,7 +45,12 @@ date: 2026-11-11
 | USS | Unidentified Signal Source | 不明信号源，超巡航中随机出现的信号点统称。 | [[ship-operations]]、[[materials]] |
 | NHSS | Non-Human Signal Source | 非人类信号源，Thargoid 相关信号（含 AX CZ、Titan 等）。 | [[anti-xeno]] |
 | HGE | High Grade Emissions | 高等级排放信号，高等级工程材料的主要来源之一。 | [[materials]]、[[engineering]] |
-| CG | Community Goal | 社区目标，全服共同推进的限时活动，按贡献发奖励。 | — |
+| CG | Community Goal | 社区目标，全服共同推进的限时活动，按贡献发奖励。 | [[community-goals]] |
+| Open / PG / Solo | Open / Private Group / Solo | 三种游戏模式：开放、私密组、单机；BGS 社区规范以所在团体规则为准。 | [[new-player-guide]]、[[pvp]] |
+| NEWP | New Pilots Initiative | 新手玩家组织，带新人入门与 BGS。 | [[player-groups]]、[[new-player-guide]] |
+| PTN | Pilots Trade Network | 玩家贸易/承包组织，订单主要在其 Discord 发布。 | [[tools-and-resources]]、[[trade-optimization]] |
+| FCOC | Fleet Carrier Owners Club | 舰队航母服务与承包社区。 | [[tools-and-resources]]、[[fleet-carriers]] |
+| GCI | Galactic Combat Initiative | PvP 赛事与知识分享社区。 | [[tools-and-resources]]、[[pvp]] |
 | PMF | Player Minor Faction | 玩家小派系（玩家申请创建的 NPC 派系）。 | [[factions]]、[[bgs]] |
 | MF | Minor Faction | 小派系，星系内除超级势力外的本地派系。 | [[factions]] |
 | SRV | Surface Recon Vehicle | 地面侦察车，从 SRV 舱部署，用于采集、扫描与地面战斗。 | [[ship-operations]]、[[materials]] |
@@ -154,6 +165,7 @@ date: 2026-11-11
 | WD | White Dwarf | 白矮星 | [[celestial-bodies]]、[[fsd-technology]] |
 | BH | Black Hole | 黑洞 | [[celestial-bodies]] |
 | NSP | Notable Stellar Phenomena | 显著星体现象（可扫 Codex 的持久信号源） | [[celestial-bodies]]、[[signal-sources]] |
+| BEZ | Body Exclusion Zone | 天体禁区：超巡撞上会被强制退出并受损；Y 型褐矮星与白矮星最容易误判。 | [[celestial-bodies]]、[[supercruise-hyperspace]] |
 | TC | Terraforming Candidate | 地球化候选 | [[celestial-bodies]]、[[colonization]] |
 
 > 完整的天体类型中英对照、稀有度与可舀规则见 [[celestial-bodies]]。
@@ -243,6 +255,7 @@ date: 2026-11-11
 | FSS | Full Spectrum System Scanner | 任何飞船内置，用于识别所有天文物体和信号源；在 d-scan 之后按默认键进入界面。 | [[ship-operations]] |
 | MRP | Module Reinforcement Package | 模组强化包，给模组提供减伤；多个 MRP 可以一定程度上叠加，每个吸收一部分模块伤害，剩余伤害才传递给模块或下一个 MRP。 | [[engineering]] |
 | HRP | Hull Reinforcement Package | 船壳强化包，增加船壳血量和抗性。 | [[engineering]] |
+| SRP | Shield Reinforcement Package / Guardian Shield Reinforcement | 护盾强化类：普通 SRP 增加护盾强度；守护者版提供固定护盾 MJ，需科技经纪商解锁。 | [[modules-optional]]、[[guardian-technology]] |
 | FSD | Frame Shift Drive | 时空系切换引擎，第五代超光速引擎，融合超巡航（系内）与超空间跳跃（跨星系）两种模式；平时也直接指这个核心内部模块。 | [[fsd-technology]]、[[engineering]]、[[modules-core]] |
 | PESCO | Pre-Engineered SCO Frame Shift Drive (V1) | 人类科技经纪商用 Titan Drive Component 等材料兑换的预改造 SCO FSD；自带 G5 Increased Range + Faster Boot，可再加 Mass Manager，同级跳跃最远。 | [[fsd-technology]]、[[engineering]] |
 | TDC | Titan Drive Component | 死亡 Titan 残骸打捞的腐蚀性商品，用于兑换 PESCO FSD；需耐腐蚀货架。 | [[commodities]]、[[fsd-technology]]、[[alien-sites]] |
@@ -273,6 +286,7 @@ date: 2026-11-11
 | 李狗蛋 | Pack-Hound Missile Rack | Powerplay 变体，李永瑞特色的追踪导弹发射器；相对非 PP 版本一次射出 3 发而非 1 发，突防率更好。 | [[powerplay]]、[[engineering]] |
 | 和谐炮 | Concord Cannon | Powerplay 变体，牺牲单发伤害、穿甲值和船体破损伤害，换取更高射速和整体每秒伤害。 | [[powerplay]]、[[engineering]] |
 | 突击炮 | Shock Cannon | 动能武器，高射速、弹速快、弹药多；有固定/万向/炮塔，Class 1-3。游戏内中文亦作“震荡炮”。 | [[engineering]]、[[modules-weapons]] |
+| MVR | Mining Volley Repeater | 采矿连发器，C3 大型采矿硬点（T11/Ana2 可装），提高碎片数量与高密度碎片概率。 | [[mining]]、[[modules-weapons]] |
 
 ## 飞船（Ship）
 
@@ -280,11 +294,14 @@ date: 2026-11-11
 |------|----------|------|----------|
 | 可儿 | Federal Corvette | 联邦海军重型战斗船（中文名“联邦护卫舰”），需联邦海军军衔 **Rear Admiral** 解锁；社区简称“可儿”。 | [[ships]]、[[ranks]] |
 | 安娜 / Ana / Anna / Ann | Anaconda | Faulcon DeLacy 的大型多用途船（不是专用货船；中文名“水蟒”），可兼顾战斗、贸易与探索；社区简称“安娜”，英文社区常写 Ana/Anna/Ann。 | [[ships]] |
+| Ana2 | Anaconda Mk II | Anaconda 的 Mk II 版本，750 t 货舱、C8 配电、SCO 优化，可装 Mining Volley Repeater。 | [[ships]]、[[mining]] |
+| PC2 | Panther Clipper Mk II | 最大货舱（1,238 t）的殖民/大宗运输旗舰。 | [[ships]]、[[trade-optimization]] |
 | 卡特 | Imperial Cutter | 帝国重型多用途船（中文名“帝国切割者”），需帝国海军军衔 **Duke** 解锁；社区简称“卡特”。 | [[ships]]、[[ranks]] |
 | 卡卡鲸 | Beluga Liner | Saud Kruger 的大型客运船（中文名“白鲸”），可装 Luxury 客舱，主打观光与客运；社区昵称“卡卡鲸”。 | [[ships]]、[[missions]] |
 | 里海 | Caspian Explorer | 大型探索船，中子星跳跃距离比其他飞船远约 50%；社区昵称“里海”。 | [[ships]]、[[fsd-technology]] |
 | 帝国鹰 / 地锅鸡 | Imperial Eagle | 帝国小型战斗船，速度快、护盾强；“地锅鸡”为“帝国鹰”的谐音昵称。 | [[ships]] |
 | 隼 / 红隼 | Kestrel Mk II | 小型战斗船，SCO 优化，可装专属 Mk II Agile Boost Thrusters 与 Mk II Plasma Shock Accelerator；社区昵称“隼”“红隼”。 | [[ships]]、[[modules]] |
+| T11 | Type-11 Prospector | 中型专用采矿船，采矿效率默认首选；配 Mining Volley Repeater 与 5A Mk II 采矿多用途控制器。 | [[mining]]、[[ships]] |
 | 滚船 | Federal Gunship | 联邦重型战斗船（中文名“联邦炮艇”），需联邦海军军衔 **Ensign** 解锁；装甲厚重、火力强但机动性低，社区戏称“滚船”。 | [[ships]]、[[ranks]] |
 | FDL | Fer-de-Lance | 矛头蝮，中型战斗船；社区多直接叫 FDL。 | [[ships]] |
 | DBX | Diamondback Explorer | 菱背蛇探索者，小型探索船；社区简称 DBX。 | [[ships]]、[[exploration]] |

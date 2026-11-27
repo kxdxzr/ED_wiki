@@ -5,6 +5,13 @@ type: log
 
 # 操作日志
 
+## [2026-11-27] abbreviations-gaps | 补常见缺失缩写
+
+**操作类型**: 缩写补全
+
+**修改文件**:
+- `wiki/abbreviations.md` — 新增常见缺失缩写：FC、EDDN、EDDI、EDHM/EDHM UI、EDEB、Miner's Tool；Open/PG/Solo、NEWP、PTN、FCOC、GCI；BEZ；SRP；MVR；Ana2、PC2、T11。CG 条目链接改为 [[community-goals]]。
+
 ## [2026-11-27] t11-mgpc | 补 T11 作为 MGPC 载体的说明
 
 **操作类型**: 机制补充
