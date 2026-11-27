@@ -264,6 +264,7 @@ date: 2026-11-11
 | APA | Advanced Plasma Accelerator | Powerplay 变体；与 3 级等离子加速器相比，单发伤害高 41%、射速高 286%，每秒伤害高 124%；但分电器吸力高 116%、持续射击热负荷高 145%。 | [[powerplay]]、[[engineering]] |
 | 瓜PA | Guardian Plasma Charger | 守护者装备。 | [[anti-xeno]]、[[engineering]] |
 | MGPC | Modified Guardian Plasma Charger | 预改造守护者等离子充能器，伤害极高、对配电余量要求较高；Type-11 因 C7 配电较宽裕是不错的载体。 | [[anti-xeno]]、[[guardian-technology]]、[[mining]] |
+| MGSC | Modified Guardian Shard Cannon | 预改造守护者破片炮；配电消耗低、可同时装多门（AX 常见 6 门），需 Mbooni 许可。 | [[anti-xeno]]、[[guardian-technology]]、[[permits]] |
 | RG | Rail Gun | 轨道炮，穿甲值 100，66.6% 热能伤害和 33.3% 动能伤害，只有直瞄支架。 | [[engineering]] |
 | 喷子 | Fragment Cannon | 低能耗的动能武器。 | [[engineering]] |
 | 尖叫喷 | Double Screaming | Fragment Cannon 的 Merc Coins（红币）预改造变体，近距离爆发输出非常高；正式名 Double Screaming（双啸）。 | [[engineering]]、[[engineering-blueprints]] |
