@@ -5,6 +5,13 @@ type: log
 
 # 操作日志
 
+## [2026-11-27] abbreviation-audit2 | 缩写表二次审计补漏
+
+**操作类型**: 缩写补全
+
+**修改文件**:
+- `wiki/abbreviations.md` — 新增 **SCA**（Supercruise Assist）、**FSDI**（Frame Shift Drive Interdictor）、**TTS**（Text-to-Speech）。按候选清单复查，CMDR/FA/PIP/DPS/HUD/SCO/FC/NEWP/PTN/FCOC/GCI/EDDN/EDDI/EDHM/EDEB/MVR/GSRP/GMRP/GHRP/MGPC/MGSC/CQC/Colonia/BEZ/PC2/Ana2/T11/HazRES 等均已存在。
+
 ## [2026-11-27] cqc-full-form | 补 CQC 全称条目
 
 **操作类型**: 缩写补全

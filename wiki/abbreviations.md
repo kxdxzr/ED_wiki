@@ -27,6 +27,7 @@ date: 2026-11-11
 | FC | Fleet Carrier | 舰队航母（德雷克级），可移动基地；社区也用“航母”简称。 | [[fleet-carriers]] |
 | EDDN | Elite Dangerous Data Network | 玩家数据上报网络，EDMC 等工具把市场/星系数据传到 Inara、EDSM、EliteBGS 等。 | [[tools-and-resources]]、[[community-goals]] |
 | EDDI | Elite Dangerous Data Interface | 语音伴随工具，事件播报与 VoiceAttack 集成。 | [[tools-and-resources]]、[[settings]] |
+| TTS | Text-to-Speech | 语音合成：EDDI / EDCoPilot 等用它播报事件，可在游戏设置中选输出设备。 | [[tools-and-resources]]、[[settings]] |
 | EDHM / EDHM UI | Elite Dangerous HUD Mod | 改 HUD 配色的外部工具（EDHM UI 是其图形界面）。 | [[tools-and-resources]] |
 | EDEB | Exploration Buddy | 探索辅助工具，追踪首次发现与高价值天体。 | [[tools-and-resources]]、[[exobiology]] |
 | Miner's Tool | Miner's Tool | 采矿工具站（edtools.cc/miner），查最近的矿种热点重叠。 | [[tools-and-resources]]、[[mining]] |
@@ -266,6 +267,8 @@ date: 2026-11-11
 | TDC | Titan Drive Component | 死亡 Titan 残骸打捞的腐蚀性商品，用于兑换 PESCO FSD；需耐腐蚀货架。 | [[commodities]]、[[fsd-technology]]、[[alien-sites]] |
 | FSDB | Frame Shift Drive Booster | 守护者装备，提供额外固定数值的 FSD 跳跃距离加成。 | [[fsd-technology]]、[[engineering]] |
 | AFM | Auto Field-Maintenance Unit | 用于在不停靠的情况下维修模组，常用于探索船与甲抗船。 | [[engineering]]、[[fleet-carriers]] |
+| SCA | Supercruise Assist | 超巡航辅助模块，自动减速接近目标、辅助停靠；SCO 快捷进站法会临时解除它。 | [[modules-optional]]、[[ship-operations]] |
+| FSDI | Frame Shift Drive Interdictor | FSD 拦截器，强制把目标从超巡航拉出（低跳），PvP 拦截常用；高跳免疫。 | [[modules-optional]]、[[supercruise-hyperspace]]、[[pvp]] |
 | 推子 | Thrusters | 给飞船提供推力，影响速度、机动性和转向。 | [[ships]]、[[ship-operations]] |
 | 公主盾 | Prismatic Shield Generator | Powerplay 变体，帝国公主阵营的特色装备；护盾量相对更高一级，代价是更高重量、耗电和更慢的回盾速度。 | [[powerplay]]、[[engineering]] |
 | 点防 | Point Defence Turret | 用于拦截敌方导弹、鱼雷、水雷和破舱器帽贝。 | [[engineering]] |
