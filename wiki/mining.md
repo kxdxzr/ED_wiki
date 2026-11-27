@@ -185,7 +185,7 @@ date: 2026-11-20
 **专属优势**：
 
 - **Mining Volley Repeater**（C3 大型采矿硬点；Anaconda Mk II 也可装）：发射激光弹丸，提高碎片数量与高密度碎片概率；单靠它就能高效采完一颗小行星，不需要再堆普通采矿激光。
-- **Mk II Mining Multi-Limpet Controller（5A）**：14 架无人机，采集/勘探二合一，一台顶多台普通控制器，省下槽位给货架。**这是 T11 相比 Anaconda Mk II 的核心优势**：Ana2 没有 5A Mk II 控制器，只能用多台 3C（每台 4 架）凑收集量；即使 Ana2 能装 2 门 Mining Volley Repeater，其普通控制器的收集效率也难以匹配双 Repeater 的碎片产出（用户口径）。
+- **Mk II Mining Multi-Limpet Controller（5A）**：14 架无人机，采集/勘探二合一，一台顶多台普通控制器，省下槽位给货架。**这是 T11 相比 Anaconda Mk II 的核心优势**：Ana2 装不了 T11 专属的 5A Mk II 控制器（EDSY `reserved` 仅 T11），只能用普通控制器拼收集量——C3 Mining 多用途 4 架、7C/A Universal 8 架，或 Class 5/7 专用收集控制器 3/4 架。即使 Ana2 能装 2 门 Mining Volley Repeater，收集效率也难以匹配双 Repeater 的碎片产出（用户口径，实际取决于具体配装）。
 - **MGPC 载体**：C7 配电在中型船里相对宽裕，因此 T11 也是 **MGPC（Modified Guardian Plasma Charger，预改造守护者等离子充能器）** 不错的载体——该武器伤害极高，对配电余量要求较高；AX 用法见 [[anti-xeno]]。
 - 12 个可选内部 + C7 配电 + 中型停机坪：容量、持续输出与出售点选择三者兼顾，且不换装即可切换激光/核心/次表层采矿。
 - 机动性足以钻进核心爆破后的碎块堆，不像传统大型矿船那样笨重。
@@ -207,7 +207,7 @@ date: 2026-11-20
 | 其他 | SCO 优化、8 个功能挂载、4 人船员、可载舰载机 |
 
 - 与 T11 同样能装 **Mining Volley Repeater**，但货舱约为 T11 的 2.6 倍，适合长时间单点开采、减少回站。
-- 没有 T11 的 5A Mk II 采矿多用途无人机控制器（14 架），需用多台 3C 采矿多用途控制器（每台 4 架）补足；因此即使装 2 门 Mining Volley Repeater，收集效率也难以匹配碎片产出（见 [[mining#Type-11 Prospector（首选）]]）。
+- 没有 T11 专属的 5A Mk II 采矿多用途无人机控制器（14 架）；可用 C3 Mining 多用途（4 架）、7C/A Universal（8 架）或 Class 5/7 专用收集控制器（3/4 架）组合，但收集量仍受限，难以匹配 2 门 Mining Volley Repeater 的碎片产出（见上方 Type-11 Prospector 节）。
 - 船体大、转向慢，在**海盗密集的 Haz RES**（主要以击杀海盗的战斗场景为主）不如中型船灵活；纯核心爆破仍优先 T11 / Python。
 
 ### 按需求选择
