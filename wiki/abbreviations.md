@@ -294,7 +294,7 @@ date: 2026-11-11
 |------|----------|------|----------|
 | 可儿 | Federal Corvette | 联邦海军重型战斗船（中文名“联邦护卫舰”），需联邦海军军衔 **Rear Admiral** 解锁；社区简称“可儿”。 | [[ships]]、[[ranks]] |
 | 安娜 / Ana / Anna / Ann | Anaconda | Faulcon DeLacy 的大型多用途船（不是专用货船；中文名“水蟒”），可兼顾战斗、贸易与探索；社区简称“安娜”，英文社区常写 Ana/Anna/Ann。 | [[ships]] |
-| Ana2 | Anaconda Mk II | Anaconda 的 Mk II 版本，750 t 货舱、C8 配电、SCO 优化，可装 Mining Volley Repeater。 | [[ships]]、[[mining]] |
+| Ana2 / 安娜2 | Anaconda Mk II | 前缀与 Anaconda 的缩写 **Ana** 相同，即 Ana + Mk II（中文“安娜2”）；750 t 货舱、C8 配电、SCO 优化，可装 Mining Volley Repeater。 | [[ships]]、[[mining]] |
 | PC2 | Panther Clipper Mk II | 最大货舱（1,238 t）的殖民/大宗运输旗舰。 | [[ships]]、[[trade-optimization]] |
 | 卡特 | Imperial Cutter | 帝国重型多用途船（中文名“帝国切割者”），需帝国海军军衔 **Duke** 解锁；社区简称“卡特”。 | [[ships]]、[[ranks]] |
 | 卡卡鲸 | Beluga Liner | Saud Kruger 的大型客运船（中文名“白鲸”），可装 Luxury 客舱，主打观光与客运；社区昵称“卡卡鲸”。 | [[ships]]、[[missions]] |
