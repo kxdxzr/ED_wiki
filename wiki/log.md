@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-27] upcoming-preview | 新建近期前瞻页
+
+**操作类型**: 前瞻入库
+
+**修改文件**:
+- `wiki/upcoming.md` — **新建**：Law & Disorder（2026-12-09）完整前瞻——UCB、扫描改动、五档犯罪、PvP 犯罪/ATR、Record Cleaner 与船体恶名度、海盗货物索取与走私、Criminal 星系、Powerplay 关系、Scanner Scrambler / FSD Destabiliser / Copperhead、ARX 商店改版与视觉变化；另附已实装的 Anaconda Mk II、旧船再平衡、Found Adrift。
+- `wiki/version-history.md` — 明确 Law & Disorder 日期 2026-12-09 并链接前瞻页。
+- `wiki/crime-and-punishment.md`、`wiki/anarchy-factions.md` — 版本提示链接前瞻页。
+- `wiki/index.md` — 新增 upcoming 摘要。
+
+**备注**: 来源为 Frontier 官方 2026-09 / 10 / 11 Dev Log（11 月 dev log 发布于 2026-11-26），抓取于 2026-11-27；细节与日期可能变动，页面已标注以更新当天为准。
+
 ## [2026-11-27] abbreviation-audit2 | 缩写表二次审计补漏
 
 **操作类型**: 缩写补全

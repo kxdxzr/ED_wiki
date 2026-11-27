@@ -117,7 +117,7 @@ date: 2026-11-22
 ## 当前状态（2026-11-22）
 
 - **最新版本**：4.4.2.1（2026-10-23）。4.4 线主题是 **Operations**——1–4 人多阶段 PvE 副本，入口在任意有市场的站点，详见 [[operations]]。
-- **下一次主要更新**：**Law & Disorder**（2026-12，版本号待公布）。重做犯罪与惩罚、海盗/走私、罚款/赏金、权威响应与犯罪状态；相关页 [[crime-and-punishment]]、[[anarchy-factions]]。
+- **下一次主要更新**：**Law & Disorder**（**2026-12-09**，版本号待公布）。重做犯罪与惩罚、海盗/走私、罚款/赏金、权威响应与犯罪状态；前瞻细节（UCB、五档犯罪、Record Cleaner、船体恶名度、Criminal 星系、新模块与 Copperhead）见 [[upcoming]]；相关页 [[crime-and-punishment]]、[[anarchy-factions]]。
 - **银河状态（3312）**：8 艘 Titan 全部被毁；Spire 全部休眠；Maelstrom 腐蚀云已消散；HIP 22460 于 3311-01-16 被 AXI/XSF 清除。Titan 墓地、Spire 与 Guardian 遗迹坐标见 [[alien-sites]]。
 - **殖民**：Trailblazers 后玩家已建立约 8 万个新星系；机制与规划见 [[colonization]]、[[colonization-planning]]。
 - **新玩家**：购买 Live 4.0 + Odyssey；主机版只能停留在 Legacy 3.8。入门路线见 [[new-player-guide]]。
