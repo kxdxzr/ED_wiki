@@ -18,6 +18,7 @@ url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3478531941"
 - **图文数量**: 500+ 张截图/示意图
 - **原始文件**: `raw/steam-guide-2026/` (HTML + images/)
 - **纯文本版**: `raw/steam-guide-2026/steam-guide-text.md`
+- **完整原文入库**: [[source-ed-steam-guide-full]]（本页只做章节摘要与导航）
 
 ## 指南概述
 

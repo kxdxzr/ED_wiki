@@ -14,6 +14,8 @@ date: 2026-11-22
 | [[source-ed-colonization-guide]] | 精英：危险殖民手册（中文翻译版 V1.0），原稿由 CMDR Mechan 撰写，涵盖殖民系统的完整机制 |
 | [[source-ed-bgs-guide]] | 精英：危险全面背景模拟指南（2025版 V3.0），涵盖 BGS 的完整运作机制 |
 | [[source-ed-steam-beginner-guide]] | 精英危機四伏：奧德賽新手CMDR圖文教學2026版——零基础玩家全面新手教学，60+章覆盖飞船操控、采矿、战斗、贸易、工程改造等 |
+| [[source-ed-steam-guide-full]] | Steam 2026 新手图文教学**完整原文**（繁体，7,900+ 行）——逐章原文与图片引用；章节摘要见 [[source-ed-steam-beginner-guide]] |
+| [[source-community-posts]] | 社区原帖存档——模组/武器简写注释、稀有商品刷功勋、YN 旧视频教程目录（Bilibili）原文 |
 
 ## 实体页（游戏系统与机制）
 
@@ -96,7 +98,7 @@ date: 2026-11-22
 
 | 页面 | 摘要 |
 |------|------|
-| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations、八角=Thargoid）、玩法与信号缩写（BGS/AX/AXI/CZ/RES/CNB/NAV/USS/NHSS/HGE/CG/PMF/MF/SRV/SLF/SLV/SCB/KWS/CP）、Thargoid 专名汉化（拦截者/侦察者/Cyclops/Basilisk/Medusa/Hydra/Orthrus、Titan/Maelstrom/Spire、Glaive/Scythe/Banshee/Revenant、Caustic=腐蚀）、探索天体缩写（ELW/WW/AW/HMC/MR/GG/FD/FM/FF/R2R/DSSA/KGBFOAM）、Powerplay 十二势力简称（ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG）、BGS 状态与 Powerplay 等级中英对照、Odyssey 套装与地点（探索甲/工程甲/战斗甲、Pioneer/Vista/Apex/Frontline）、飞船昵称与简称（可儿/安娜/卡特/卡卡鲸/里海/帝国鹰/隼/滚船、FDL/DBX/AspX/FAS/FDS/FGS/T6–T10/iCourier/iClipper/iCutter、响尾蛇/眼镜蛇/蟒蛇/金环蛇/秃鹫等）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面；模组/武器简写部分参考 Bilibili 专栏《简写注释①》（2025-07-17） |
+| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations、八角=Thargoid）、玩法与信号缩写（BGS/AX/AXI/CZ/RES/CNB/NAV/USS/NHSS/HGE/CG/PMF/MF/SRV/SLF/SLV/SCB/KWS/CP）、Thargoid 专名汉化（拦截者/侦察者/Cyclops/Basilisk/Medusa/Hydra/Orthrus、Titan/Maelstrom/Spire、Glaive/Scythe/Banshee/Revenant、Caustic=腐蚀）、探索天体缩写（ELW/WW/AW/HMC/MR/GG/FD/FM/FF/R2R/DSSA/KGBFOAM）、Powerplay 十二势力简称（ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG）、BGS 状态与 Powerplay 等级中英对照、Odyssey 套装与地点（探索甲/工程甲/战斗甲、Pioneer/Vista/Apex/Frontline）、飞船昵称与简称（可儿/安娜/卡特/卡卡鲸/里海/帝国鹰/隼/滚船、FDL/DBX/AspX/FAS/FDS/FGS/T6–T10/iCourier/iClipper/iCutter、响尾蛇/眼镜蛇/蟒蛇/金环蛇/秃鹫等）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面；模组/武器简写部分参考 Bilibili 专栏《简写注释①》（2025-07-17）；并附 **400+ 条全量中英文术语对照表**（来自 `raw/glossary-zh-en.md`，2026-07-24） |
 
 ## 链接与索引
 

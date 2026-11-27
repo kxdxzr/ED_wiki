@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-27] raw-ingest-glossary-steam-community | 补入库三块 raw 资料
+
+**操作类型**: raw 资料入库
+
+**修改文件**:
+- `wiki/abbreviations.md` — 追加 **400+ 条全量中英文术语对照表**（来自 `raw/glossary-zh-en.md`，2026-07-24），原常用缩写表保留在前。
+- `wiki/source-ed-steam-guide-full.md` — **新建**：Steam 2026 新手教学 7,900+ 行完整原文（繁体）与图片引用入库；摘要页链接过去。
+- `wiki/source-community-posts.md` — **新建**：3 篇社区原帖（模组/武器简写、稀有商品刷功勋、YN 旧视频目录）原文入库。
+- `wiki/index.md` — 新增三个来源页摘要，并更新 abbreviations 摘要。
+
+**备注**: 按用户 2026-11-27 口径，raw 中此前未完整入库的三块内容全部纳入 wiki；保留原文措辞与繁体，图片仍引用 `raw/steam-guide-2026/images/`。
+
 ## [2026-11-27] settings-page | 新建游戏设置页
 
 **操作类型**: 新页面
