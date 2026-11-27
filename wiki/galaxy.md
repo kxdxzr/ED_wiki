@@ -70,7 +70,7 @@ Bubble 之外的人类聚居点很少，主要是星云中的几十个孤立小�
 | **Maia** | Pleiades，距 Sol 384 ly | Obsidian Orbital；反 Thargoid 前线；Palin 教授原驻地（3305 年遭袭后迁往 Arque） | 无 |
 | **Merope** | Pleiades | 3302 年发现**第一个 Thargoid Barnacle**（Merope 5 c），Thargoid 回归的起点 | 无 |
 | **HIP 22460** | Pleiades 附近 | 3308 年 **Proteus Wave 失败**地；第二次 Thargoid 战争中最危险的空域之一 | 默认持有许可 |
-| **Colonia** | Inner Scutum-Centaurus Arm，距 Sol 约 22,000 ly | 第二个大型人类聚居地；Jaques Station 因误跳在此搁浅后建立 | 无 |
+| **Colonia** | Inner Scutum-Centaurus Arm，距 Sol 约 22,000 ly | 第二个大型人类聚居地；Jaques Station 因误跳在此搁浅后建立。**Colonia 是专有地名**（可指星系、星云或整个区域），**不是**英文 colonization（殖民）的缩写或同义词；殖民机制见 [[colonization]] | 无 |
 | **Sagittarius A\*** | Galactic Centre，距 Sol 25,900 ly | 银河中心超大质量黑洞；探索里程碑 | 无 |
 | **Beagle Point** | The Abyss，距 Sol 65,279 ly | 最著名的远航终点之一；单跳至少 **34 ly** 才能抵达 | 无 |
 | **HIP 58832**（银河之巅） | Inner Orion Spur，距 Sol **5,436 ly**，银道面上方 **5,319 ly** | 玩家爱称“银河之巅”，银河盘面上方最高的人类据点；**Rackham's Peak** 旅游前哨站（3306 年 12 月建成）可停靠、补给、卖探索数据；站外可俯瞰银河盘面 | 无许可；但周边约 **390 ly** 内无其他恒星系，常规飞船单跳无法抵达，需搭乘航母（例如经 **HD 102000** 中转）；Outpost 仅有中小型停机坪 |

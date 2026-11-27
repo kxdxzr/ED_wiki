@@ -5,6 +5,15 @@ type: log
 
 # 操作日志
 
+## [2026-11-27] colonia-proper-noun | 明确 Colonia 是专有地名
+
+**操作类型**: 术语澄清
+
+**修改文件**:
+- `wiki/galaxy.md` — Colonia 条目注明是专有地名（星系/星云/区域），不是 colonization（殖民）的缩写或同义词。
+- `wiki/colonization.md` — 开头提及 Colonia 时加同类澄清。
+- `wiki/abbreviations.md` — 新增 Colonia 条目，强调专有地名含义。
+
 ## [2026-11-27] t11-vs-ana2-controller | 补 T11 对 Ana2 的核心优势
 
 **操作类型**: 机制补充
