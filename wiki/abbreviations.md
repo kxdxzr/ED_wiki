@@ -255,7 +255,10 @@ date: 2026-11-11
 | FSS | Full Spectrum System Scanner | 任何飞船内置，用于识别所有天文物体和信号源；在 d-scan 之后按默认键进入界面。 | [[ship-operations]] |
 | MRP | Module Reinforcement Package | 模组强化包，给模组提供减伤；多个 MRP 可以一定程度上叠加，每个吸收一部分模块伤害，剩余伤害才传递给模块或下一个 MRP。 | [[engineering]] |
 | HRP | Hull Reinforcement Package | 船壳强化包，增加船壳血量和抗性。 | [[engineering]] |
-| SRP | Shield Reinforcement Package / Guardian Shield Reinforcement | 护盾强化类：普通 SRP 增加护盾强度；守护者版提供固定护盾 MJ，需科技经纪商解锁。 | [[modules-optional]]、[[guardian-technology]] |
+| SRP | Shield Reinforcement Package / Guardian Shield Reinforcement | 护盾强化类：普通 SRP 增加护盾强度；守护者版（GSRP）提供固定护盾 MJ，需科技经纪商解锁。 | [[modules-optional]]、[[guardian-technology]] |
+| GHRP | Guardian Hull Reinforcement Package | 守护者船体增强包：增加船体耐久并提供腐蚀抗性，可与普通 HRP 叠加；科技经纪商解锁。 | [[guardian-technology]]、[[modules-optional]] |
+| GMRP | Guardian Module Reinforcement Package | 守护者模块加固包：吸收模块伤害，可与普通 MRP 叠加；科技经纪商解锁。 | [[guardian-technology]]、[[modules-optional]] |
+| GSRP | Guardian Shield Reinforcement Package | 守护者护盾增强包：提供固定护盾 MJ，可与普通护盾增强器叠加；科技经纪商解锁。 | [[guardian-technology]]、[[modules-optional]] |
 | FSD | Frame Shift Drive | 时空系切换引擎，第五代超光速引擎，融合超巡航（系内）与超空间跳跃（跨星系）两种模式；平时也直接指这个核心内部模块。 | [[fsd-technology]]、[[engineering]]、[[modules-core]] |
 | PESCO | Pre-Engineered SCO Frame Shift Drive (V1) | 人类科技经纪商用 Titan Drive Component 等材料兑换的预改造 SCO FSD；自带 G5 Increased Range + Faster Boot，可再加 Mass Manager，同级跳跃最远。 | [[fsd-technology]]、[[engineering]] |
 | TDC | Titan Drive Component | 死亡 Titan 残骸打捞的腐蚀性商品，用于兑换 PESCO FSD；需耐腐蚀货架。 | [[commodities]]、[[fsd-technology]]、[[alien-sites]] |
