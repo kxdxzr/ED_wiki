@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-27] steam-content-merge | 把 Steam 全文内容拆进实体页
+
+**操作类型**: 内容整合（非原文存档）
+
+**修改文件**:
+- `wiki/new-player-guide.md` — 补人物创建/改名与删档：CMDR 前缀、外观可免费改、**500 ARX 改名**（Frontier 官方改名页）、**Options → Clear Save** 删档且 ARX 购买内容保留。
+- `wiki/ship-operations.md` — 新增“涂装与外观（Livery）”：ARX 外观、每周免费上限 400、CMDR/载具外观、飞船改名与 ID、VEHICLE EXTRAS、HOLO-ME、SUIT COSMETICS。
+- `wiki/settings.md` — 新增“外部摄影机与自由视角”：`Ctrl+Alt+Space`、小键盘 0、Q/E/R/F/ASDW、DETACH CAMERA、Camera Suite/Free Camera 键位。
+- `wiki/exobiology.md` — 新增“Codex 扫描”：DSS 蓝区仅示可能位置、CODEX 面板线索、三处不同群落采样、Short Range Composition Scanner 上传、CODEX DISCOVERIES 出售。
+- `wiki/index.md` — 更新四个页面摘要。
+
+**备注**: 按用户 2026-11-27 口径，Steam 全文与社区帖要**把知识拆进实体页**，而不是只做原文存档页或文件路径引用；原文页仍保留作溯源。社区帖内容已在此前进入 abbreviations/guide-links/rare-commodities/powerplay。
+
 ## [2026-11-27] raw-ingest-glossary-steam-community | 补入库三块 raw 资料
 
 **操作类型**: raw 资料入库

@@ -32,6 +32,13 @@ type: entity
 
 采样技巧：采样完成后等采样器替换动画结束再采下一个；部分物种（Bacterium）只有从空中/夜视才看得见，Bacterium 约在 200 m 处是暗色水洼、100 m 内显本色；Fungoida 长在高山侧面。**同一行星同一属（Genus）只能找到一种（Species）**。
 
+### Codex 扫描
+
+- DSS 探到生物信号后，蓝色热区只表示**该生物可能出现**，确切位置要看内部面板 **CODEX → DISCOVERIES → BIOLOGICAL AND GEOLOGICAL → ORGANIC STRUCTURES** 的线索。
+- 采样时使用 **Artemis** 套装的 Genetic Sampler（默认 `5`），右键区域扫描，绿色可采；蓝色=同种群落重复样本，**紫红色=另一种生物，采了会烧掉未分析样本**。
+- 同一种生物需在**三处不同群落**采样才能分析；分析后的样本可到站点 **Vista Genomics** 出售。
+- **上传 Codex**：飞船与 SRV 自带 **Short Range Composition Scanner**，需在开火组绑定并切到分析模式；对准生命体或特殊地质长按扫描键即可上传。回站后在 Contacts → 本地派系 → **CODEX DISCOVERIES** 出售数据。
+
 ## 物种查找
 
 - 用 Inara / EDSM 按大气类型、重力、恒星类筛选目标天体（见 [[tools-and-resources]]）；星系图恒星过滤见 [[galaxy-map]]

@@ -71,6 +71,13 @@ type: entity
 2. **撤离**: 跟随教程指示完成步行操作、使用手雷、搭乘电梯到达停机坪
 3. **取得飞船驾照**: 完成基础飞行教程（起飞、超巡航、跃迁、停靠）
 
+### 人物创建、改名与删档
+
+- **CMDR 名称**：一律带 `CMDR` 前缀，用于区分玩家与 NPC。初次进入游戏时可捏脸并输入名字。
+- **外观可免费改**：性别、体型、脸型、发型、发色与饰品都能在站点终端 **HOLO-ME**（或飞船 4 号面板最左分页右侧）免费修改。
+- **改名**：名称确定后修改需 **500 ARX**。在 homepage → **GAME EXTRA → RENAME COMMANDER**，会跳转到 Frontier 官方改名服务页（https://user.frontierstore.net/commander-rename），登录账号后在 **ELITE ACCOUNT SERVICE → RENAME YOUR COMMANDER** 输入新名字；有命名限制。
+- **删档重来**：homepage → **Options → Clear Save** 删除存档并重建人物。会清除人物与游戏进度（工程改造、工程师解锁、材料、Cr、用 Cr 买的飞船）；**ARX 与用 ARX 购买的外观内容会保留**。
+
 ### 初始星系
 
 新手在初始区域（Pilot's Federation District）受到保护，建议在此区域熟悉基本操作后再离开。一旦离开新手区，**无法返回**。
