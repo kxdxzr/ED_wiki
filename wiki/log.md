@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-27] settings-page | 新建游戏设置页
+
+**操作类型**: 新页面
+
+**修改文件**:
+- `wiki/settings.md` — **新建**：画面预设与高成本项、HUD 缩放/色盲/字幕、音量分层与输出设备、语言、控制与绑定备份；链接 new-player-guide、ship-operations、pvp、tools-and-resources。
+- `wiki/index.md` — 新增 settings 摘要。
+
+**备注**: 依据 [[source-ed-steam-beginner-guide]] 第一部分“入门与设置”与游戏内 Options 通用项；不列“最佳数值”，强调随版本/硬件变化。
+
 ## [2026-11-26] mobility-score-boost | 机动评分纳入极速与 boost 覆盖率
 
 **操作类型**: 评分公式修订
