@@ -10,7 +10,7 @@ type: log
 **操作类型**: 缩写补全
 
 **修改文件**:
-- `wiki/abbreviations.md` — 新增常见缺失缩写：FC、EDDN、EDDI、EDHM/EDHM UI、EDEB、Miner's Tool；Open/PG/Solo、NEWP、PTN、FCOC、GCI；BEZ；SRP；MVR；Ana2/安娜2（前缀与 Anaconda 的 Ana 相同）、PC2、T11。CG 条目链接改为 [[community-goals]]。
+- `wiki/abbreviations.md` — 新增常见缺失缩写：FC、EDDN、EDDI、EDHM/EDHM UI、EDEB、Miner's Tool；Open/PG/Solo、NEWP、PTN、FCOC、GCI；BEZ；SRP 与 **GHRP/GMRP/GSRP**；MVR；Ana2/安娜2（前缀与 Anaconda 的 Ana 相同）、PC2、T11。CG 条目链接改为 [[community-goals]]。
 
 ## [2026-11-27] t11-mgpc | 补 T11 作为 MGPC 载体的说明
 
