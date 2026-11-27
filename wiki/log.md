@@ -5,6 +5,13 @@ type: log
 
 # 操作日志
 
+## [2026-11-27] cqc-full-form | 补 CQC 全称条目
+
+**操作类型**: 缩写补全
+
+**修改文件**:
+- `wiki/abbreviations.md` — 新增 **CQC = Close Quarters Combat**（近距离战斗竞技场）条目，说明独立匹配、PF 六类等级之一、独立竞技等级 1–50 / Prestige 与 CD-43 11917 许可；此前全称只出现在 [[version-history]] 的 1.4 更新行。
+
 ## [2026-11-27] colonia-proper-noun | 明确 Colonia 是专有地名
 
 **操作类型**: 术语澄清
