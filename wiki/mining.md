@@ -207,7 +207,7 @@ date: 2026-11-20
 
 - 与 T11 同样能装 **Mining Volley Repeater**，但货舱约为 T11 的 2.6 倍，适合长时间单点开采、减少回站。
 - 没有 T11 的 5A Mk II 采矿多用途无人机控制器（14 架），需用多台 3C 采矿多用途控制器（每台 4 架）补足。
-- 船体大、转向慢，Haz RES 中不如中型船灵活；纯核心爆破仍优先 T11 / Python。
+- 船体大、转向慢，在**海盗密集的 Haz RES**（主要以击杀海盗的战斗场景为主）不如中型船灵活；纯核心爆破仍优先 T11 / Python。
 
 ### 按需求选择
 
@@ -217,15 +217,17 @@ date: 2026-11-20
 | **Anaconda Mk II** | **大型首选** | 750 t 货舱、C8 配电、同样能装 Mining Volley Repeater；需 Odyssey |
 | Imperial Cutter | 传统大型激光 | 4 门采矿激光 + 512 t 货舱，需帝国军衔；无 Volley Repeater |
 | Panther Clipper Mk II | 最大货舱 | 1,238 t 货舱，回站次数最少；无 Volley Repeater，转向笨重 |
-| Anaconda（旧型） | 武装激光 / Haz RES | 跳跃好、无需军衔，可带武器自卫 |
+| Anaconda（旧型） | 武装采矿 / 高海盗威胁区 | 跳跃好、无需军衔，可带武器自卫；适合以**击杀海盗为主、顺带采矿**的 RES 场景，不是采矿效率首选 |
 | Python | 预算 / 纯核心 | 中型、灵活、便宜；核心爆破穿梭碎片方便 |
 | Type-8 | 核心爆破 | SCO 优化、灵活；C4 配电弱，不适合激光 |
 | Krait Mk II | 激光替代 | 与 Python 同级的中型平台 |
 | Asp Explorer | 入门 | 最低推荐采矿船，激光/核心均可 |
 | Type-9 | 预算大型 | 货舱大但慢、怕海盗 |
-| Type-10 | 重装防御 | 可在 Haz RES 长时间生存边打边挖 |
+| Type-10 | 重装防御 / 高海盗威胁区 | 在 Haz RES 这类战斗场景生存力强，可边打边挖；采矿效率仍不如专用船 |
 
 > 配置模板见 [[source-ed-bgs-guide]] 的采矿船配置表。Corsair 等中型新船在 Type-11 面前已无效率优势。Rhino 需要大型舰的 **Mk II Large Planetary Vehicle Hangar**，选船时记得预留槽位。
+
+> **RES 的两种语境**：RES 本身能提升采矿产出（见 [[mining#资源点类型]]），但它同时是最常见的击杀海盗地点。上表中 Anaconda（旧型）/Type-10 的“适合 Haz RES”指**战斗生存与自卫**（击杀海盗为主、顺带采矿），不是采矿效率推荐；纯采矿仍看 [[mining#采矿船推荐]] 的默认首选 T11。
 
 ## 采矿与BGS
 
