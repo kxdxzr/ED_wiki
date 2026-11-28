@@ -26,6 +26,8 @@ type: entity
 - **261 种标准商品**（Commodity）
 - **143 种稀有商品**（Rare Commodity）
 
+> **口径**：以上为 Fandom 快照（2026-11-08）计数；EDCD FDevIDs 与游戏内注册表另有新条目（如 Nerve Agents、Curated Commodity Package、Thargoid 组织样本等），**不是游戏注册表全量**。稀有商品现行可购买口径为 140 种，另 3 种为已移除活动品。
+
 商品按 15 个标准类型分类：
 
 | 类型 | 数量 | 典型商品 |

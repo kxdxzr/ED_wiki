@@ -273,6 +273,6 @@ Frontier 技术主管 Roger 在 2026-07-30 的开发者日志中给出：
 - Fandom ED Wiki：Operation Runner（2026-11-10 抓取）— https://elite-dangerous.fandom.com/wiki/Operation_Runner
 - Fandom 中文维基：Operations（行动名称与界面术语中译参考）— https://elite-dangerous.fandom.com/zh/wiki/Operations
 - Frontier：Elite Dangerous: Operations Update 4.4.0.0（2026-06-30）— `raw/update logs/Patch4.4.0.0.md`
-- Frontier：4.4.0.2 Hotfix（2026-07-01）— `raw/update logs/Patch4.4.0.2.md`
+- Frontier：4.4.0.2 Hotfix（2026-07-02）— `raw/update logs/Patch4.4.0.2.md`
 - Frontier 开发者日志：2026-05-26（Firestorm Rescue 流程）、2026-07-30（统计）、2026-08-27（Under Siege）、2026-10-14（Found Adrift）
 - PTN：Operations Guide（2026-10-16，各行动阶段、人数目标与 Merc Coin 上限）— https://pilotstradenetwork.com/guides/operations-guide

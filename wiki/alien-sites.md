@@ -117,10 +117,10 @@ date: 2026-11-20
 |-------|------|----------|------|
 | **Taranis** | Hyades Sector FB-N b7-6 | 3310-03-02 | 首艘被毁 |
 | **Leigong** | HIP 8887 | 3310-03-17 | |
-| **Oya** | Cephei Sector BV-Y b4 | 3310-03-21 | 被围攻后派出大量 Orthrus |
+| **Oya** | Cephei Sector BV-Y b4 | 3310-04-21 | 被围攻后派出大量 Orthrus |
 | **Hadad** | HIP 30377 | 3310-05-26 | |
 | **Indra** | HIP 20567 | 3310-07-09 | |
-| **Thor** | Col 285 Sector IG-O c6-5 | 3310-08-18 | |
+| **Thor** | Col 285 Sector IG-O c6-5 | 3310-08-19 | |
 | **Raijin** | Pegasi Sector IH-U b3-3 | 3310-10-24 | |
 | **Cocijo** | Sol（原 Col 285 Sector BA-P c6-18） | 3310-12-18 | 最后一艘；在 Earth 上空被毁，第二次 Thargoid 战争结束 |
 

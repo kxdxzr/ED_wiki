@@ -30,7 +30,7 @@ date: 2026-11-20
 
 - **Detailed Surface Scanner (DSS)**：向行星环发射探针可显示热点；对可着陆行星扫描可发现地表采矿信号。
 - **Pulse Wave Analyser**：在环带中脉冲扫描，高亮有可采矿床（尤其核心）的小行星。
-- **Prospector Limpet**：查看小行星成分与矿床位置；勘探过的岩石产量翻倍。
+- **Prospector Limpet**：查看小行星成分与矿床位置；勘探过的岩石产量提升（社区实测：E 1.5× / D 2× / C 2.5× / B 3× / A 3.5×，Frontier 未公布）。
 - **Collector Limpet**：自动收集碎片，是吨/小时的关键。
 - **Refinery**：把碎片精炼成商品；高级精炼厂最多 10 个料仓，可同时处理多种矿。
 - **Cargo Scoop / Cargo Rack**：收集碎片与装载成品。

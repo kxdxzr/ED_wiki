@@ -5,6 +5,31 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] fandom-source-audit | Fandom 来源独立佐证审查
+
+**操作类型**: 信源审查 / 数据修正
+
+**方法**: 5 个并行只读审查覆盖 49 个引用 Fandom 的实体页，对照 Canonn、Inara、EDSM、Spansh、EDSY、Frontier 官方更新说明/开发日志/商店页、Deep Space Network、ED PvE Combat Wiki、EDEXO、Elite Wiki 逐项核对；关键修正再用 websearch 直接复核原始来源。汇总写入 `wiki/data-freshness.md` 新增的“Fandom 来源佐证审查（2026-11-28）”段。
+
+**已确认有独立佐证（保留）**: 材料 146 种与 28/71/47、等级/存储上限、材料交易全矩阵、Odyssey 33 项 Assets 及酒保值、Rhino 规格与 9→12 钻机热修、Haz RES 20 km 翻倍、精炼厂 10 仓、Type-11 规格、高价值外生物学价与 ×5、军衔解锁与邀请任务地点、Law & Disorder 2026-12 机制、Powerplay 2.0 矩阵、CG 档位、Titan/Guardian 遗址数据、飞船制造商与 SCO 优化、75% 抗性上限、官方版本日期。
+
+**修正清单**:
+- `wiki/alien-species.md`、`wiki/exobiology.md` — 按 [Canonn Vista Genomics 价目表](https://canonn.science/codex/vista-genomics-price-list) 与 [EDEXO](https://bahuckel.com/projects/edexo-compare/species) 修正 11 处 Fandom 过时价：Brain Tree 五种 3,565,100→1,593,700（八种同价）、Bacterium Nebulus 9,116,600→5,289,900、Scopulum 8,633,800→4,934,500、Crystalline Shard / Amphora Plant 3,626,400→1,628,800、Sinuous Tuber Albidum 3,425,600→1,514,500、Anemone Croceum 3,399,800→1,499,900，首录均按 ×5 同步；属范围同步收紧。Radicoida Unica 补价 119,037 Cr。
+- `wiki/alien-species.md` — Anemone 不再写“全部 8 种只在 B/O”（DSN/SrvSurvey 记录 A 型巨星等）；Electricae Pluma 白矮星标为 DSN 待确认 / Canonn 有记录，并注明社区报告“亮星需求可能存在生成 bug”；Radialem 约 100 ly 改为社区经验非硬阈值（有 57–153 ly 实例）。
+- `wiki/alien-sites.md` — Oya 摧毁日 3310-03-21→**3310-04-21**、Thor 3310-08-18→**3310-08-19**（Canonn 纪念碑 + GalNet）。
+- `wiki/engineering.md` — 75% 抗性上限补丁日期 2025-12-02→**2025-12-11**（官方 4.3.0.1；12-02 是 4.3.0.0）。
+- `wiki/odyssey.md` — NPC AI 改进原写“4.3.0.1 (2025-12-02)”，版本号与日期错配；改为 **4.3.0.0（2025-12-02）**，并注明 4.3.0.1 是 12-11 的抗性上限。
+- `wiki/operations.md` — 4.4.0.2 热修日期 2026-07-01→**2026-07-02**（官方更新说明/论坛）。
+- `wiki/community-goals.md` — CG 时长“持续一周”→“**1–2 周，现行多为两周，达标可提前结束**”（官方 CG 页/Inara 实例）。
+- `wiki/factions.md` — 联邦-帝国和约 2381/2382 改为**注明来源分歧**（ED Fandom/Elite Encounters RPG 为 2381，英文维基/Elite Wiki 为 2382），删除不准确的“八百年对峙”。
+- `wiki/player-groups.md` — Canonn 成员 3,800 加注为 Fandom 旧记录，Inara 2026-11 快照为 635。
+- `wiki/modules-core.md` — 发电厂完整度 0% 且故障的输出补 **20%**（ED PvE Combat Wiki）。
+- `wiki/mining.md` — “勘探过岩石产量翻倍”改为社区实测倍率 E1.5/D2/C2.5/B3/A3.5（Frontier 未公布）。
+- `wiki/rare-commodities.md`、`wiki/commodities-and-materials.md`、`wiki/odyssey-materials.md` — 商品/材料精确计数加注 Fandom 快照口径，稀有商品现行可购买为 140 种，Odyssey 分类可能不完整。
+- `wiki/powerplay.md` — Jerome Archer 武器折扣由“实测不生效”软化为“报告不生效、需游戏内复核”（Fandom 标 bug，INARA 仍列生效）。
+
+**备注**: 大量数值表（赏金券、战斗债券、地面 CZ 收益、威胁等级、恶名度时长、IF 手续费、FSD 燃料公式、NSP 半径、UI/中队细节）确认**无独立来源**，维持原样并在 `data-freshness.md` 汇总标注为社区口径。Fandom-only 不等于错误，但不应当作官方事实。
+
 ## [2026-11-28] exo-value-fix | 修正过时的 16,777,215 样本价
 
 **操作类型**: 数据修正

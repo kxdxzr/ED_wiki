@@ -15,7 +15,7 @@ type: entity
 
 ## Power Plant（cpp）— 42 个变体
 
-飞船发电厂（Power Plant，PP，玩家有时称发电机）和配电器（Power Distributor，PD）是不同模块。发电厂故障期间功率输出暂降至额定输出的 **40%**；完整度降至 **0%** 后，未故障时通常保持额定输出的 **50%**，但仍可能发生故障，故障期间降至 **40%**。这里比较的是发电厂额定输出功率，不是 PD 电容容量或充能率。来源：[ED PvE Combat Wiki — Power Priorities](https://sites.google.com/view/ed-pve-combat/outfitting/power-priorities)、[Elite Dangerous Wiki — Outfitting](https://elite-dangerous.fandom.com/wiki/Outfitting)。
+飞船发电厂（Power Plant，PP，玩家有时称发电机）和配电器（Power Distributor，PD）是不同模块。发电厂故障期间功率输出暂降至额定输出的 **40%**；完整度降至 **0%** 后，未故障时通常保持额定输出的 **50%**，但仍可能发生故障，故障期间降至 **40%**；完整度 0% 且同时故障时低至 **20%**（ED PvE Combat Wiki）。这里比较的是发电厂额定输出功率，不是 PD 电容容量或充能率。来源：[ED PvE Combat Wiki — Power Priorities](https://sites.google.com/view/ed-pve-combat/outfitting/power-priorities)、[Elite Dangerous Wiki — Outfitting](https://elite-dangerous.fandom.com/wiki/Outfitting)。
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功率输出 (MW) | 散热效率 |
 |------|------|------|------|------|------|------|
