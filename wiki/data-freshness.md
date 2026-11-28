@@ -15,7 +15,7 @@ type: meta
 
 | 数据源 | 快照/口径日期 | 状态 | 用途 |
 |--------|---------------|------|------|
-| EDSY `eddb.js` + `raw/ship/`、`raw/module/` | 2026-10-21 | 较新（约 5 周） | 模块/飞船 stock 数值、蓝图（仍以游戏内为准） |
+| EDSY `eddb.js` + `raw/ship/`、`raw/module/` | 本地快照 2026-10-21（抓取 11-07）；线上 `eddb.js` 已更新至 **2026-11-21** | 本地快照落后约 1 个月 | 模块/飞船 stock 数值、蓝图；精确数值以 EDSY 现值/游戏内为准 |
 | Fandom ED Wiki 抓取（permits / commodities / materials / odyssey-materials 等） | 2026-11-11～19 | 新 | 分类、描述、许可、材料来源 |
 | INARA Technology Broker / Powerplay 指南 | 2026-11-26 / 2024-12 | 混合 | 解锁材料（新）；PP 福利数值（旧，需复核） |
 | Spansh / EDSM API 抽样 | 2026-11-26 | 新 | 天体/大气/坐标 |

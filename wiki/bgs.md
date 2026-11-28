@@ -75,7 +75,7 @@ BGS影响力由四个独立的"桶"组成（社区推导模型，非FDev官方�
 
 所有行动遵循对数收益递减规律：
 
-> ⚠️ 以下公式为社区反推结果，非FDev官方数据。系数和常量来自Cmdr Purrfect（Andrew van der Stock）的2025版BGS指南（V3.0，CC BY-NC-SA 4.0开源许可）。该指南是当前BGS社区公认的权威参考——所有数据来源于玩家测试、Colonia Census数据库和ED BGS社区集体智慧。获取最新版本: https://sinc.science/guide.pdf
+> ⚠️ 以下公式为社区反推结果，非FDev官方数据。系数和常量来自Cmdr Purrfect（Andrew van der Stock）的2025版BGS指南（V3.0，CC BY-NC-SA 4.0开源许可）。该指南是当前BGS社区公认的权威参考——所有数据来源于玩家测试、Colonia Census数据库和ED BGS社区集体智慧。获取最新版本: **https://sinc.science/bgsguide.pdf**（旧地址 `guide.pdf` 已 404，站点标注了新 URL）
 
 ```
 赏金点数 = 1.33 × log₂(bounty / 450,000)
