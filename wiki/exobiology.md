@@ -56,20 +56,22 @@ type: entity
 
 | 物种 | 基础值 (Cr) | 首录收益 (Cr) | CCR (m) | 环境 |
 |------|------------|---------------|---------|------|
+| **Fonticulua Fluctus** | **20,000,000** | **100,000,000** | 500 | 见 [[alien-species]] |
 | Stratum Tectonicas | 19,010,800 | 95,054,000 | 500 | 见 [[alien-species]] |
 | Fonticulua Segmentatus | 19,010,800 | 95,054,000 | 500 | 见 [[alien-species]] |
 | Tussock Stigmasis | 19,010,800 | 95,054,000 | 200 | 见 [[alien-species]] |
+| **Concha Biconcavis** | **19,010,800** | **95,054,000** | 150 | 见 [[alien-species]] |
 | Cactoida Vermis | 16,202,800 | 81,014,000 | 300 | 见 [[alien-species]] |
 | Clypeus Speculumi | 16,202,800 | 81,014,000 | 150 | 见 [[alien-species]] |
 | Recepta Deltahedronix | 16,202,800 | 81,014,000 | 150 | 见 [[alien-species]] |
 | Fumerola Extremus | 16,202,800 | 81,014,000 | 100 | 见 [[alien-species]] |
 | Stratum Cucumisis | 16,202,800 | 81,014,000 | 500 | 见 [[alien-species]] |
-| Fonticulua Fluctus | *16,777,215 | *83,886,075 | 500 | 见 [[alien-species]] |
-| Concha Biconcavis | *16,777,215 | *83,886,075 | 150 | 见 [[alien-species]] |
 | Recepta Conditivus | 14,313,700 | 71,568,500 | 150 | 见 [[alien-species]] |
 | Tussock Virgam | 14,313,700 | 71,568,500 | 200 | 见 [[alien-species]] |
 
 > 环境需求已统一到 [[alien-species]] 的“属总览”与“高价值物种的具体环境”，本表只做价值速查。
+>
+> **数值校正（2026-11-28）**：Fonticulua Fluctus 现价 **20,000,000 Cr**（首录 100,000,000），Concha Biconcavis 现价 **19,010,800 Cr**（首录 95,054,000）；旧的斜体 `*16,777,215` 是 Fandom 标注可能过时的旧值，已按 Fandom Vista Genomics / Fonticulua 页与 Canonn 价目表修正。
 ### 各属价值范围（选取常见/代表性属）
 
 | 属 | 物种基础值范围 (Cr) | CCR (m) |
@@ -81,10 +83,10 @@ type: entity
 | Brain Tree | 1.59M–3.57M | 100 |
 | Cactoida | 2.48M–16.20M | 300 |
 | Clypeus | 8.42M–16.20M | 150 |
-| Concha | 2.35M–16.78M | 150 |
+| Concha | 2.35M–19.01M | 150 |
 | Crystalline Shard | *3.63M | 100 |
 | Electricae | 6.28M | 1000 |
-| Fonticulua | 1.00M–19.01M | 500 |
+| Fonticulua | 1.00M–20.00M | 500 |
 | Frutexa | 1.63M–10.33M | 150 |
 | Fumerola | 6.28M–16.20M | 100 |
 | Fungoida | 1.67M–3.70M | 300 |
