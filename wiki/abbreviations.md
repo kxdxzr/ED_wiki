@@ -740,6 +740,8 @@ date: 2026-11-11
 ### 11. 武器与采矿工具 (Weapons & Mining Tools)
 
 > 安装于飞船武器挂点(Hardpoints)。四种尺寸：小型(Class 1)、中型(Class 2)、大型(Class 3)、巨型(Class 4)。三种挂载方式：固定(Fixed/最高伤害/免疫干扰)、万向节(Gimballed/自动追踪/被干扰弹克)、炮塔(Turret/360°自动/最低伤害)。
+>
+> **尺寸记号对应**：英文社区常写 **S / M / L / H**（Small / Medium / Large / Huge），即 **C1 / C2 / C3 / C4**；EDSY 数据里武器的 `class` 字段就是这个数字，`fdname` 后缀 `Small/Medium/Large/Huge` 与之对应。注意这只是**武器硬点**的 1–4 级，内部隔舱的 Class 1–8 是另一套编号（如内部 C4 不是巨型武器槽），飞船表中的 `HP:[C…]` 指硬点、`Opt:[C…]` 指内部隔舱。
 
 #### 激光武器 (Laser Weapons)
 
