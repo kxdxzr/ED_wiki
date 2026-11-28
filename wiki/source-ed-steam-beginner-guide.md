@@ -16,9 +16,8 @@ url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3478531941"
 - **最后更新**: 2026年7月4日
 - **语言**: 繁体中文
 - **图文数量**: 500+ 张截图/示意图
-- **原始文件**: `raw/steam-guide-2026/` (HTML + images/)
-- **纯文本版**: `raw/steam-guide-2026/steam-guide-text.md`
-- **完整原文入库**: [[source-ed-steam-guide-full]]（本页只做章节摘要与导航）
+- **原文入口**: [Steam 社区指南 #3478531941](https://steamcommunity.com/sharedfiles/filedetails/?id=3478531941)
+- **入库方式**: 仅章节摘要与导航；原文与截图未随仓库分发，入口见 [[source-ed-steam-guide-full]]
 
 ## 指南概述
 
@@ -155,7 +154,7 @@ url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3478531941"
 
 ## 图片引用说明
 
-本指南包含500+张截图和示意图，原始文件统一保存在 `raw/steam-guide-2026/images/` 目录下。详细映射关系参见 `raw/steam-guide-2026/IMAGE-MAP.md`。
+原指南包含 500+ 张截图和示意图，**未随本仓库分发**；请到 [Steam 社区指南原文](https://steamcommunity.com/sharedfiles/filedetails/?id=3478531941)查看。本页保留命名规则说明，供以后核对原图时参考。
 
 图片命名规则: `3478531941_preview_{描述}.{格式}`，描述部分通常为游戏内术语或操作名称（英文）。
 

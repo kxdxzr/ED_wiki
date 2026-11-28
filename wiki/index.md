@@ -22,7 +22,7 @@ date: 2026-11-22
 | [[source-ed-colonization-guide]] | 精英：危险殖民手册（中文翻译版 V1.0），原稿由 CMDR Mechan 撰写，涵盖殖民系统的完整机制 |
 | [[source-ed-bgs-guide]] | 精英：危险全面背景模拟指南（2025版 V3.0），涵盖 BGS 的完整运作机制 |
 | [[source-ed-steam-beginner-guide]] | 精英危機四伏：奧德賽新手CMDR圖文教學2026版——零基础玩家全面新手教学，60+章覆盖飞船操控、采矿、战斗、贸易、工程改造等 |
-| [[source-ed-steam-guide-full]] | Steam 2026 新手图文教学**完整原文**（繁体，7,900+ 行）——逐章原文与图片引用；章节摘要见 [[source-ed-steam-beginner-guide]] |
+| [[source-ed-steam-guide-full]] | Steam 2026 新手图文教学**原文入口与说明**——原文/截图因版权未随仓库分发，只保留出处链接；章节摘要见 [[source-ed-steam-beginner-guide]] |
 | [[source-community-posts]] | 社区原帖存档——模组/武器简写注释、稀有商品刷功勋、YN 旧视频教程目录（Bilibili）原文 |
 
 ## 实体页（游戏系统与机制）
