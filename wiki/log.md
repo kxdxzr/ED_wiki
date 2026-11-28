@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] canonn-stellar-variants | 入库 Canonn 恒星型与花色变体数据
+
+**操作类型**: 资料补录（Canonn）
+
+**修改文件**:
+- `wiki/alien-species.md` — 在属总览与高价值环境之间新增“**恒星型与花色变体（Canonn）**”节：明确**恒星型决定花色变体、不是能否生成**；15 种影响花色的恒星型（O/B/A/F/G/K/M + L/T/TTS/Ae/Y/W/D/N，约 70% 物种为恒星决定型）；15 属的恒星/材料决定方式表；花色缩写对照；高价值物种表（Fluctus、Tectonicas、Segmentatus、Stigmasis、Vermis、Speculumi、Virgam 为恒星决定型并列属级星型→花色；Biconcavis、Deltahedronix、Extremus、Electricae 为**材料决定型**，不能按星型推断），附 Canonn 物种页的天体/大气/温压重力范围。
+- `wiki/exobiology.md` — 价值速查表的指针改到新节，并提示材料决定型物种不能靠筛恒星光谱找。
+
+**佐证**: Canonn [Odyssey Family](https://canonn.science/codex/odyssey-family-familia-odysseae)（属级决定方式、15 星型、约 70% 比例）、[Appendices](https://canonn.science/codex/appendices)（花色缩写与全称）、各属页 Stratum / Fonticulua / Tussock / Cactoida / Clypeus / Recepta / Concha / Fumerola / Electricae（星型→花色表与物种环境数值），数据截至 3311-09-30，为社区统计非 Frontier 官方规则。
+
+**备注**: 此前 wiki 只有 Electricae 的材料花色，没有任何恒星型→花色数据；本次首次入库。旧脚本误报的 25 条已由 `fix-link-checker` 修正，本次校验 0 errors。
+
 ## [2026-11-28] credit-wording | 更正搭建者与维护者的表述
 
 **操作类型**: 鸣谢措辞更正

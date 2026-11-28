@@ -98,7 +98,7 @@ type: entity
 | Tussock | 1.00M–19.01M | 200 |
 | Thargoid（Spires / Mega Barnacles / Coral Tree / Coral Root） | 1.90M–2.31M | 100 |
 
-> **环境/重力/温度/恒星类需求以 [[alien-species]] 的“行星可采样生物”属总览与“物种级专属条件”为准**（例：Anemone 的 B/O 类恒星、Electricae Pluma 的 A V/中子星/白矮星、Aleoida 的 CO2/氨大气与 ≤0.27g）。本表只做价值速查，避免两页各维护一份环境数据。
+> **环境/重力/温度/恒星类需求以 [[alien-species]] 的“行星可采样生物”属总览、“恒星型与花色变体”、“物种级专属条件”与“高价值物种的具体环境”为准**（例：Fonticulua Fluctus 的 Oxygen 冰世界、Anemone 的 B/O 类恒星、Electricae Pluma 的 A V/中子星、Aleoida 的 CO2/氨大气与 ≤0.27g）。**恒星型主要决定花色而非能否生成**，且 Concha Biconcavis、Fumerola Extremus 等高价值种是材料决定型——详见 [[alien-species]] 的 Canonn 恒星型节。本表只做价值速查，避免两页各维护一份环境数据。
 （完整逐物种表见 [[alien-species]]；基础价以 Canonn 价目表为准、EDEXO 交叉核对，Fandom "Exobiology Sample Values and Details" 仅作补充。）
 
 ## 外星生物学等级（Exobiologist 等级）
