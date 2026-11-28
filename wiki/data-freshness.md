@@ -36,6 +36,31 @@ type: meta
 | EliteBGS Web 版 | 核心仓库 2023 年后停更，改用 BGS-Tally | [[tools-and-resources]] |
 | 旧 Powerplay 1.0“宣誓满 4 周 + Rank 3” | PP 2.0 按 Rank 34–97 解锁购买权 | [[powerplay]] |
 
+## Fandom 来源佐证审查（2026-11-28）
+
+对 49 个引用 Fandom ED Wiki 的实体页做了独立信源交叉核对，替代信源包括：Canonn、Inara、EDSM、Spansh、EDSY、Frontier 官方更新说明/开发日志/商店页、Deep Space Network、ED PvE Combat Wiki、EDEXO、Elite Wiki。**Fandom 仍是社区编辑资料，错误与滞后并不罕见；凡能被独立数据库或官方资料覆盖的，一律优先采用后者。**
+
+### 已被独立佐证（可放心使用）
+
+- **材料**：146 种 = Raw 28 / Manufactured 71 / Encoded 47、等级映射与存储上限（Inara、E:D Black Box）；材料交易 1:3 / 6:1 / 跨类 ×6 全矩阵（E:D Black Box、Elite Wiki、Frontier 论坛）；Odyssey 33 种 Assets 与全部酒保值（Inara 逐项一致）。
+- **外生物学**：高价值种与首录 ×5、各属 CCR、Brain Tree 物种表、Electricae/Anemone 环境（Canonn、DSN、SrvSurvey、EDEXO 玩家日志价）。
+- **飞船与模块**：制造商/SCO 优化/尺寸（Frontier 商店页）、75% 工程抗性上限（官方 4.3.0.1）、武器衰减起点（EDSY/Coriolis）、Limpet 工程资格（Inara 蓝图）、Plasma Slug 0.022 t/发（ED PvE Combat Wiki）、Rhino 规格与 9→12 钻机热修（官方 4.4.1.1）、Haz RES 20 km 翻倍、精炼厂 10 仓、Type-11 规格。
+- **玩法与剧情**：军衔解锁舰船/许可与邀请任务地点（Inara）、Law & Disorder 2026-12 全部机制（Frontier 10/11 月开发日志）、Powerplay 2.0 解锁矩阵与 Rank 100 福利（Inara + 官方 Q&A）、CG 档位与站点交任务规则（Inara/官方 CG 页）、Titan/Guardian 遗址数量与发现史（Canonn）、Interceptor 心数（AXI Wiki）、超级大国首都与领导人。
+- **版本日期**：官方更新说明可核的条目（1.0、Horizons、Beyond、Odyssey、Ascendancy 2024-10-31、Trailblazers 2025-02-26、4.3.0.1、4.4.0.0、4.4.0.2 等）。
+
+### Fandom-only（社区口径，保留但需实时核对）
+
+- 精确商品计数（261 标准 / 143 稀有 / 404 总）与 GAP 静态价——与 EDCD FDevIDs/游戏内注册表不一致；稀有商品**现行可购买为 140 种**，143 含 3 种绝版活动品。
+- Odyssey 200/44/123 分类数、套装/武器升级数量与信用点、背包容量、消耗品价格——FDevIDs 仅 196 条微资源记录，目录可能不完整。
+- 赏金券与战斗债券数值表、地面 CZ 收益区间、威胁等级表、客运撤离约 1 万 Cr/人估价。
+- 恶名度 0–10 与衰减时长、IF 25% 手续费、热模块 5% rebuy、HGE 按派系/状态的材料表。
+- FSD 燃料公式、质量锁半径与 2 s 延迟、NSP 10–1,000 ly 生成半径、星系图 UI 细节、中队创建费/成员上限/特长数值、大量中文简称与黑话。
+- 人物/组织精确人数（如 Canonn 3,800）与 PMF 数量统计——高度随时间变化。
+
+### 本次修正
+
+11 处外生物学过时价、Oya/Thor 摧毁日期、4.3.0.1 与 4.4.0.2 日期、CG 时长、联邦-帝国和约年份分歧、发电厂 0% + 故障 20% 案例、Prospector 倍率等；逐项见 [[log]] 的 `fandom-source-audit` 条目。其余 Fandom-only 数据已就地加注口径来源，不作为官方事实。
+
 ## 筛查方法
 
 1. **排除历史页**：`log.md`、`version-history.md`、`index.md`、`source-*.md` 不参与“过时”判定。

@@ -479,7 +479,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | Refinery | **无** (最高 G4) | **Marsha Hicks** |
 | FSD Interdictor | **无** (最高 G4) | **Mel Brandon** |
 
-> ⚠️ 根据 Patch 4.3.0.1 (2025-12-02)，工程改造的护盾/船体**抗性已硬上限为 75%**。
+> ⚠️ 根据 Patch 4.3.0.1 (2025-12-11)，工程改造的护盾/船体**抗性已硬上限为 75%**（官方更新说明；4.3.0.0 为 2025-12-02，勿混淆）。
 
 ## Odyssey 地面工程改造
 

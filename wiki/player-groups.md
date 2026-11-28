@@ -39,7 +39,7 @@ Elite Dangerous 的玩家组织通常以 **Squadron（中队）** 的形式存�
 
 ### [Canonn Interstellar Research Group（Canonn）](https://canonn.science/)
 
-3301 年 4 月由 **Dr. Arcanonn** 创立，是 ED 最大的科研型玩家组织之一，成员约 **3,800**。
+3301 年 4 月由 **Dr. Arcanonn** 创立，是 ED 最大的科研型玩家组织之一，Fandom 旧记录成员约 **3,800**；Inara 中队页（2026-11 快照）显示 **635**，人数随玩家流动变化。
 
 - 目标：调查银河中的一切谜团——Guardian 遗迹、Thargoid 站点、异常信号、星际生物等
 - 三个代表派系：**Canonn**（核心区）、**Canonn Deep Space Research**（Colonia）、**Canonn Gnosis Division**（管理移动巨舰 **The Gnosis**）

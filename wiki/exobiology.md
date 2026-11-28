@@ -71,20 +71,20 @@ type: entity
 
 > 环境需求已统一到 [[alien-species]] 的“属总览”与“高价值物种的具体环境”，本表只做价值速查。
 >
-> **数值口径（2026-11-28）**：物种基础价以 **Canonn 的 Vista Genomics 价目表**为准（玩家上传成交价汇总，非 Frontier 官方公告），Fandom 仅作补充。Fonticulua Fluctus **20,000,000 Cr**（首录 100,000,000）、Concha Biconcavis **19,010,800 Cr**（首录 95,054,000）已与 Canonn 逐项核对；旧的斜体 `*16,777,215` 是 Fandom 标注可能过时的旧值，已弃用。 Canonn 来源：[价目表](https://canonn.science/codex/vista-genomics-price-list)、[Fonticulua](https://canonn.science/codex/fonticulua)、[Concha](https://canonn.science/codex/concha/)。
+> **数值口径（2026-11-28 全表复核）**：物种基础价以 **Canonn Vista Genomics 价目表**为准，[EDEXO](https://bahuckel.com/projects/edexo-compare/species)（玩家日志成交价）独立交叉核对，Fandom 仅作补充；均为玩家上传汇总，非 Frontier 官方公告。高价值种（Fluctus 20M、Biconcavis/Segmentatus/Tectonicas/Stigmasis 19.01M 等）与 Canonn、EDEXO 逐项一致；另修正 Brain Tree、Bacterium、Crystalline Shard、Amphora、Sinuous Tuber、Anemone 等 9 处 Fandom 过时值，详见 [[alien-species]]。来源：[Canonn 价目表](https://canonn.science/codex/vista-genomics-price-list)、[Fonticulua](https://canonn.science/codex/fonticulua)、[Concha](https://canonn.science/codex/concha/)。
 ### 各属价值范围（选取常见/代表性属）
 
 | 属 | 物种基础值范围 (Cr) | CCR (m) |
 |----|--------------------|---------|
 | Aleoida | 3.39M–12.93M | 150 |
-| Anemone | 1.50M–3.40M | 100 |
-| Bacterium | 1.00M–9.12M | 500 |
+| Anemone | 1.50M | 100 |
+| Bacterium | 1.00M–8.42M | 500 |
 | Bark Mound | 1.47M | 100 |
-| Brain Tree | 1.59M–3.57M | 100 |
+| Brain Tree | 1.59M | 100 |
 | Cactoida | 2.48M–16.20M | 300 |
 | Clypeus | 8.42M–16.20M | 150 |
 | Concha | 2.35M–19.01M | 150 |
-| Crystalline Shard | *3.63M | 100 |
+| Crystalline Shard | 1.63M | 100 |
 | Electricae | 6.28M | 1000 |
 | Fonticulua | 1.00M–20.00M | 500 |
 | Frutexa | 1.63M–10.33M | 150 |
@@ -92,14 +92,14 @@ type: entity
 | Fungoida | 1.67M–3.70M | 300 |
 | Osseus | 1.48M–12.93M | 800 |
 | Recepta | 12.93M–16.20M | 150 |
-| Sinuous Tuber | 1.51M–*3.43M | 100 |
+| Sinuous Tuber | 1.51M | 100 |
 | Stratum | 1.36M–19.01M | 500 |
 | Tubus | 2.42M–11.87M | 800 |
 | Tussock | 1.00M–19.01M | 200 |
 | Thargoid（Spires / Mega Barnacles / Coral Tree / Coral Root） | 1.90M–2.31M | 100 |
 
 > **环境/重力/温度/恒星类需求以 [[alien-species]] 的“行星可采样生物”属总览与“物种级专属条件”为准**（例：Anemone 的 B/O 类恒星、Electricae Pluma 的 A V/中子星/白矮星、Aleoida 的 CO2/氨大气与 ≤0.27g）。本表只做价值速查，避免两页各维护一份环境数据。
-（完整逐物种表见 [[alien-species]]，原始数值见 Fandom "Exobiology Sample Values and Details" 页。）
+（完整逐物种表见 [[alien-species]]；基础价以 Canonn 价目表为准、EDEXO 交叉核对，Fandom "Exobiology Sample Values and Details" 仅作补充。）
 
 ## 外星生物学等级（Exobiologist 等级）
 

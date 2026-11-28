@@ -120,15 +120,15 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | 属 | 种数 | 基础价值区间 (Cr) | CCR (m) | 典型环境 |
 |----|------|-------------------|---------|----------|
 | Aleoida | 5 | 3,385,200–12,934,900 | 150 | Rocky/HMC，≤0.27g，CO₂/氨大气 |
-| Amphora Plant | 1 | 3,626,400 | 100 | 无大气，A 类恒星；系统需有 ELW/氨世界/水基或氨基气巨/水巨 |
-| Anemone | 8 | 1,499,900–3,399,800 | 100 | 无大气或薄大气，B/O 类恒星 |
-| Bacterium | 13 | 1,000,000–9,116,600 | 500 | 任何行星类型；暗色水洼状 |
+| Amphora Plant | 1 | 1,628,800 | 100 | 无大气，A 类恒星；系统需有 ELW/氨世界/水基或氨基气巨/水巨 |
+| Anemone | 8 | 1,499,900 | 100 | 无大气或薄大气，以 B/O 类恒星为主（部分种见于 A 型巨星） |
+| Bacterium | 13 | 1,000,000–8,418,000 | 500 | 任何行星类型；暗色水洼状 |
 | Bark Mound | 1 | 1,471,900 | 100 | 星云附近；生长物可采材料 |
-| Brain Tree | 8 | 1,593,700–3,565,100 | 100 | 无大气且有火山活动的行星；多见于 Guardian 遗迹的喷出坑附近（关联性为社区推测，非绝对）；除 Roseum 外需系统有 ELW 或水基气巨；按物种还有温度/地体条件 |
+| Brain Tree | 8 | 1,593,700 | 100 | 无大气且有火山活动的行星；多见于 Guardian 遗迹的喷出坑附近（关联性为社区推测，非绝对）；除 Roseum 外需系统有 ELW 或水基气巨；按物种还有温度/地体条件 |
 | Cactoida | 5 | 2,483,600–16,202,800 | 300 | HMC/Rocky 丘陵 |
 | Clypeus | 3 | 8,418,000–16,202,800 | 150 | Rocky/HMC，>190K，水/CO₂ 大气，≤0.27g |
 | Concha | 4 | 2,352,400–19,010,800 | 150 | Rocky/丘陵 |
-| Crystalline Shard | 1 | 3,626,400 | 100 | 无大气；可采高等级原材料 |
+| Crystalline Shard | 1 | 1,628,800 | 100 | 无大气；可采高等级原材料 |
 | Electricae | 2 | 6,284,600 | 1000 | Icy，He/Ne/Ar 大气，≤0.27g，平原；**Pluma 需 A V / 中子星 / 白矮星，Radialem 需近星云**（见下方物种级条件） |
 | Fonticulua | 6 | 1,000,000–20,000,000 | 500 | 平坦地面/陨石坑附近 |
 | Frutexa | 7 | 1,632,500–10,326,000 | 150 | 山地/平原；夜间视觉易漏 |
@@ -136,7 +136,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Fungoida | 4 | 1,670,100–3,703,200 | 300 | 山地平坦处；常与 Frutexa 同域 |
 | Osseus | 6 | 1,483,000–12,934,900 | 800 | 岩石地形 |
 | Recepta | 3 | 12,934,900–16,202,800 | 150 | SO₂ 大气，<0.27g |
-| Sinuous Tuber | 8 | 1,514,500–3,425,600 | 100 | 无大气 + 火山；银河核心更常见 |
+| Sinuous Tuber | 8 | 1,514,500 | 100 | 无大气 + 火山；银河核心更常见 |
 | Stratum | 8 | 1,362,000–19,010,800 | 500 | 平坦区域 |
 | Tubus | 5 | 2,415,500–11,873,200 | 800 | 平原 |
 | Tussock | 15 | 1,000,000–19,010,800 | 200 | Rocky，平原/山地 |
@@ -167,9 +167,9 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 
 | 属 / 物种 | 专属条件 |
 |-----------|----------|
-| **Electricae Pluma** | Icy、薄 He/Ne/Ar 大气、≤0.27g、平原；母星需 **A 型 V 级或更亮 / 中子星 / 白矮星**（亮白星，O/B 与黑洞待确认）；颜色由稀有材料决定（Sb 钴、Po 青、Ru 蓝、Tc 品红、Te 红、Y 桑葚） |
-| **Electricae Radialem** | Icy、薄 He/Ne/Ar（也可 N）大气、≤0.27g、平原；需**靠近星云**（约 100 ly 内，任意星云均可，含行星状星云）；颜色由稀有材料决定（Sb 青、Po 钴、Ru 蓝、Tc 海蓝、Te 品红、Y 绿） |
-| Anemone | 全部 8 种只在 **B/O 类恒星**的行星（无大气或薄大气） |
+| **Electricae Pluma** | Icy、薄 He/Ne/Ar 大气、≤0.27g、平原；母星需 **A 型 V 级或更亮 / 中子星**（DSN 将白矮星、O/B、黑洞列为“待确认”，Canonn 则列有白矮星；社区报告亮星需求可能存在生成 bug）；颜色由稀有材料决定（Sb 钴、Po 青、Ru 蓝、Tc 品红、Te 红、Y 桑葚） |
+| **Electricae Radialem** | Icy、薄 He/Ne/Ar（也可 N）大气、≤0.27g、平原；需**靠近星云**（社区经验约 100 ly 内，任意星云均可，含行星状星云；2025 年调查曾在 57–153 ly 处发现实例，非硬阈值）；颜色由稀有材料决定（Sb 青、Po 钴、Ru 蓝、Tc 海蓝、Te 品红、Y 绿） |
+| Anemone | 以 **B/O 类恒星**为主；DSN 记录部分种可见于 **A 型巨星**（Croceum/Rubeum），SrvSurvey 模型还列出 W/K/N/H 等，并非全部限于 B/O（无大气或薄大气） |
 | Bark Mound | 只在**星云附近** |
 | Brain Tree | 多见于 **Guardian 遗迹**附近的喷出坑（关联性为社区推测，非绝对）；需求见属总览；与 [[engineering]] 的 G4 材料农场是同一类生物 |
 | Thargoid（Spires/Mega Barnacles/Coral Tree/Coral Root） | 只在 **Thargoid Spire** 附近 |
@@ -200,19 +200,19 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Aleoida | Gravis | 12,934,900 | 64,674,500 | 150 |
 | Aleoida | Laminiae | 3,385,200 | 16,926,000 | 150 |
 | Aleoida | Spica | 3,385,200 | 16,926,000 | 150 |
-| Amphora Plant | Amphora Plant | 3,626,400 | 18,132,000 | 100 |
+| Amphora Plant | Amphora Plant | 1,628,800 | 8,144,000 | 100 |
 | Anemone | Blatteum Bioluminescent | 1,499,900 | 7,499,500 | 100 |
-| Anemone | Croceum | 3,399,800 | 16,999,000 | 100 |
+| Anemone | Croceum | 1,499,900 | 7,499,500 | 100 |
 | Anemone | Luteolum | 1,499,900 | 7,499,500 | 100 |
 | Anemone | Prasinum Bioluminescent | 1,499,900 | 7,499,500 | 100 |
 | Anemone | Puniceum | 1,499,900 | 7,499,500 | 100 |
 | Anemone | Roseum | 1,499,900 | 7,499,500 | 100 |
 | Anemone | Roseum Bioluminescent | 1,499,900 | 7,499,500 | 100 |
 | Anemone | Rubeum Bioluminescent | 1,499,900 | 7,499,500 | 100 |
-| Bacterium | Nebulus | 9,116,600 | 45,583,000 | 500 |
+| Bacterium | Nebulus | 5,289,900 | 26,449,500 | 500 |
 | Bacterium | Acies | 1,000,000 | 5,000,000 | 500 |
 | Bacterium | Omentum | 4,638,900 | 23,194,500 | 500 |
-| Bacterium | Scopulum | 8,633,800 | 43,169,000 | 500 |
+| Bacterium | Scopulum | 4,934,500 | 24,672,500 | 500 |
 | Bacterium | Verrata | 3,897,000 | 19,485,000 | 500 |
 | Bacterium | Bullaris | 1,152,500 | 5,762,500 | 500 |
 | Bacterium | Vesicula | 1,000,000 | 5,000,000 | 500 |
@@ -223,12 +223,12 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Bacterium | Cerbrus | 1,689,800 | 8,449,000 | 500 |
 | Bacterium | Tela | 1,949,000 | 9,745,000 | 500 |
 | Bark Mound | Bark Mound | 1,471,900 | 7,359,500 | 100 |
-| Brain Tree | Aureum | 3,565,100 | 17,825,500 | 100 |
-| Brain Tree | Gypseeum | 3,565,100 | 17,825,500 | 100 |
-| Brain Tree | Lindigoticum | 3,565,100 | 17,825,500 | 100 |
+| Brain Tree | Aureum | 1,593,700 | 7,968,500 | 100 |
+| Brain Tree | Gypseeum | 1,593,700 | 7,968,500 | 100 |
+| Brain Tree | Lindigoticum | 1,593,700 | 7,968,500 | 100 |
 | Brain Tree | Lividum | 1,593,700 | 7,968,500 | 100 |
-| Brain Tree | Ostrinum | 3,565,100 | 17,825,500 | 100 |
-| Brain Tree | Puniceum | 3,565,100 | 17,825,500 | 100 |
+| Brain Tree | Ostrinum | 1,593,700 | 7,968,500 | 100 |
+| Brain Tree | Puniceum | 1,593,700 | 7,968,500 | 100 |
 | Brain Tree | Roseum | 1,593,700 | 7,968,500 | 100 |
 | Brain Tree | Viride | 1,593,700 | 7,968,500 | 100 |
 | Cactoida | Cortexum | 3,667,600 | 18,338,000 | 300 |
@@ -243,7 +243,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Concha | Biconcavis | 19,010,800 | 95,054,000 | 150 |
 | Concha | Labiata | 2,352,400 | 11,762,000 | 150 |
 | Concha | Renibus | 4,572,400 | 22,862,000 | 150 |
-| Crystalline Shard | Crystalline Shard | 3,626,400 | 18,132,000 | 100 |
+| Crystalline Shard | Crystalline Shard | 1,628,800 | 8,144,000 | 100 |
 | Electricae | Pluma | 6,284,600 | 31,423,000 | 1000 |
 | Electricae | Radialem | 6,284,600 | 31,423,000 | 1000 |
 | Fonticulua | Campestris | 1,000,000 | 5,000,000 | 500 |
@@ -276,7 +276,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Recepta | Conditivus | 14,313,700 | 71,568,500 | 150 |
 | Recepta | Deltahedronix | 16,202,800 | 81,014,000 | 150 |
 | Recepta | Umbrux | 12,934,900 | 64,674,500 | 150 |
-| Sinuous Tuber | Albidum | 3,425,600 | 17,128,000 | 100 |
+| Sinuous Tuber | Albidum | 1,514,500 | 7,572,500 | 100 |
 | Sinuous Tuber | Blatteum | 1,514,500 | 7,572,500 | 100 |
 | Sinuous Tuber | Caeruleum | 1,514,500 | 7,572,500 | 100 |
 | Sinuous Tuber | Lindigoticum | 1,514,500 | 7,572,500 | 100 |
@@ -317,7 +317,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Thargoid | Coral Tree | 1,896,800 | 9,484,000 | 100 |
 | Thargoid | Coral Root | 1,924,600 | 9,623,000 | 100 |
 
-> 表中 121 种与 Fandom 数值页一致；部分数值在 Fandom 以斜体标注为社区统计，可能随版本变动。`exobiology.md` 的旧版两处首录值（Recepta Conditivus、Tussock Virgam）已按 ×5 修正。**2026-11-28 校正**：Fonticulua Fluctus 由旧斜体值 16,777,215 改为 **20,000,000**，Concha Biconcavis 由 16,777,215 改为 **19,010,800**（首录分别 100,000,000 / 95,054,000）。**数值口径以 Canonn Vista Genomics 价目表为准**，Fandom 仅作补充；来源：[Canonn 价目表](https://canonn.science/codex/vista-genomics-price-list)、[Fonticulua](https://canonn.science/codex/fonticulua)、[Concha](https://canonn.science/codex/concha/)。
+> **数值口径以 Canonn Vista Genomics 价目表为准**，EDEXO（玩家日志成交价）独立交叉核对，Fandom 仅作补充。2026-11-28 全表排查后共修正 11 处 Fandom 过时值：Fonticulua Fluctus 16,777,215→**20,000,000**、Concha Biconcavis 16,777,215→**19,010,800**、Brain Tree 五种 3,565,100→**1,593,700**（八种同价）、Bacterium Nebulus 9,116,600→**5,289,900**、Scopulum 8,633,800→**4,934,500**、Crystalline Shard 与 Amphora Plant 3,626,400→**1,628,800**、Sinuous Tuber Albidum 3,425,600→**1,514,500**、Anemone Croceum 3,399,800→**1,499,900**，首录值同步按 ×5 修正。来源：[Canonn 价目表](https://canonn.science/codex/vista-genomics-price-list)、[EDEXO 物种表](https://bahuckel.com/projects/edexo-compare/species)。旧的 16,777,215 为 Fandom 斜体标注的可能过时值（2²⁴−1）。
 
 ## 太空生物
 
@@ -386,7 +386,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | 名称 | 类型 | 状态 | 分布 | 备注 |
 |------|------|------|------|------|
 | **Mudlark** | 智慧物种 | 已灭绝 | Achenar 6d（今 Capitol） | 24 世纪被人类殖民者细菌灭绝；帝国建都于此 |
-| **Radicoida Unica** | 巨型木本植物 | 现存，极稀有 | 仅 HIP 87621 | 地下根系数百米；可借 aerial roots 抬升数米；新发现物种，价值未知 |
+| **Radicoida Unica** | 巨型木本植物 | 现存，极稀有 | 仅 HIP 87621 | 地下根系数百米；可借 aerial roots 抬升数米；Canonn 价目表基础价 **119,037 Cr**（EDEXO 记作 Ingensradices Unicus） |
 | **Baltah'sine Vacuum Krill** | 真空生物 | 现存 | Baltah'sine 4b 冰环 | 能在太空真空中生存；卵产于岩石水囊；稀有商品 |
 | **Delines** | 猫形哺乳类 | 现存 | Diso | 黑毛；极地变种为白色；被人类定居挤压到高纬 |
 | **Giant Irukama Snails** | 软体动物 | 现存 | Irukama | 巨型食用蜗牛；曾因天敌被清除而泛滥 |
