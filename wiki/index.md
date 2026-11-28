@@ -6,7 +6,7 @@ date: 2026-11-22
 
 # LLM-WIKI 索引：精英：危险 知识库
 
-> **本库 GitHub 仓库**：[https://github.com/kxdxzr/ED_wiki](https://github.com/kxdxzr/ED_wiki)（仓库内 `wiki/` 为本知识库正文，`raw/` 为原始资料归档）。公开供他人核对数据与修订记录；许可见仓库根目录 `LICENSE`（GPL-3.0）。
+> **本库 GitHub 仓库**：[https://github.com/kxdxzr/ED_wiki](https://github.com/kxdxzr/ED_wiki)（仓库内 `wiki/` 为本知识库正文，`raw/` 为原始资料归档）。公开供他人核对数据与修订记录；许可见仓库根目录 `LICENSE`（CC BY-SA 4.0）。
 
 ## 鸣谢
 

@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] license-switch-ccbysa | 许可证改为 CC BY-SA 4.0
+
+**操作类型**: 许可证调整
+
+**修改文件**:
+- `LICENSE` — 用 Creative Commons 官方 `Attribution-ShareAlike 4.0 International` 法律条款全文替换原 GPL-3.0（428 行，取自 creativecommons.org/licenses/by-sa/4.0/legalcode.txt）。
+- `README.md`、`wiki/index.md` — 许可说明改为 CC BY-SA 4.0，注明转载/改编需保留署名并以相同方式共享。
+
+**备注**: GPL-3.0 虽可用于文档，但软件条款不贴合；CC BY-SA 4.0 更适合 wiki/数据类知识库。第三方 `raw/` 归档仍按原权利方条款，不受此许可覆盖。原 `license-and-readme` 条目为历史记录。
+
 ## [2026-11-28] maintainer-credit | 入库维护者署名与 Inara
 
 **操作类型**: 元数据补录

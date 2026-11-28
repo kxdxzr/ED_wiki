@@ -52,7 +52,7 @@
 
 ## 许可
 
-本仓库中由本项目整理、编写的内容采用 **GNU General Public License v3.0（GPL-3.0）**，完整条款见根目录 [`LICENSE`](LICENSE)。
+本仓库中由本项目整理、编写的内容采用 **Creative Commons 署名-相同方式共享 4.0 国际（CC BY-SA 4.0）**，完整法律条款见根目录 [`LICENSE`](LICENSE)。转载、改编需保留署名，并以相同方式共享。
 
 注意：`raw/` 中包含大量第三方来源的归档或转录（如 Fandom、Steam 社区指南、Canonn、Deep Space Network、官方更新说明等）。这些材料的权利归各自作者/权利方，本项目不对它们重新授权；引用与再分发时请同时遵守原来源的条款。游戏名称、图标、设定与素材归 Frontier Developments 所有。
 
