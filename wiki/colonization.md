@@ -121,7 +121,37 @@ T2和T3港口的CP成本随建造数量递增（主港口不计入）：
 
 ## 星系得分与每周CR奖励
 
-每个星系有一个"得分"，基于建造的设施类型（人口不计入）。参见 [[source-ed-colonization-guide|殖民手册附录C]] 获取按设施详细得分。
+每个星系有一个"得分"，基于建造的设施类型（人口不计入）。下表为 [[source-ed-colonization-guide|殖民手册]] 附录 C 的按设施详细得分（原始全表另见 `raw/精英：危险殖民手册V1.0.md`）：
+
+| 设施 | 得分 | 设施 | 得分 |
+|------|------|------|------|
+| Coriolis 空间站 | 8 | Asteroid 小行星空间站 | 8 |
+| Ocellus 空间站 | 15 | Orbis 空间站 | 15 |
+| Commercial Outpost 商业前哨站 | 3 | Industrial Outpost 工业前哨站 | 3 |
+| Pirate Outpost 海盗前哨站 | 3 | Civilian Outpost 平民前哨站 | 3 |
+| Scientific Outpost 科学前哨站 | 3 | Military Outpost 军事前哨站 | 3 |
+| Satellite Installation 卫星设施 | 3 | Communication Installation 通讯设施 | 3 |
+| Space Farm 太空农场 | 2 | Pirate Base Installation 海盗基地设施 | 3 |
+| Mining/Industrial Installation 采矿/工业设施 | 2 | Relay Installation 中继设施 | 3 |
+| Military Installation 军事设施 | 4 | Security Installation 安全设施 | 3 |
+| Government Installation 政府设施 | 3 | Medical Installation 医疗设施 | 4 |
+| Research Installation 研究设施 | 4 | Tourist Installation 旅游设施 | 3 |
+| Space Bar Installation 太空酒吧设施 | 4 | Civilian Surface Outpost 平民地面前哨站 | 4 |
+| Industrial Surface Outpost 工业地面前哨站 | 4 | Scientific Surface Outpost 科研地面前哨站 | 4 |
+| Large Planetary Port 大型行星港口 | 15 | Agriculture Settlement 农业聚居地·小 | 1 |
+| Agriculture Settlement 农业聚居地·中 | 2 | Agriculture Settlement 农业聚居地·大 | 4 |
+| Mining Settlement 采矿聚居地·小 | 1 | Mining Settlement 采矿聚居地·中 | 2 |
+| Mining Settlement 采矿聚居地·大 | 4 | Industrial Settlement 工业聚居地·小 | 1 |
+| Industrial Settlement 工业聚居地·中 | 2 | Industrial Settlement 工业聚居地·大 | 4 |
+| Military Settlement 军事聚居地·小 | 1 | Military Settlement 军事聚居地·中 | 2 |
+| Military Settlement 军事聚居地·大 | 4 | Bio Settlement 生物聚居地·小 | 2 |
+| Bio Settlement 生物聚居地·中 | 2 | Bio Settlement 生物聚居地·大 | 4 |
+| Tourist Settlement 旅游聚居地·小 | 1 | Tourist Settlement 旅游聚居地·中 | 2 |
+| Tourist Settlement 旅游聚居地·大 | 4 | Extraction Hub 提取枢纽 | 5 |
+| Civilian Hub 平民枢纽 | 5 | Exploration Hub 探索枢纽 | 5 |
+| Outpost Hub 前哨枢纽 | 5 | Scientific Hub 科研枢纽 | 5 |
+| Military Hub 军事枢纽 | 5 | Refinery Hub 精炼枢纽 | 5 |
+| High Tech Hub 高科枢纽 | 5 | Industrial Hub 工业枢纽 | 5 |
 
 $$每周信用点 = 星系得分 \times \approx 10,000 \text{ Cr} \times (1 + 幸福度)$$
 
