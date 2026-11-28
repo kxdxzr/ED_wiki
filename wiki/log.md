@@ -5,6 +5,13 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] electricae-radialem-details | 补 Electricae Radialem 颜色材料
+
+**操作类型**: 补全
+
+**修改文件**:
+- `wiki/alien-species.md` — “物种级专属条件”表中 Electricae Radialem 补星云距离（约 100 ly）与按颜色对应的材料（Sb 青、Po 钴、Ru 蓝、Tc 海蓝、Te 品红、Y 绿）。
+
 ## [2026-11-28] hardpoint-size-mapping | 明确 S/M/L/H 与 C1–C4 对应
 
 **操作类型**: 术语澄清
