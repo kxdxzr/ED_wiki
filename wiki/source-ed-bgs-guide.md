@@ -3,7 +3,7 @@ tags: [source-summary, bgs, elite-dangerous]
 source: "《精英：危险》全面背景模拟指南（2025版 V3.0）"
 author: Andrew Vanderstock (Cmdr Purrfect)
 date: 2025
-url: "https://sinc.science/guide.pdf"
+url: "https://sinc.science/bgsguide.pdf"
 ---
 
 # 精英：危险 全面背景模拟指南（BGS）
@@ -13,7 +13,7 @@ url: "https://sinc.science/guide.pdf"
 - **作者**: Andrew Vanderstock (Cmdr Purrfect)
 - **版本**: V3.0 (2025版)
 - **授权**: CC BY-NC-SA 4.0
-- **获取地址**: https://sinc.science/guide.pdf
+- **获取地址**: https://sinc.science/bgsguide.pdf（旧 `guide.pdf` 已 404）
 
 ## 核心内容概述
 

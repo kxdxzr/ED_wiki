@@ -5,6 +5,30 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] stale-content-sweep | 潜在过时内容全库排查
+
+**操作类型**: 数据审查 / 修正（用户问“还有什么可能潜在过时的内容”）
+
+**方法**: 先按 `[[data-freshness]]` 的严筛法扫旧年份 + 强断言词，再分 3 组并行只读核实（Powerplay/中队；外生物学价/工程/材料；Operations/CG/版本现状），对照官方更新说明与开发日志、INARA、Fandom、Canonn、DSN、EDEXO、EDFM、EDSY 线上数据。
+
+**修正清单**:
+- `wiki/bgs.md`、`wiki/source-ed-bgs-guide.md` — BGS 指南 PDF 旧地址 `sinc.science/guide.pdf` 已 404，改为 **`sinc.science/bgsguide.pdf`**（站点标注新 URL）。
+- `wiki/community-goals.md` — 档位改为现行 5 档（Top 100/75/50/25% + Top 10 CMDRs，旧 CG 另有 Top 10%）；补 **Merc Coins**（2026-11 CG Top 75% 得 150 MC）；最低档量级改为常见 7,000 万 Cr。
+- `wiki/upcoming.md` — Law & Disorder 记录处理补 **Syndicate Administrators / 向当地 authorities 投案**；海盗顺从判定补**双方船只相对实力**（11 月开发日志）。
+- `wiki/operations.md` — Under Siege“提前完成”由“曾存在”改为 **4.4.1.1 列为已知问题、4.4.2.0/4.4.2.1 未见修复**；4.4.1.1 另调整 Easy BT 难度。
+- `wiki/version-history.md` — 补 **4.4.1.1（2026-09-03）** 行；4.4.2.0 行补旧船再平衡船型清单（与 `upcoming.md` 交叉引用对齐）；“约 8 万新星系”标为动态社区数字。
+- `wiki/squadrons.md` — 采矿特长 **+12%→+20%**（2025-09 Lakon 采矿试验 CG 永久 +8%）；货物保险由“报销 50% 购买价值的信用币”改为 **2025-11-11 Dodec 改版后“恢复 50% 丢失货物到船上”**；排行榜 **7→8**（4.4.2.0 修复 Operations 分类）；奖杯展示加长期性存疑注。
+- `wiki/powerplay.md`、`wiki/guide-links.md`、`wiki/rare-commodities.md` — 稀有商品刷功勋的 Reinforcement 减益补 **2025-07-03 起 −20%～+30% 滑动修正**（原只有 −35% 基础项）；数据端口标注 **2025-11-11 已带反滥用措施重新启用**；care package 补 **30 天过期自动开启**；“+25% 赏金加成”标注未找到独立来源。
+- `wiki/exobiology.md` — Exobiologist 等级表加注“无官方精确表、多来源分歧”，并列出另一套常见社区口径（Compiler 84,475,000 / Elite 8,426,250,000 / Elite III 21,560,000,000 / Elite IV 26,070,000,000 / Elite V 30,553,600,000）。
+- `wiki/materials.md` — “三大类各自总上限 1000”改为**源自 2.4 时代的旧说法、当前只列单材料上限**。
+- `wiki/alien-species.md` — 22 属 121 种加注 EDEXO 的 25 属 126 种分类口径差异（物种集合一致）。
+- `wiki/engineering.md` — Extended Cargo Rack 加注 **EDSY 2026-11-21 为 G4 +37.5%**，与 Inara +34.4% 冲突，以游戏内为准。
+- `wiki/data-freshness.md` — EDSY 本地快照 2026-10-21，**线上 eddb.js 已更新至 2026-11-21**，本地落后约 1 个月，精确数值以 EDSY 现值为准。
+
+**核实为当前、未改动**: Canonn 价格表高价值物种（多源逐项一致，无 2025-09-30 后的调价）、87 蓝图 / 86 实验效果数量、75% 抗性上限、Plasma Slug 0.022 t/发与材料、MercGear 清单、146 种飞船材料与等级映射、Odyssey 33 Assets 酒保值、Powerplay 12×12 解锁矩阵与 Rank 100 福利（逐格一致）、当前版本 4.4.2.1、8 种 Operations 与 Merc Coin 上限、BGS V3.0 仍为最新版。
+
+**仍存不确定性**: 外生物学等级无官方表；EDSY 本地快照滞后；Extended Cargo Rack 两源冲突；中队奖杯是否长期展示。`python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-28] arx-credits-dates | 补齐 ARX 先行船的信用币开售日期
 
 **操作类型**: 数据更新（用户反馈“类似 Nomad 的过时情况”）

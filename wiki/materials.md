@@ -39,7 +39,7 @@ date: 2026-11-22
 | Very Rare（G5） | 0 | 14 | 9 | 23 | 100 |
 | **合计** | **28** | **71** | **47** | **146** | — |
 
-> 原始材料没有 G5（Very Rare），所以 Raw 的 28 种只分布在 G1–G4。Raw / Manufactured / Encoded 三个大类各自总上限 1000，单级上限见上表；跨级兑换率与 Material Trader 规则见 [[materials-trading]]。
+> 原始材料没有 G5（Very Rare），所以 Raw 的 28 种只分布在 G1–G4。旧资料称 Raw / Manufactured / Encoded 三大类各自总上限 1000，但该说法源自 2.4 时代（2017–18），当前来源只列**单材料上限**，总上限待核实；单级上限见上表；跨级兑换率与 Material Trader 规则见 [[materials-trading]]。
 
 ## 原始（Raw）— 28 种
 

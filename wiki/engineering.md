@@ -664,7 +664,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 | 模块 | 规格 | 模组价格 | 魔改总消耗 | 合计 | 效果 |
 |------|------|---------:|-----------:|-----:|------|
-| **Extended Cargo Rack** | 5E / 6E | 550 | 250 (G2–G4) | **800** | +货舱容量。当前游戏内上限 **G4**（+34.4%，等同旧 G5）；Inara 2026-11 逐级 15/20/40 |
+| **Extended Cargo Rack** | 5E / 6E | 550 | 250 (G2–G4) | **800** | +货舱容量。当前游戏内上限 **G4**（+34.4%，等同旧 G5）；Inara 2026-11 逐级 15/20/40；**EDSY 2026-11-21 则为 G4 +37.5%**，两源冲突，以游戏内为准 |
 | **Long Range Detailed Surface Scanner**（MercGear） | 1I | 350 | 165 | **515** | Merc Coins 购买，基础级；`iss_lrd` 升满 G5 为 **+100% → 探针半径 40**，与人类科技商 V1 持平，但更贵且需 Merc Coins 逐级升级——**不推荐** |
 | **Heavy Duty Module Reinforcement Package** | 5D | 450 | 190 | **640** | +模块保护/−质量惩罚。保护关键内部模块 |
 

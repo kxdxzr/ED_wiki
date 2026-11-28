@@ -10,7 +10,7 @@ date: 2026-11-20
 
 本页是精英：危险外星生物的**总目录**：从智慧物种、Thargoid 的舰船与阶层，到可采样的行星生物、太空软体动物、荚/树/水晶与能量异常。采样机制、价值和等级见 [[exobiology]]；Thargoid 战斗配置见 [[anti-xeno]]；远古史与战争见 [[lore]]；守护者遗迹与科技见 [[guardian-technology]]。
 
-> **数据口径**：分类与物种名以 Fandom ED Wiki 的 `Species`、`Exobiology Sample Values and Details`（2026-06-21 修订，2026-11-20 抓取）及各属页面为主；可采样物种共 **22 属 121 种**。Thargoid 阶层部分来自 INRA 记录与 Codex，属于“游戏内可信但非全知”的资料。太空生物的花色变体常按星域分布，命名不统一。
+> **数据口径**：分类与物种名以 Fandom ED Wiki 的 `Species`、`Exobiology Sample Values and Details`（2026-06-21 修订，2026-11-20 抓取）及各属页面为主；可采样物种共 **22 属 121 种**（EDEXO 按 **25 属 126 种**统计：将 Thargoid 拆为 Barnacles / Coral / Spires 并单列 Ingensradices；物种集合一致，仅分类口径不同）。Thargoid 阶层部分来自 INRA 记录与 Codex，属于“游戏内可信但非全知”的资料。太空生物的花色变体常按星域分布，命名不统一。
 
 ## 分类总览
 

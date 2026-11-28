@@ -103,7 +103,7 @@ type: entity
 
 ## 外星生物学等级（Exobiologist 等级）
 
-按向 Vista Genomics 出售 Organic Data 的**累计利润**提升等级；阈值为 Aunty Sledge 2023 社区统计（Update 14 后口径），部分为估算。
+按向 Vista Genomics 出售 Organic Data 的**累计利润**提升等级；阈值为社区统计（Aunty Sledge 2023，Update 14 后口径），**Frontier 从未发布官方精确表**，各来源数值存在分歧，均应以游戏内进度为准。
 
 | 等级 | 累计利润 (Cr) | 套装贴花解锁 |
 |------|---------------|--------------|
@@ -122,7 +122,7 @@ type: entity
 | Elite IV | 26,320,000,000 | — |
 | Elite V | ~30,918,000,000* | — |
 
-\* Elite V 阈值社区反馈可能已过时（估算 30.91–30.93 B 区间，3311 年 7 月口径）。
+\* Elite V 阈值社区反馈可能已过时（本表估算 30.91–30.93 B，3311-07 口径）。**另一套较常见的社区口径**（Fandom 现行 Exobiologist 页 / INARA / Elite Cheat Sheet）为：Compiler **84,475,000**、Elite **8,426,250,000**、Elite III **21,560,000,000**、Elite IV **26,070,000,000**、Elite V **30,553,600,000**。两套数值均有玩家报告支持，无官方裁定；本表保留原值并列出差异。
 
 ## 与其他系统的关系
 

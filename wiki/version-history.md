@@ -90,7 +90,8 @@ date: 2026-11-22
 | 2026-06-30 | 4.4.0.0 | Operations | 6 种 Operations；Megaship 内部；Nomad SLV；Mk II Biological Scanner |
 | 2026-07-09 | 4.4.0.3 | Operations Update 3 | Operations 奖励与探索数据丢失修复 |
 | 2026-09-02 | 4.4.1.0 | Rhino | Rhino SRV；地表采矿；13 种新矿物商品 |
-| 2026-10-20 | 4.4.2.0 | Anaconda Mk II | Anaconda Mk II；舰船平衡；切割工具追踪改进 |
+| 2026-09-03 | 4.4.1.1 | Rhino 热修 | 钻机单次采集数 9→12；BT Easy 难度等调整（详见 [[operations]]） |
+| 2026-10-20 | 4.4.2.0 | Anaconda Mk II | Anaconda Mk II；旧船再平衡（Asp Scout、Federal Dropship、Imperial Clipper、Type-6、Type-7、Viper Mk IV、Sidewinder、Eagle、Caspian、Mandalay 的槽位/跳跃/护盾/机动）；切割工具追踪改进 |
 | 2026-10-23 | 4.4.2.1 | Anaconda Mk II Update 2 | 修复补丁；截至 2026-11-22 的当前版本 |
 | 2026-12（计划） | 待公布 | Law & Disorder | 犯罪与惩罚、海盗/走私、赏金与权威响应重做 |
 
@@ -119,7 +120,7 @@ date: 2026-11-22
 - **最新版本**：4.4.2.1（2026-10-23）。4.4 线主题是 **Operations**——1–4 人多阶段 PvE 副本，入口在任意有市场的站点，详见 [[operations]]。
 - **下一次主要更新**：**Law & Disorder**（**2026-12-09**，版本号待公布）。重做犯罪与惩罚、海盗/走私、罚款/赏金、权威响应与犯罪状态；前瞻细节（UCB、五档犯罪、Record Cleaner、船体恶名度、Criminal 星系、新模块与 Copperhead）见 [[upcoming]]；相关页 [[crime-and-punishment]]、[[anarchy-factions]]。
 - **银河状态（3312）**：8 艘 Titan 全部被毁；Spire 全部休眠；Maelstrom 腐蚀云已消散；HIP 22460 于 3311-01-16 被 AXI/XSF 清除。Titan 墓地、Spire 与 Guardian 遗迹坐标见 [[alien-sites]]。
-- **殖民**：Trailblazers 后玩家已建立约 8 万个新星系；机制与规划见 [[colonization]]、[[colonization-planning]]。
+- **殖民**：Trailblazers 后玩家已建立约 8 万个新星系（动态数字，来源为 2026-11 社区报道，非实时计数）；机制与规划见 [[colonization]]、[[colonization-planning]]。
 - **新玩家**：购买 Live 4.0 + Odyssey；主机版只能停留在 Legacy 3.8。入门路线见 [[new-player-guide]]。
 
 ## 常见问题
