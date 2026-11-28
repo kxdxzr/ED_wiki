@@ -89,7 +89,7 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，社�
 - **激活**：超巡航中按 SCO 助推键
 - **效果**：速度爆发式提升——系内航行缩短至数十秒
 - **代价**：⚠️ 非优化船极端油耗（1,800–3,700 t/h）、极端发热、船体失控晃动
-- **SCO 优化船**：Python Mk II、Type-8、Mandalay、Cobra Mk V（大幅降低上述缺点）
+- **SCO 优化船**：共 **11 艘**（Anaconda Mk II、Caspian Explorer、Cobra Mk V、Corsair、Kestrel Mk II、Lynx Highliner、Mandalay、Panther Clipper Mk II、Python Mk II、Type-8 Transporter、Type-11 Prospector），完整列表见 [[ships#完整飞船属性参考]]；Nomad 无 FSD 不适用
 
 ### SCO 快捷进站法（"螺旋逼近"）
 
