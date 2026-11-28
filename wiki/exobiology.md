@@ -17,7 +17,7 @@ type: entity
 
 - **Artemis 套装** + **Genetic Sampler**：Pioneer Supplies 购买（采样器默认按键 5）
 - **DSS（详细地表扫描器）**：探测行星表面的 Biological 信号（FSS 全系标配，DSS 需自装）
-- 推荐载具：小落点船（Imperial Courier / Dolphin / Diamondback Explorer / Cobra Mk V，见 [[ships]]）贴地掠过地表搜索；**Nomad SLV**（Mk I/II Vessel Hangar 释放）最适合小落点/崎岖地形，Mk II Discovery Scanner 可在舱内直接探生物
+- 推荐载具：小落点船（Imperial Courier / Dolphin / Diamondback Explorer / Cobra Mk V，见 [[ships]]）贴地掠过地表搜索；**Nomad SLV**（Mk I/II Vessel Bay 释放，2026-11-05 起可用信用币购买）最适合小落点/崎岖地形，Mk II Biological Scanner 可在舱内脉冲扫描并把未采样个体标绿（仍须下船采样）
 - 有 **Drake-Class Carrier**（[[fleet-carriers]]）随队可跳过燃料/跳距/维修的顾虑
 - 物种只出现在**有大气的可着陆天体**（薄大气为主）；部分物种在无大气天体也可通过 FSS 信号找到
 
@@ -135,4 +135,4 @@ type: entity
 
 - Odyssey（2021-05）：Exobiologist 职业、Artemis 套装、Genetic Sampler 与等级实装
 - Update 14（2022-11）后：等级阈值按 Aunty Sledge 2023 社区统计口径更新
-- 3311 年（2025 前后）：Nomad SLV 与 Mk II Discovery Scanner 补全采样载具线
+- 3312-06（2026-06-30）：Nomad SLV 与 Mk II Biological Scanner 随 Operations 推出（ARX 抢先体验）；3312-11-05（2026-11-05）起可用信用币购买
