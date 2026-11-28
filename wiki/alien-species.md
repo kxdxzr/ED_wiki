@@ -124,7 +124,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Anemone | 8 | 1,499,900–3,399,800 | 100 | 无大气或薄大气，B/O 类恒星 |
 | Bacterium | 13 | 1,000,000–9,116,600 | 500 | 任何行星类型；暗色水洼状 |
 | Bark Mound | 1 | 1,471,900 | 100 | 星云附近；生长物可采材料 |
-| Brain Tree | 8 | 1,593,700–3,565,100 | 100 | Guardian 遗迹；需 ELW 或水基气巨（Roseum 例外） |
+| Brain Tree | 8 | 1,593,700–3,565,100 | 100 | 无大气且有火山活动的行星；多见于 Guardian 遗迹的喷出坑附近（关联性为社区推测，非绝对）；除 Roseum 外需系统有 ELW 或水基气巨；按物种还有温度/地体条件 |
 | Cactoida | 5 | 2,483,600–16,202,800 | 300 | HMC/Rocky 丘陵 |
 | Clypeus | 3 | 8,418,000–16,202,800 | 150 | Rocky/HMC，>190K，水/CO₂ 大气，≤0.27g |
 | Concha | 4 | 2,352,400–16,777,215 | 150 | Rocky/丘陵 |
@@ -171,7 +171,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | **Electricae Radialem** | Icy、薄 He/Ne/Ar（也可 N）大气、≤0.27g、平原；需**靠近星云**（约 100 ly 内，任意星云均可，含行星状星云）；颜色由稀有材料决定（Sb 青、Po 钴、Ru 蓝、Tc 海蓝、Te 品红、Y 绿） |
 | Anemone | 全部 8 种只在 **B/O 类恒星**的行星（无大气或薄大气） |
 | Bark Mound | 只在**星云附近** |
-| Brain Tree | 只在 **Guardian 遗迹**（Roseum 例外，可在其他环境） |
+| Brain Tree | 多见于 **Guardian 遗迹**附近的喷出坑（关联性为社区推测，非绝对）；需求见属总览；与 [[engineering]] 的 G4 材料农场是同一类生物 |
 | Thargoid（Spires/Mega Barnacles/Coral Tree/Coral Root） | 只在 **Thargoid Spire** 附近 |
 
 ### 全物种明细

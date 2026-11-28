@@ -28,7 +28,7 @@ type: entity
 3. **落地采样**：进战斗模式在蓝区内选平地落地（Nomad 除外）；下船对准个体按住采样；**同一物种需采 3 个样本**，样本间距离不得小于该物种的**克隆群落距离（CCR）**（100–1000 m 视属而定），太近报"insufficient diversity"
 4. **出售**：凑满 3 样本形成完整样本后到 Vista Genomics 出售；等级按每笔交易的"Organic Data 利润"累计
 
-> 材料农场的 Brain Trees / 水晶碎片点位不靠 DSS 生物信号：**Biological Signals 是旧版本机制**，现版本按坐标直飞，见 [[engineering]] 的“飞船材料最佳获取点”。
+> 材料农场的 Brain Trees / 水晶碎片点位不靠 DSS 生物信号：**Biological Signals 是旧版本机制**，现版本按坐标直飞，见 [[engineering]] 的“飞船材料最佳获取点”。材料农场的 Brain Trees 与可采样的 Brain Tree 属是同一类地表生物，只是用途不同（刷材料不用采样，采样则走本页流程）。
 
 采样技巧：采样完成后等采样器替换动画结束再采下一个；部分物种（Bacterium）只有从空中/夜视才看得见，Bacterium 约在 200 m 处是暗色水洼、100 m 内显本色；Fungoida 长在高山侧面。**同一行星同一属（Genus）只能找到一种（Species）**。
 
@@ -43,7 +43,7 @@ type: entity
 
 - 用 Inara / EDSM 按大气类型、重力、恒星类筛选目标天体（见 [[tools-and-resources]]）；星系图恒星过滤见 [[galaxy-map]]
 - 生物有**聚集性**：某一星域出现某种生物群，邻近星系大概率同样出现；收藏好用的系统反复光顾
-- 部分属/物种有专属条件（Anemone 只在 B/O 类恒星；Electricae Pluma 需 A V / 中子星 / 白矮星，Radialem 需近星云；Bark Mound 靠星云；Brain Tree 在 Guardian 遗迹；Thargoid 物种只在 Thargoid Spire 附近）——**完整环境表见 [[alien-species]] 的“行星可采样生物”属总览与“物种级专属条件”**。
+- 部分属/物种有专属条件（Anemone 只在 B/O 类恒星；Electricae Pluma 需 A V / 中子星 / 白矮星，Radialem 需近星云；Bark Mound 靠星云；Brain Tree 多见于 Guardian 遗迹（社区推测，非绝对）；Thargoid 物种只在 Thargoid Spire 附近）——**完整环境表见 [[alien-species]] 的“行星可采样生物”属总览与“物种级专属条件”**。
 - 崎岖地形的物种多数适合 SRV/SLV 巡逻后下船采集
 
 ## 出售价值
