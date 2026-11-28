@@ -12,6 +12,7 @@ type: log
 **修改文件**:
 - `LICENSE`（新建）— GNU GPL v3.0 全文，逐行对照 gnu.org 官方文本核验一致。
 - `README.md`（新建）— 中文项目说明：入口页、目录结构、术语/数据约定、许可范围；明确非官方、第三方 `raw/` 归档仍归原权利方。
+- `README.md` — 补“LLM-WIKI 格式说明”：页面类型/frontmatter、`index.md` + `log.md`、`[[双向链接]]`、`raw/` 只读、Ingest/Query/Lint 流程与术语规范。
 
 ## [2026-11-28] brain-tree-environment-table | 补脑树 8 物种环境表
 
