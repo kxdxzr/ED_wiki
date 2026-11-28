@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] hge-population | 补充 HGE 人口条件口径
+
+**操作类型**: 数据佐证补充
+
+**修改文件**: `wiki/signal-sources.md` — HGE 小节把“人口 ≥100 万的高人口星系最常见”补成完整口径：Frontier 未公布生成公式；人口影响刷新频率、不改变掉落种类（掉落由控制派系归属/状态决定）；10 亿+ 更稳定；Pharmaceutical Isolators 的 `Outbreak + 人口 > 100 万` 是唯一把人口写进掉落判定的条件。
+
+**佐证**: Inara 材料指南（至少 100 万，10 亿+ 更一致）、edmining 材料指南（人口不改变掉落、只改变刷新频率）、Fandom High Grade Emissions 页；Frontier Issue Tracker 有玩家报告低人口 Civil Unrest 系统刷不出 HGE，属玩家报告非官方说明。前次审计把该条列为 Fandom-only，本次补上独立社区来源。
+
 ## [2026-11-28] fandom-source-audit | Fandom 来源独立佐证审查
 
 **操作类型**: 信源审查 / 数据修正
