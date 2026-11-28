@@ -4,6 +4,8 @@
 
 本项目**非官方**，与 Frontier Developments 无关联。游戏内容版权归原权利方所有；本站只是玩家整理与核对用的资料库。
 
+**仓库地址**：[https://github.com/kxdxzr/ED_wiki](https://github.com/kxdxzr/ED_wiki) — 公开供他人核对数据与修订记录。
+
 ## 从哪开始看
 
 - **`wiki/index.md`** — 全站索引与每页摘要，先读这里

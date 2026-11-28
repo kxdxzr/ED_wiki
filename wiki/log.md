@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] repo-link-record | 入库 GitHub 仓库地址
+
+**操作类型**: 元数据补录
+
+**修改文件**:
+- `wiki/index.md` — 标题下补本库 GitHub 地址 https://github.com/kxdxzr/ED_wiki 与用途/许可说明。
+- `README.md` — 补同一仓库地址。
+
 ## [2026-11-28] license-and-readme | 仓库加入 GPL-3.0 与中文 README
 
 **操作类型**: 仓库元数据
