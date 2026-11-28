@@ -48,7 +48,7 @@
 
 感谢 **CMDR leonora**、**CMDR AVE-Dorolis**、**CMDR SAMAR!TAN** 等玩家分享经验；**helium mixture optimal** 进行了最初始的工作。本知识库建立在社区玩家的整理、讨论与实测之上。
 
-本库由 **[CMDR kxdxzr](https://inara.cz/elite/cmdr/476457/)**（游戏内名 KXDXZR）维护。
+本库由 **[CMDR kxdxzr](https://inara.cz/elite/cmdr/476457/)** 维护。
 
 ## 许可
 
