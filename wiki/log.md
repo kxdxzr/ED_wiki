@@ -5,6 +5,15 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] credit-wording | 更正搭建者与维护者的表述
+
+**操作类型**: 鸣谢措辞更正
+
+**修改文件**:
+- `wiki/index.md`、`README.md` — 鸣谢段中“helium mixture optimal 进行了最初始的工作”改为“**helium mixture optimal 完成了本知识库的搭建，当前的修改与维护是在其基础上进行的**”。
+
+**备注**: 按用户 2026-11-28 口径——知识库由 helium mixture optimal 搭建完成，现维护者（CMDR kxdxzr）只是进一步修改与维护，不应写成“最初始的工作”这种从零起步的表述。原 `credits` 条目保留为历史记录并加注更正指向。
+
 ## [2026-11-28] fix-link-checker | 修正 wiki 链接校验脚本
 
 **操作类型**: 工具修复
@@ -114,7 +123,7 @@ type: log
 **操作类型**: 鸣谢补录
 
 **修改文件**:
-- `wiki/index.md`、`README.md` — 新增“鸣谢”：感谢 CMDR leonora、CMDR AVE-Dorolis、CMDR SAMAR!TAN 等玩家分享经验；helium mixture optimal 进行了最初始的工作（按用户提供的名字原文记录）。
+- `wiki/index.md`、`README.md` — 新增“鸣谢”：感谢 CMDR leonora、CMDR AVE-Dorolis、CMDR SAMAR!TAN 等玩家分享经验；helium mixture optimal 进行了最初始的工作（按用户提供的名字原文记录）。**后续按用户 2026-11-28 更正**：helium mixture optimal 是完成了知识库的搭建，现维护者只是在此基础上进一步修改与维护；措辞见 `credit-wording` 条目。
 
 ## [2026-11-28] repo-link-record | 入库 GitHub 仓库地址
 
