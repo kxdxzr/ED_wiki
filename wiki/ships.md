@@ -177,6 +177,26 @@ type: entity
 | **Caspian Explorer**      | 大型探索/长途运输      | 大     | SCO 优化，中子星跳跃比其他所有船远50%；可装 434T 货舱 |
 | **Lynx Highliner**        | 中型客运               | 中     | SCO优化、3个固定客舱位、最大142T货舱；Standard 预构舰 0 ARX 可免费起步 |
 | **Anaconda Mk II**        | 大型旗舰               | 大     | SCO优化、战机库、208T默认货舱、1341装甲，可装 Mining Volley Repeater（大型矿船首选） |
+| **Nomad**                 | 舰载探索小艇（SLV）    | 无     | 无 FSD、单座、可着陆且有内部空间；Mk II Biological Scanner 飞行中扫描并标绿未采样生物；详见下方 |
+
+### Nomad（舰载探索小艇 / SLV）
+
+> Nomad 是 Faulcon DeLacy 制造的**第一艘 Ship-Launched Vessel（SLV）**，也是游戏中**第一艘有可进入内部空间的小型载具**。2026-06-30 随 Operations 更新以 ARX 抢先体验推出，**2026-11-05 起可用信用币在游戏内购买**。它不在下方 49 艘属性表内（无 FSD），定位是**低空地表探索与外星生物采样辅助**——不是战斗 SLF，也不能完全替代 SRV。部署机制见 [[ship-operations]]，机库规则见 [[modules-optional#Vessel Hangar（ifh）— 12 个变体]]，采样流程见 [[exobiology]]。
+
+**官方规格**（[Frontier 商店页](https://www.elitedangerous.com/store/ships/nomad)）：极速 **255 m/s**、Boost **302 m/s**、机动 **8/10**、护盾 **60**、装甲 **81**、质量 **20 t**、尺寸 **14.51 × 11.06 × 4.38 m**（长×宽×高）；**无 FSD（跳跃 0 LY）**、无多乘员座位、无停机坪要求。ARX 预构包 Standard **16,520** / Stellar **33,000** / Galactic **60,000**，购买附赠 Mk I + Mk II 机库模块（Mk II 更轻）。
+
+**可部署母船**（官方 4.4.0.0）：**Mk I Vessel Bay** — Alliance Crusader C5–6、Anaconda C5–7、Beluga Liner C5–6、Caspian Explorer C5–7、Federal Corvette C5–7、Federal Gunship C5–6、Imperial Cutter C5–7、Keelback C5、Krait Mk II C5–6、Panther Clipper Mk II C5–7、Type-9 Heavy C5–7、Type-10 Defender C5–7、Type-11 Prospector C5–6；**Mk II Vessel Bay** — Caspian Explorer C5–7、Panther Clipper Mk II C5–7、Type-11 Prospector C5–6。官方称 **Vessel Bay**，EDSY/本库模块表沿用 **Vessel Hangar**，为同一类模块。
+
+**核心机制**：
+
+- **Mk II Biological Scanner**（官方商店页称 MK II Discovery Scanner）：飞行中脉冲扫描地表生物信号，**未采样个体标绿**、采样后同种持续标绿，便于落地前确认物种。**不能替代 Genetic Sampler**——仍须下船按 CCR 采 3 个样本（见 [[exobiology]]）；社区实测起落架放下时效果更明显。
+- **着陆与内部**：着陆脚 + 可转引擎降低占地，可停在难抵达位置；有内部舱室与舷梯，需 **Odyssey** 才能下车。**单座、仅船主本人可驾驶**，共乘 Crew 不能开，也不能搭载其他玩家。
+- **武装与修复**：固定式 **Pulse Laser**（4.4.0.0 加入）；4.4.0.2 修复默认火组与登船面板图标，4.4.0.3 修复机库穿模，4.4.2.1 修复着陆能力问题。
+- **不能采原材料**：无 cargo scoop / wave scanner，挖矿与原材料仍需 SRV；Nomad 降落后可从母船同时部署 SRV（Fandom）。
+
+**与 SLF / 小型着陆船的区别**：SLF 为母船远程投影操控、不能着陆、无内部；小型着陆船能落地但占地大、需找平地且有 FSD；Nomad 是驾驶员**物理坐在舱内**、可几乎任意地点着陆、有内部、无 FSD、无原材料采集能力。
+
+> 来源：[Frontier 官方 Nomad ARX Early Access 公告](https://elitedangerous.com/news/nomad-available-now-arx-early-access)、[4.4.0.0 更新说明](https://elitedangerous.com/news/updates/4-4-0-0)、[商店页规格](https://www.elitedangerous.com/store/ships/nomad)、[June Dev Log](https://elitedangerous.com/news/elite-dangerous-june-dev-log-2026)、[Fandom Nomad](https://elite-dangerous.fandom.com/wiki/Nomad)（信用币开售日期、无原材料采集）、[INARA 实测日志](https://inara.cz/elite/logbook/99320/)（扫描器标绿）。信用币开售日期为社区口径，官方更新说明未单列。
 
 ## 完整飞船属性参考
 

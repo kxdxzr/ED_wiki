@@ -533,15 +533,7 @@ type: entity
 
 ### Nomad（SLV，舰载小艇）
 
-2026-06-30 随 Operations 更新推出（ARX 抢先体验），**2026-11-05 起可用信用币在游戏内直接购买**（[Fandom Nomad](https://elite-dangerous.fandom.com/wiki/Nomad)；[INARA 实测日志](https://inara.cz/elite/logbook/99320/) 2026-11-12 确认"just released for credits"）。存放在 **Vessel Bay**（本库表内沿用 EDSY 名 **Vessel Hangar**），**Mk I 与 Mk II 机库模块均可部署**；与战斗型 SLF 不同，Nomad 主要用于**地表外星生物采样**。
-
-官方规格（[Frontier 商店页](https://www.elitedangerous.com/store/ships/nomad)）：极速 **255 m/s**、Boost **302 m/s**、机动 **8/10**、护盾 **60**、装甲 **81**、质量 **20 t**、尺寸 **14.51 × 11.06 × 4.38 m**（长×宽×高）；**无 FSD（跳跃距离 0 LY）**、无机库位、无多乘员座位、无停机坪要求。
-
-- 自带 **Mk II Biological Scanner**（官方商店页称 MK II Discovery Scanner，4.4.0.0 更新说明称 Mk II Biological Scanner）：飞行中脉冲扫描地表生物信号，**未采样个体自动高亮为绿色**，采样后同种持续标绿，便于落地前确认物种。**它不能替代 Genetic Sampler**——仍需下船用 Artemis 套装的基因采样器按 CCR 采 3 个样本（见 [[exobiology]]）。
-- 自带**固定式 Pulse Laser**（4.4.0.0 加入）；4.4.0.2 修复了两把 Pulse Laser 初始未分配到默认火组的问题。
-- 着陆脚小、展开快，可降落在地表几乎任何地点（SLF 不能着陆）；4.4.0.3、4.4.2.1 曾修复影响 Nomad 着陆/机库交互的问题。
-- **第一个有可进入内部空间的舰载载具**，可经舷梯上下船。
-- **单座、仅船主本人可驾驶**，共乘 Crew 不能开，也不能搭载其他玩家（官方规格无多乘员座位）。
+2026-06-30 随 Operations 推出、2026-11-05 起可用信用币购买的首艘 **SLV**，存在 **Vessel Bay / Vessel Hangar** 中。与战斗型 SLF 不同：它可着陆、有内部空间、带 Mk II Biological Scanner 用于地表生物采样；单座、仅船主可驾驶、无 FSD。**完整规格、可部署母船列表、机制与来源见 [[ships#Nomad（舰载探索小艇 / SLV）]]**；采样用法见 [[exobiology]]。
 
 ### 实战建议
 
