@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] variant-value-note | 明确花色不影响收益
+
+**操作类型**: 概念澄清
+
+**修改文件**: `wiki/alien-species.md` — 在 Canonn 恒星型节的花色缩写后加注：**花色不影响 Vista Genomics 定价**，按物种定价、同一物种不同花色同价，唯一倍率是 First Logged ×5；Fandom 旧表 Anemone Croceum 3,399,800 是过时物种定价而非花色溢价，已按 Canonn 修正为 1,499,900。花色只影响 Codex 收集与辨识。
+
+**佐证**: Canonn [Vista Genomics 价目表](https://canonn.science/codex/vista-genomics-price-list)（按物种列价、无花色列）、[DSN Vista Genomics values](https://ed-dsn.net/en/vista-genomics-values/)（同样按物种列价）、BioInsights 文档 “Base Value: The value in credits of each biological”。
+
 ## [2026-11-28] canonn-stellar-variants | 入库 Canonn 恒星型与花色变体数据
 
 **操作类型**: 资料补录（Canonn）

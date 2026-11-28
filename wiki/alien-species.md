@@ -152,6 +152,8 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 
 花色缩写（Canonn）：Am 紫水晶、Aq 海蓝、Bl 蓝、Co 钴蓝、Cy 青、Em 翡翠、Go 金、Gr 绿、Gy 灰、In 靛、Li 青柠、Mg 品红、Mr 栗、Mu 桑葚、Mv 淡紫、Oc 赭、Or 橙、Pe 桃、Re 红、Sg 鼠尾草绿、Te 青绿、Tu 绿松石、Ye 黄。
 
+> **花色不影响收益**：Vista Genomics 按**物种**定价（见 [[exobiology]] 与下方全物种明细表），同一物种的不同花色卖价完全相同；唯一的价格倍率是 **First Logged（首次记录）×5**。Fandom 旧表里 Anemone Croceum 3,399,800 等数值是物种的过时定价，**不是花色溢价**，已按 Canonn 修正为 1,499,900。花色只影响 Codex 收集与辨识，不影响信用币收益。
+
 **属级变体决定方式**：
 
 | 属 | 决定方式 | 属 | 决定方式 |
