@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] repo-link-location | 仓库地址写入知识库入口
+
+**操作类型**: 位置调整
+
+**修改文件**:
+- `wiki/index.md` — 仓库地址改为用户指定原话：**仓库地址：[https://github.com/kxdxzr/ED_wiki](https://github.com/kxdxzr/ED_wiki) — 公开供他人核对数据与修订记录。** 括号内保留目录说明与许可信息。
+- `README.md` — 删除同一句仓库地址（用户明确要求放在知识库，不放 README）。
+
+**备注**: LLM 查询与知识库检索只读 `wiki/`，README 不在检索范围内，故地址以 `wiki/index.md` 为准。此前 `repo-link-record` 条目中“README.md 补同一仓库地址”的记录由本次调整覆盖。
+
 ## [2026-11-28] hge-population | 补充 HGE 人口条件口径
 
 **操作类型**: 数据佐证补充
