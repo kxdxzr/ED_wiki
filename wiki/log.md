@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] rhino-srv-entry | Rhino 入库补全
+
+**操作类型**: 实体补全
+
+**修改文件**:
+- `wiki/ship-operations.md` — SRV 入门补 Rhino 购买/车库要求与兼容舰；“Scarab vs Scorpion”扩为三车对照表（用途、扫描器、价格、尺寸/货舱、极速、装甲/护盾、共乘、车库），并注明 50 t / 0.8 t 燃料、不可工程改造、12 台钻机（并行 6 台）。
+- `wiki/abbreviations.md` — 新增 Rhino / 犀牛 条目；SRV 总表补第三款车型。
+
+**备注**: Rhino 此前已在 `mining.md`（完整流程与数据）、`version-history.md`、`modules-optional.md`、`index.md` 入库，但 SRV 对照表与缩写表缺漏。规格经 Frontier 官方 Rhino 商店页/发布公告与 Fandom Rhino 页核对（2026-11-28）。
+
 ## [2026-11-28] new-big-three | 补录 New Big 3 群内用法
 
 **操作类型**: 术语补录（社区/群内口径）
