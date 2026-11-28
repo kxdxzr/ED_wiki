@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] nomad-refresh | 更新 Nomad 信息与规格
+
+**操作类型**: 数据更新（用户反馈过时）
+
+**修改文件**:
+- `wiki/ship-operations.md` — Nomad 节重写：补**2026-11-05 起可用信用币购买**（此前只有 6-30 ARX 抢先体验）；补官方规格（极速 255 / Boost 302 m/s、机动 8/10、护盾 60、装甲 81、质量 20 t、14.51×11.06×4.38 m、无 FSD）；澄清 **Mk II Biological Scanner 是脉冲扫描/标绿未采样个体，不能替代 Genetic Sampler**；补固定 Pulse Laser（4.4.0.0）与 4.4.0.2/4.4.0.3/4.4.2.1 相关修复；官方名 **Vessel Bay**（EDSY 名 Vessel Hangar）；单座仅船主可驾驶。
+- `wiki/exobiology.md` — 推荐载具与版本沿革同步：Nomad 改为 3312-06 推出、3312-11-05 信用币可购；扫描仪说明改为标绿且仍须下船采样。
+- `wiki/version-history.md` — Nomad 行补信用币日期、固定 Pulse Laser 与无 FSD。
+- `wiki/abbreviations.md` — SCO 优化船列表**移除 Nomad**（无 FSD、0 LY，不适用 SCO），并加注说明。
+
+**佐证**: [Frontier 官方 4.4.0.0 更新说明](https://elitedangerous.com/news/updates/4-4-0-0)（Nomad、Mk II Biological Scanner、Pulse Laser、Vessel Bay 适配舰船）、[Frontier 商店页](https://www.elitedangerous.com/store/ships/nomad)（规格与 MK II Discovery Scanner）、[Fandom Nomad](https://elite-dangerous.fandom.com/wiki/Nomad)（2026-11-05 信用币开售）、[INARA 实测日志](https://inara.cz/elite/logbook/99320/)（2026-11-12 确认已可用信用币、扫描器标绿行为）、官方 4.4.0.2 / 4.4.0.3 / 4.4.2.1 更新说明（修复项）。
+
+**备注**: 信用币开售日期为 Fandom + INARA 社区日志口径，官方更新说明未单列该日期。
+
 ## [2026-11-28] variant-value-note | 明确花色不影响收益
 
 **操作类型**: 概念澄清

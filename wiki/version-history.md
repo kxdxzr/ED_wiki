@@ -108,7 +108,7 @@ date: 2026-11-22
 | Caspian Explorer | 大型探索 | 2025-12-02（ARX） | C8 SCO FSD；探索向 |
 | Kestrel Mk II | 小型战斗 | 2026-02-24（ARX） | 官方称当前机动性最高的船 |
 | Lynx Highliner | 大型客运 | 2026-04-28（信用币） | 直接信用币发售；批量撤离 |
-| Nomad | 舰载小艇 (SLV) | 2026-06-30（ARX） | 可着陆小船；Mk II Biological Scanner |
+| Nomad | 舰载小艇 (SLV) | 2026-06-30（ARX）/ 2026-11-05（信用币） | 可着陆小船；Mk II Biological Scanner、固定 Pulse Laser；无 FSD |
 | Rhino | SRV | 2026-09-02（ARX） | 自 Scorpion 以来首辆新 SRV；地表采矿 |
 | Anaconda Mk II | 大型多用途 | 2026-10-20（ARX） | SCO 兼容；舰船平衡 |
 
