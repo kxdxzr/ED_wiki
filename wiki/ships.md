@@ -23,7 +23,9 @@ type: entity
 
 ### The Big Three（三大船）
 
-**Big 3 / Big Three** 是英文玩家社区对 **Anaconda（安娜）、Imperial Cutter（卡特）、Federal Corvette（可儿）** 三艘大型船的俗称（Fandom 的 Anaconda / Federal Corvette 页均以此称呼）。这是历史性的社区口径：三者曾是价格最高的三艘船，且定位互补——Anaconda 多用途、Cutter 货运/护盾、Corvette 战斗；Anaconda 是其中唯一无军衔门槛的。随着 Panther Clipper Mk II 与 Caspian Explorer 上市，按价格已不再是前三，但“Big Three”的说法仍在社区沿用。参见 [[abbreviations]]。
+**Big 3 / Big Three** 是英文玩家社区对 **Anaconda（安娜）、Imperial Cutter（卡特）、Federal Corvette（可儿）** 三艘大型船的俗称（Fandom 的 Anaconda / Federal Corvette 页均以此称呼）。这是历史性的社区口径：三者曾是价格最高的三艘船，且定位互补——Anaconda 多用途、Cutter 货运/护盾、Corvette 战斗；Anaconda 是其中唯一无军衔门槛的。随着 Panther Clipper Mk II 与 Caspian Explorer 上市，按价格已不再是前三，但“Big Three”的说法仍在社区沿用。
+
+**New Big 3 / 新三大**（群内及部分中文社区用法，非官方、英文主流资料尚无统一定义）：指新一代的三艘大型船——**Caspian Explorer（里海，长距探索/中子星加成）、Panther Clipper Mk II（PC2，最大货舱）、Anaconda Mk II（Ana2，新一代多用途）**。三者都是 3311–3312 年推出的新一代大型船，分别对应探索、货运、多用途，可视作旧 Big Three 在新船时代的对应说法。参见 [[abbreviations]]。
 
 ## 货船与殖民运输船
 
