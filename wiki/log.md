@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] brain-tree-same-entity | 明确材料农场与采样对象是同一生物
+
+**操作类型**: 交叉说明与条件修正
+
+**修改文件**:
+- `wiki/engineering.md` — Brain Trees 坐标农场节补“同一实体”说明：与 [[exobiology]] / [[alien-species]] 的可采样 Brain Tree 属是同一类地表生物，刷 G4 不用采样、采样则走外生物学流程。
+- `wiki/exobiology.md` — 材料农场提示补同一实体说明；Guardian 遗迹关联改为“社区推测，非绝对”。
+- `wiki/alien-species.md` — Brain Tree 属总览与物种级条件补“无大气 + 火山活动、喷出坑、按物种温度/地体条件”，Guardian 遗迹关联标注为推测；补与材料农场的交叉链接。
+
+**备注**: 经 Fandom Brain Tree 页、Canonn Guardians Trees、DSN Brain Trees 核对（2026-11-28）；Fandom 原文称 Guardian 遗迹关联 "not yet completely certain"。
+
 ## [2026-11-28] electricae-radialem-details | 补 Electricae Radialem 颜色材料
 
 **操作类型**: 补全
