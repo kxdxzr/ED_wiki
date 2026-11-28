@@ -43,7 +43,7 @@ type: entity
 
 - 用 Inara / EDSM 按大气类型、重力、恒星类筛选目标天体（见 [[tools-and-resources]]）；星系图恒星过滤见 [[galaxy-map]]
 - 生物有**聚集性**：某一星域出现某种生物群，邻近星系大概率同样出现；收藏好用的系统反复光顾
-- 部分属有专属条件：Anemone 只在 B/O 类恒星；Electricae 在白矮星/中子星；Bark Mound 靠星云；Brain Tree 在 Guardian 遗迹；Thargoid 物种（Spires / Mega Barnacles / Coral Tree / Coral Root）只在 Thargoid Spire 附近
+- 部分属有专属条件（Anemone 只在 B/O 类恒星；Electricae 在白矮星/中子星；Bark Mound 靠星云；Brain Tree 在 Guardian 遗迹；Thargoid 物种只在 Thargoid Spire 附近）——**完整环境表见 [[alien-species]] 的“行星可采样生物”属表**。
 - 崎岖地形的物种多数适合 SRV/SLV 巡逻后下船采集
 
 ## 出售价值
@@ -71,30 +71,31 @@ type: entity
 
 ### 各属价值范围（选取常见/代表性属）
 
-| 属 | 物种基础值范围 (Cr) | CCR (m) | 典型环境 |
-|----|--------------------|---------|----------|
-| Aleoida | 3.39M–12.93M | 150 | CO2 / Ammonia 大气 |
-| Anemone | 1.50M–3.40M | 100 | B/O 类恒星天体 |
-| Bacterium | 1.00M–9.12M | 500 | 各类大气，暗色水洼状 |
-| Bark Mound | 1.47M | 100 | 星云附近 |
-| Brain Tree | 1.59M–3.57M | 100 | Guardian 遗迹 |
-| Cactoida | 2.48M–16.20M | 300 | 各旋臂分布不同 |
-| Clypeus | 8.42M–16.20M | 150 | 水基岩石世界 |
-| Concha | 2.35M–16.78M | 150 | 丘陵岩石地形 |
-| Crystalline Shard | *3.63M | 100 | — |
-| Electricae | 6.28M | 1000 | 白矮星 / 中子星系统 |
-| Fonticulua | 1.00M–19.01M | 500 | 巨蘑菇状 |
-| Frutexa | 1.63M–10.33M | 150 | 平原/山坡灌木 |
-| Fumerola | 6.28M–16.20M | 100 | 岩面/地热区 |
-| Fungoida | 1.67M–3.70M | 300 | 高山侧面 |
-| Osseus | 1.48M–12.93M | 800 | 平原岩区大蘑菇 |
-| Recepta | 12.93M–16.20M | 150 | — |
-| Sinuous Tuber | 1.51M–*3.43M | 100 | — |
-| Stratum | 1.36M–19.01M | 500 | 平坦区域层状物 |
-| Tubus | 2.42M–11.87M | 800 | 平原/岩地管状物 |
-| Tussock | 1.00M–19.01M | 200 | 平原/山地小草簇 |
-| Thargoid（Spires / Mega Barnacles / Coral Tree / Coral Root） | 1.90M–2.31M | 100 | Thargoid Spire |
+| 属 | 物种基础值范围 (Cr) | CCR (m) |
+|----|--------------------|---------|
+| Aleoida | 3.39M–12.93M | 150 |
+| Anemone | 1.50M–3.40M | 100 |
+| Bacterium | 1.00M–9.12M | 500 |
+| Bark Mound | 1.47M | 100 |
+| Brain Tree | 1.59M–3.57M | 100 |
+| Cactoida | 2.48M–16.20M | 300 |
+| Clypeus | 8.42M–16.20M | 150 |
+| Concha | 2.35M–16.78M | 150 |
+| Crystalline Shard | *3.63M | 100 |
+| Electricae | 6.28M | 1000 |
+| Fonticulua | 1.00M–19.01M | 500 |
+| Frutexa | 1.63M–10.33M | 150 |
+| Fumerola | 6.28M–16.20M | 100 |
+| Fungoida | 1.67M–3.70M | 300 |
+| Osseus | 1.48M–12.93M | 800 |
+| Recepta | 12.93M–16.20M | 150 |
+| Sinuous Tuber | 1.51M–*3.43M | 100 |
+| Stratum | 1.36M–19.01M | 500 |
+| Tubus | 2.42M–11.87M | 800 |
+| Tussock | 1.00M–19.01M | 200 |
+| Thargoid（Spires / Mega Barnacles / Coral Tree / Coral Root） | 1.90M–2.31M | 100 |
 
+> **环境/重力/温度/恒星类需求以 [[alien-species]] 的“行星可采样生物”属表为准**（例：Anemone 的 B/O 类恒星、Electricae 的白矮星/中子星、Aleoida 的 CO2/氨大气与 ≤0.27g 都在那份详表里）。本表只做价值速查，避免两页各维护一份环境数据。
 （完整逐物种表见 [[alien-species]]，原始数值见 Fandom "Exobiology Sample Values and Details" 页。）
 
 ## 外星生物学等级（Exobiologist 等级）

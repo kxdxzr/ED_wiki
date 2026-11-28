@@ -5,6 +5,13 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] exobiology-env-dedupe | 环境需求统一指向 alien-species
+
+**操作类型**: 去重与术语澄清
+
+**修改文件**:
+- `wiki/exobiology.md` — “各属价值范围”表删除“典型环境”列，只保留价值/CCR；表后注明环境/重力/温度/恒星类需求以 [[alien-species]] 的“行星可采样生物”属表为准（Anemone 的 B/O 类恒星、Electricae 白矮星/中子星等均在那份详表）；前置条件段也加链接。
+
 ## [2026-11-28] squadron-carrier-details | 补中队航母购买与存储规则
 
 **操作类型**: 机制补全
