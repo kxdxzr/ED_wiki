@@ -5,6 +5,13 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] brain-tree-environment-table | 补脑树 8 物种环境表
+
+**操作类型**: 补全
+
+**修改文件**:
+- `wiki/alien-species.md` — 新增“Brain Tree 各物种环境”表：属级共性（无大气 + 火山活动、Guardian 遗迹喷出坑、CCR 100 m）+ 8 物种的温度（100–500 K 分档）、是否需要 ELW/水基气巨（Roseum 例外）、地体类型（MR/HMC/Rocky/Rocky Ice）。
+
 ## [2026-11-28] brain-tree-same-entity | 明确材料农场与采样对象是同一生物
 
 **操作类型**: 交叉说明与条件修正

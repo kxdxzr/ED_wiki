@@ -174,6 +174,23 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Brain Tree | 多见于 **Guardian 遗迹**附近的喷出坑（关联性为社区推测，非绝对）；需求见属总览；与 [[engineering]] 的 G4 材料农场是同一类生物 |
 | Thargoid（Spires/Mega Barnacles/Coral Tree/Coral Root） | 只在 **Thargoid Spire** 附近 |
 
+### Brain Tree 各物种环境
+
+**属级共性**：只在**无大气且有火山活动**的行星/卫星上，多见于 Guardian 遗迹附近的喷出坑及其辐射纹中（与遗迹的关联为社区推测，并非绝对）；树群按坐标直飞即可，材料农场不需要 DSS 生物信号（见 [[engineering]]）。CCR 100 m。
+
+| 物种（Codex） | 温度 | 系统需 ELW 或水基气巨 | 地体类型 |
+|---------------|------|----------------------|----------|
+| Aureum | 300–500 K | ✅ | Metal-Rich、HMC |
+| Ostrinum | 任意 | ✅ | Metal-Rich、HMC |
+| Puniceum | 任意 | ✅ | Metal-Rich、HMC |
+| Lindigoticum | 300–500 K | ✅ | HMC、Rocky |
+| Gypseeum | 200–300 K | ✅ | Rocky |
+| Lividum | 300–500 K | ✅ | Rocky |
+| Viride | 100–270 K | ✅ | Rocky Ice |
+| Roseum | 200–500 K | ❌（例外，任何系统均可） | Metal-Rich、HMC、Rocky、Rocky Ice |
+
+> 来源：Fandom `Brain Tree` / `Exobiology Sample Values and Details`、Deep Space Network `Brain Trees`（2026-11-28 核对）。表中地体类型指可出现该物种的行星类型；同一行星同一属只能找到一种物种。
+
 ### 全物种明细
 
 | 属 | 物种 | 基础价值 (Cr) | 首录 ×5 (Cr) | CCR (m) |
