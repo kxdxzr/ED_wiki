@@ -142,6 +142,47 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Tussock | 15 | 1,000,000–19,010,800 | 200 | Rocky，平原/山地 |
 | Thargoid（Spires/Mega Barnacles/Coral Tree/Coral Root） | 4 | 1,896,800–2,313,500 | 100 | Thargoid Spire |
 
+### 恒星型与花色变体（Canonn）
+
+来源：[Canonn — Odyssey Family](https://canonn.science/codex/odyssey-family-familia-odysseae)、[Appendices](https://canonn.science/codex/appendices) 与各属页面（2025-03 发布，数据截至 3311-09-30）。**这是 Canonn 的社区统计，不是 Frontier 公布的生成规则。**
+
+**关键区分**：恒星型决定的是**花色变体**，不是"只有该恒星才能出这个物种"。对恒星决定型物种，系统内恒星光谱型与花色有**属级一一对应规则**（同一属所有物种共用）；表中空格表示 Canonn 未记录到该星型下的花色，**不等于绝对不能生成**。材料决定型物种的花色由行星地壳中的特定材料决定，**不能用星型推断**。
+
+已知会影响花色的 15 种恒星型：主序 **O/B/A/F/G/K/M**，以及 **L、T、TTS（T Tauri）、Ae（Herbig Ae/Be）、Y、W（Wolf-Rayet）、D（白矮星）、N（中子星）**；约 **70%** 的 Odyssey 物种属恒星决定型。
+
+花色缩写（Canonn）：Am 紫水晶、Aq 海蓝、Bl 蓝、Co 钴蓝、Cy 青、Em 翡翠、Go 金、Gr 绿、Gy 灰、In 靛、Li 青柠、Mg 品红、Mr 栗、Mu 桑葚、Mv 淡紫、Oc 赭、Or 橙、Pe 桃、Re 红、Sg 鼠尾草绿、Te 青绿、Tu 绿松石、Ye 黄。
+
+**属级变体决定方式**：
+
+| 属 | 决定方式 | 属 | 决定方式 |
+|----|----------|----|----------|
+| Aleoida | 恒星 | Bacteria | 恒星 / 材料 |
+| Cactoida | 恒星 | Clypeus | 恒星 |
+| Concha | 恒星 / 材料 | Electricae | 材料 |
+| Fonticulua | 恒星 | Frutexa | 恒星 |
+| Fumerola | 材料 | Fungoida | 材料 |
+| Osseus | 恒星 / 材料 | Recepta | 恒星 / 材料 |
+| Stratum | 恒星 | Tubus | 恒星 |
+| Tussock | 恒星 |  |  |
+
+**高价值物种的变体决定与星型**（属级星型→花色规则；天体/大气/温压重力为 Canonn 物种页记录值）：
+
+| 物种 | 基础价 (Cr) | 决定方式 | 属级星型 → 花色 | Canonn 天体 / 大气 / 范围 |
+|------|-------------|----------|-----------------|---------------------------|
+| Fonticulua Fluctus | 20,000,000 | 恒星 | O Gy / B Li / A Gr / F Ye / G Te / K Em / M Am / L Mv / T Or / TTS Re / Ae Mr / Y Oc / W In / D Tu / N Sg | Ice 100%、Oxygen；143–199 K，0.012–0.08 atm，0.24–0.27 G |
+| Stratum Tectonicas | 19,010,800 | 恒星 | F Em / K Li / M Gr / L Tu / T Gy / TTS Am / Ae Te / Y In / W Re / D Mv | HMC；Ammonia/CO₂/SO₂/Water；61–450 K，0.001–0.099 atm，0.05–0.61 G |
+| Fonticulua Segmentatus | 19,010,800 | 恒星 | 同 Fonticulua | Ice、Neon；50–75 K，0.001–0.062 atm，0.25–0.28 G |
+| Tussock Stigmasis | 19,010,800 | 恒星 | F Ye / G Li / K Gr / M Em / L Sg / T Te / Y Re / W Or / D Mr | HMC 10% / Rocky 90%、SO₂；132–207 K，0.001–0.025 atm，0.04–0.28 G |
+| Cactoida Vermis | 16,202,800 | 恒星 | O Gy / A Gr / F Ye / G Te / M Am / L Mv / T Or / TTS Re / Y Oc / W In / D Tu / N Sg | HMC/Rocky；Ammonia/CO₂/Water，<0.29 G |
+| Clypeus Speculumi | 16,202,800 | 恒星 | B Mr / A Or / F Mv / G Am / K Gy / M Tu / L Te / Y Gr / D Li / N Ye | HMC/Rocky；CO₂/Water，<0.28 G |
+| Tussock Virgam | 14,313,700 | 恒星 | 同 Tussock | HMC 39% / Rocky 61%、Water；390–450 K，0.051–0.099 atm，0.04–0.06 G |
+| Concha Biconcavis | 19,010,800 | **材料** | 不适用（材料决定） | Rocky/丘陵；Canonn 对材料决定种不给通用天体偏好 |
+| Recepta Deltahedronix | 16,202,800 | **材料** | 不适用 | SO₂ 大气，<0.29 G；材料种不写通用天体偏好 |
+| Fumerola Extremus | 16,202,800 | **材料** | 不适用 | 火山/地热区，偏好颗粒型火山活动 |
+| Electricae Pluma / Radialem | 6,284,600 | **材料** | 不适用 | 见上方“物种级专属条件” |
+
+> 注意：**材料决定型的高价值种（Concha Biconcavis、Recepta Deltahedronix/Conditivus、Fumerola Extremus、Electricae）不按星型刷花色**，找它们应看天体/大气/材料条件，而不是筛恒星光谱型。恒星决定型物种即便表内列出星型，也只说明 Canonn 记录到该组合，并非"只有这种星才出"。
+
 ### 高价值物种的具体环境
 
 以下为高价值物种的环境备注，原在 [[exobiology]] 的高价值表中；**环境需求以本节为唯一完整来源**。
