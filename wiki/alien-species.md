@@ -129,7 +129,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Clypeus | 3 | 8,418,000–16,202,800 | 150 | Rocky/HMC，>190K，水/CO₂ 大气，≤0.27g |
 | Concha | 4 | 2,352,400–16,777,215 | 150 | Rocky/丘陵 |
 | Crystalline Shard | 1 | 3,626,400 | 100 | 无大气；可采高等级原材料 |
-| Electricae | 2 | 6,284,600 | 1000 | Icy，He/Ne/Ar 大气，≤0.27g，平原 |
+| Electricae | 2 | 6,284,600 | 1000 | Icy，He/Ne/Ar 大气，≤0.27g，平原；**Pluma 需 A V / 中子星 / 白矮星，Radialem 需近星云**（见下方物种级条件） |
 | Fonticulua | 6 | 1,000,000–19,010,800 | 500 | 平坦地面/陨石坑附近 |
 | Frutexa | 7 | 1,632,500–10,326,000 | 150 | 山地/平原；夜间视觉易漏 |
 | Fumerola | 4 | 6,284,600–16,202,800 | 100 | 需火山/地热 |
@@ -160,6 +160,19 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Concha Biconcavis | Rocky / 丘陵（属级条件） |
 | Recepta Conditivus | SO2 大气、<0.27g（属级条件） |
 | Tussock Virgam | H2O 大气 / Rocky 平原（属级条件） |
+
+### 物种级专属条件
+
+以下属的专属条件**只在物种级成立**，属总览只写属的共同条件，具体物种要看本节（来源：Fandom Electricae 页、Deep Space Network，2026-11-28 核对）。
+
+| 属 / 物种 | 专属条件 |
+|-----------|----------|
+| **Electricae Pluma** | Icy、薄 He/Ne/Ar 大气、≤0.27g、平原；母星需 **A 型 V 级或更亮 / 中子星 / 白矮星**（亮白星，O/B 与黑洞待确认）；颜色由稀有材料决定（Sb 钴、Po 青、Ru 蓝、Tc 品红、Te 红、Y 桑葚） |
+| **Electricae Radialem** | Icy、薄 He/Ne/Ar（也可 N）大气、≤0.27g、平原；需**靠近星云**（任意星云均可，含行星状星云）；同样有按颜色的材料要求 |
+| Anemone | 全部 8 种只在 **B/O 类恒星**的行星（无大气或薄大气） |
+| Bark Mound | 只在**星云附近** |
+| Brain Tree | 只在 **Guardian 遗迹**（Roseum 例外，可在其他环境） |
+| Thargoid（Spires/Mega Barnacles/Coral Tree/Coral Root） | 只在 **Thargoid Spire** 附近 |
 
 ### 全物种明细
 
