@@ -193,7 +193,7 @@ date: 2026-11-20
 **注意**：
 
 - 货舱上限约 288 t，单趟货量不如 Anaconda Mk II（750 t）/ Cutter / Panther Clipper Mk II；大型船减少回站次数，长时段批量刷同一种矿时仍有价值。
-- Odyssey 玩家可用信用币购买；非 Odyssey 玩家需用 ARX 解锁。
+- **2026-01-22 已开放信用币购买**（官方 Galnet “Type-11 Prospector Enters Full Production”），ARX 抢先期已结束。
 
 ### Anaconda Mk II（大型首选）
 
@@ -226,7 +226,7 @@ date: 2026-11-20
 | Type-9 | 预算大型 | 货舱大但慢、怕海盗 |
 | Type-10 | 重装防御 / 高海盗威胁区 | 在 Haz RES 这类战斗场景生存力强，可边打边挖；采矿效率仍不如专用船 |
 
-> 配置模板见 [[source-ed-bgs-guide]] 的采矿船配置表。Corsair 等中型新船在 Type-11 面前已无效率优势。Rhino 需要大型舰的 **Mk II Large Planetary Vehicle Hangar**，选船时记得预留槽位。
+> 配置模板见 [[source-ed-bgs-guide]] 的采矿船配置表。Corsair 等中型新船在 Type-11 面前已无效率优势。Rhino 需要 **Large Planetary Vehicle Hangar**（普通版即可；**Mk II 只是更轻的同容量变体，不是必需**），选船时记得预留槽位。
 
 > **RES 的两种语境**：RES 本身能提升采矿产出（见 [[mining#资源点类型]]），但它同时是最常见的击杀海盗地点。上表中 Anaconda（旧型）/Type-10 的“适合 Haz RES”指**战斗生存与自卫**（击杀海盗为主、顺带采矿），不是采矿效率推荐；纯采矿仍看 [[mining#采矿船推荐]] 的默认首选 T11。
 

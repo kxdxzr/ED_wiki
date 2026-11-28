@@ -26,7 +26,7 @@ date: 2026-11-22
 - **Live 4.0** 是唯一继续更新的分支。主版本号 `4.x` 表示 Live 引擎下的内容线（4.0 Odyssey、4.1 Trailblazers、4.2 Vanguards、4.3 Caspian、4.4 Operations），第三位是内容更新序号，第四位是补丁号；例如 `4.4.2.1` = 4.4 线第 2 个内容更新的第 1 个修补丁。
 - **Horizons** 现在不是独立资料片：所有 Live 玩家都有行星着陆；**Odyssey** 才是步行内容（定居点、Exobiology、地面 CZ）的开关。
 - **Legacy 3.8** 仍有独立 BGS 与银河状态，但不会收到新船、新模块或剧情更新；主机玩家无法与 PC Live 同服。
-- **ARX 抢先**：2024 年起新船通常先以 ARX 售卖约 3–4 个月，再开放信用币购买；属付费提前体验，不是独占数值。
+- **ARX 抢先**：2024 年起新船通常先以 ARX 售卖约 3–4 个月（部分更长，如 Nomad 约 4 个月）再开放信用币购买；属付费提前体验，不是独占数值。各船具体日期见下方表格。
 
 ## 2014–2021：从 1.0 到 Odyssey
 
@@ -99,20 +99,20 @@ date: 2026-11-22
 | 名称 | 类型 | 首发 | 备注 |
 |------|------|------|------|
 | Python Mk II | 中型多用途 | 2024-05-07（ARX） | 首艘 Mk II；2024-08-07 开放信用币 |
-| Type-8 Transporter | 中型货船 | 2024-08-07（ARX） | SCO 优化货船 |
-| Mandalay | 中型探索 | 2024-10-31（ARX） | Zorgon Peterson；SCO 优化 |
+| Type-8 Transporter | 中型货船 | 2024-08-07（ARX）/ 2024-11-28（信用币） | SCO 优化货船 |
+| Mandalay | 中型探索 | 2024-10-31（ARX）/ 2025-02-26（信用币） | Zorgon Peterson；SCO 优化 |
 | Cobra Mk V | 小型多用途 | 2024-12-12（ARX） | 十周年船；2025-04-24 开放信用币 |
-| Corsair | 中型多用途 | 2025-04-08（ARX） | Gutamaya；3 大型 + 3 中型挂点 |
-| Panther Clipper Mk II | 大型货船 | 2025-07-22（ARX） | 超大货舱；Mk II Cargo Rack |
-| Type-11 Prospector | 中型采矿 | 2025-09-29（ARX） | 采矿专用；Mk II 采矿模块 |
-| Caspian Explorer | 大型探索 | 2025-12-02（ARX） | C8 SCO FSD；探索向 |
-| Kestrel Mk II | 小型战斗 | 2026-02-24（ARX） | 官方称当前机动性最高的船 |
+| Corsair | 中型多用途 | 2025-04-08（ARX）/ 2025-07-04（信用币） | Gutamaya；3 大型 + 3 中型挂点 |
+| Panther Clipper Mk II | 大型货船 | 2025-07-22（ARX）/ 2025-10-30（信用币） | 超大货舱；Mk II Cargo Rack |
+| Type-11 Prospector | 中型采矿 | 2025-09-29（ARX）/ 2026-01-22（信用币） | 采矿专用；Mk II 采矿模块 |
+| Caspian Explorer | 大型探索 | 2025-12-02（ARX）/ 2026-03-23（信用币） | C8 SCO FSD；探索向 |
+| Kestrel Mk II | 小型战斗 | 2026-02-24（ARX）/ 2026-06-25（信用币） | 官方称当前机动性最高的船 |
 | Lynx Highliner | 大型客运 | 2026-04-28（信用币） | 直接信用币发售；批量撤离 |
 | Nomad | 舰载小艇 (SLV) | 2026-06-30（ARX）/ 2026-11-05（信用币） | 可着陆小船；Mk II Biological Scanner、固定 Pulse Laser；无 FSD |
-| Rhino | SRV | 2026-09-02（ARX） | 自 Scorpion 以来首辆新 SRV；地表采矿 |
-| Anaconda Mk II | 大型多用途 | 2026-10-20（ARX） | SCO 兼容；舰船平衡 |
+| Rhino | SRV | 2026-09-02（ARX） | 自 Scorpion 以来首辆新 SRV；地表采矿；截至 2026-11-28 仍 ARX 独占 |
+| Anaconda Mk II | 大型多用途 | 2026-10-20（ARX） | SCO 兼容；舰船平衡；截至 2026-11-28 仍 ARX 独占 |
 
-> ARX 抢先期通常为 3–4 个月，之后开放信用币购买；Lynx Highliner 是例外，直接以信用币发售。具体信用币日期以游戏内船厂为准。
+> ARX 抢先期通常约 **3–4 个月或更长**（Nomad 约 4 个月），之后开放信用币购买；Lynx Highliner 例外，直接信用币发售。信用币开售一般以官方 Galnet “enters full production” 公告为准；Rhino 与 Anaconda Mk II 截至 2026-11-28 仍只有 ARX。
 
 ## 当前状态（2026-11-22）
 

@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] arx-credits-dates | 补齐 ARX 先行船的信用币开售日期
+
+**操作类型**: 数据更新（用户反馈“类似 Nomad 的过时情况”）
+
+**修改文件**:
+- `wiki/version-history.md` — “2024–2026 新船与载具”表补齐 7 艘信用币开售日期：Type-8 **2024-11-28**、Mandalay **2025-02-26**、Corsair **2025-07-04**、Panther Clipper Mk II **2025-10-30**、Type-11 **2026-01-22**、Caspian Explorer **2026-03-23**、Kestrel Mk II **2026-06-25**；Python Mk II / Cobra Mk V / Lynx / Nomad 原有日期保留。Rhino 与 Anaconda Mk II 标注“截至 2026-11-28 仍 ARX 独占”。两处“ARX 抢先通常 3–4 个月”改为“约 3–4 个月或更长，以各船公告为准”。
+- `wiki/mining.md` — Type-11 删去“非 Odyssey 玩家需用 ARX 解锁”的过时表述，改为 2026-01-22 已开放信用币；Rhino 机库要求恢复为 **Large Planetary Vehicle Hangar**（Mk II 仅更轻同容量变体），消除与前文矛盾。
+- `wiki/fsd-technology.md`、`wiki/ship-operations.md` — SCO 优化船旧 4 艘列表改为 11 艘并指向 `[[ships#完整飞船属性参考]]`，注明 Nomad 无 FSD 不适用。
+
+**佐证**: 官方 Galnet “enters full production”：Type-11 (2026-01-22)、Caspian Explorer (2026-03-23)、Kestrel (2026-06-25)、Panther Clipper (3311-10-30)、Cobra Mk V；官方 Python Mk II 更新说明 (2024-08-07)；Fandom 各船页与官方社交帖（Type-8 2024-11-28、Mandalay 2025-02-26、Corsair 2025-07-04、Caspian/Panther、Rhino/Anaconda Mk II 仍 ARX）。日期为官方 Galnet 的优先，未找到官方精确日期的（Type-8 / Corsair）标为社区口径。
+
+**备注**: 由用户“看看有没有类似 Nomad 的过时情况”触发的全库排查；除上述外未发现“即将推出”式的陈旧断言。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-28] nomad-format | Nomad 按现有飞船格式并入 ships.md
 
 **操作类型**: 结构修正（用户口径）
