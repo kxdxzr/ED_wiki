@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] species-env-single-source | 环境需求只保留一份完整详细版
+
+**操作类型**: 去重
+
+**修改文件**:
+- `wiki/alien-species.md` — 新增“高价值物种的具体环境”表，收录 Stratum Tectonicas（HMC + CO2/O2/SO2/Ammonia）、Fonticulua Segmentatus（Neon）、Tussock Stigmasis（SO2）等此前只在 exobiology 高价值表里的环境备注；与“属总览”共同作为环境需求的唯一完整来源。
+- `wiki/exobiology.md` — 高价值物种表的环境列改为统一链接 [[alien-species]]；两处价值表都不再维护环境数据。
+
 ## [2026-11-28] javelin-fuel-upkeep | 补中队航母氚消耗与维护费
 
 **操作类型**: 机制补全

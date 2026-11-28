@@ -54,21 +54,22 @@ type: entity
 
 ### 高价值物种（基础值，单次首录收益 = ×5）
 
-| 物种 | 基础值 (Cr) | 首录收益 (Cr) | CCR (m) | 备注 |
+| 物种 | 基础值 (Cr) | 首录收益 (Cr) | CCR (m) | 环境 |
 |------|------------|---------------|---------|------|
-| Stratum Tectonicas | 19,010,800 | 95,054,000 | 500 | HMC、CO2/O2/SO2/Ammonia |
-| Fonticulua Segmentatus | 19,010,800 | 95,054,000 | 500 | Neon |
-| Tussock Stigmasis | 19,010,800 | 95,054,000 | 200 | SO2 |
-| Cactoida Vermis | 16,202,800 | 81,014,000 | 300 | Norma 旋臂、水基岩石世界 |
-| Clypeus Speculumi | 16,202,800 | 81,014,000 | 150 | CO2 |
-| Recepta Deltahedronix | 16,202,800 | 81,014,000 | 150 | SO2 |
-| Fumerola Extremus | 16,202,800 | 81,014,000 | 100 | — |
-| Stratum Cucumisis | 16,202,800 | 81,014,000 | 500 | — |
-| Fonticulua Fluctus | *16,777,215 | *83,886,075 | 500 | — |
-| Concha Biconcavis | *16,777,215 | *83,886,075 | 150 | — |
-| Recepta Conditivus | 14,313,700 | 71,568,500 | 150 | — |
-| Tussock Virgam | 14,313,700 | 71,568,500 | 200 | H2O |
+| Stratum Tectonicas | 19,010,800 | 95,054,000 | 500 | 见 [[alien-species]] |
+| Fonticulua Segmentatus | 19,010,800 | 95,054,000 | 500 | 见 [[alien-species]] |
+| Tussock Stigmasis | 19,010,800 | 95,054,000 | 200 | 见 [[alien-species]] |
+| Cactoida Vermis | 16,202,800 | 81,014,000 | 300 | 见 [[alien-species]] |
+| Clypeus Speculumi | 16,202,800 | 81,014,000 | 150 | 见 [[alien-species]] |
+| Recepta Deltahedronix | 16,202,800 | 81,014,000 | 150 | 见 [[alien-species]] |
+| Fumerola Extremus | 16,202,800 | 81,014,000 | 100 | 见 [[alien-species]] |
+| Stratum Cucumisis | 16,202,800 | 81,014,000 | 500 | 见 [[alien-species]] |
+| Fonticulua Fluctus | *16,777,215 | *83,886,075 | 500 | 见 [[alien-species]] |
+| Concha Biconcavis | *16,777,215 | *83,886,075 | 150 | 见 [[alien-species]] |
+| Recepta Conditivus | 14,313,700 | 71,568,500 | 150 | 见 [[alien-species]] |
+| Tussock Virgam | 14,313,700 | 71,568,500 | 200 | 见 [[alien-species]] |
 
+> 环境需求已统一到 [[alien-species]] 的“属总览”与“高价值物种的具体环境”，本表只做价值速查。
 ### 各属价值范围（选取常见/代表性属）
 
 | 属 | 物种基础值范围 (Cr) | CCR (m) |
