@@ -317,7 +317,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Thargoid | Coral Tree | 1,896,800 | 9,484,000 | 100 |
 | Thargoid | Coral Root | 1,924,600 | 9,623,000 | 100 |
 
-> 表中 121 种与 Fandom 数值页一致；部分数值在 Fandom 以斜体标注为社区统计，可能随版本变动。`exobiology.md` 的旧版两处首录值（Recepta Conditivus、Tussock Virgam）已按 ×5 修正。**2026-11-28 校正**：Fonticulua Fluctus 由旧斜体值 16,777,215 改为 **20,000,000**，Concha Biconcavis 由 16,777,215 改为 **19,010,800**（首录分别 100,000,000 / 95,054,000），依据 Fandom Vista Genomics / Fonticulua 页与 Canonn 价目表。
+> 表中 121 种与 Fandom 数值页一致；部分数值在 Fandom 以斜体标注为社区统计，可能随版本变动。`exobiology.md` 的旧版两处首录值（Recepta Conditivus、Tussock Virgam）已按 ×5 修正。**2026-11-28 校正**：Fonticulua Fluctus 由旧斜体值 16,777,215 改为 **20,000,000**，Concha Biconcavis 由 16,777,215 改为 **19,010,800**（首录分别 100,000,000 / 95,054,000）。**数值口径以 Canonn Vista Genomics 价目表为准**，Fandom 仅作补充；来源：[Canonn 价目表](https://canonn.science/codex/vista-genomics-price-list)、[Fonticulua](https://canonn.science/codex/fonticulua)、[Concha](https://canonn.science/codex/concha/)。
 
 ## 太空生物
 

@@ -71,7 +71,7 @@ type: entity
 
 > 环境需求已统一到 [[alien-species]] 的“属总览”与“高价值物种的具体环境”，本表只做价值速查。
 >
-> **数值校正（2026-11-28）**：Fonticulua Fluctus 现价 **20,000,000 Cr**（首录 100,000,000），Concha Biconcavis 现价 **19,010,800 Cr**（首录 95,054,000）；旧的斜体 `*16,777,215` 是 Fandom 标注可能过时的旧值，已按 Fandom Vista Genomics / Fonticulua 页与 Canonn 价目表修正。
+> **数值口径（2026-11-28）**：物种基础价以 **Canonn 的 Vista Genomics 价目表**为准（玩家上传成交价汇总，非 Frontier 官方公告），Fandom 仅作补充。Fonticulua Fluctus **20,000,000 Cr**（首录 100,000,000）、Concha Biconcavis **19,010,800 Cr**（首录 95,054,000）已与 Canonn 逐项核对；旧的斜体 `*16,777,215` 是 Fandom 标注可能过时的旧值，已弃用。 Canonn 来源：[价目表](https://canonn.science/codex/vista-genomics-price-list)、[Fonticulua](https://canonn.science/codex/fonticulua)、[Concha](https://canonn.science/codex/concha/)。
 ### 各属价值范围（选取常见/代表性属）
 
 | 属 | 物种基础值范围 (Cr) | CCR (m) |

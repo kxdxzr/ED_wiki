@@ -21,6 +21,8 @@ type: log
 
 旧 16,777,215 为 Fandom 斜体标注的可能过时值（2²⁴−1）。用户反馈“价格总榜还是 16m”触发本次全表排查，Concha Biconcavis 一并修正。以上均为社区数据库中玩家上传的成交价，不是 Frontier 官方数值。
 
+**口径确认（用户 2026-11-28）**：以后物种基础价**以 Canonn 为准**，Fandom 仅作补充。已复核 Canonn 价目表 https://canonn.science/codex/vista-genomics-price-list 与 Canonn Fonticulua / Concha 属页，Fonticulua Fluctus 20,000,000、Concha Biconcavis 19,010,800、Stratum Tectonicas 19,010,800 等本表高价值物种均与 Canonn 一致；`exobiology.md` / `alien-species.md` 已写入该口径。
+
 ## [2026-11-28] raw-copyright-triage | raw 版权分层处理
 
 **操作类型**: 版权风险控制 / 资料整理
