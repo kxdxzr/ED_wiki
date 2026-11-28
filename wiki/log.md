@@ -5,6 +5,13 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] credits | 入库鸣谢名单
+
+**操作类型**: 鸣谢补录
+
+**修改文件**:
+- `wiki/index.md`、`README.md` — 新增“鸣谢”：感谢 CMDR leonora、CMDR AVE-Dorolis、CMDR SAMAR!TAN 等玩家分享经验；helium mixture optimal 进行了最初始的工作（按用户提供的名字原文记录）。
+
 ## [2026-11-28] repo-link-record | 入库 GitHub 仓库地址
 
 **操作类型**: 元数据补录
