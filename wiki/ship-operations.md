@@ -617,7 +617,7 @@ type: entity
 1. 在 Outfitting 购买 **Planetary Vehicle Hangar (PVH)**（可选内部模块，Class 2/4/6）
 2. PVH 购买时**附带一辆 SRV**。被摧毁后需通过 Restock 购买替换
 3. 拥有 *Odyssey* 的玩家可在军事经济空间站购买 **Scorpion**（战斗型 SRV）
-4. **Rhino**（大型地表采矿 SRV，Vodel，60,387 Cr）需 **Mk II Large Planetary Vehicle Hangar**，不能装进普通 PVH；兼容舰包括 Alliance Crusader、Anaconda、Beluga、Caspian Explorer、Corvette、Federal Gunship、Cutter、Keelback（仅 C2–4）、Krait Mk II、PC2、T9、T10、T11（C2–6），详见 [[modules-optional]] 与 [[mining]]
+4. **Rhino**（大型地表采矿 SRV，Vodel，60,387 Cr）需 **Large Planetary Vehicle Hangar**（大型版机库；普通 PVH 装不下）；**Mk II Large Planetary Vehicle Hangar** 是更轻的同容量变体（C2/4/6 为 9/15/25.5 t，普通版 12/20/34 t），EDS Y 数据显示仅 Anaconda Mk II、Caspian Explorer、PC2、T11 可装。兼容舰共 13 艘：Alliance Crusader、Anaconda、Beluga、Caspian Explorer、Corvette、Federal Gunship、Cutter、Keelback（仅 C2–4）、Krait Mk II、PC2、T9、T10、T11（其余多为 C2–6），详见 [[modules-optional]] 与 [[mining]]
 
 ### Scarab / Scorpion / Rhino
 
@@ -630,7 +630,7 @@ type: entity
 | 极速                       | 38 m/s        | 32 m/s          | 45 m/s                    |
 | 装甲 / 护盾                | —             | —               | 324 / 80 MJ               |
 | 多人共乘                   | ❌             | ✅ (驾驶员+炮手) | ✅ (驾驶员 + 2 座)         |
-| 车库                       | 普通 PVH      | 普通 PVH        | Mk II Large PVH           |
+| 车库                       | 普通 PVH      | 普通 PVH        | Large PVH（Mk II 为更轻变体，仅部分新船可装） |
 
 > Rhino 车体 50 t、燃料 0.8 t，**不可工程改造**；自带精炼厂与最多 12 台 Mining Rig（同时部署 6 台）。完整采矿流程见 [[mining]] 的“地表热点采矿（Rhino）”小节。
 

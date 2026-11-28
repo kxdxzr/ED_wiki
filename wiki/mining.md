@@ -59,7 +59,7 @@ date: 2026-11-20
 - **最佳飞船**: **Type-11 Prospector**（激光/核心/次表层不换装，机动性足以穿梭碎块堆）；**Python 现在只是预算/廉价选择**，不再是采矿首选
 
 ### 地表热点采矿（Rhino，4.4.1.0）
-- **前置**：Odyssey + **Rhino SRV**（Vodel，60,387 Cr）与 **Mk II Large Planetary Vehicle Hangar**（大型舰）。
+- **前置**：Odyssey + **Rhino SRV**（Vodel，60,387 Cr）与 **Large Planetary Vehicle Hangar**（大型行星车机库；普通 PVH 装不下 Rhino；**Mk II 版只是更轻的同容量变体，仅 Ana2 / 里海 / PC2 / T11 可装**）。
 - **找矿**：轨道上用 DSS 扫描可着陆行星，行星表面会出现新的采矿信号；在轨道巡航中选中信号，可在左侧 Contacts 面板看到该点的具体矿物与材料。
 - **部署**：飞船降到离地约 30 m 内投放 Rhino；驶入目标区后开启 **Planetary Mineral Scanner**，地面矿床以紫色高亮。
 - **放钻机**：把车停在矿床上方，用次要射击键（钻机舱）**按住**部署 Mining Rig；同一矿点可间隔放置多台。
