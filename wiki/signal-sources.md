@@ -96,7 +96,7 @@ HGE 是刷 **G4/G5 制造材料**的核心信号源：威胁 0，现场只有漂
 规则细节：
 
 - 信号会分配给某个派系，内容按该派系的条件生成；一个派系满足多个条件时，按隐藏优先级选一种。联邦/帝国派系永远只出本阵营的复合材料/护盾，不会出其他 G5。
-- HGE 常见于 **Deep Space**，偶尔在 SOI；人口 ≥100 万的高人口星系最常见。
+- HGE 常见于 **Deep Space**，偶尔在 SOI；人口 ≥100 万的高人口星系最常见，10 亿+ 更稳定。Frontier 未公布明确生成公式——**人口影响刷新频率，不改变掉落种类**（掉落由控制派系归属/状态决定）；上表 Pharmaceutical Isolators 的 `Outbreak + 人口 > 100 万` 是唯一把人口写进掉落判定的条件。佐证：[Inara 材料指南](https://inara.cz/elite/logbook/90280)、[edmining](https://edmining.com/material-mining)、Fandom High Grade Emissions 页；Issue Tracker 亦有玩家报告低人口系统不出 HGE，属玩家报告非官方说明。
 - 联邦/帝国星系里的 HGE 状态通常显示为 `N/A` 或 `Civil Liberty`。
 - 刷法：用 Inara 找高人口 + 目标状态的星系 → 进 HGE → 收集无人机捡完 → 退出重登/重新进入刷新 → 重复到满仓。
 - 材料上限：G5 每种 **100**，别刷过头（见 [[materials-trading]]）。
