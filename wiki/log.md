@@ -23,6 +23,15 @@ type: log
 
 **备注**: Rhino 此前已在 `mining.md`（完整流程与数据）、`version-history.md`、`modules-optional.md`、`index.md` 入库，但 SRV 对照表与缩写表缺漏。规格经 Frontier 官方 Rhino 商店页/发布公告与 Fandom Rhino 页核对（2026-11-28）。
 
+## [2026-11-28] rhino-hangar-variant | 修正 Rhino 机库要求
+
+**操作类型**: 数据修正
+
+**修改文件**:
+- `wiki/mining.md`、`wiki/ship-operations.md`、`wiki/abbreviations.md` — 将“必须 Mk II Large Planetary Vehicle Hangar”改为“必须 **Large Planetary Vehicle Hangar**（大型版，普通 PVH 不行）”；Mk II 只是更轻的同容量变体（C2/4/6 为 9/15/25.5 t vs 12/20/34 t），EDS Y `reserved` 显示仅 Anaconda Mk II、Caspian Explorer、PC2、T11 可装。
+
+**备注**: Frontier 官方 Rhino Standard 商店页写 "Requires a Large Planetary Vehicle Hangar (not included)"；8 月开发日志的 "Mk II" 是 ARX 包附赠版本。Fandom 的 Rhino 页写 Mk II，但其兼容表多数船标 Mk I，属资料不一致，按官方 + EDSY 数据修正。
+
 ## [2026-11-28] new-big-three | 补录 New Big 3 群内用法
 
 **操作类型**: 术语补录（社区/群内口径）
