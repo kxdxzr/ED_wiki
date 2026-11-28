@@ -127,10 +127,10 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Brain Tree | 8 | 1,593,700–3,565,100 | 100 | 无大气且有火山活动的行星；多见于 Guardian 遗迹的喷出坑附近（关联性为社区推测，非绝对）；除 Roseum 外需系统有 ELW 或水基气巨；按物种还有温度/地体条件 |
 | Cactoida | 5 | 2,483,600–16,202,800 | 300 | HMC/Rocky 丘陵 |
 | Clypeus | 3 | 8,418,000–16,202,800 | 150 | Rocky/HMC，>190K，水/CO₂ 大气，≤0.27g |
-| Concha | 4 | 2,352,400–16,777,215 | 150 | Rocky/丘陵 |
+| Concha | 4 | 2,352,400–19,010,800 | 150 | Rocky/丘陵 |
 | Crystalline Shard | 1 | 3,626,400 | 100 | 无大气；可采高等级原材料 |
 | Electricae | 2 | 6,284,600 | 1000 | Icy，He/Ne/Ar 大气，≤0.27g，平原；**Pluma 需 A V / 中子星 / 白矮星，Radialem 需近星云**（见下方物种级条件） |
-| Fonticulua | 6 | 1,000,000–19,010,800 | 500 | 平坦地面/陨石坑附近 |
+| Fonticulua | 6 | 1,000,000–20,000,000 | 500 | 平坦地面/陨石坑附近 |
 | Frutexa | 7 | 1,632,500–10,326,000 | 150 | 山地/平原；夜间视觉易漏 |
 | Fumerola | 4 | 6,284,600–16,202,800 | 100 | 需火山/地热 |
 | Fungoida | 4 | 1,670,100–3,703,200 | 300 | 山地平坦处；常与 Frutexa 同域 |
@@ -240,7 +240,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Clypeus | Margaritus | 11,873,200 | 59,366,000 | 150 |
 | Clypeus | Speculumi | 16,202,800 | 81,014,000 | 150 |
 | Concha | Aureolas | 7,774,700 | 38,873,500 | 150 |
-| Concha | Biconcavis | 16,777,215 | 83,886,075 | 150 |
+| Concha | Biconcavis | 19,010,800 | 95,054,000 | 150 |
 | Concha | Labiata | 2,352,400 | 11,762,000 | 150 |
 | Concha | Renibus | 4,572,400 | 22,862,000 | 150 |
 | Crystalline Shard | Crystalline Shard | 3,626,400 | 18,132,000 | 100 |
@@ -248,7 +248,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Electricae | Radialem | 6,284,600 | 31,423,000 | 1000 |
 | Fonticulua | Campestris | 1,000,000 | 5,000,000 | 500 |
 | Fonticulua | Digitos | 1,804,100 | 9,020,500 | 500 |
-| Fonticulua | Fluctus | 16,777,215 | 83,886,075 | 500 |
+| Fonticulua | Fluctus | 20,000,000 | 100,000,000 | 500 |
 | Fonticulua | Lapida | 3,111,000 | 15,555,000 | 500 |
 | Fonticulua | Segmentatus | 19,010,800 | 95,054,000 | 500 |
 | Fonticulua | Upupam | 5,727,600 | 28,638,000 | 500 |
@@ -317,7 +317,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Thargoid | Coral Tree | 1,896,800 | 9,484,000 | 100 |
 | Thargoid | Coral Root | 1,924,600 | 9,623,000 | 100 |
 
-> 表中 121 种与 Fandom 数值页一致；部分数值在 Fandom 以斜体标注为社区统计，可能随版本变动。`exobiology.md` 的旧版两处首录值（Recepta Conditivus、Tussock Virgam）已按 ×5 修正。
+> 表中 121 种与 Fandom 数值页一致；部分数值在 Fandom 以斜体标注为社区统计，可能随版本变动。`exobiology.md` 的旧版两处首录值（Recepta Conditivus、Tussock Virgam）已按 ×5 修正。**2026-11-28 校正**：Fonticulua Fluctus 由旧斜体值 16,777,215 改为 **20,000,000**，Concha Biconcavis 由 16,777,215 改为 **19,010,800**（首录分别 100,000,000 / 95,054,000），依据 Fandom Vista Genomics / Fonticulua 页与 Canonn 价目表。
 
 ## 太空生物
 
