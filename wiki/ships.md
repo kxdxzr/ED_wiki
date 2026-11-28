@@ -21,6 +21,10 @@ type: entity
 
 > 核心采矿在小型船中即可高效运行(Adder→Cobra→Asp)，之后可直接升级 Type-11 Prospector；激光采矿在 Asp 以上开始有利可图。贸易推荐 **Lynx Highliner（0 Cr 预构舰，142T）→ Type-6→Type-7→Type-8→Type-9（廉价过渡）→Panther Clipper Mk II（终局）**；长途运输选 Anaconda 或 Caspian Explorer（里海）。探索推荐 Cobra→AspX→Krait Phantom→Mandalay(最远跳跃)。参见 [[mining]]、[[engineering]]、[[fsd-technology]]、[[factions#海军军衔 (Naval Rank)]]。
 
+### The Big Three（三大船）
+
+**Big 3 / Big Three** 是英文玩家社区对 **Anaconda（安娜）、Imperial Cutter（卡特）、Federal Corvette（可儿）** 三艘大型船的俗称（Fandom 的 Anaconda / Federal Corvette 页均以此称呼）。这是历史性的社区口径：三者曾是价格最高的三艘船，且定位互补——Anaconda 多用途、Cutter 货运/护盾、Corvette 战斗；Anaconda 是其中唯一无军衔门槛的。随着 Panther Clipper Mk II 与 Caspian Explorer 上市，按价格已不再是前三，但“Big Three”的说法仍在社区沿用。参见 [[abbreviations]]。
+
 ## 货船与殖民运输船
 
 ### 升级路径（从入门到终局）

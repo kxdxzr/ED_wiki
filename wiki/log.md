@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] big-three-term | 补录 Big 3 社区用语
+
+**操作类型**: 术语补录
+
+**修改文件**:
+- `wiki/ships.md` — 新增“The Big Three（三大船）”小节：英文社区对 Anaconda / Imperial Cutter / Federal Corvette 的俗称，历史价格前三、定位互补，PC2 与里海上市后价格口径已过时但叫法沿用。
+- `wiki/abbreviations.md` — 飞船简写表新增 Big 3 / Big Three 条目。
+
+**备注**: 经 Fandom Anaconda / Federal Corvette 页核对（2026-11-28）。
+
 ## [2026-11-28] species-special-conditions | 补全属/物种专属条件
 
 **操作类型**: 完整性核对与修正
