@@ -56,6 +56,7 @@ date: 2026-11-11
 | PMF | Player Minor Faction | 玩家小派系（玩家申请创建的 NPC 派系）。 | [[factions]]、[[bgs]] |
 | MF | Minor Faction | 小派系，星系内除超级势力外的本地派系。 | [[factions]] |
 | SRV | Surface Recon Vehicle | 地面侦察车，从 SRV 舱部署，用于采集、扫描与地面战斗。 | [[ship-operations]]、[[materials]] |
+| Rhino / 犀牛 | Rhino | Vodel 的大型**地表采矿 SRV**（60,387 Cr，3 座，72 t 货舱，自带 Planetary Mineral Scanner / 精炼厂 / 最多 6 台并行 Mining Rig）；需 **Mk II Large Planetary Vehicle Hangar**，不可工程改造。 | [[mining]]、[[ship-operations]]、[[modules-optional]] |
 | SLF | Ship-Launched Fighter | 舰载战斗机，从 **Vessel Hangar**（旧称 Fighter Hangar）部署，可由 NPC 或共乘 Crew 驾驶。 | [[ships]]、[[modules-optional]]、[[ship-operations]] |
 | SLV | Ship-Launched Vessel | 舰载载具（如 Nomad），从 Vessel Hangar 部署。 | [[exobiology]]、[[ships]] |
 | 腿子 | legs / on-foot combat | 社区黑话：指 Odyssey 的**步行战斗**（地面 CZ、定居点突袭、Operations 步战段），不是飞船或 SRV 战；相关材料见 [[odyssey-materials]]。 | [[odyssey]]、[[conflict-zones]]、[[operations]] |
@@ -1041,7 +1042,7 @@ date: 2026-11-11
 | 固定武器             | Fixed Mount                        | 直射武器——无追踪、最高伤害、免疫干扰弹                                         | Line-fire weapon — no tracking, highest damage, immune to chaff                                                                           |
 | 万向节武器           | Gimballed Mount                    | 前方~45°锥形自动追踪——新手友好，受干扰弹干扰                                   | Forward ~45° cone auto-tracking — beginner-friendly, disrupted by chaff                                                                   |
 | 炮塔武器             | Turret Mount                       | 360°自动射击(3种模式)——最低伤害，大型慢船/施加实验效果专用                     | 360° auto-fire (3 modes) — lowest damage, for large slow ships or applying experimental effects                                           |
-| SRV (行星表面侦察车) | SRV (Surface Recon Vehicle)        | 行星表面侦察车——Scarab(探索/材料采集)和Scorpion(战斗/Odyssey)。需PVH模块部署   | Surface Recon Vehicle — Scarab (exploration/materials) and Scorpion (combat/Odyssey). Requires PVH module to deploy                       |
+| SRV (行星表面侦察车) | SRV (Surface Recon Vehicle)        | 行星表面侦察车——Scarab(探索/材料采集)、Scorpion(战斗/Odyssey)、Rhino(大型地表采矿，需 Mk II Large PVH)。需PVH模块部署   | Surface Recon Vehicle — Scarab (exploration/materials), Scorpion (combat/Odyssey), Rhino (large surface mining, requires Mk II Large PVH). Requires PVH module to deploy           |
 | 尾迹扫描仪           | Wave Scanner                       | Scarab SRV专属——前方弧形被动扫描器，探测表面兴趣点和材料                       | Scarab SRV exclusive — forward-arc passive scanner detecting surface POIs and materials                                                   |
 | 质量锁定系数         | Mass Lock Factor (MLF)             | 船体固有权重值(6–26)——低跳受更高MLF船拖慢FSD充能；高跳完全免疫                 | Ship's inherent mass-weight value (6–26) — Low Wake FSD charge slowed by higher MLF ships; High Wake is fully immune                      |
 | 高跳                 | High Wake                          | 超空间星系间跳跃——不受任何舰船Mass Lock影响。PvP核心逃生机制                   | Hyperspace interstellar jump — immune to all ship Mass Lock. Core PvP escape mechanism                                                    |
