@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] species-special-conditions | 补全属/物种专属条件
+
+**操作类型**: 完整性核对与修正
+
+**修改文件**:
+- `wiki/alien-species.md` — Electricae 属总览行补「Pluma 需 A V/中子星/白矮星，Radialem 需近星云」；新增“物种级专属条件”表，收录 Anemone（B/O）、Bark Mound（星云）、Brain Tree（Guardian 遗迹）、Thargoid（Spire）与 Electricae 两种的母星/星云及颜色材料要求。此前 exobiology.md 提到的 5 条专属条件中，只有 Electricae 的恒星条件缺失，现已补齐并细分到物种级。
+- `wiki/exobiology.md` — 前置条件段与高价值表后注记的 Electricae 口径改为「Pluma 需 A V/中子星/白矮星，Radialem 需近星云」，指向 alien-species 的“物种级专属条件”。
+
+**备注**: 经 Fandom Electricae 页与 Deep Space Network 核对（2026-11-28）；原「Electricae 在白矮星/中子星」只适用于 Pluma，不适用于整个属。
+
 ## [2026-11-28] spansh-squadron-carrier-fuel | 用 Spansh 核实中队航母氚消耗
 
 **操作类型**: 数据核实与修正

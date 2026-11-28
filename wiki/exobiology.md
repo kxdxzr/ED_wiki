@@ -43,7 +43,7 @@ type: entity
 
 - 用 Inara / EDSM 按大气类型、重力、恒星类筛选目标天体（见 [[tools-and-resources]]）；星系图恒星过滤见 [[galaxy-map]]
 - 生物有**聚集性**：某一星域出现某种生物群，邻近星系大概率同样出现；收藏好用的系统反复光顾
-- 部分属有专属条件（Anemone 只在 B/O 类恒星；Electricae 在白矮星/中子星；Bark Mound 靠星云；Brain Tree 在 Guardian 遗迹；Thargoid 物种只在 Thargoid Spire 附近）——**完整环境表见 [[alien-species]] 的“行星可采样生物”属表**。
+- 部分属/物种有专属条件（Anemone 只在 B/O 类恒星；Electricae Pluma 需 A V / 中子星 / 白矮星，Radialem 需近星云；Bark Mound 靠星云；Brain Tree 在 Guardian 遗迹；Thargoid 物种只在 Thargoid Spire 附近）——**完整环境表见 [[alien-species]] 的“行星可采样生物”属总览与“物种级专属条件”**。
 - 崎岖地形的物种多数适合 SRV/SLV 巡逻后下船采集
 
 ## 出售价值
@@ -96,7 +96,7 @@ type: entity
 | Tussock | 1.00M–19.01M | 200 |
 | Thargoid（Spires / Mega Barnacles / Coral Tree / Coral Root） | 1.90M–2.31M | 100 |
 
-> **环境/重力/温度/恒星类需求以 [[alien-species]] 的“行星可采样生物”属表为准**（例：Anemone 的 B/O 类恒星、Electricae 的白矮星/中子星、Aleoida 的 CO2/氨大气与 ≤0.27g 都在那份详表里）。本表只做价值速查，避免两页各维护一份环境数据。
+> **环境/重力/温度/恒星类需求以 [[alien-species]] 的“行星可采样生物”属总览与“物种级专属条件”为准**（例：Anemone 的 B/O 类恒星、Electricae Pluma 的 A V/中子星/白矮星、Aleoida 的 CO2/氨大气与 ≤0.27g）。本表只做价值速查，避免两页各维护一份环境数据。
 （完整逐物种表见 [[alien-species]]，原始数值见 Fandom "Exobiology Sample Values and Details" 页。）
 
 ## 外星生物学等级（Exobiologist 等级）
