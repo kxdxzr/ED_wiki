@@ -38,7 +38,7 @@ type: entity
 
 ### Spansh
 - **网址**: [spansh.co.uk](https://spansh.co.uk/)
-- **常用直达**: [贸易路线](https://spansh.co.uk/trade) · [殖民规划](https://spansh.co.uk/colonisation) · [Road to Riches](https://spansh.co.uk/riches) · [舰队航母路线](https://spansh.co.uk/fleet-carrier) · [星系搜索](https://spansh.co.uk/search)
+- **常用直达**: [贸易路线](https://spansh.co.uk/trade) · [殖民规划](https://spansh.co.uk/colonisation) · [Road to Riches](https://spansh.co.uk/riches) · [舰队航母路线](https://spansh.co.uk/fleet-carrier)（可选 **Player Carrier / Squadron Carrier**，后者按 mass 15,000 t / capacity 60,000 t 计算氚消耗） · [星系搜索](https://spansh.co.uk/search)
 - **核心工具**:
   - **贸易路线规划**: 寻找当前最优贸易路线
   - **殖民搭桥规划 (Colonization Plotter)**: 设计向远方星系的搭桥链

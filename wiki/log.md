@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] spansh-squadron-carrier-fuel | 用 Spansh 核实中队航母氚消耗
+
+**操作类型**: 数据核实与修正
+
+**修改文件**:
+- `wiki/squadrons.md` — 氚消耗改为经 Spansh FC Router 核实：选 **Squadron Carrier**（mass=15,000 t、capacity=60,000 t），Sol→Colonia 46 跳估计 **1,934 t**，同路线个人航母 **3,039 t**；确认中队航母消耗更低，不能套用 Drake 的 68–133 t/500 ly。
+- `wiki/tools-and-resources.md` — Spansh 舰队航母路线直达补“可选 Player Carrier / Squadron Carrier”说明。
+
+**备注**: 通过 Spansh JS (`carrierStats`) 与 API（`carrier_type` / `capacity` / `mass`）实测对比，2026-11-28。
+
 ## [2026-11-28] species-env-single-source | 环境需求只保留一份完整详细版
 
 **操作类型**: 去重
