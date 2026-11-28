@@ -142,6 +142,25 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Tussock | 15 | 1,000,000–19,010,800 | 200 | Rocky，平原/山地 |
 | Thargoid（Spires/Mega Barnacles/Coral Tree/Coral Root） | 4 | 1,896,800–2,313,500 | 100 | Thargoid Spire |
 
+### 高价值物种的具体环境
+
+以下为高价值物种的环境备注，原在 [[exobiology]] 的高价值表中；**环境需求以本节为唯一完整来源**。
+
+| 物种 | 典型环境 |
+|------|----------|
+| Stratum Tectonicas | HMC，CO2 / O2 / SO2 / Ammonia 大气 |
+| Fonticulua Segmentatus | Neon 大气 |
+| Tussock Stigmasis | SO2 大气 |
+| Cactoida Vermis | Norma 旋臂、水基岩石世界 |
+| Clypeus Speculumi | CO2 大气 |
+| Recepta Deltahedronix | SO2 大气 |
+| Fumerola Extremus | 火山 / 地热区（属级条件） |
+| Stratum Cucumisis | 平坦区域（属级条件） |
+| Fonticulua Fluctus | 平坦地面 / 陨石坑附近（属级条件） |
+| Concha Biconcavis | Rocky / 丘陵（属级条件） |
+| Recepta Conditivus | SO2 大气、<0.27g（属级条件） |
+| Tussock Virgam | H2O 大气 / Rocky 平原（属级条件） |
+
 ### 全物种明细
 
 | 属 | 物种 | 基础价值 (Cr) | 首录 ×5 (Cr) | CCR (m) |
