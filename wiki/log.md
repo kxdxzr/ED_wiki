@@ -10,7 +10,7 @@ type: log
 **操作类型**: 元数据补录
 
 **修改文件**:
-- `wiki/index.md`、`README.md` — 鸣谢段后补一句维护者信息：CMDR kxdxzr（Inara 游戏内名 KXDXZR），Inara 档案 https://inara.cz/elite/cmdr/476457/ 。名字与链接取自该 Inara 页面。
+- `wiki/index.md`、`README.md` — 鸣谢段后补一句维护者信息：**[CMDR kxdxzr](https://inara.cz/elite/cmdr/476457/)**（游戏内名 KXDXZR）——超链接直接挂在 CMDR 名上，游戏内名保留。名字与链接取自该 Inara 页面。
 
 ## [2026-11-28] credits | 入库鸣谢名单
 
