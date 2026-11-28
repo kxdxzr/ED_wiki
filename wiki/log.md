@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] new-big-three | 补录 New Big 3 群内用法
+
+**操作类型**: 术语补录（社区/群内口径）
+
+**修改文件**:
+- `wiki/ships.md` — Big Three 小节后补“New Big 3 / 新三大”：Caspian Explorer（里海）+ Panther Clipper Mk II（PC2）+ Anaconda Mk II（Ana2），对应探索/货运/多用途；明确标注非官方、英文主流资料无统一定义，属群内及部分中文社区用法。
+- `wiki/abbreviations.md` — 新增 New Big 3 / 新三大 条目，同样标注来源口径。
+
+**备注**: 英文资料仅确认旧 Big Three（Anaconda/Cutter/Corvette）；New Big 3 按用户群内口径收录，未当作官方或普适社区术语。
+
 ## [2026-11-28] big-three-term | 补录 Big 3 社区用语
 
 **操作类型**: 术语补录
