@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-11-28] raw-copyright-triage | raw 版权分层处理
+
+**操作类型**: 版权风险控制 / 资料整理
+
+**修改文件**:
+- `raw/steam-guide-2026/` — 删除（Steam 指南 #3478531941 全文 HTML/纯文本、IMAGE-MAP 与 554 张截图，约 329 MB）；作者 y1n4 未授予再分发许可，改为在 wiki 中保留原链接与摘要。
+- `wiki/source-ed-steam-guide-full.md` — 由 7,900+ 行繁体全文+图片引用改为**原文入口与说明**短页，保留 frontmatter、Steam 原链接与交叉引用。
+- `wiki/source-ed-steam-beginner-guide.md` — 移除 raw 文件路径引用，改为 Steam 原链接 + 摘要说明。
+- `wiki/index.md` — 对应条目改为“原文入口与说明（原文/截图未随仓库分发）”。
+- `raw/README.md`（新建）— 逐项列出来源与权利：数值数据保留并标注；`ED-BGS指南.md` 为 **CC BY-NC-SA 4.0**（与仓库 CC BY-SA 不兼容）；殖民手册译文权利归原作者/译者；官方更新说明 © Frontier；已移除的 Steam 指南条目标注原链接。
+- `README.md` — 目录表与许可段改为指向 `raw/README.md`。
+
+**备注**: 按用户 2026-11-28 选择的“分层处理”方案执行；**不重写 git 历史**，旧文件仍可通过历史访问，如需彻底清除须 rewrite history 或将仓库设为私有。
+
 ## [2026-11-28] license-switch-ccbysa | 许可证改为 CC BY-SA 4.0
 
 **操作类型**: 许可证调整
