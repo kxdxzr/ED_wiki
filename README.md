@@ -44,6 +44,10 @@
 - 数据尽量标注来源与核对日期；社区实测数据与官方数据分开表述，不混为一谈。
 - 发现错误欢迎对照 `raw/` 归档与 `wiki/log.md` 核对后提出修正。
 
+## 鸣谢
+
+感谢 **CMDR leonora**、**CMDR AVE-Dorolis**、**CMDR SAMAR!TAN** 等玩家分享经验；**helium mixture optimal** 进行了最初始的工作。本知识库建立在社区玩家的整理、讨论与实测之上。
+
 ## 许可
 
 本仓库中由本项目整理、编写的内容采用 **GNU General Public License v3.0（GPL-3.0）**，完整条款见根目录 [`LICENSE`](LICENSE)。

@@ -8,6 +8,10 @@ date: 2026-11-22
 
 > **本库 GitHub 仓库**：[https://github.com/kxdxzr/ED_wiki](https://github.com/kxdxzr/ED_wiki)（仓库内 `wiki/` 为本知识库正文，`raw/` 为原始资料归档）。公开供他人核对数据与修订记录；许可见仓库根目录 `LICENSE`（GPL-3.0）。
 
+## 鸣谢
+
+感谢 **CMDR leonora**、**CMDR AVE-Dorolis**、**CMDR SAMAR!TAN** 等玩家分享经验；**helium mixture optimal** 进行了最初始的工作。本知识库建立在社区玩家的整理、讨论与实测之上。
+
 ## 资料摘要
 
 | 页面 | 摘要 |
