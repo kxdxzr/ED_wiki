@@ -11,6 +11,7 @@ type: log
 
 **修改文件**:
 - `wiki/abbreviations.md` — 武器章节补尺寸记号说明：S/M/L/H（Small/Medium/Large/Huge）即 C1/C2/C3/C4；EDSY 武器 `class` 字段与 `fdname` 后缀对应；强调武器硬点 1–4 级与内部隔舱 Class 1–8 是两套编号，`HP:[C…]` / `Opt:[C…]` 含义不同。
+- `wiki/abbreviations.md` — “飞船型号”属性表前补记号说明：`HP:[C…]` 的 C1–C4 对应 S/M/L/H（以 Anaconda 为例），`Opt:[C…]` 为内部隔舱 Class 1–8，并说明 Util / MLF 字段。
 
 ## [2026-11-28] rhino-srv-entry | Rhino 入库补全
 
