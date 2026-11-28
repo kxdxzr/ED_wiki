@@ -13,7 +13,13 @@ type: log
 - `wiki/exobiology.md` — 高价值表按新值重排：Fonticulua Fluctus **20,000,000**（首录 100,000,000）升到榜首；Concha Biconcavis **19,010,800**（首录 95,054,000）。两处旧的 `*16,777,215` 斜体值及属范围（Concha 2.35M–19.01M、Fonticulua 1.00M–20.00M）同步修正；表下补校正说明。
 - `wiki/alien-species.md` — 属总览 Concha / Fonticulua 范围、全物种明细两个物种的基础值与首录值同步修正；表尾注记补校正日期。
 
-**备注**: 经 Fandom Vista Genomics 价目表、Fandom Fonticulua 页与 Canonn Fonticulua 页核对（2026-11-28）；旧 16,777,215 为 Fandom 斜体标注的可能过时值（2²⁴−1）。用户反馈“价格总榜还是 16m”触发本次全表排查，Concha Biconcavis 一并修正。
+**备注**: 2026-11-28 核对来源：
+- https://elite-dangerous.fandom.com/wiki/Vista_Genomics （Fluctus 20,000,000；Biconcavis 19,010,800）
+- https://elite-dangerous.fandom.com/wiki/Fonticulua （Fluctus 20,000,000；Oxygen 薄大气）
+- https://canonn.science/codex/fonticulua （Fluctus 20,000,000，数据截至 3311-09-30）
+- https://elite-dangerous.fandom.com/wiki/Exobiology_Sample_Values_and_Details （斜体 16,777,215 为可能过时值）
+
+旧 16,777,215 为 Fandom 斜体标注的可能过时值（2²⁴−1）。用户反馈“价格总榜还是 16m”触发本次全表排查，Concha Biconcavis 一并修正。以上均为社区数据库中玩家上传的成交价，不是 Frontier 官方数值。
 
 ## [2026-11-28] raw-copyright-triage | raw 版权分层处理
 
