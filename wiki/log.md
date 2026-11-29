@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] license-switch-ccbyncsa | 许可改为 CC BY-NC-SA 4.0
+
+**操作类型**: 许可变更（用户决定）
+
+**修改文件**:
+- `LICENSE` — 全文替换为 Creative Commons 官方 **Attribution-NonCommercial-ShareAlike 4.0 International** legalcode（2026-11-29 从 https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt 抓取，438 行）。
+- `README.md` — 许可段改为 CC BY-NC-SA 4.0，注明商业性使用需另行授权，并记录变更日期与"不追溯"说明。
+- `wiki/index.md` — 仓库地址行的许可标注改为 CC BY-NC-SA 4.0。
+- `raw/README.md` — 三处许可表述同步：`raw/` 顶层声明、BGS 指南条目（原"与 CC BY-SA 不兼容"改为"与仓库许可一致，权利仍归原作者"）、`audit20260723/` 条目。
+
+**原因**: 与社区 BGS 指南（CC BY-NC-SA 4.0）及 GEC（CC BY-NC-SA 3.0，4.0 为同系列后续版本）的 NC 许可体系一致，消除此前的许可冲突；同时按用户意愿禁止商业性使用。
+
+**备注**: 仓库著作权人仅 kxdxzr 一人（git shortlog 215 提交均为同一作者），无外部贡献者授权问题。**变更不追溯**：此前按 CC BY-SA 4.0 发布的副本仍按旧条款有效，GitHub 历史里的旧 LICENSE 文本保留。`raw/` 中第三方材料仍按各自权利方条款，不受本许可覆盖。本条之前的日志中出现的 CC BY-SA 表述为历史记录，保持原样。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] deep-space-colonisation-projects | 入库社区深空殖民项目
 
 **操作类型**: 数据查证 + 入库（用户提及“有两个社区项目往深空殖民”）
