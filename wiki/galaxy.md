@@ -49,6 +49,8 @@ Sgr A\* 是探索者的“成年礼”：3300 年 12 月 1 日由 CMDR Zulu Rome
 
 Bubble 之外的人类聚居点很少，主要是星云中的几十个孤立小行星基地，以及两个大型飞地：**Colonia** 和 **Pleiades**。
 
+> 上述 200 ly 是传统资料口径。随殖民扩张，中文社区口语中的“文明区”已泛指更大范围；本页中子星清单采用**距 Sol 500 ly 且有人口**的操作口径（见下）。
+
 ### 文明区内的近距离星系对
 
 Bubble 内**确实存在**间距小于 **1 ly** 的星系对。用 EDSM 以 Sol 为中心、半径 50 ly 的球查询取坐标并计算最近邻（2026-11-29），再用 Spansh 逐对核对坐标，得到以下例子：
@@ -76,23 +78,96 @@ Bubble 内**确实存在**间距小于 **1 ly** 的星系对。用 EDSM 以 Sol 
 
 ### 文明区内的中子星星系
 
-Bubble（距 Sol **200 ly** 内）**有中子星**，但不多。用 Spansh `/api/systems/search` 按天体子类 `Neutron Star` 过滤、按距 Sol 距离升序排列（2026-11-29），得到以下 5 个：
+> **口径**（用户 2026-11-29）：传统 Bubble 约 200 ly，但随殖民扩张，中文社区口语中的“文明区”已泛指更大范围。本清单按 **距 Sol ≤500 ly**，且满足“**本系有人口** 或 **最近有人星系 ≤15 ly**”（后者用于涵盖本身无人、但紧邻聚居区的星系，部分星系可能不可殖民）。数据来源为 Spansh 索引，非实时、可能不完整。
 
-| 星系 | 距 Sol (ly) | 主星 | 中子星天体 | 人口 | 坐标 (x, y, z) |
-|------|-------------|------|------------|------|----------------|
-| **18 Camelopardalis** | 139.29 | F (White) | 18 Camelopardalis C | 0 | (-57.94, 31.97, -122.56) |
-| **Jackson's Lighthouse** | 174.01 | **中子星** | 本体即中子星 | 0 | (157, -27, -70) |
-| **Beta Sculptoris** | 174.05 | B (Blue-White) | Beta Sculptoris B | 14,182,335 | (4.88, -164.53, 56.56) |
-| **Rukbat** | 181.80 | B (Blue-White) | Rukbat B | 66,618,937 | (5.75, -73.06, 166.38) |
-| **Lalande 25224** | 195.65 | F (White) | PSR J2144-3933 | 66,020,343 | (22.28, 183.31, 64.66) |
+按 Spansh `/api/systems/search` 过滤 `bodies[].subtype = Neutron Star`、按距 Sol 距离升序（2026-11-29），500 ly 内共 76 个中子星天体，其中 **75 个落在上述口径的 66 个星系**：
 
-- **Jackson's Lighthouse** 是其中唯一以中子星为**主星**的星系，也是著名的中子星观光点；喷流锥超充操作见 [[galaxy-map]] 与 [[fsd-technology]]。
-- 人口为 Spansh 记录值；18 Camelopardalis 与 Jackson's Lighthouse 为 0。
-- 五者坐标已用 EDSM `/api-v1/system?showCoordinates=1` 独立核对，与 Spansh 一致。
-- 这是 Spansh 索引内距 Sol 200 ly 的全部命中，**可能不完整**；中子星在银河中约占 4%（社区样本统计，见 [[celestial-bodies]]），但文明区核心内已确认的只有这几处。第 6 近的 `c2 Centauri` 已在 214 ly、超出 Bubble 边界。
+| 星系 | 距 Sol (ly) | 主星 | 中子星天体 | 中子星距主星 (ls) | 距主星 (AU) | 本系人口 | 最近有人星系 (ly) |
+|------|-------------|------|------------|-------------------|-------------|----------|-------------------|
+| 18 Camelopardalis | 139.29 | F (White) Star | 18 Camelopardalis C | 90,134 | 15,606,295 | 0 | 5.70 |
+| Jackson's Lighthouse | 174.01 | Neutron Star | Jackson's Lighthouse | 0 | 0 | 0 | 2.68 |
+| Beta Sculptoris | 174.05 | B (Blue-White) Star | Beta Sculptoris B | 1,403 | 242,917 | 14,182,335 | —（本系有人） |
+| Rukbat | 181.80 | B (Blue-White) Star | Rukbat B | 270,149 | 46,774,850 | 66,618,937 | —（本系有人） |
+| Lalande 25224 | 195.65 | Neutron Star | PSR J2144-3933 | 0 | 0 | 66,020,343 | —（本系有人） |
+| c2 Centauri | 214.26 | A (Blue-White) Star | c2 Centauri B | 100,571 | 17,413,253 | 398,805 | —（本系有人） |
+| HIP 57814 | 233.96 | F (White) Star | HIP 57814 B | 17,719 | 3,068,036 | 409,151 | —（本系有人） |
+| HIP 69328 | 245.04 | F (White) Star | HIP 69328 B | 4 | 771 | 198,811 | —（本系有人） |
+| HIP 69328 | 245.04 | F (White) Star | HIP 69328 D | 184,309 | 31,912,109 | 198,811 | —（本系有人） |
+| HIP 27933 | 267.35 | B (Blue-White) Star | HIP 27933 B | 21,774 | 3,770,106 | 1,998,161 | —（本系有人） |
+| HR 490 | 274.81 | B (Blue-White) Star | HR 490 D | 83,651 | 14,483,724 | 199,170 | —（本系有人） |
+| 31 Cassiopeiae | 276.90 | A (Blue-White) Star | 31 Cassiopeiae B | 19,302 | 3,341,980 | 220,411 | —（本系有人） |
+| 98 k Tauri | 284.38 | A (Blue-White) Star | 98 k Tauri B | 17 | 2,988 | 68,535,891 | —（本系有人） |
+| 13 Andromedae | 300.10 | B (Blue-White) Star | 13 Andromedae C | 10,305 | 1,784,190 | 60,282,570 | —（本系有人） |
+| HIP 49623 | 305.09 | G (White-Yellow) Star | HIP 49623 B | 50,127 | 8,679,141 | 396,309 | —（本系有人） |
+| Beta Hydrae | 309.74 | B (Blue-White) Star | Beta Hydrae C | 185,073 | 32,044,394 | 437,781 | —（本系有人） |
+| Gorgonea Secunda | 309.76 | A (Blue-White) Star | Gorgonea Secunda C | 7,250 | 1,255,280 | 1,992,812 | —（本系有人） |
+| 40 Upsilon-2 Hydrae | 313.61 | B (Blue-White) Star | 40 Upsilon-2 Hydrae C | 44,259 | 7,663,291 | 429,248,211 | —（本系有人） |
+| 53 Sagittarii | 321.99 | A (Blue-White) Star | 53 Sagittarii C | 41,704 | 7,220,869 | 218,610 | —（本系有人） |
+| HIP 109278 | 329.47 | B (Blue-White) Star | HIP 109278 C | 11,829 | 2,048,048 | 216,759 | —（本系有人） |
+| Mu Lupi | 335.53 | B (Blue-White) Star | Mu Lupi B | 40,739 | 7,053,804 | 217,840 | —（本系有人） |
+| Beta Muscae | 341.51 | B (Blue-White) Star | Beta Muscae C | 7,475 | 1,294,244 | 66,260,957 | —（本系有人） |
+| Omega Carinae | 341.89 | B (Blue-White) Star | Omega Carinae B | 17 | 2,932 | 264,394,665 | —（本系有人） |
+| Omega Carinae | 341.89 | B (Blue-White) Star | Omega Carinae C | 24,806 | 4,295,071 | 264,394,665 | —（本系有人） |
+| HIP 41817 | 345.14 | B (Blue-White) Star | HIP 41817 B | 59 | 10,195 | 200,395 | —（本系有人） |
+| i Eridani | 346.26 | B (Blue-White) Star | i Eridani B | 23,566 | 4,080,402 | 204,794 | —（本系有人） |
+| HR 4832 | 353.75 | B (Blue-White) Star | HR 4832 B | 21,815 | 3,777,139 | 218,476 | —（本系有人） |
+| HIP 3001 | 355.30 | G (White-Yellow) Star | HIP 3001 B | 813 | 140,789 | 201,548 | —（本系有人） |
+| HIP 1924 | 359.24 | G (White-Yellow) Star | HIP 1924 B | 175,069 | 30,312,216 | 54,926,150 | —（本系有人） |
+| 7 Camelopardalis B | 371.92 | B (Blue-White) Star | 7 Camelopardalis B B | 317,188 | 54,919,418 | 413,615 | —（本系有人） |
+| 33 Tau-8 Eridani | 377.08 | B (Blue-White) Star | 33 Tau-8 Eridani B | 32,927 | 5,701,169 | 215,281 | —（本系有人） |
+| HIP 105465 | 382.38 | G (White-Yellow) Star | HIP 105465 C | 109,372 | 18,937,244 | 2,426,813 | —（本系有人） |
+| HIP 80462 | 385.05 | B (Blue-White) Star | HIP 80462 B | 89,336 | 15,468,057 | 198,019 | —（本系有人） |
+| 28 n Herculis | 385.99 | B (Blue-White) Star | 28 n Herculis B | 127,309 | 22,042,955 | 151,171,897 | —（本系有人） |
+| BD+56 477 | 386.70 | B (Blue-White) Star | BD+56 477 B | 113 | 19,634 | 237,184 | —（本系有人） |
+| BD+56 477 | 386.70 | B (Blue-White) Star | BD+56 477 C | 420,028 | 72,725,525 | 237,184 | —（本系有人） |
+| HIP 86547 | 387.82 | B (Blue-White super giant) Star | HIP 86547 C | 92 | 15,878 | 2,195,459 | —（本系有人） |
+| HR 6520 | 390.12 | B (Blue-White) Star | HR 6520 B | 22,780 | 3,944,294 | 219,645 | —（本系有人） |
+| HIP 108127 | 391.57 | B (Blue-White) Star | HIP 108127 B | 5,049 | 874,146 | 254,132,524 | —（本系有人） |
+| HIP 110119 | 392.04 | B (Blue-White) Star | HIP 110119 B | 9,732 | 1,685,020 | 471,147 | —（本系有人） |
+| 45 l Herculis | 393.41 | A (Blue-White) Star | 45 l Herculis B | 461,232 | 79,859,821 | 142,951,280 | —（本系有人） |
+| Tarazed | 394.88 | K (Yellow-Orange giant) Star | Tarazed B | 34,003 | 5,887,420 | 211,685 | —（本系有人） |
+| 17 v Eridani | 404.19 | B (Blue-White) Star | 17 v Eridani B | 35,330 | 6,117,251 | 180,868,293 | —（本系有人） |
+| 30 Beta Sextantis | 404.64 | B (Blue-White) Star | 30 Beta Sextantis B | 14,921 | 2,583,504 | 1,982,954 | —（本系有人） |
+| HIP 10277 | 406.69 | G (White-Yellow) Star | HIP 10277 B | 2,698 | 467,108 | 65,871,782 | —（本系有人） |
+| HIP 21813 | 406.70 | B (Blue-White) Star | HIP 21813 C | 85,423 | 14,790,537 | 218,666 | —（本系有人） |
+| PSR J1752-2806 | 407.49 | Neutron Star | PSR J1752-2806 | 0 | 0 | 2,187,480 | —（本系有人） |
+| Theta Lupi | 414.42 | B (Blue-White) Star | Theta Lupi B | 77,840 | 13,477,523 | 197,719 | —（本系有人） |
+| HIP 66220 | 418.12 | B (Blue-White) Star | HIP 66220 D | 310,620 | 53,782,175 | 217,955 | —（本系有人） |
+| Gamma Lupi | 420.83 | B (Blue-White) Star | Gamma Lupi B | 163,953 | 28,387,615 | 591,022,584 | —（本系有人） |
+| Upsilon-1 Centauri | 427.47 | B (Blue-White) Star | Upsilon-1 Centauri C | 12,092 | 2,093,608 | 194,698 | —（本系有人） |
+| I Velorum | 429.16 | B (Blue-White) Star | I Velorum B | 4,028 | 697,497 | 215,365 | —（本系有人） |
+| 69 Sigma Piscium | 433.76 | B (Blue-White) Star | 69 Sigma Piscium B | 241,845 | 41,874,239 | 201,491 | —（本系有人） |
+| HIP 80063 | 437.78 | B (Blue-White) Star | HIP 80063 B | 14,299 | 2,475,860 | 2,009,402 | —（本系有人） |
+| Nu Pavonis | 438.96 | B (Blue-White) Star | Nu Pavonis C | 11,919 | 2,063,710 | 431,598 | —（本系有人） |
+| HIP 19478 | 441.97 | B (Blue-White) Star | HIP 19478 B | 18 | 3,112 | 198,850 | —（本系有人） |
+| HIP 19478 | 441.97 | B (Blue-White) Star | HIP 19478 C | 8,256 | 1,429,558 | 198,850 | —（本系有人） |
+| 3 Capricorni | 443.15 | B (Blue-White) Star | 3 Capricorni B | 16 | 2,836 | 205,020 | —（本系有人） |
+| 3 Capricorni | 443.15 | B (Blue-White) Star | 3 Capricorni C | 10,226 | 1,770,625 | 205,020 | —（本系有人） |
+| HIP 96115 | 449.89 | B (Blue-White) Star | HIP 96115 B | 5,546 | 960,178 | 198,238 | —（本系有人） |
+| Chi Carinae | 454.90 | B (Blue-White) Star | Chi Carinae B | 3,005 | 520,261 | 2,450,055 | —（本系有人） |
+| HIP 35804 | 462.64 | B (Blue-White) Star | HIP 35804 B | 608 | 105,281 | 4,195,963 | —（本系有人） |
+| HIP 35804 | 462.64 | B (Blue-White) Star | HIP 35804 C | 2,718 | 470,595 | 4,195,963 | —（本系有人） |
+| HR 7029 | 466.62 | B (Blue-White) Star | HR 7029 C | 31,101 | 5,384,955 | 212,881 | —（本系有人） |
+| HIP 18768 | 467.97 | G (White-Yellow) Star | HIP 18768 B | 11,888 | 2,058,286 | 111,574,767 | —（本系有人） |
+| HIP 39453 | 474.76 | B (Blue-White) Star | HIP 39453 B | 8,182 | 1,416,607 | 39,556 | —（本系有人） |
+| 236 G. Carinae | 476.14 | B (Blue-White) Star | 236 G. Carinae B | 265,319 | 45,938,499 | 2,114,039 | —（本系有人） |
+| Kappa Scorpii | 483.20 | B (Blue-White) Star | Kappa Scorpii B | 1,433 | 248,197 | 210,105 | —（本系有人） |
+| 5 Kappa Draconis | 490.47 | B (Blue-White) Star | 5 Kappa Draconis B | 3,956 | 684,954 | 136,156,122 | —（本系有人） |
+| Mu Mensae | 491.19 | B (Blue-White) Star | Mu Mensae B | 2,901 | 502,234 | 197,721 | —（本系有人） |
+| Mu Mensae | 491.19 | B (Blue-White) Star | Mu Mensae C | 35,250 | 6,103,408 | 197,721 | —（本系有人） |
+| Mu Mensae | 491.19 | B (Blue-White) Star | Mu Mensae D | 36,122 | 6,254,277 | 197,721 | —（本系有人） |
+| Mu Mensae | 491.19 | B (Blue-White) Star | Mu Mensae E | 141,884 | 24,566,501 | 197,721 | —（本系有人） |
+| 20 Tau Orionis | 494.19 | B (Blue-White) Star | 20 Tau Orionis B | 66,433 | 11,502,575 | 422,344 | —（本系有人） |
+| 1 b Scorpii | 494.90 | B (Blue-White) Star | 1 b Scorpii B | 6,255 | 1,082,970 | 367,056 | —（本系有人） |
 
-> 来源：Spansh `/api/systems/search`（filter `bodies[].subtype = Neutron Star`，按 `distance` 升序）与 EDSM 坐标核对，查询于 2026-11-29。距离与人口均为第三方索引值，非实时游戏数据。
+**说明**：
 
+- **距主星距离**取自 Spansh 天体字段 `distance_to_arrival`（相对到达点/主星），单位**光秒 ls**；1 ls ≈ 173.14 AU。数值 **0** 表示该中子星本身就是主星（Lalande 25224、PSR J1752-2806、Jackson's Lighthouse）。
+- 同一星系有多颗中子星时逐行列出（如 Mu Mensae 的 B/C/D/E）。Spansh 对本系已有人口的星系不返回 `nearest_populated_distance`，表中记“—（本系有人）”。
+- **18 Camelopardalis**（139.29 ly，最近有人星系 5.70 ly）与 **Jackson's Lighthouse**（174.01 ly，最近 2.68 ly）本身人口为 0，但按“15 ly 内有有人口星系”纳入；后者是唯一以中子星为主星的近邻，也是著名观光点。
+- 距离、人口与最近有人星系距离均为第三方索引值；前 5 近星系的坐标已用 EDSM `/api-v1/system?showCoordinates=1` 独立核对一致。超充操作见 [[galaxy-map]]、[[fsd-technology]]。
+
+> 来源：Spansh `/api/systems/search`（filter `bodies[].subtype = Neutron Star`，按 `distance` 升序）与 EDSM 坐标核对，查询于 2026-11-29。
 ### 旧世界（Old Worlds）
 
 旧世界是 25 世纪初（约 2412–2422 年）最早殖民的一批星系，靠氢燃料生产起家，后来成为 **Galactic Cooperative（GalCop）** 的核心。GalCop 于 3174 年崩溃后，旧世界衰落，但为 3230 年**联盟**的崛起铺了路。
