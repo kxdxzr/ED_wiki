@@ -5,6 +5,26 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] dssa-star-carriers | 入库 DSSA / STAR 深空补给航母
+
+**操作类型**: 数据查证 + 入库（用户选择此清单优先）
+
+**修改文件**: `wiki/exploration.md` — 补给节新增“**DSSA / STAR 深空补给航母**”：说明 DSSA（FleetComm 社区常驻航母网络，标准站点服务）与 STAR（FCOC+DSSA+Fuel Rats+Hull Seals 的约 30 个氚补给/救援站，清单在 FCOC Discord `#tritium-depots`）。从 DSSA 公开表 97 条中挑 20 台代表性航母列表：呼号、名称、星系、区域、距 Sol 距离、主要服务、捐赠请求；距 Sol 由 Spansh 逐星系查询。
+
+**佐证**: [DSSA 公开表](https://edutilities.redsupergiant.uk/customtable/display?id=dssa)（数据取自 DSSA Spreadsheet）、[DSSA 论坛帖](https://forums.frontier.co.uk/threads/the-deep-space-support-array-dssa-a-fleetcomm-initiative.540166/)、[FCOC STAR 公告](https://forums.frontier.co.uk/threads/introducing-the-star-strategic-tritium-rescue-initiative.600140)、Spansh `/api/systems/search`（20 个星系距离），查询于 2026-11-29。
+
+**备注**: 表中 "Until" 多条已过期（2023–2025），可能退役或搬迁，已加注出发前须在游戏内/EDMC/Inara 核对；玩家航母服务与库存不保证。校验 `python audit/check_wiki.py` 为 0 errors。
+
+## [2026-11-29] white-dwarf-boost-risk | 修正白矮星超充数值与风险措辞
+
+**操作类型**: 数值修正 + 口径补充（用户指出）
+
+**修改文件**:
+- `wiki/supercruise-hyperspace.md` — 白矮星喷流助推由错误的 **+1.25×** 改为 **+1.5×（+50%）**，与其他页一致；补充风险与损伤说明。
+- `wiki/fsd-technology.md`、`wiki/galaxy-map.md`、`wiki/ship-operations.md` — 白矮星超充措辞改为“射流有效距离短、需贴到引力圈很近，禁区/SOI 大、风险高、FSD 损伤更明显、加成少”。
+
+**备注**: 用户口径“白矮星跳跃更危险（射流短距离引力圈太近），效果差，损伤高”；此前助手在候选清单里称其“更安全”是错的。白矮星清单因此不列为优先入库项。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] bubble-ns-union | 中子星清单最终口径：500 ly + 有人口或近有人星系
 
 **操作类型**: 口径修订（用户口径）
