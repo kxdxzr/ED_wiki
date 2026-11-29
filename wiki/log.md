@@ -5,11 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] system-jump-tested | 实测确认无星系跳跃限制
+
+**操作类型**: 实测更正（用户口径）
+
+**修改文件**: `wiki/engineering-experimental.md`、`wiki/modules-weapons.md` — 把“RG / PA 跳出星系”一项从“回忆／一致认为可行、待核对”改为 **2026-11-29 实测确认：无星系跳跃限制**，RG 与 PA 都可跳出星系并保留高级弹药；早期社区所称“PA 版跳出会重置”不成立。武器页 RG / PA 的油弹注记同步更新。
+
+**备注**: 用户明确指出“刚刚实测了是没有星系跳跃限制”，并不要再写成“据 CMDR Kaelzen 与提问用户一致回忆可行”。此前相关日志条目已加更正指向。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] slug-notes-on-weapons | 油弹特性并入 RG / PA 武器条目
 
 **操作类型**: 结构整理（用户建议）
 
-**修改文件**: `wiki/modules-weapons.md` — 在 **Rail Gun** 与 **Plasma Accelerator** 两节的属性表后各加一条“油弹（Plasma Slug）”注记：单发油耗 0.022 t、伤害 −10%、RG 版另有 −40% 热负荷；**RG 停靠 3R 可补油、PA 停靠 3R 只能维修不能补弹和油**（CMDR Kaelzen 2026-11-29 实测）；跳出星系由提问用户与 CMDR Kaelzen 一致认为可行（待核对）。原“精准与能量”节的 Plasma Slug 条目改为指向两把武器节与完整机制页。完整“金币弹”说明仍在 [[engineering-experimental]]。
+**修改文件**: `wiki/modules-weapons.md` — 在 **Rail Gun** 与 **Plasma Accelerator** 两节的属性表后各加一条“油弹（Plasma Slug）”注记：单发油耗 0.022 t、伤害 −10%、RG 版另有 −40% 热负荷；**RG 停靠 3R 可补油、PA 停靠 3R 只能维修不能补弹和油**（CMDR Kaelzen 2026-11-29 实测）；跳出星系一项**后经 2026-11-29 实测确认无限制**，见 `system-jump-tested` 条目。原“精准与能量”节的 Plasma Slug 条目改为指向两把武器节与完整机制页。完整“金币弹”说明仍在 [[engineering-experimental]]。
 
 **备注**: 按用户“RG 和 PA 油弹的这个特性也许可以和这俩个武器的信息写一起”的建议。校验 `python audit/check_wiki.py` 为 0 errors。
 
@@ -17,7 +25,7 @@ type: log
 
 **操作类型**: 署名更新
 
-**修改文件**: `wiki/engineering-experimental.md`、`wiki/log.md` — “RG 与 PA 都可以跳出星系”一项由“提问用户自己的回忆、非 CMDR Kaelzen 实测”更新为**提问用户提出、CMDR Kaelzen 亦表示同意**；两人一致，但仍非严格实测，保留“待更多核对”注记。
+**修改文件**: `wiki/engineering-experimental.md`、`wiki/log.md` — “RG 与 PA 都可以跳出星系”一项曾更新为两人一致；**后经 2026-11-29 实测确认无星系跳跃限制**，见 `system-jump-tested` 条目。
 
 **备注**: 用户称“kae 也同意了”。校验 `python audit/check_wiki.py` 为 0 errors。
 
@@ -25,7 +33,7 @@ type: log
 
 **操作类型**: 署名更正
 
-**修改文件**: `wiki/engineering-experimental.md`、`wiki/log.md` — 把“RG 与 PA 都可以跳出星系”的归属从 **CMDR Kaelzen 回忆** 改为 **提问用户自己的回忆**，并明确标注**不是 CMDR Kaelzen 的实测**；该条仍待进一步确认。其余 3R / 补油细节仍署名 CMDR Kaelzen 2026-11-29 实测。
+**修改文件**: `wiki/engineering-experimental.md`、`wiki/log.md` — 把“RG 与 PA 都可以跳出星系”的归属从 **CMDR Kaelzen 回忆** 改为 **提问用户自己的回忆**，并明确标注**不是 CMDR Kaelzen 的实测**；该条**后经实测确认**，见 `system-jump-tested` 条目。其余 3R / 补油细节仍署名 CMDR Kaelzen 2026-11-29 实测。
 
 **备注**: 用户指出“这个是我的回忆”。校验 `python audit/check_wiki.py` 为 0 errors。
 
@@ -36,7 +44,7 @@ type: log
 **修改文件**: `wiki/engineering-experimental.md` — “金币弹”条按 CMDR Kaelzen 最新口径重写：
 - **金币弹泛指所有高级弹药**（premium ammo），并非油弹专属；只有油弹 PA / RG 能靠油勺“无限续杯”。
 - 其他武器与消耗品（含 **Chaff / Heat Sink / Shield Cell Bank** 弹药）的高级弹药要在站点 **Advanced Maintenance（高级维护）** 里补充，**不是 Synthesis（合成）**——此前误写为“高级合成”，已更正。
-- 跳出星系：早期社区报告称 PA 版会重置；**提问用户回忆 RG 与 PA 都可以跳出星系，CMDR Kaelzen 亦表示同意**（两人一致，仍待更多核对）。
+- 跳出星系：**2026-11-29 实测确认无星系跳跃限制**（早期社区所称“PA 版跳出会重置”不成立），见 `system-jump-tested` 条目。
 - 前两条日志（`plasma-slug-premium-detail`、`premium-ammo-not-slug-only`）中的旧表述已加更正指向。
 
 **备注**: CMDR Kaelzen 2026-11-29 口径。校验 `python audit/check_wiki.py` 为 0 errors。
@@ -72,7 +80,7 @@ type: log
 
 **操作类型**: 实测口径入库（CMDR Kaelzen 提供）
 
-**修改文件**: `wiki/engineering-experimental.md` — Plasma Slug（油弹）节“高级弹药”条改写为“**高级弹药（‘金币弹’）bug**”：合成高级弹药 +30% 伤害，在始终只用油勺补油时不会重置；经 **CMDR Kaelzen** 2026-11-29 实测 **PA 版必须油勺补油、停靠 3R 会重置，RG 版 3R 也可以**；拆下模块也会重置；（PA 版）跳出星系会重置一说**后经 CMDR Kaelzen 更正**：RG 与 PA 都可以跳出星系，见 `premium-ammo-maintenance` 条目。明确标注非官方机制、可能随版本变化，Fandom 只确认“油勺补油不重置”，PA/RG 差异由 CMDR Kaelzen 实测提供。
+**修改文件**: `wiki/engineering-experimental.md` — Plasma Slug（油弹）节“高级弹药”条改写为“**高级弹药（‘金币弹’）bug**”：合成高级弹药 +30% 伤害，在始终只用油勺补油时不会重置；经 **CMDR Kaelzen** 2026-11-29 实测 **PA 版必须油勺补油、停靠 3R 会重置，RG 版 3R 也可以**；拆下模块也会重置；（PA 版）跳出星系会重置一说**后经 2026-11-29 实测推翻**：无星系跳跃限制，见 `system-jump-tested` 条目。明确标注非官方机制、可能随版本变化，Fandom 只确认“油勺补油不重置”，PA/RG 差异由 CMDR Kaelzen 实测提供。
 
 **备注**: 由 CMDR Kaelzen 指出“油弹 PA 的金币弹必须用油勺加油不能 3R，RG 可以”（2026-11-29 实测）而补。校验 `python audit/check_wiki.py` 为 0 errors。
 
