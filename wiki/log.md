@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] plasma-slug-premium-detail | 细化“金币弹”3R 与补油口径
+
+**操作类型**: 用户口径修订
+
+**修改文件**: `wiki/engineering-experimental.md` — 按用户进一步说明修正上一条：3R **只能维修，不能补弹药和油**（PA 版）；维持金币弹必须靠油勺补油；**油弹 RG 版可以用 3R 补油**；船上搭配其他武器时，其高级弹药需在 **Advanced Synthesis（高级合成）** 中逐项单独补充。
+
+**备注**: 用户原话“可以维修，不能补弹药和油，如果搭配其他武器需要在高级里面单独补充，油弹 RG 可以补油”。仍标注为用户口径、非官方、可能随版本变化。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] plasma-slug-premium | 补充“金币弹”bug 的 PA/RG 差异
 
 **操作类型**: 用户口径入库
