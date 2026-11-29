@@ -129,7 +129,7 @@ type: entity
 | **F.R.E.I.G.H.T.** | 货运服务 | Discord |
 | **[Operation Ida](https://www.operationida.com/)** | 大规模空间站修复/建设 | 官网 |
 | **CTN** (Colonizers Trade Network) | 殖民贸易网络（公开文档有限，可能与SCCN重叠） | Discord |
-| **FCOC** (Fleet Carrier Owners Club) | 航母服务交易 | [r/FCOC](https://www.reddit.com/r/FCOC/) / Discord |
+| **FCOC** (Fleet Carrier Owners Club) | 航母服务交易，另提供**免费航母班车**：搭便车往返 Bubble ↔ Colonia / Beagle Point 等远方（Discord 的 Live Departures 频道有班次表，绝大多数免费、欢迎氚捐赠；常配船坞与配船服务）；另有氚补给/救援 | [r/FCOC](https://www.reddit.com/r/FCOC/) / [Discord](https://discord.gg/fcoc) |
 | **[PTN](https://pilotstradenetwork.com/)** (Pilots Trade Network) | 贸易网络，货运/承包订单主要在其 Discord 频道发布 | 官网 / [Discord](https://discord.gg/ptn) |
 
 > 玩家雇佣运殖民建材的订单**主要来自各组织的 Discord 频道**（如 [PTN Discord](https://discord.gg/ptn)、F.R.E.I.G.H.T.、SCCN 等）；加入组织 Discord 后看对应货运/承包频道。国内社区也通过各大精英危险 QQ/微信群发布订单。常见报价约 **20,000–100,000 Cr/吨**，按距离浮动（用户口径）；旧记录写“中文社区 100,000–200,000 Cr/吨”，但用户更正上限**到不了 200,000 Cr/吨**，实际约 ≤100,000 Cr/吨。英文社区 PTN 标准最低约为 10,000 Cr/吨。利润率随供需大幅波动。

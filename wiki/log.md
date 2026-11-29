@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] fcoc-shuttle | 补充 FCOC 免费航母班车服务
+
+**操作类型**: 组织信息补充（用户口径）
+
+**修改文件**:
+- `wiki/tools-and-resources.md` — 承包商与货运社区表 FCOC 行补“免费航母班车”：Discord 的 Live Departures 频道有班次表，可搭便车往返 Bubble ↔ Colonia / Beagle Point 等远方，绝大多数免费、欢迎氚捐赠，常配船坞与配船服务，另有氚补给/救援；Discord 补 `https://discord.gg/fcoc` 链接。
+- `wiki/abbreviations.md` — FCOC 缩写条目同步补“免费航母班车（Bubble ↔ Colonia 等）”。
+
+**佐证**: INARA FCOC 中队页（free carrier trips around the galaxy、Discord `discord.gg/fcoc`）、[FCOC Reddit FAQ](https://www.reddit.com/r/FCOC/comments/wiqqrs/welcome_and_faqs)（搭航母穿越银河、绝大多数免费、可捐氚、提前 10 分钟停靠）、Frontier 论坛 FCOC STAR 与 Beagle Point 班车公告。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-28] colonization-guide-coverage | 补齐殖民手册未入库内容
 
 **操作类型**: 资料覆盖度审查（用户续问“还有殖民手册的内容”）
