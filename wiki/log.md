@@ -5,14 +5,6 @@ type: log
 
 # 操作日志
 
-## [2026-11-29] credits-smtf | 鸣谢 Skyline Monopoly Task Force 中队
-
-**操作类型**: 鸣谢补充（用户要求）
-
-**修改文件**: `README.md`、`wiki/index.md` — 两份「鸣谢」段同步加入：感谢 **Skyline Monopoly Task Force (SMTF)** 中队在查错过程中帮助发现知识库中的潜在错误、过时与缺失信息。此前两份文件的鸣谢段内容完全一致，故同步修改以保持一致。
-
-**备注**: 纯鸣谢文字，不涉及数据或事实结论；CC BY-SA 4.0 下署名/鸣谢为鼓励项。校验 `python audit/check_wiki.py` 为 0 errors。
-
 ## [2026-11-29] deep-space-colonisation-projects | 入库社区深空殖民项目
 
 **操作类型**: 数据查证 + 入库（用户提及“有两个社区项目往深空殖民”）
