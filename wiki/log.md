@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] srv-survey-expand | 补全 SRV Survey 功能描述
+
+**操作类型**: 工具描述补全（用户反馈过于简略）
+
+**修改文件**: `wiki/tools-and-resources.md` — 探索工具表里的 SRV Survey 条目改为简短摘要 + 指向新增的“**SRV Survey 功能详解**”小节。该小节按项目 README / Wiki 补全：外生物学扫描与 CCR 及命名追踪点命令、物种预测、地面坐标导航、Guardian 遗址交互地图、Ram Tah 助手、探索收益实时估值、球形/盒状范围搜索、人类定居点 POI 地图、截图水印与航拍辅助、游戏内消息命令全集，以及安装方式（Store 签名版 / GitHub 未签名版 / 解压运行）与 Journal 工作原理。
+
+**佐证**: [SRV Survey GitHub README](https://github.com/njthomson/SrvSurvey) 与 [项目 Wiki Home](https://github.com/njthomson/SrvSurvey/wiki)（GPL-3.0）。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] system-jump-tested | 实测确认无星系跳跃限制
 
 **操作类型**: 实测更正（用户口径）
