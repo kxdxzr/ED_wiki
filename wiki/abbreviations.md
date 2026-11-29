@@ -51,7 +51,7 @@ date: 2026-11-11
 | Open / PG / Solo | Open / Private Group / Solo | 三种游戏模式：开放、私密组、单机；BGS 社区规范以所在团体规则为准。 | [[new-player-guide]]、[[pvp]] |
 | NEWP | New Pilots Initiative | 新手玩家组织，带新人入门与 BGS。 | [[player-groups]]、[[new-player-guide]] |
 | PTN | Pilots Trade Network | 玩家贸易/承包组织，订单主要在其 Discord 发布。 | [[tools-and-resources]]、[[trade-optimization]] |
-| FCOC | Fleet Carrier Owners Club | 舰队航母服务与承包社区。 | [[tools-and-resources]]、[[fleet-carriers]] |
+| FCOC | Fleet Carrier Owners Club | 舰队航母服务与承包社区；另有免费航母班车（Bubble ↔ Colonia 等）。 | [[tools-and-resources]]、[[fleet-carriers]] |
 | GCI | Galactic Combat Initiative | PvP 赛事与知识分享社区。 | [[tools-and-resources]]、[[pvp]] |
 | PMF | Player Minor Faction | 玩家小派系（玩家申请创建的 NPC 派系）。 | [[factions]]、[[bgs]] |
 | MF | Minor Faction | 小派系，星系内除超级势力外的本地派系。 | [[factions]] |
