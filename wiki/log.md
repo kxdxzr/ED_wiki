@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] ed-filter-own-tool | 入库维护者开发的 Elite Dangerous Filter
+
+**操作类型**: 自有工具入库（用户提供仓库）
+
+**修改文件**:
+- `wiki/tools-and-resources.md` — 新增“**综合筛选：Elite Dangerous Filter**”节，明确标注为**本库维护者 CMDR kxdxzr 开发**的社区工具（与 Frontier 无关，GPL-3.0-only，早期 MIT 授权仍有效）。按项目 README 收录：自由组合条件筛选（多参考星系距离/交集/外部范围 + 站点/派系/新鲜度，行 AND / 行内 OR）、满配站点查询（排除航母与 Stronghold Carrier）、工程师沿途采购（25 位工程师）、殖民候选（无站点检查仍含普通航母、不支持建造槽位）、海盗猎场（EDTools 配对，非实时任务板）、稀有商品（142 条目/138 星系）、航母停泊参考（非实时空位）、中点系统、中英切换与 CSV 来源行。数据来源 Spansh / EDSM / EDTools / Inara；限制含首次扫描慢、缓存不实时、折扣不叠加、中子规划已拆出独立项目。
+- `wiki/index.md` — `tools-and-resources` 摘要补该工具。
+
+**佐证**: [项目 README](https://github.com/kxdxzr/Elite_dangerous_Filter) / [Releases](https://github.com/kxdxzr/Elite_dangerous_Filter/releases/latest)，抓取于 2026-11-29。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] tools-all-expand | 补全所有工具的功能描述
 
 **操作类型**: 工具描述补全（用户要求“其他工具看你也是”）
