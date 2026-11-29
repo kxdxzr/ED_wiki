@@ -53,12 +53,38 @@ type: entity
 
 | 工具 | 用途 |
 |:---|:---|
-| **[Elite Observatory](https://observatory.xjph.net/)**（含 [BioInsights](https://edjp.colacube.net/observatory) 插件） | 外星生物学识别、高价值生物自动筛选 |
-| **[Exploration Buddy (EDEB)](https://www.panostrede.de/EDEB/)** | 探索辅助、首次发现追踪 |
-| **[EDDiscovery](https://github.com/EDDiscovery/EDDiscovery)** | 船长日志+3D星图。50+面板追踪旅行/战斗/贸易/等级。语音输出+识别 |
+| **[Elite Observatory](https://observatory.xjph.net/)**（含 [BioInsights](https://edjp.colacube.net/observatory) 插件） | Journal 监视器 + 插件框架；内置 Explorer（有趣天体标记）/ Botanist（生物信号记录），BioInsights 预测物种与花色价值，详见下方 |
+| **[Exploration Buddy (EDEB)](https://www.panostrede.de/EDEB/)** | 路线/天体/生物预测与估值面板，跟随游戏航线或导入 Spansh 路线；语音播报、双屏/透明 HUD，详见下方 |
+| **[EDDiscovery](https://github.com/EDDiscovery/EDDiscovery)** | 船长日志 + 2D/3D 银河图、远征规划、50+ 面板与语音/插件生态；**2026-11-26 起核心代码转私有**，详见下方 |
 | **[SRV Survey](https://github.com/njthomson/SrvSurvey)** | 地表探索叠加层——有机体采样、经纬导航、Guardian 遗址、探索估值等，详见下方功能详解 |
-| **[EDSM (Elite Dangerous Star Map)](https://www.edsm.net/)**（[星系搜索](https://www.edsm.net/en/search/systems) / [路线规划](https://www.edsm.net/en/route) / [远征](https://www.edsm.net/en/expeditions)） | 星系数据库、远征日志、社区活动 |
-| **[EDISON](https://forums.frontier.co.uk/threads/e-d-i-s-o-n-orbital-and-surface-navigation-waypoints.372326/)**（[EDCodex](https://edcodex.info/?m=tools&entry=431)，论坛发布帖） | 行星坐标导航——读取 Journal 的坐标/朝向/高度，计算到 waypoint 的轨道或地表航线；语音播报+游戏内 overlay，可导入坐标表。Horizons 时代工具（v5.1，2019），新版本兼容性需自行验证 |
+| **[EDSM (Elite Dangerous Star Map)](https://www.edsm.net/)**（[星系搜索](https://www.edsm.net/en/search/systems) / [路线规划](https://www.edsm.net/en/route) / [远征](https://www.edsm.net/en/expeditions)） | 约 1 亿星系 / 4.8 亿天体的社区数据库与 REST API；坐标众包、飞行日志、站点/市场/派系/流量数据，详见下方 |
+| **[EDISON](https://forums.frontier.co.uk/threads/e-d-i-s-o-n-orbital-and-surface-navigation-waypoints.372326/)**（[EDCodex](https://edcodex.info/?m=tools&entry=431)，论坛发布帖） | 行星坐标导航——读取 `status.json` 的坐标/朝向/高度，计算轨道或地表 waypoint 航线；HUD 箭头 + 语音，可导入导出 CSV。v5.1（2019），**基本已停更**，详见下方 |
+
+### Elite Observatory / BioInsights 功能详解
+
+> 来源：[官网](https://observatory.xjph.net/) / [BioInsights](https://edjp.colacube.net/observatory)（Windows，读取 Journal + `status.json` 实时监视；插件双击 `.eop` 安装）
+
+- **核心**：`Read All` 批量扫描历史 Journal，`Start Monitor` 实时监听新事件并弹窗通知。
+- **Explorer 插件**（内置）：标记有趣天体——嵌套卫星、牧羊卫星、高偏心率轨道、碰撞双星、适合 FSD 注入的天体等，可自定义判据。
+- **Botanist 插件**（内置）：按天体记录生物信号数、已扫描物种、是否已分析、CCR。
+- **BioInsights**：按 FSS 扫描与天体/恒星属性预测属与种，显示信号数、高价值标记、新 Codex 标记、属/种/花色及所需恒星或材料、基础价（不含首录加成）、CCR；未扫描生物以蓝色菱形标记，随 DSS/采样逐步收窄预测。
+- 其他第三方插件：Evaluator（天体估值）、GeoPredictor、Signal Monitor 等。预测为概率性，采样确认前可能出错。
+
+### Exploration Buddy (EDEB) 功能详解
+
+> 来源：[项目页](https://www.panostrede.de/EDEB/)（Windows，当前 v2.7.9；无代码签名，SmartScreen 会告警）
+
+- **路线视图**：跟随游戏航线或导入 Spansh Exact Plotter 路线；显示恒星型、距离、可舀星、探索状态、EDSM 估值、高价值/可地球化/可着陆天体数、发现者；可导出/导入路线并自动复制下一星系。
+- **天体视图**：天体/非天体总数、生物与地质信号数、地球化状态、EDSM 估值、DSS 状态、可着陆天体的大气/温度/重力、首发现与发现者。
+- **生物预测**：按 Canonn 统计从大气/类型/重力/温度/火山活动/恒星型预测物种，DSS 后收窄；实时显示 CCR 扇形是否在采样范围内。
+- **收益与历史**：记录本次航行与总历史，估算含 Vista Genomics 的总收益，出售后可重置。
+- **语音**：可配置事件语音、占位符、语速音量；双屏 / 透明 HUD 覆盖层，颜色可定制。需 EDMC / EDDLite 等连接器补全 EDSM 数据。
+
+### EDDiscovery / EDSM / EDISON 要点
+
+- **EDDiscovery**：船长日志（材料/商品/任务状态）、2D 与 3D 银河图及旅行史、远征规划；插件生态含语音朗读/识别、快捷键、摇杆输入、OBS overlay、事件 MP3、聊天台；集成 EDSM / Inara / Spansh / Coriolis / EDDN / Canonn 等，支持第三方 DLL 与 Python 插件；可在另一台机器读日志，Linux 经 Mono 可有限运行。**2026-11-26 起核心代码因 AI 抓取转私有，GitHub 仅剩公开部分，协作转 Discord**（来源：项目 README）。
+- **EDSM**：约 **1.005 亿星系**（约 9,990 万有坐标）与约 **4.8 亿天体**；众包坐标三角定位（橙色=计算未确认、绿色=多次飞行日志确认）、飞行日志/日志本/书签/流量/等级与航母追踪；REST API 提供星系坐标/许可/派系/人口、天体与估值、站点/市场/船坞/配船、派系、流量、死亡，以及球形/立方体查询与每日 JSON 转储。需 EDMC / EDDiscovery / EDDI 等上传数据。
+- **EDISON**：HUD 箭头（转弯方向与幅度、对准显示 O、接近时给出下降俯仰角）+ 语音导航；恒向线或大圆航线；waypoint 分类/已访问标记/距 Sol 与当前位置距离/CSV 导入导出；半径可从 Journal 或 EDSM 获取。后台/最小化可运行；VR 不显示 HUD 但语音可用。**论坛帖最后更新 2019-09、v5.1 beta，基本停更**；杀软可能误报需加白名单。
 
 ### SRV Survey 功能详解
 
@@ -82,70 +108,127 @@ type: entity
 
 | 工具 | 用途 |
 |:---|:---|
-| **[EDCoPilot](https://www.razzafrag.com/)** | 全功能虚拟助手——30+面板、书签管理、路线规划、VR支持(可在头显内固定UI) |
-| **[COVAS:NEXT](https://ratherrude.github.io/Elite-Dangerous-AI-Integration/)** | AI飞船电脑——视觉能力、持久记忆、LLM支持。TOS合规 |
-| **[Voice Attack](https://voiceattack.com/) + [HCS Voice Packs](https://www.hcsvoicepacks.com/)** | 语音控制飞船——专业语音包(William Shatner/Brent Spiner等) |
-| **[EDDI](https://github.com/EDCD/EDDI)** | 事件语音播报（跳跃/停靠/探索/任务等）、TTS 语音与人格脚本、VoiceAttack 集成；监控材料/货舱/任务/航母/导航，并向 EDDN/EDSM/Inara 上报。5.x 需 VoiceAttack 2 |
+| **[EDCoPilot](https://www.razzafrag.com/)** | 免费 Windows 语音副驾驶——40+ 信息面板、书签与自动设航线、地点查询、Spansh 路由与安全提醒，详见下方 |
+| **[COVAS:NEXT](https://ratherrude.github.io/Elite-Dangerous-AI-Integration/)** | 自然语言 AI 副驾，可**实际操控飞船**（开火/推力/PIP/跳跃/停靠等）；Whisper 语音转文字 + TTS + 视觉，详见下方 |
+| **[Voice Attack](https://voiceattack.com/) + [HCS Voice Packs](https://www.hcsvoicepacks.com/)** | 语音宏引擎 + Frontier 官方授权角色语音包（Shatner / Spiner 等），详见下方 |
+| **[EDDI](https://github.com/EDCD/EDDI)** | 事件语音播报 + 人格脚本，材料/货舱/任务/航母监控与 EDDN/EDSM/Inara 上报；EDDI 5.x 需 VoiceAttack 2，详见下方 |
 
+
+### 语音与 AI 助手功能详解
+
+> 来源：[EDCoPilot 功能页](https://www.razzafrag.com/featurelist)、[COVAS:NEXT 文档](https://ratherrude.github.io/Elite-Dangerous-AI-Integration/)、[VoiceAttack](https://voiceattack.com/)、[HCS Voice Packs](https://www.hcsvoicepacks.com/)、[EDDI README](https://github.com/EDCD/EDDI)。
+
+- **EDCoPilot**（免费，Windows）：40+ 面板（天体/站点、飞船/模块/套装/武器库存、**蓝图需求 vs 现有材料**、会话与生涯统计、采矿价格、任务、事件史、生物）；无限书签 + 自动设航线（含中子路线 Auto Jump）；地点查询（买/卖商品、船、模块、材料商、科技经纪人、Vista Genomics、救援巨船、热点）并自动规划；Spansh 支持的 Road to Riches / 中子高速 / 航母 / 1–10 跳贸易路线；可舀星警告、海盗扫描/拦截提醒、停机坪指引、limpet 提醒、生物 CCR 提示。**注意**：收集遥测（指挥官名、版本、会话时长/交互计数、语音日志警告、崩溃报告，14 天后清除），需接受 EULA。
+- **COVAS:NEXT**（自然语言 AI）：无固定口令，接 OpenAI / OpenRouter / 本地 OpenAI 兼容端点；通过 function calling **实际操控游戏**（开火、推力、PIP、散热片、chaff、ECM、FSD、停靠、补给、SRV 与步行动作），可逐类开关；Whisper PTT 语音转文字 + TTS + 可选截图视觉；可查 EDSM / Spansh / Galnet 与工程师/蓝图/材料，交叉现有库存与解锁进度；对所有 Journal 事件做可开关的反应；HUD overlay、长期记忆、插件系统，支持 Linux。**注意**：推荐 OpenAI 约 **$0.10/小时**；杀软常误报；语音激活模式会自打断，建议 PTT。
+- **VoiceAttack**（Windows，付费）：把语音变成额外控制器，可自建命令控制游戏与桌面应用；宏引擎支持循环/条件/变量/插件、动态 TTS 回复、播放音效音乐、鼠标/摇杆/热键触发、VR 友好。**免费试用限 1 个配置档 / 20 条命令**，注册后解锁；EDDI 需 VoiceAttack 2。
+- **HCS Voice Packs**（Frontier **官方授权**、付费）：科幻演员配音的角色语音包（William Shatner、Brent Spiner、Marina Sirtis 等）+ VoiceAttack 命令脚本；HCS Hub 管理安装与更新；**Singularity Plus**（$21/年）让 Astra 基于实时银河数据播报事件并带座舱全息投影；Commander Pass（$161/年，45 个 ED 语音包）与 Officers' Club（$241/年，123 个跨游戏语音包）。单买语音包永久保留，订阅权益随订阅失效；配音以英语为主。
+- **EDDI**：把游戏事件变成语音播报（跳跃/停靠/探索/任务），可选人格与 Cottle 脚本自定义；Windows TTS / Polly / Azure 语音；向 VoiceAttack 暴露指挥官/飞船/星系/事件变量并可触发命令；材料监控（最低/目标数量与阈值事件）、货舱（自有/赃物/任务）、任务状态与剩余时间、书签与 POI、航线检查、母星/空间站、罚款/赏金与 Interstellar Factors 查询；向 EDDN / EDSM / Inara 上报。**注意**：读 Journal 而非实时遥测，5.x 需 VoiceAttack 2。
 ## 工程与材料工具
 
 | 工具 | 用途 |
 |:---|:---|
-| **[Odyssey Materials Helper (EDOMH)](https://github.com/jixxed/ed-odyssey-materials-helper)**（[官网](https://edomh.nl)） | 读取 Journal 实时追踪 Odyssey+Horizons 材料——套装/武器改装需求、工程师解锁、蓝图/任务/定居点掉落；支持配装模拟、航母订单与库存、EDSY wishlist 导入、数据终端 overlay |
-| **[EDEngineer](https://github.com/msarilar/EDEngineer)**（已归档） | 追踪飞船材料/数据/货物——工程升级管理 |
+| **[Odyssey Materials Helper (EDOMH)](https://github.com/jixxed/ed-odyssey-materials-helper)**（[官网](https://edomh.nl)） | Journal + Frontier API 实时追踪飞船与步行材料，工程/解锁进度、配装模拟、航母库存、EDSY 愿望单导入、数据终端 AR overlay，详见下方 |
+| **[EDEngineer](https://github.com/msarilar/EDEngineer)**（**2025-07-04 已归档**） | 置顶透明 overlay 显示材料/数据/货物 + 蓝图进度与可做提醒；旧版工具，详见下方 |
 
+
+### 材料与工程工具详解
+
+> 来源：[EDOMH 官网](https://edomh.nl) / [GitHub README](https://github.com/jixxed/ed-odyssey-materials-helper)、[EDEngineer README](https://github.com/msarilar/EDEngineer)。
+
+- **EDOMH**：Journal + Frontier API 实时追踪飞船与 Odyssey 步行材料；工程指南显示武器/套装/飞船升级与工程师解锁**所需 vs 现有**材料；配装模拟器预览改动效果；航母库存与在途订单监控；可从 EDSY / Coriolis 或内置编辑器导入愿望单并分享；数据终端 AR overlay 标出每件物品的相关性，另有酒保 overlay 与 CG 视图。**注意**：源码 MIT，但官方二进制含专有组件、适用 EULA。
+- **EDEngineer**（旧版，已归档）：始终置顶的透明 overlay 显示当前材料/数据/货物；全部工程蓝图可排序筛选并跟踪进度；购物清单、阈值与收藏蓝图的 Windows toast 提醒；全局显隐快捷键默认 **Ctrl+F10**，托盘图标可改键/退出；记住筛选与收藏状态，支持多指挥官。**注意**：仓库 2025-07-04 归档只读，需窗口模式运行， Odyssey 套装/配装支持有限——目前以 EDOMH 为主。
 ## 战斗与任务工具
 
 | 工具 | 用途 |
 |:---|:---|
-| **[OD Elite Tracker](https://github.com/WarmedxMints/ODEliteTracker)** | 战斗/任务追踪——Pirate Massacre、贸易任务、殖民仓库进度、BGS、Powerplay、采矿会话与航母。是 **ODMissionStacker / Massacre Stack Manager** 的继任者（旧项目 2025-10-23 归档） |
-| **[EDTools PvE](https://edtools.cc/pve)** | 查询只向单一目标星系发布海盗 Massacre 任务的源星系，按参考星系与半径筛选，规划叠任务 |
-| **[I.N.T.R.A.](https://iniv.space/intra/)**（[EDCodex](https://edcodex.info/?m=tools&entry=571)） | 赏金猎人任务/目标星系配对——按有用派系数、超巡距离、CNB/RES 与 Powerplay 效果排序；含 EDMC 插件与赏金统计 |
+| **[OD Elite Tracker](https://github.com/WarmedxMints/ODEliteTracker)** | 战斗/任务/殖民/BGS/PP/采矿/航母追踪 + 殖民路线规划与市场 overlay；需 .NET 9，**ODMissionStacker / Massacre Stack Manager 的继任者**，详见下方 |
+| **[EDTools PvE](https://edtools.cc/pve)** | 查“ massacre 任务全指向同一目标星系”的源星系，按参考星系/半径/停机坪/数量阈值筛选；纯网页，详见下方 |
+| **[I.N.T.R.A.](https://iniv.space/intra/)**（[EDCodex](https://edcodex.info/?m=tools&entry=571)） | 赏金任务/目标星系配对，分 **Shop（接任务）/ Arena（打海盗）** 两套分析；派系/PP/人口/危险度/CNB 筛选，EDMC 插件上报，详见下方 |
 
 > Massacre 叠任务的机制（击杀优先计入最早接受的任务）见 [[missions#暗杀与屠杀]]；猎场与赏金见 [[bounty-hunting]]。
 
+
+### 战斗与任务工具详解
+
+> 来源：[OD Elite Tracker README](https://github.com/WarmedxMints/ODEliteTracker)、[EDTools](https://edtools.cc/)（CMDR VicTic，v0.06 / 2026-02-04）、[INTRA 帮助页](https://iniv.space/intra/help/)。
+
+- **OD Elite Tracker**（Windows WPF，需 **.NET 9 桌面运行时**，GitHub Releases 更新频繁）：追踪 Pirate Massacre / 贸易任务 / 殖民仓库进度 / BGS / Powerplay 功勋 / 采矿会话 / 舰队航母（可区分个人与中队航母）；殖民路线规划可导入游戏航线、保存路线、应用内导出或 Spansh JSON，并标记已建星系与枢纽；另有 Spansh 贸易规划支持、关注市场 overlay、实时船况（当前/总跳跃距离）overlay。
+- **EDTools PvE**（纯网页）：找出"海盗 Massacre 任务全部指向同一个目标星系"的源星系，用于叠任务；输入参考星系、半径（ly）、"仅大停机坪"与"每个目标至少几个源"阈值。属 EDTools 工具集（另有 Rare、Distances、Sphere、Road to Riches、Miner's Tool、Hotspots 等）。**注意**：数据为社区收集，随 BGS 变化可能过时。
+- **I.N.T.R.A.**（网页 + EDMC Agent 插件）：按参考星系、派系归属（帝国/联盟/联邦）、星港/前哨、人口、危险度、CNB 与 Powerplay 归属/存在筛选；**Shop** 分析负责找"任务多"的接单星系，**Arena** 分析负责找"好打"的海盗猎场；EDDN 为主要数据来源，覆盖取决于玩家上报，"最佳"星系每日变化，报告是快照。
 ## 视觉、HUD 与 VR
 
 | 工具 | 用途 |
 |:---|:---|
-| **[EDHM UI](https://github.com/BlueMystical/EDHM_UI)** | EDHM HUD 颜色模组的图形界面——内置最新 EDHM、社区主题、Horizons/Odyssey 兼容，可按元素调色（夜视/护盾/热信号等） |
-| **[Touch Portal](https://www.touchportal.com/)** | 将手机/平板当宏按键面板使用 |
-| **[ICARUS Terminal](https://github.com/iaincollins/icarus)** | 终端风格沉浸式仪表盘——JavaScript可定制 |
+| **[EDHM UI](https://github.com/BlueMystical/EDHM_UI)** | EDHM HUD 配色模组 GUI（v3.0.72）——内置核心、社区主题、按元素调色，Horizons/Odyssey 兼容，详见下方 |
+| **[Touch Portal](https://www.touchportal.com/)** | 手机/平板宏按键面板——多动作按钮/逻辑层/滑块，内置 ED 插件；免费版 2 页 4×2，Pro $13.99 一次性，详见下方 |
+| **[ICARUS Terminal](https://github.com/iaincollins/icarus)** | 终端风格第二屏仪表盘（星图/船况/蓝图/航线），支持 VR overlay 与浏览器 remot 显示；**早期访问、全为预发布版**，详见下方 |
 
+
+### 视觉 / HUD 工具详解
+
+> 来源：[EDHM UI README](https://github.com/BlueMystical/EDHM_UI)、[Touch Portal](https://www.touchportal.com/)、[ICARUS README](https://github.com/iaincollins/icarus)。
+
+- **EDHM UI**：EDHM HUD 颜色模组的图形界面，内置最新核心（无需单独装），自带大量社区主题，可按元素调色（夜视、护盾、热信号等），完整支持 Horizons 与 Odyssey，6 种语言。Windows + .NET Framework 4.52+；首次运行需指定游戏目录。仅改变外观，不影响游戏机制，也不含 FDev 付费内容。
+- **Touch Portal**：把手机/平板变成桌面宏按键面板；按钮支持多动作、逻辑层、反馈与滑块，单页最多 110 键、页数不限（Pro）；内置键鼠模拟、OBS、Streamlabs、Twitch、Philips Hue、声音、HTTP 请求与逻辑函数；有社区制作的 **Elite Dangerous 插件**（需 Pro）。宿主机 Windows 10/11 64 位或 macOS 10.13.6+，客户端 Android 5+ / iOS 12+；免费版 2 页 4×2，Pro $13.99 一次性。授权与商店账号绑定，**Android / iOS 不互通**。
+- **ICARUS Terminal**：沉浸式上下文仪表盘，面板含星系图、星系列表、船况、工程师蓝图、导航航线；可作原生窗口、跨屏、VR/超宽屏 overlay，或在手机/平板/另一台电脑的浏览器里远程显示（竖屏横屏自适应）；数据来自 Journal 内存流、不落盘；集成 EDSM / EDDB / INARA / EDCD。Windows 10+，约 20 MB 安装包。**早期访问，所有版本都是预发布版**；Web UI 在 Chrome 最佳；作者目前不接受代码贡献与 bug 报告。
 ## 轻型 / 配套工具
 
 | 工具 | 用途 |
 |:---|:---|
-| **[EDDLite](https://github.com/EDDiscovery/EDDLite)** | 轻型日志读取器——Inara/EDSM/EDDN 集成 |
-| **[Trade Computer Extension Mk.II](https://forums.frontier.co.uk/threads/trade-computer-extension-mk-ii.223056/)**（论坛发布帖） | 多功能交易/探索 HUD 叠加层 |
-| **[EliteMining](https://github.com/Viper-Dude/EliteMining)** | 采矿伴侣——实时会话追踪+61,000+预载热点位置 |
+| **[EDDLite](https://github.com/EDDiscovery/EDDLite)** | 轻型日志读取器——实时事件/船况、自动上报 Inara/EDSM/EDDN/IGAU、当前配装直达 Coriolis、截图转换，详见下方 |
+| **[Trade Computer Extension Mk.II](https://forums.frontier.co.uk/threads/trade-computer-extension-mk-ii.223056/)**（论坛发布帖） | 全功能游戏内 HUD 叠加——贸易顾问/航线/中子公路/行星导航/星图与个人日志，无需 Alt-Tab，详见下方 |
+| **[EliteMining](https://github.com/Viper-Dude/EliteMining)** | 采矿伴侣——80,000+ 热点查找、卖货比价、会话统计、Powerplay 功勋采矿与可选 VoiceAttack 自动化，详见下方 |
 
+
+### 轻型 / 配套工具详解
+
+> 来源：[EDDLite README](https://github.com/EDDiscovery/EDDLite)、[TCE 论坛帖](https://forums.frontier.co.uk/threads/trade-computer-extension-mk-ii.223056/)、[EliteMining README](https://github.com/Viper-Dude/EliteMining)。
+
+- **EDDLite**（Eddiscovery 的"轻量版"）：读 Journal 追踪旅行/战斗/贸易/等级，显示实时事件与当前状况；自动上报 **Inara / EDSM / EDDN / IGAU**；从当前位置直达 EDSM / Inara / EDDB / Spansh 对应页面，以及把当前配装送到 Coriolis / ED Shipyard；内置截图格式转换（bmp→其他）。Windows PC 独占，占用 <1 MB 数据 / <50 MB 内存。维护较轻（Wiki 最后更新 2023）。
+- **Trade Computer Extension Mk.II (TCE)**：**游戏内 HUD 叠加、无需 Alt-Tab**，自动检测位置。贸易：Trade Advisor（当前位置到目的地的最佳货）、Trade Scout（双向路线）、路线规划、约 342,000 个市场与 TCE-Relay 众包价格；导航：中子公路、精确行星表面导航与 waypoint；制图：星图/行星图/个人探索记录与统计/持久日志；另有 BGS 派系追踪、多指挥官、最多 5 屏与 5 种语言。Windows + .NET Framework 4.8，最新 1.9.6.0（2025-03-05）。**注意**：市场数据库需自行填充或用 TCE-Relay（预处理可能极慢且 `\DUMP` 目录可达约 10 GB）；未签名可能被安全软件拦截。
+- **EliteMining**：独立采矿伴侣。热点查找覆盖 **80,000+** 热点与全银河环带数据（矿种/环型/距离/热点数 1–20、161 处重叠与 71 处 RES）；市场支持 **Sell My Hold**（一站/周边/两站，任务货物保留）与最多 5 种矿物比价；会话追踪含实时探矿报告、货舱/材料、历史与图表；**Powerplay 功勋采矿**（本势力 Fortified/Stronghold 最近星系 + 最佳无主买家）；船/航母路线规划（含氚与补给）；任务自动从 Journal 导入。Windows 10/11 64 位、约 500 MB；可选 VoiceAttack 集成（含 EliteVA 配置）实现语音/热键循环。**注意**：Python 打包常被杀软误报；自动切换火组要求 A–H 八组全填满。
 ## BGS与势力工具
 
 | 工具 | 用途 |
 |:---|:---|
-| **[EliteBGS](https://elitebgs.app/)** | BGS数据分析、派系追踪（注：Web版本核心仓库最后更新2023年11月，依赖已关闭的EDDB。考虑使用更活跃的**BGS-Tally**替代） |
-| **[Colonia Census](https://cdb.sotl.org.uk/)** | 详细的BGS行动效果数据库 |
-| **[BGS-Tally](https://github.com/aussig/BGS-Tally)**（Aussi's BGS Tally） | 个人BGS活动记录与汇报（EDMC 插件） |
+| **[EliteBGS](https://elitebgs.app/)** | 近 10 天影响力曲线、状态涨跌、pin 监控面板、tick 时间与历史、v5 REST API 与 Discord 机器人；**v4 API 已移除**，详见下方 |
+| **[Colonia Census](https://cdb.sotl.org.uk/)** | Colonia 区域（~74 星系） BGS 普查 + 经济/专精/物流/任务/配船工具与冲突事件报告，详见下方 |
+| **[BGS-Tally](https://github.com/aussig/BGS-Tally)**（Aussi's BGS Tally） | EDMC 插件——自动记录 BGS/地面 CZ/殖民/PP/Thargoid 活动、航母订单、CMDR 互动，可生成 Discord 汇报，详见下方 |
 | **[Novaforce BGS Guide](https://novaforce.com/guides/bgs/)** | BGS参考资源（另有 [PDF 版](https://sinc.science/bgsguide.pdf)） |
 | **[Remlok Industries BGS Guide](http://en.remlok-industries.fr/the-background-simulation-guide-elite-dangerous/)** | BGS参考（最近更新2020年2月，缺乏Odyssey/PP2.0/殖民覆盖。建议补充使用sinc.science 2025版） |
 
+
+### BGS 工具详解
+
+> 来源：[EliteBGS](https://elitebgs.app/) / [BGS-Tally README](https://github.com/aussig/BGS-Tally)、[Colonia Census](https://cdb.sotl.org.uk/)。
+
+- **EliteBGS**：近 10 天星系/派系影响力曲线、待定与恢复中状态及涨跌标记；Discord OAuth 登录后可用 pin 面板监控指定派系/星系；v5 API（Swagger 文档）提供派系、星系、站点、tick 的时间范围查询与筛选；另有 tick 时间/历史端点、报警页、BGSBot Discord 机器人，以及供认证派系代表手动修正罕见星系数据的入口。**注意**：旧 v4 API（基于已关闭的 EDDB）在 v7.1.0 中已移除，请用 v5；数据依赖 EDDN 探访或人工修正。
+- **Colonia Census**：Colonia 区域（约 74 星系、半径约 46 ly）的 BGS 普查——人口、站点/派系、经济/政府/状态汇总，星系/派系/巨船/设施目录与地图、距离与区域比较；报告含流量、犯罪、赏金、控制、势力范围、状态及冲突/事件列表；经济工具含效应、专精、贸易、物流、任务、配船、船厂、工程师，可选登录记录进度，另有 Discord 机器人。**注意**：仅区域覆盖，非全银河；社区数据可能滞后。
+- **BGS-Tally**（EDMC 插件）：自动记录 BGS、地面/太空 CZ（含定居点名）、殖民、Powerplay 功勋与 Thargoid 战争活动；追踪航母货物/买卖订单/跳跃；CMDR 互动记录（自动 Inara 查询）；可生成 Discord 友好文本、webhook 自动报送；每 tick 本地 JSON 文件并提供 API 供其他站点聚合。v3 起自动更新，Crowdin 多语言。**注意**：数据默认留在本地，需自行配置 Discord / API。
 ## 殖民工具
 
 | 工具 | 用途 |
 |:---|:---|
-| **[Raven Colonial](https://ravencolonial.com/)** | 网页星系规划工具 |
-| **[DaftMav's Spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y)** | 殖民模拟电子表格 |
-| **[Ian Doncaster's Hybrid Market Planner](https://cdb.sotl.org.uk/specialisation/hybrid)** | 复合经济市场规划 |
+| **[Raven Colonial](https://ravencolonial.com/)** | 星系规划器——导入 Spansh、预测经济/强弱链/得分、施工进度与建材汇总、SrvSurvey/EDMC 实时同步、公开 API，详见下方 |
+| **[DaftMav's Spreadsheet](https://docs.google.com/spreadsheets/d/1jsZOzNJSnPIWlU88puOc9gQXvsw-MGp8meoQ6k-Yj-Y)** | 8 个殖民规划页 + 运输/统计/商品页，OCR 截图识别货量、航母余量、外部布局自动更新，详见下方 |
+| **[Ian Doncaster's Hybrid Market Planner](https://cdb.sotl.org.uk/specialisation/hybrid)** | 选经济组合（含 Contraband）后对比传统/殖民经济，给出每种商品的供需档位与进出口方向，详见下方 |
 | **[殖民物流需求统计表](https://www.kdocs.cn/l/ces2uv6wMNji)** | 中文社区半自动建材规划 |
 
+
+### 殖民工具详解
+
+> 来源：[Raven Colonial](https://ravencolonial.com/) / [EDCodex 条目](https://edcodex.info/?entry=613&m=tools)、[DaftMav 表格（论坛帖）](https://forums.frontier.co.uk/threads/635762/)、[Hybrid Market Planner](https://cdb.sotl.org.uk/specialisation/hybrid)。
+
+- **Raven Colonial**：星系规划器——从 Spansh 导入天体与港口，按规划/施工/完成阶段添加设施，预测经济、强弱链、星系得分与"待修正事项"，支持地图/表格视图与快照对比；通过 SrvSurvey 客户端或兼容 EDMC 插件实时跟踪施工进度、工地与关联航母的货物；跨多个工地汇总购物清单、对比航母库存并搜索附近市场；另有 `/table`（可筛选建造数据库）与 `/sys`（识别已完成建造）、社区排行榜与公开只读 v2 API。**注意**：保存只需账号名（无密码/邮箱），别用 CMDR 名以保护隐私；数据依赖 Spansh/EDSM/EDDN，可能不全；"科技值"是 Raven 的模型估算而非官方绝对值；与 SrvSurvey 同开 EDMC 插件时需关掉重复功能，旧 `toemaus313` 插件已过时。
+- **DaftMav's Spreadsheet**（Google Sheet，v3.3）：8 个 Colony 规划页（CP 递增成本、建造勾选、布局选择与观测人口/得分/已知 bug）；Hauling 页含 OCR 截图识别精确货量，跨页汇总并跟踪船/航母余量；Stats / Commodities 页给出设施经济影响、T2/T3 点数、星系统计与商品产销；外部布局数据自动更新。**注意**：需"制作副本"才能用下拉菜单；货量为±约 2–10% 的估算，主港口有附加成本；数据由社区维护，2025-04 后港口经济规则变化、部分商品表到 2026-06 才修正。
+- **Ian Doncaster's Hybrid Market Planner**：从 11 种经济（含新的 **Contraband** 服务型、旧的 **Service** 型）中挑组合，可切换 **Traditional economy / Colonisation economy** 两种计算模式，逐商品给出 Very Low → Very High 的供需估计及哪些经济出口/进口该商品。**注意**：假设政治状态为 None，给的是期望区间而非实时市价。
 ## 承包商与货运社区
 
 | 组织 | 服务 | 平台 |
 |:---|:---|:---|
-| **[SCCN](https://sccn.space/)** (System Colonization Contractors) | 殖民承包建设 | 官网 |
+| **[SCCN](https://sccn.space/)** (System Colonization Contractors) | 殖民承包商社区——货运订单/职位列表、Hub Finder 找最近材料源、在建项目与航母支持，详见下方 | 官网 / Discord |
 | **F.R.E.I.G.H.T.** | 货运服务 | Discord |
-| **[Operation Ida](https://www.operationida.com/)** | 大规模空间站修复/建设 | 官网 |
+| **[Operation Ida](https://www.operationida.com/)** | 老牌空间站修复团体，已转向殖民支援——SysCol 求助表、排行榜（含历史修复战）、3D 地图，详见下方 | 官网 |
 | **CTN** (Colonizers Trade Network) | 殖民贸易网络（公开文档有限，可能与SCCN重叠） | Discord |
 | **FCOC** (Fleet Carrier Owners Club) | 航母服务交易，另提供**免费航母班车**：搭便车往返 Bubble ↔ Colonia / Beagle Point 等远方（Discord 的 Live Departures 频道有班次表，绝大多数免费、欢迎氚捐赠；常配船坞与配船服务）；另有氚补给/救援 | [r/FCOC](https://www.reddit.com/r/FCOC/) / [Discord](https://discord.gg/fcoc) |
 | **[PTN](https://pilotstradenetwork.com/)** (Pilots Trade Network) | 贸易网络，货运/承包订单主要在其 Discord 频道发布 | 官网 / [Discord](https://discord.gg/ptn) |
@@ -161,6 +244,16 @@ type: entity
 | **AXI** (Anti-Xeno Initiative) | 反 Thargoid 战术、配装与社区枢纽 | [antixenoinitiative.com](https://antixenoinitiative.com/) · [AXI Wiki](https://wiki.antixenoinitiative.com/) |
 | **EDCD** (Elite Dangerous Community Developers) | EDMC、EDDI、EDDiscovery、EDDLite 等开源工具的 GitHub 组织 | [github.com/EDCD](https://github.com/EDCD) |
 
+### 承包商与救援组织详解
+
+> 来源：[SCCN](https://sccn.space/) / [Operation Ida](https://www.operationida.com/) / [Fuel Rats](https://fuelrats.com/) / [Hull Seals](https://hullseals.space/) / [AXI](https://antixenoinitiative.com/)。
+
+- **SCCN**：殖民承包商社区，网站 + Discord 机器人"command network"；Hauling Platform / Hauling Jobs 有实时订单与筛选；**Hub Finder** 输入当前星系与材料即可找最近货源并配星图；另列急需运输的在建项目、Jumpstart Program 与 Galactic Development Fronts，支持航母。**注意**：实际职位数据由 JS 加载，完整协作需加入 Discord。
+- **Operation Ida**：历史上组织受损空间站修复运输（Pleiades、Bubble、女巫头、煤袋；Thargoid 与 NMLA 战役），有历史修复与第二次 Thargoid 战争排行榜；现提供 SysCol Help Request Form 支援殖民，另有 3D 地图与共享表格。**注意**：修复战役是历史内容（最后一波约 3307），站点多为档案。
+- **Fuel Rats**：全银河免费**燃料**救援。官网 "Get Fuel" 走 IRC（`qms.fuelrats.com`）提交求救；另有闲聊 IRC、志愿者注册（Become a Rat）与 Rat 登录、Grafana 公开统计与排行榜、博客与周边。**注意**：出现"氧气耗尽"倒计时时按其指引立即退出到主菜单；救援靠 IRC 协调。
+- **Hull Seals**：全银河**船体/座舱/SRV 维修**救援组（成立于 3311-01），官网 Request a Repair；知识库含 SOP、术语、IRC 设置、加入指引、活动与翻译；HalpyBOT IRC 助手可查询命令。**注意**：部分 SOP 页面自标"未完全更新"，与 Fuel Rats 分工（燃料找 Fuel Rats）。
+- **AXI (Anti-Xeno Initiative)**：反 Thargoid 社区枢纽——新闻与 AX 活动（如 Finance Friday）、防御/警戒与排行榜；Wiki 有配船与配装理论、配装库、基础/进阶/速通战斗指南、敌人与特殊攻击资料；AX Academy 视频、Discord 导师制、可选中队 AXIN 与私团，与 Canonn 合作。**注意**：非官方，Wiki 编辑需 Discord 身份组。
+
 ## BGS外交平台
 
 | 平台 | 用途 |
@@ -168,6 +261,7 @@ type: entity
 | **ED BGS Discord** | BGS争端与外交协调的首要地点 |
 | **南境外交 (Southern Edge Diplomacy)** | 特定区域外交 |
 | **各势力Discord** | 势力范围内的派系协调 |
+
 
 ## 常用网页与参考站点
 
@@ -177,8 +271,8 @@ type: entity
 | **[Inara](https://inara.cz/elite/)** | 综合数据库、贸易路线、工程师与材料查询（见上方必备工具） |
 | **[Spansh](https://spansh.co.uk/)** | 贸易/殖民/探索路线规划（见上方必备工具） |
 | **[Elite Dangerous Wiki (Fandom)](https://elite-dangerous.fandom.com/)** | 基础游戏信息 |
-| **[EDCodex](https://edcodex.info/)** | 第三方工具目录——按类别索引官网/GitHub 与下载链接 |
-| **[EDAstro](https://edastro.com/)** | 星系、探索路线与社区数据可视化 |
+| **[EDCodex](https://edcodex.info/)** | 第三方工具/论坛/视频/社区维基目录，支持搜索、RSS 与公开 API，另有时间线/飞船/签名生成器，详见下方 |
+| **[EDAstro](https://edastro.com/)** | 交互式银河图/星区查看器、Galactic Records、旅行史视频生成器、约 2.08 亿星系数据库与 API，详见下方 |
 | **[Canonn Research](https://canonn.science/)** | 外星生物、Thargoid、Guardian 研究数据库 |
 | **[Frontier Forums](https://forums.frontier.co.uk/)** | 官方论坛——公告、更新讨论、工具发布帖 |
 | **[Elite Dangerous 官网](https://www.elitedangerous.com/)** | 官方新闻、更新公告、购买入口 |
@@ -190,6 +284,13 @@ type: entity
 | **[r/EliteMiners](https://www.reddit.com/r/EliteMiners/)** | 采矿专版（采矿船配置与市场分析） |
 | **[r/EliteOutfitters](https://www.reddit.com/r/EliteOutfitters/)** | 飞船配置讨论 |
 
+
+### 参考站点详解
+
+> 来源：[EDCodex](https://edcodex.info/) / [EDAstro API 说明](https://edastro.com/api-details.html) / [数据来源说明](https://edastro.com/datasources.html)。
+
+- **EDCodex**：社区维护的第三方工具、论坛帖、视频与社区站/维基"完整列表"，支持搜索与多个 RSS（登录后可个性化），提供公开 API；附带 Elite Dangerous 时间线、飞船与资料片索引、签名生成器；注册用户可提交条目、收藏与管理，作者可认领条目。**注意**：社区维护，条目可能过时（站点有状态标记）。
+- **EDAstro**：交互式银河图与星区查看器、地图/图表库、Galactic Records、旅行史视频生成器、探索提示与飞船模板、舰船命名生成器；约 **2.08 亿星系**社区数据库，有公开 API，支持 EDMC / EDDiscovery / EDDN 上传；GEC 社区测绘项目。**注意**：依赖玩家上报，站点明示数据"可能不完全准确"，非 Frontier 官方。
 ## 相关页面
 
 - [[new-player-guide]] — 新手入门（含基本工具推荐）
