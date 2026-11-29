@@ -77,4 +77,4 @@ type: meta
 - [[version-history]] — 版本与补丁时间线
 - [[log]] — 历史操作记录（不改写）
 - [[source-ed-bgs-guide]] — BGS 指南原始快照
-- [[source-ed-colonization-guide]] — 殖民手册原始快照
+- [[source-ed-colonization-guide]] — 殖民手册摘要与来源链接（译本全文已从 `raw/` 移除）

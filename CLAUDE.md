@@ -14,8 +14,8 @@ raw/                                # 原始资料永久存档（LLM只读）
   glossary-zh-en.md                 # 中英文术语对照表（312+条，含释义与翻译审核）
   engineering-manifest-{1-5}.md    # 工程改造完整清单（5卷，1053行）
   ED-BGS指南.md                     # BGS指南 V3.0（Cmdr Purrfect，179章）
-  精英：危险殖民手册V1.0.md          # 殖民手册中文翻译版
-  steam-guide-2026/                 # Steam新手教学（HTML+图片+纯文本+IMAGE-MAP）
+  精英：危险殖民手册V1.0.md          # 殖民手册中文译本存根（全文已移除，仅留来源与入库索引）
+  steam-guide-2026/                 # Steam新手教学（全文与图片已移除，仅留原链接与摘要）
   audit20260723/                    # 全页面验证审计报告（24份）
   update logs/                      # 官方更新补丁归档（2025.11→2026.07，7个补丁）
 wiki/                               # LLM生成维护的知识库（31页，5742行）
