@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] gec-ingest | 入库 GEC（银河探索目录）
+
+**操作类型**: 数据查证 + 入库（用户要求）
+
+**修改文件**:
+- `wiki/abbreviations.md` — 工具与社区节新增 **GEC → Galactic Exploration Catalog / 银河探索目录** 词条。
+- `wiki/tools-and-resources.md` — 参考站点详解新增 **GEC** 条目：托管在 EDAstro 的社区 POI 共享系统，永久性投稿、类别与银河区域浏览、审批与 1–5 星评分、`Report POI`、与 EDSM GMP 自动关联、公开 API（GMP-JSON）、投稿规则、CC BY-NC-SA 3.0 许可提示与三个官方链接；EDAstro 原条目中的"GEC 社区测绘项目"改为指向本节。
+- `wiki/index.md` — `tools-and-resources` 摘要加入 GEC 以便检索。
+
+**佐证**: [GEC 主页](https://edastro.com/gec)、[投稿规则与评分建议](https://edastro.com/gec/rules)、[API 说明](https://edastro.com/gec/APIinfo)、[Frontier 论坛帖](https://forums.frontier.co.uk/threads/gec-the-galactic-exploration-catalog.603074)，查询于 2026-11-29。站点标注内容许可 **CC BY-NC-SA 3.0**，与本库 CC BY-NC-SA 4.0 同系列兼容；本条只做机制性事实概述与链接，不复制 GEC 条目描述文字。`/gec/json/stats` 当日返回 500，故未记 POI 总数。
+
+**备注**: 此前 GEC 仅在 `tools-and-resources.md` 的 EDAstro 条目与 `galaxy.md` 来源行被顺带提及，`abbreviations.md` 无词条。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] license-switch-ccbyncsa | 许可改为 CC BY-NC-SA 4.0
 
 **操作类型**: 许可变更（用户决定）
