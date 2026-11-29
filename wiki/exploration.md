@@ -132,6 +132,39 @@ Beyond 3.3 起探索工具统一在**分析模式**（Analysis Mode）下工作�
 
 另有非序列天体（Non-Sequence Objects）小技巧：星系图关掉所有恒星类型过滤后，残影小黑点多为黑洞系统。
 
+### DSSA / STAR 深空补给航母
+
+> 来源：[DSSA 公开航母表（Elite Dangerous Utilities，数据取自 DSSA Spreadsheet）](https://edutilities.redsupergiant.uk/customtable/display?id=dssa) / [DSSA 论坛帖](https://forums.frontier.co.uk/threads/the-deep-space-support-array-dssa-a-fleetcomm-initiative.540166/) / [FCOC STAR 倡议公告](https://forums.frontier.co.uk/threads/introducing-the-star-strategic-tritium-rescue-initiative.600140)。距 Sol 距离由 Spansh `/api/systems/search` 逐星系查询（2026-11-29）。
+
+**DSSA（Deep Space Support Array）** 是 FleetComm 发起的社区项目：在银河各区域部署常驻玩家航母，提供接近标准空间站的服务（维修、军械库、船坞、配船、Universal Cartographics、Vista Genomics、酒吧、Pioneer Services 等），供深空探索者补给、修船、卖数据。**STAR（Strategic Tritium & Rescue）** 由 FCOC、DSSA、Fuel Rats 与 Hull Seals 联合运营，维护约 30 个带氚的补给站与救援航母，并从 Bubble / Colonia Bridge 运送补贴氚。STAR 的氚补给站清单在 FCOC Discord 的 `#tritium-depots` 频道（见 [[tools-and-resources]] 的 FCOC 条目），官网无公开完整表。
+
+下表是从 DSSA 公开表（97 条）中挑出的 **20 台代表性航母**；"捐赠"列是该航母请求的物品，不是已确认库存：
+
+| 呼号 | 名称 | 星系 | 区域 | 距 Sol (ly) | 主要服务 | 捐赠请求 |
+|------|------|------|------|-------------|----------|----------|
+| V6W-63K | **[DSSA-HQ] Procul Umbra** | Smootoae QY-S d3-202 | Formorian Frontier | 51,798 | 全服务（维修/补给/船坞/配船/UC/Vista/酒吧/Pioneer） | — |
+| X2J-19Z | DSSA Distant Worlds | **Beagle Point** | The Abyss | 65,279 | 全服务 + 安全仓库 | Tritium |
+| TFF-34Z | DSSA Sleeper Service | Oorb Broae DF-A e6 | Galactic Centre | 29,929 | 维修/军械/配船/UC | Tritium |
+| K8N-LTJ | DSSA Pride of Tel Fyr | Aiphaisty OD-T e3-4 | Outer Orion-Perseus Conflux | 38,582 | 补给/维修/船坞/配船/安全仓库/UC | Tritium |
+| QBN-LKW | [EDS] DSSA Enigma | Hypuejaa RT-Q e5-83 | Inner Orion-Perseus Conflux | 30,442 | 全服务 + 安全仓库 | Tritium |
+| TZN-77T | Voqooway Eternal | Voqooe BI-H d11-864 | Odin's Hold | 18,509 | 维修/船坞/配船/UC/Vista/Pioneer | 氚与其他开采物 |
+| QLZ-NQZ | DSSA Ironside | Plaa Aec RY-B b41-1 | Hawking's Gap | 10,881 | 补给/维修/军械/船坞/配船 | Tritium |
+| FHH-7QZ | DSSA King's Pass | Nuekea RP-M d8-161 | Norma Expanse | 16,718 | 补给/维修/军械/船坞/配船/UC | Tritium |
+| MNG-B0Z | DSSA Nereus' Deep | Engopr YH-L b14-2 | Achilles's Altar | 24,658 | 全服务 | Tritium |
+| QHW-0XX | DSSA Dryman's Hope | Eock Prau WD-T d3-1 | Dryman's Point | 32,891 | 全服务 + 安全仓库 | Tritium |
+| KBZ-B0Z | DSSA Callisto | Phraa Blao HO-S c20-7 | Arcadian Stream | 36,206 | 补给/维修/船坞/配船/UC/Vista/酒吧 | Tritium |
+| X8N-0KL | DSSA Bougainville | Eock Bluae QL-X c1-1 | Trojan Belt | 31,594 | 补给/维修/赏金兑现/船坞/配船/UC | Tritium |
+| X5N-57Y | DSSA Gam Nine | Pla Aick GA-A e1 | Lyra's Song | 35,413 | 全服务 | Tritium |
+| Y6K-74Z | DSSA Glomar Explorer | Oob Aoscs BW-E d11-52 | Norma Expanse | 24,619 | 全服务 + 安全仓库 | Tritium |
+| KHL-6QT | DSSA Tiamat | Blie Eun RS-U e2-2 | Vulcan Gate | 23,899 | 补给/维修/军械/UC/Vista | Tritium |
+| K5M-3KH | DSSA Destiny Ascension | Scheau Blao TB-A c28-271 | Ryker's Hope | 33,740 | 全服务 | — |
+| VFT-WVF | DSSA Sea Of Silence | Cumbuia BL-P e5-44 | Orion-Cygnus Arm | 28,057 | 补给/维修/军械/UC/Vista | UC、Vista |
+| T2X-16T | DSSA GILLES VILLENEUVE | Abairdy XR-I b26-0 | Sagittarius-Carina Arm | 45,172 | 全服务 | Tritium |
+| V8K-N0X | DSSA Undaunted | Eishoqs QM-J c10-1 | Outer Arm | 32,128 | 补给/维修/军械/UC/Vista/酒吧/Pioneer | Tritium |
+| T4Z-T6B | DSSA Vermilion | Scheau Prou OI-Z d1-1 | Aquila's Halo | 43,968 | 全服务 | Tritium |
+
+> ⚠️ **使用注意**：DSSA 表为社区维护，完整 97 条见上方链接；表中 "Until" 日期有多条已过期（如 2023–2025），**可能已退役或搬迁**，出发前务必在游戏内/EDMC/Inara 核对航母是否仍在、服务是否在线、是否有停靠限制。玩家航母由私人运营，"捐赠"只是请求，不保证有货；STAR 氚价通常高于市场但可救急。**不要把本表当作实时导航数据**。
+
 ## 日志与景点
 
 - **Tourist Beacon**：全银河 700+ 处，多为纯文本日志。

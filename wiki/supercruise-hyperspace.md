@@ -97,7 +97,7 @@ MLF 是**每款船型的固定数值**，与实际船重无关，只影响从普
 
 - **工程师改造**：Increased Range 蓝图最多 +60% 以上最优质量（见 [[engineering-blueprints]]）；配合 FSD Booster 绝对加成（Guardian FSD Booster C5 +10.5 ly，见 [[guardian-technology]]）
 - **FSD Injection 合成**：单次跳跃 +25% / +50% / +100% 按合成品级（Premium 最好，见 [[materials]]）
-- **喷射锥助推（Jet Cone Boost）**：贴中子星极区喷流 +4×，白矮星 +1.25×；每次都会损伤 FSD 少量完整度，且**不能与 FSD Injection 叠加**。中子星航线（Neutron Highway）规划见 [[galaxy-map]] 与 [[exploration]]
+- **喷射锥助推（Jet Cone Boost）**：贴中子星极区喷流 +4×，白矮星 +1.5×（+50%）；每次都会损伤 FSD 少量完整度，白矮星因需贴近引力圈、射流有效距离短而风险与损伤更高，且**不能与 FSD Injection 叠加**。中子星航线（Neutron Highway）规划见 [[galaxy-map]] 与 [[exploration]]
 
 ## 超巡航拦截 (Interdiction)
 
