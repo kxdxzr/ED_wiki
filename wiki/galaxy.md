@@ -74,6 +74,25 @@ Bubble 内**确实存在**间距小于 **1 ly** 的星系对。用 EDSM 以 Sol 
 
 > 来源：EDSM `/api-v1/sphere-systems`（Sol 中心 50 ly、`showCoordinates=1`）与 Spansh `/api/systems/search` 逐对坐标核对，查询于 2026-11-29。
 
+### 文明区内的中子星星系
+
+Bubble（距 Sol **200 ly** 内）**有中子星**，但不多。用 Spansh `/api/systems/search` 按天体子类 `Neutron Star` 过滤、按距 Sol 距离升序排列（2026-11-29），得到以下 5 个：
+
+| 星系 | 距 Sol (ly) | 主星 | 中子星天体 | 人口 | 坐标 (x, y, z) |
+|------|-------------|------|------------|------|----------------|
+| **18 Camelopardalis** | 139.29 | F (White) | 18 Camelopardalis C | 0 | (-57.94, 31.97, -122.56) |
+| **Jackson's Lighthouse** | 174.01 | **中子星** | 本体即中子星 | 0 | (157, -27, -70) |
+| **Beta Sculptoris** | 174.05 | B (Blue-White) | Beta Sculptoris B | 14,182,335 | (4.88, -164.53, 56.56) |
+| **Rukbat** | 181.80 | B (Blue-White) | Rukbat B | 66,618,937 | (5.75, -73.06, 166.38) |
+| **Lalande 25224** | 195.65 | F (White) | PSR J2144-3933 | 66,020,343 | (22.28, 183.31, 64.66) |
+
+- **Jackson's Lighthouse** 是其中唯一以中子星为**主星**的星系，也是著名的中子星观光点；喷流锥超充操作见 [[galaxy-map]] 与 [[fsd-technology]]。
+- 人口为 Spansh 记录值；18 Camelopardalis 与 Jackson's Lighthouse 为 0。
+- 五者坐标已用 EDSM `/api-v1/system?showCoordinates=1` 独立核对，与 Spansh 一致。
+- 这是 Spansh 索引内距 Sol 200 ly 的全部命中，**可能不完整**；中子星在银河中约占 4%（社区样本统计，见 [[celestial-bodies]]），但文明区核心内已确认的只有这几处。第 6 近的 `c2 Centauri` 已在 214 ly、超出 Bubble 边界。
+
+> 来源：Spansh `/api/systems/search`（filter `bodies[].subtype = Neutron Star`，按 `distance` 升序）与 EDSM 坐标核对，查询于 2026-11-29。距离与人口均为第三方索引值，非实时游戏数据。
+
 ### 旧世界（Old Worlds）
 
 旧世界是 25 世纪初（约 2412–2422 年）最早殖民的一批星系，靠氢燃料生产起家，后来成为 **Galactic Cooperative（GalCop）** 的核心。GalCop 于 3174 年崩溃后，旧世界衰落，但为 3230 年**联盟**的崛起铺了路。

@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] bubble-neutron-systems | 入库文明区内中子星星系
+
+**操作类型**: 数据查证 + 入库（用户问“文明区的中子星星系有入库吗”）
+
+**修改文件**: `wiki/galaxy.md` — Bubble 节新增“**文明区内的中子星星系**”：Spansh `/api/systems/search` 以 `bodies[].subtype = Neutron Star` 过滤、按距 Sol 距离升序，列出 200 ly 内 5 个命中——18 Camelopardalis (139.29 ly)、**Jackson's Lighthouse (174.01 ly，唯一以中子星为主星)**、Beta Sculptoris (174.05)、Rukbat (181.80)、Lalande 25224 (195.65)；含主星、中子星天体名、人口与坐标。五者坐标经 EDSM `/api-v1/system?showCoordinates=1` 独立核对一致。注明索引可能不完整、非实时数据，第 6 近的 c2 Centauri 在 214 ly 已出 Bubble。
+
+**备注**: 此前 wiki 只有中子星机制与扫描收益，没有文明区内具体星系清单。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] srv-survey-vpn | 补充 SRV Survey 国内网络提示
 
 **操作类型**: 用户实测口径入库
