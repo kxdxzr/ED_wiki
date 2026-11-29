@@ -262,6 +262,20 @@ Uncontrolled → Expansion（扩展中）→ Contested（多方争夺）→ Expl
 - **打造经济引擎**: `economy-types.md` 中描述的经济强链弱链系统影响空间站市场产出——一个建造得当的殖民地可为 PP 盟友提供稳定的势力商品和补给
 - **高人口=更难撼动**: `population.md` 的公式同样影响 PP——人口越高的殖民地越难被敌方削弱
 
+## 社区深空殖民项目
+
+> 来源：[System Colonisation（Fandom ED Wiki 镜像，CC BY-SA）](https://elite.mistflux.co.uk/wiki/System_Colonisation)、[Project Galtea 官网](https://projectgaltea.org)、[Frontier 论坛项目帖](https://forums.frontier.co.uk/threads/project-galtea-long-distance-colonization-project.643888)、[Epic Games / Frontier 访谈](https://store.epicgames.com/news/2025-was-huge-for-elite-dangerous-here-s-what-2026-has-to-offer)、[Deep Space Syndicate](https://www.dpss.space/colonisation)。数据截至 3312-11（2026-11），均为**社区项目**，非 Frontier 官方内容；进度数字会随时间变化。
+
+| 项目 | 发起 / 参与 | 目标与进度 |
+|------|-------------|------------|
+| **Project Galtea**（Fandom 也写 Galatea） | GFJake 于 **3307-02-26**（2025-02-26，Trailblazers 上线当天）创立 | 建"第二个 Colonia"：目标距 Sol **24,481.15 ly**、Sgr A* 以东约 7,321.22 ly 的 **Arcadian Stream**。路线每约 **2,000 ly** 建补给点，分 Recon → Staging → Construction → Stabilisation → Expansion 五阶段。3312-05 突破 **10,000 ly**，3312-08 公路已从 Sol 延伸约 **14,000 ly**，峰值 **24 小时建 42 个前哨 / 推进 480 ly**；官网累计运输约 1.325 亿吨建材 |
+| **Grand Tiberian Highway / SagWay** | **Mercs of Mikunn / Dukes of Mikunn** 联合盟友、中队与 500+ 独立飞行员 | 从 bubble 修路到 **Sagittarius A\***。前身 Lagoon Nebula Highway（3308-03 启动，3308-10-18 到达 4,200 ly 外的礁湖星云），后扩展改名并分叉：一支经 Trifid / Omega / Eagle 星云向 Colonia，一支经 Cat's Paw / NGC 6357 向银心。SagWay 于 **3312-09** 穿过 Hollow Veil Nebula（有 Guardian 遗迹）并抵达 **Hen 2-333 许可锁区**，据称向银心完成约 **60%**。Dukes of Mikunn 于 3312-10-24 成为首个**人口破 1 万亿**的派系（1,003,825,444,053 / 7,665 星系），3312-11 控制 8,013 星系 |
+| **Sanguineous Rim Highway** | 社区协作 | 向 Seagull Nebula 延伸，3312-09 建补给枢纽，下一站 Rosetta Nebula；3312-09-24 时全银河殖民公路已超 **15,000 ly**（距 Sol） |
+| **Shoulder of Orion Expedition** | 3308-03 启动，**400+ 玩家**组织化推进 | 不到一个月殖民近 **250 个星系**，从 bubble 向 Horsehead Nebula 外延伸出一条细长有人链 |
+| **Deep Space Syndicate (DPSS)** | 玩家社区，设 Colonization Wing | 在 **Lupus Dark Region** 建"Gamma Lupi Bubble"，提供殖民培训、后勤与协调；自身 PMF 控制 bubble 与殖民区多数母星系 |
+
+> 官方访谈（2026-01）给出的总体规模：截至 3312-02-16 已有 **101,862 个殖民星系、307,014 个太空设施、175,973 个地表设施**；Trailblazers 上线数月内玩家新增约 **8 万个有人星系**（原本 bubble 约 2 万）。这些是全局统计，不是单个项目的成绩。
+
 ## 相关页面
 
 - [[economy-types]] — 港口的经济类型获取机制
