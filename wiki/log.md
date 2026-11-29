@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] bubble-alias | 补 Bubble 的中文别名“文明区”
+
+**操作类型**: 术语补充（用户口径）
+
+**修改文件**:
+- `wiki/galaxy.md` — Bubble 定义改为“**Core Systems**（通称 **The Bubble**，中文社区也叫**核心区 / 泡泡 / 文明区**）”。
+- `wiki/abbreviations.md` — 新增 **Bubble / 文明区** 条目：以 Sol 为中心半径约 200 ly 的人类核心聚居区，中文也叫核心区、泡泡、文明区；“出文明区”即离开该区域。
+
+**备注**: 按用户 2026-11-29 口径“bubble 也可以叫做文明区”；`bgs-manipulation.md` 中既有的“飞出文明区 1000 光年”表述与此一致。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] bubble-close-pairs | 文明区 <1 ly 星系对
 
 **操作类型**: 数据查证 + 入库（用户提问机器人答不出）

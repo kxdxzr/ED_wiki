@@ -169,6 +169,7 @@ date: 2026-11-11
 | BH | Black Hole | 黑洞 | [[celestial-bodies]] |
 | NSP | Notable Stellar Phenomena | 显著星体现象（可扫 Codex 的持久信号源） | [[celestial-bodies]]、[[signal-sources]] |
 | BEZ | Body Exclusion Zone | 天体禁区：超巡撞上会被强制退出并受损；Y 型褐矮星与白矮星最容易误判。 | [[celestial-bodies]]、[[supercruise-hyperspace]] |
+| Bubble / 文明区 | The Bubble / Core Systems | 以 Sol 为中心、半径约 200 ly 的人类核心聚居区；中文也叫**核心区、泡泡、文明区**，"出文明区"即离开该区域。 | [[galaxy]] |
 | Colonia | Colonia | **专有地名**，指距 Sol 约 22,000 ly 的第二人类聚居区（可指星系、星云或区域）；**不是**英文 colonization（殖民）的缩写或同义词。 | [[galaxy]]、[[lore]] |
 | TC | Terraforming Candidate | 地球化候选 | [[celestial-bodies]]、[[colonization]] |
 
