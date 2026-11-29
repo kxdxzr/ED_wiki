@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] deep-space-colonisation-projects | 入库社区深空殖民项目
+
+**操作类型**: 数据查证 + 入库（用户提及“有两个社区项目往深空殖民”）
+
+**修改文件**: `wiki/colonization.md` — 新增“**社区深空殖民项目**”节，按 Fandom「System Colonisation」镜像、Project Galtea 官网、Frontier 论坛与 Epic/Frontier 访谈整理：**Project Galtea**（目标距 Sol 24,481.15 ly 的 Arcadian Stream，每约 2,000 ly 补给点，3312-05 破 10,000 ly、3312-08 延伸约 14,000 ly）、**Grand Tiberian Highway / SagWay**（Mercs/Dukes of Mikunn 向 Sgr A*，前身 Lagoon Nebula Highway，3312-09 过 Hollow Veil 到 Hen 2-333，Dukes 人口破万亿）、Sanguineous Rim Highway、Shoulder of Orion Expedition、Deep Space Syndicate。附官方总体规模（3312-02: 101,862 殖民星系 / 307,014 太空设施 / 175,973 地表设施）。
+
+**备注**: 均为社区项目、非官方内容，进度数字会变化；来源与截至日期已在节内标注。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] colonia-bridge-all-ports | 入库 Colonia Bridge 全部站点
 
 **操作类型**: 数据查证 + 入库（用户要求“全部站点位”）
