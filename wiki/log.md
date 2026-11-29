@@ -5,21 +5,32 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] credit-kaelzen | 鸣谢 CMDR Kaelzen 并标注金币弹实测来源
+
+**操作类型**: 署名补录
+
+**修改文件**:
+- `wiki/engineering-experimental.md` — “金币弹”条把 3R / 补油细节署名 **CMDR Kaelzen**，日期 **2026-11-29**，明确为实测提供而非泛称“用户口径”。
+- `README.md`、`wiki/index.md` — 鸣谢名单加入 **CMDR Kaelzen**。
+- 本日志 `plasma-slug-premium` / `plasma-slug-premium-detail` 两条的口径来源同步改为 CMDR Kaelzen。
+
+**备注**: 按用户要求把上述内容的实测者署名，并把名字加入 README。
+
 ## [2026-11-29] plasma-slug-premium-detail | 细化“金币弹”3R 与补油口径
 
-**操作类型**: 用户口径修订
+**操作类型**: 实测口径修订（CMDR Kaelzen 提供）
 
-**修改文件**: `wiki/engineering-experimental.md` — 按用户进一步说明修正上一条：3R **只能维修，不能补弹药和油**（PA 版）；维持金币弹必须靠油勺补油；**油弹 RG 版可以用 3R 补油**；船上搭配其他武器时，其高级弹药需在 **Advanced Synthesis（高级合成）** 中逐项单独补充。
+**修改文件**: `wiki/engineering-experimental.md` — 按 CMDR Kaelzen 的进一步实测说明修正上一条：3R **只能维修，不能补弹药和油**（PA 版）；维持金币弹必须靠油勺补油；**油弹 RG 版可以用 3R 补油**；船上搭配其他武器时，其高级弹药需在 **Advanced Synthesis（高级合成）** 中逐项单独补充。
 
-**备注**: 用户原话“可以维修，不能补弹药和油，如果搭配其他武器需要在高级里面单独补充，油弹 RG 可以补油”。仍标注为用户口径、非官方、可能随版本变化。校验 `python audit/check_wiki.py` 为 0 errors。
+**备注**: CMDR Kaelzen 原话“可以维修，不能补弹药和油，如果搭配其他武器需要在高级里面单独补充，油弹 RG 可以补油”（2026-11-29 实测）。仍标注为非官方机制、可能随版本变化。校验 `python audit/check_wiki.py` 为 0 errors。
 
 ## [2026-11-29] plasma-slug-premium | 补充“金币弹”bug 的 PA/RG 差异
 
-**操作类型**: 用户口径入库
+**操作类型**: 实测口径入库（CMDR Kaelzen 提供）
 
-**修改文件**: `wiki/engineering-experimental.md` — Plasma Slug（油弹）节“高级弹药”条改写为“**高级弹药（‘金币弹’）bug**”：合成高级弹药 +30% 伤害，在始终只用油勺补油时不会重置；按用户实测口径 **PA 版必须油勺补油、停靠 3R 会重置，RG 版 3R 也可以**；拆下模块与（PA 版）跳出星系也会重置。明确标注非官方机制、可能随版本变化，Fandom 只确认“油勺补油不重置”，PA/RG 差异为用户口径。
+**修改文件**: `wiki/engineering-experimental.md` — Plasma Slug（油弹）节“高级弹药”条改写为“**高级弹药（‘金币弹’）bug**”：合成高级弹药 +30% 伤害，在始终只用油勺补油时不会重置；经 **CMDR Kaelzen** 2026-11-29 实测 **PA 版必须油勺补油、停靠 3R 会重置，RG 版 3R 也可以**；拆下模块与（PA 版）跳出星系也会重置。明确标注非官方机制、可能随版本变化，Fandom 只确认“油勺补油不重置”，PA/RG 差异由 CMDR Kaelzen 实测提供。
 
-**备注**: 由用户指出“油弹 PA 的金币弹必须用油勺加油不能 3R，RG 可以”而补。校验 `python audit/check_wiki.py` 为 0 errors。
+**备注**: 由 CMDR Kaelzen 指出“油弹 PA 的金币弹必须用油勺加油不能 3R，RG 可以”（2026-11-29 实测）而补。校验 `python audit/check_wiki.py` 为 0 errors。
 
 ## [2026-11-29] low-heat-silent | 修正热信号方向并补充低温/静默细节
 
