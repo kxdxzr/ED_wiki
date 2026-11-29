@@ -49,6 +49,31 @@ Sgr A\* 是探索者的“成年礼”：3300 年 12 月 1 日由 CMDR Zulu Rome
 
 Bubble 之外的人类聚居点很少，主要是星云中的几十个孤立小行星基地，以及两个大型飞地：**Colonia** 和 **Pleiades**。
 
+### 文明区内的近距离星系对
+
+Bubble 内**确实存在**间距小于 **1 ly** 的星系对。用 EDSM 以 Sol 为中心、半径 50 ly 的球查询取坐标并计算最近邻（2026-11-29），再用 Spansh 逐对核对坐标，得到以下例子：
+
+| 星系 A | 星系 B | 直线距离 (ly) | Spansh 核对 |
+|--------|--------|---------------|-------------|
+| Benoit | Zeta Doradus | **0.0884** | ✅ |
+| IL Aquarii | Ross 780 | 0.2296 | ✅ |
+| 26 Draconis | LFT 1361 | 0.3278 | — |
+| FK Aquarii | GL 867 B | 0.3617 | — |
+| Luyten 143-23 | Luyten 145-141 | 0.4050 | ✅ |
+| Wolf 635 | Wolf 636 | 0.4646 | ✅ |
+| Core Sys Sector VD-T a3-0 | Core Sys Sector VD-T a3-1 | 0.6019 | — |
+| Corbin | LFT 6 | 0.6219 | — |
+| LFT 424 | V538 Aurigae | 0.6600 | — |
+| Anlave | Lorana | 0.7030 | ✅ |
+| Eta Leporis | Tascheter Sector GW-W c1-19 | 0.7591 | — |
+| QY Aurigae | Ross 986 | 0.7667 | — |
+
+最小的一对是 **Benoit ↔ Zeta Doradus，约 0.088 ly**。
+
+> ⚠️ EDSM 球查询中少数星系返回 `(0,0,0)` 坐标、与 Sol 重合（如 `Byae Phlue BW-T d4-2`、`Somewhere Else`），这是**坐标缺失/未确认**造成的假象，不是真的 0 ly——Spansh 核对显示前者实际距 Sol 约 29,474 ly，后者查无坐标。分析时必须剔除这类记录。距离按星系坐标的直线距离计算，**不是跃迁距离或飞行时间**，也不代表两者一定可直接互跳。
+
+> 来源：EDSM `/api-v1/sphere-systems`（Sol 中心 50 ly、`showCoordinates=1`）与 Spansh `/api/systems/search` 逐对坐标核对，查询于 2026-11-29。
+
 ### 旧世界（Old Worlds）
 
 旧世界是 25 世纪初（约 2412–2422 年）最早殖民的一批星系，靠氢燃料生产起家，后来成为 **Galactic Cooperative（GalCop）** 的核心。GalCop 于 3174 年崩溃后，旧世界衰落，但为 3230 年**联盟**的崛起铺了路。
