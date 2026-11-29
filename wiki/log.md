@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] kae-agrees | Kaelzen 亦同意跳出星系说法
+
+**操作类型**: 署名更新
+
+**修改文件**: `wiki/engineering-experimental.md`、`wiki/log.md` — “RG 与 PA 都可以跳出星系”一项由“提问用户自己的回忆、非 CMDR Kaelzen 实测”更新为**提问用户提出、CMDR Kaelzen 亦表示同意**；两人一致，但仍非严格实测，保留“待更多核对”注记。
+
+**备注**: 用户称“kae 也同意了”。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] recollection-attribution | 澄清跳出星系一项的归属
 
 **操作类型**: 署名更正
@@ -20,7 +28,7 @@ type: log
 **修改文件**: `wiki/engineering-experimental.md` — “金币弹”条按 CMDR Kaelzen 最新口径重写：
 - **金币弹泛指所有高级弹药**（premium ammo），并非油弹专属；只有油弹 PA / RG 能靠油勺“无限续杯”。
 - 其他武器与消耗品（含 **Chaff / Heat Sink / Shield Cell Bank** 弹药）的高级弹药要在站点 **Advanced Maintenance（高级维护）** 里补充，**不是 Synthesis（合成）**——此前误写为“高级合成”，已更正。
-- 跳出星系：早期社区报告称 PA 版会重置；**提问用户回忆 RG 与 PA 都可以跳出星系**（用户明确指出这是他自己的回忆，**不是 CMDR Kaelzen 的实测**，标注待进一步确认）。
+- 跳出星系：早期社区报告称 PA 版会重置；**提问用户回忆 RG 与 PA 都可以跳出星系，CMDR Kaelzen 亦表示同意**（两人一致，仍待更多核对）。
 - 前两条日志（`plasma-slug-premium-detail`、`premium-ammo-not-slug-only`）中的旧表述已加更正指向。
 
 **备注**: CMDR Kaelzen 2026-11-29 口径。校验 `python audit/check_wiki.py` 为 0 errors。
