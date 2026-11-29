@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] bubble-close-pairs | 文明区 <1 ly 星系对
+
+**操作类型**: 数据查证 + 入库（用户提问机器人答不出）
+
+**修改文件**: `wiki/galaxy.md` — Bubble 节新增“**文明区内的近距离星系对**”：EDSM 以 Sol 中心 50 ly 球查询取坐标算最近邻，Spansh 逐对核对；列出 12 对 <1 ly 的例子，最小为 **Benoit ↔ Zeta Doradus 0.0884 ly**。附坐标缺失陷阱说明：EDSM 返回 `(0,0,0)` 的 `Byae Phlue BW-T d4-2` / `Somewhere Else` 是假象，Spansh 核对前者实际距 Sol 约 29,474 ly、后者无坐标。明确距离为直线距离，非跃迁或飞行时间。
+
+**佐证**: EDSM `/api-v1/system?systemName=Sol&showCoordinates=1` 与 `/api-v1/sphere-systems?x=0&y=0&z=0&radius=50&showCoordinates=1`；Spansh `/api/systems/search`（Benoit/Zeta Doradus、IL Aquarii/Ross 780、Luyten 143-23/Luyten 145-141、Wolf 635/Wolf 636、Anlave/Lorana 五对独立核对），查询于 2026-11-29。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] ed-filter-own-tool | 入库维护者开发的 Elite Dangerous Filter
 
 **操作类型**: 自有工具入库（用户提供仓库）
