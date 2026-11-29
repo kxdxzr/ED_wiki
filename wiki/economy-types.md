@@ -119,7 +119,7 @@ type: entity
 
 ### 复合经济类型的商品影响（附录 D 摘要）
 
-来源：[[source-ed-colonization-guide]] 附录 D。由两种经济组成的复合经济会按**建筑位于轨道 / 地面 / 两者**分别改变商品的本地供货增强、本地需求增强与本地产品消耗；手册按每一对经济（如农业+提取）各给出一张完整表，**逐商品细表见 `raw/精英：危险殖民手册V1.0.md` 附录 D**，此处只记读法：
+来源：[[source-ed-colonization-guide]] 附录 D。由两种经济组成的复合经济会按**建筑位于轨道 / 地面 / 两者**分别改变商品的本地供货增强、本地需求增强与本地产品消耗；手册按每一对经济（如农业+提取）各给出一张完整表，**逐商品细表见手册原稿附录 D（链接见来源页；译本全文已从 `raw/` 移除）**，此处只记读法：
 
 - 轨道与地面建筑的影响不同：同一复合经济下，某些商品只由轨道设施加强供货/需求，另一些只由地面设施加强（例：农业+提取的轨道侧加强 Power Generators / Water Purifiers / Basic Medicines / Combat Stabilisers 需求，地面侧加强 Surface Stabilisers / Evacuation Shelter / Survival Equipment / Structural Regulators 需求并增强 Water 供货）。
 - "消耗的本地产品"列表示该经济会消耗哪些本地产出（例：农业+提取消耗 Beer / Liquor / Wine / Animal Meat / Coffee / Fish / Food Cartridges / Fruit and Vegetables / Grain / Tea / Biowaste，轨道侧额外消耗 Water）。

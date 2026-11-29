@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] colonization-guide-raw-removal | 移除殖民手册 raw 全文
+
+**操作类型**: 版权风险控制（用户要求）
+
+**修改文件**:
+- `raw/精英：危险殖民手册V1.0.md` — 2226 行 / 约 13.7 万字符的中文译本全文删除，改为**存根**：原稿作者 CMDR Mechan 与论坛原稿链接、译者 CMDR Carol Kerman 与 Inara 链接、版本 2.3.0、权利状态（原稿/译文未声明开放再分发许可）、已入库位置索引表、历史说明。
+- `raw/README.md` — 该条目标注"全文已移除"，并说明旧全文可能仍在 git 历史中。
+- `wiki/colonization.md`、`wiki/colonization-planning.md`、`wiki/economy-types.md`、`wiki/source-ed-colonization-guide.md` — 原"详见 raw 全表"的引用改为指向手册原稿链接与来源页。
+- `wiki/data-freshness.md` — 来源页描述由"原始快照"改为"摘要与来源链接"。
+- `CLAUDE.md` — 目录说明中殖民手册与 Steam 指南条目更新为"全文已移除"状态。
+
+**备注**: 手册的**事实性机制与数值已全部回写进 wiki 实体页**（宣称/搭桥/CP/港口服务/经济与强弱链/星系统计/人口/得分/运输/案例研究与附录 A、C、D），删除 raw 全文不造成知识库内容损失。**旧全文仍存在于 git 历史中**；本次不 rewrite history，历史日志中的引用为历史记录保持原样。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] gec-ingest | 入库 GEC（银河探索目录）
 
 **操作类型**: 数据查证 + 入库（用户要求）

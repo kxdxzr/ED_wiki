@@ -47,7 +47,7 @@ url: "https://forums.frontier.co.uk/threads/colonization-mega-guide-v1-0b-releas
 - 附录A: 高级策略（翻转经济顺序、刷T3建筑点、港口嵌套、庇护港口、倾倒科技值、先T3后T2）→ [[colonization-planning#五、高级策略]]
 - 附录B: 链接与资源
 - 附录C: 按设施的详细星系得分 → 已入库 [[colonization#星系得分与每周CR奖励]]
-- 附录D: 复合经济类型的详细商品影响 → 摘要入库 [[economy-types#复合经济类型的商品影响（附录 D 摘要）]]，逐商品全表见 `raw/精英：危险殖民手册V1.0.md`
+- 附录D: 复合经济类型的详细商品影响 → 摘要入库 [[economy-types#复合经济类型的商品影响（附录 D 摘要）]]，逐商品全表见原稿（链接见本页「来源信息」；译本全文已从 `raw/` 移除）
 - 附录E: 空间站内饰例图
 
 ## 关键数据点
