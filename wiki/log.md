@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] slug-notes-on-weapons | 油弹特性并入 RG / PA 武器条目
+
+**操作类型**: 结构整理（用户建议）
+
+**修改文件**: `wiki/modules-weapons.md` — 在 **Rail Gun** 与 **Plasma Accelerator** 两节的属性表后各加一条“油弹（Plasma Slug）”注记：单发油耗 0.022 t、伤害 −10%、RG 版另有 −40% 热负荷；**RG 停靠 3R 可补油、PA 停靠 3R 只能维修不能补弹和油**（CMDR Kaelzen 2026-11-29 实测）；跳出星系由提问用户与 CMDR Kaelzen 一致认为可行（待核对）。原“精准与能量”节的 Plasma Slug 条目改为指向两把武器节与完整机制页。完整“金币弹”说明仍在 [[engineering-experimental]]。
+
+**备注**: 按用户“RG 和 PA 油弹的这个特性也许可以和这俩个武器的信息写一起”的建议。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] kae-agrees | Kaelzen 亦同意跳出星系说法
 
 **操作类型**: 署名更新
