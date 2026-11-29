@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] premium-ammo-not-slug-only | 澄清金币弹并非油弹专属
+
+**操作类型**: 用户口径修订（CMDR Kaelzen）
+
+**修改文件**: `wiki/engineering-experimental.md` — “金币弹”条改为：通过 **Advanced Synthesis（高级合成）** 制作的 +30% 伤害弹药**并非油弹专属，常规弹药武器同样可用高级合成补充**；“油勺补油不重置”是 Plasma Slug（油弹）特有的表现；PA/RG 的 3R 差异只针对**油弹版**；船上搭配的其他武器（含常规弹药武器）需在高级合成里逐项单独补充。
+
+**备注**: 按 CMDR Kaelzen 补充“并非油弹专属，常规弹药也可以用的”。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] credit-kaelzen | 鸣谢 CMDR Kaelzen 并标注金币弹实测来源
 
 **操作类型**: 署名补录
