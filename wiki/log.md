@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] tools-all-expand | 补全所有工具的功能描述
+
+**操作类型**: 工具描述补全（用户要求“其他工具看你也是”）
+
+**修改文件**: `wiki/tools-and-resources.md`（由 192 行扩至 310 行）。除 SRV Survey 外，把各节一行式工具条目改为“简短表格行 + 功能详解小节”，按各项目官方 README / 官网补全：
+
+- **探索**：Elite Observatory / BioInsights（Explorer、Botanist、物种与花色预测）、EDEB（路线/天体/生物预测/语音/双屏）、**EDDiscovery 核心代码 2026-11-26 转私有**（GitHub 仅剩公开部分）、EDSM（约 1.005 亿星系 / 4.8 亿天体、API、坐标确认机制）、EDISON（HUD 箭头+语音、CSV waypoint、2019 后基本停更）
+- **语音/AI**：EDCoPilot（40+ 面板、书签自动航线、地点查询、Spansh 路由、遥测说明）、COVAS:NEXT（function calling 实际操控、Whisper/LLM/视觉、约 $0.10/小时）、VoiceAttack（宏引擎、试用限 20 命令）、HCS Voice Packs（Frontier 官方授权、Singularity Plus 与订阅）、EDDI（播报/人格脚本、材料/货舱/任务监控、EDDN 上报）
+- **工程材料**：EDOMH（Journal+API、工程指南、配装模拟、AR overlay、**源码 MIT 但二进制 EULA**）、EDEngineer（置顶 overlay、蓝图进度、**2025-07-04 归档**）
+- **战斗/HUD/轻型**：OD Elite Tracker（.NET 9、殖民路线规划）、EDTools PvE（叠任务筛选）、INTRA（Shop/Arena 分析）、EDHM UI、Touch Portal（ED 插件需 Pro）、ICARUS（早期访问）、EDDLite、TCE Mk.II（HUD 叠加、TCE-Relay 注意事项）、EliteMining（80,000+ 热点、卖货比价、VoiceAttack 自动化）
+- **BGS/殖民/社区**：EliteBGS（**v4 API 已移除**）、Colonia Census、BGS-Tally、Raven Colonial（Spansh 导入、施工跟踪、公开 API、科技值为估算）、DaftMav 表格、Hybrid Market Planner、SCCN、Operation Ida、Fuel Rats、Hull Seals、AXI、EDCodex、EDAstro
+
+**备注**: 4 组并行只读调研，来源均为各项目官网 / GitHub README / 帮助页；重要时效性发现（EDDiscovery 转私有、EDEngineer 归档、EliteBGS v4 移除、EDISON 停更）已写入。`python audit/check_wiki.py` 为 0 errors（修正了两处三列表格被误写成两列的问题）。
+
 ## [2026-11-29] srv-survey-expand | 补全 SRV Survey 功能描述
 
 **操作类型**: 工具描述补全（用户反馈过于简略）
