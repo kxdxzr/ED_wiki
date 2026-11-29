@@ -165,6 +165,85 @@ Beyond 3.3 起探索工具统一在**分析模式**（Analysis Mode）下工作�
 
 > ⚠️ **使用注意**：DSSA 表为社区维护，完整 97 条见上方链接；表中 "Until" 日期有多条已过期（如 2023–2025），**可能已退役或搬迁**，出发前务必在游戏内/EDMC/Inara 核对航母是否仍在、服务是否在线、是否有停靠限制。玩家航母由私人运营，"捐赠"只是请求，不保证有货；STAR 氚价通常高于市场但可救急。**不要把本表当作实时导航数据**。
 
+### Colonia Bridge 全部站点
+
+> 来源：[Colonia Connection Highway（Fandom ED Wiki 镜像，CC BY-SA）](https://elite.mistflux.co.uk/wiki/Colonia_Connection_Highway)，页面最后编辑 2026-01-20；阶段与数量另见官方 Galnet（[第一期 30 艘](https://www.elitedangerous.com/en-US/news/galnet/twin-initiatives-for-colonia-bridge-project)、[第二期再 26 艘](https://www.elitedangerous.com/en-US/news/galnet/colonia-bridge-project-extended-to-3308)、[第三期 6 座 Ocellus 星港](https://www.elitedangerous.com/news/galnet/additional-services-planned-for-colonia-bridge)）。
+
+**Colonia Bridge** 是 Brewer Corporation 与 Colonia Council 于 3307-10-07 启动的补给链工程：第一期 30 艘固定巨船（3307-10-28）、第二期再 26 艘（3307-11-25），共 **56 艘 CB 巨船**，每 400–500 ly 一站；第三期（3308-01-06～28）在关键位置建成 **6 座 Ocellus 星港**；第四期（3308-02-10～03-10）补齐服务。截至 3308-01-27，整条 Colonia Connection Highway 有 **65 个有人星系、82 个港口**，从 Alcor 延伸到 Colonia。
+
+**56 艘 Colonia Bridge 巨船**（距 Sol / 距 Colonia 为 Fandom 表中记录的直线距离，单位 ly）：
+
+| 编号 / 名称 | 星系 | 阶段 | 距 Sol | 距 Colonia |
+|-------------|------|------|--------|------------|
+| CB-1 Argon's Reach | Col 359 Sector UM-T c4-6 | 第1期 | 335 | 21,705 |
+| CB-2 Memories of Oresrati | Snake Sector OD-S b4-2 | 第1期 | 610 | 21,441 |
+| CB-3 Geo Chandler Memorial | IC 1287 Sector RO-Q b5-1 | 第1期 | 1,007 | 20,997 |
+| CB-4 Danieros Serenity | Pru Euq WO-D b53-8 | 第1期 | 1,387 | 20,665 |
+| CB-5 Ultzer-Noromia | Bleae Thua KY-L c7-12 | 第1期 | 1,849 | 20,294 |
+| CB-6 Carbis Bay | Blu Thua AI-A c14-10 | 第1期 | 2,105 | 20,112 |
+| CB-7 Endless Flight | Bleae Thua WD-M b49-1 | 第1期 | 2,563 | 19,676 |
+| CB-8 Tamandua | Smojue PZ-R c4-5 | 第1期 | 3,003 | 19,282 |
+| CB-9 Monolith | Smojue IY-Q b32-1 | 第1期 | 3,488 | 18,825 |
+| CB-10 EVERGREEN | Droju OH-T a99-0 | 第1期 | 3,851 | 18,467 |
+| CB-11 Junoo's Leap | NGC 6530 Sector ZE-X b2-0 | 第1期 | 4,215 | 18,115 |
+| CB-12 The Plutonium Pearl | Lagoon Sector NI-S b4-10 | 第1期 | — | — |
+| CB-13 The Pit Stop | Bleia Dryiae HK-Y c17-9 | 第1期 | 4,875 | 17,472 |
+| CB-14 Ashwin's Delight | Trifid Sector GW-W d1-220 | 第1期 | 5,221 | 17,148 |
+| CB-15 Sevastopol | Bleia Dryiae EE-E d13-178 | 第1期 | 5,336 | 16,905 |
+| CB-16 Colonia Bridge | Omega Sector VE-Q b5-15 | 第1期 | 5,513 | 16,612 |
+| CB-17 Tsumago | Gria Drye IR-F a38-10 | 第1期 | 5,960 | 16,171 |
+| CB-18 RBNF Orbital | Byeia Eurk OC-I b37-13 | 第1期 | 6,389 | 15,744 |
+| CB-19 Kastilione's Vault | Byeia Eurk IE-L b49-4 | 第1期 | 6,686 | 15,447 |
+| CB-20 Colonia Bridge | Eagle Sector IR-W d1-117 | 第1期 | 7,018 | 15,113 |
+| CB-21 Ragnar's Rest | Plaa Aescs QD-T c3-28 | 第1期 | 7,249 | 14,808 |
+| CB-22 Colonia Bridge | Lysoosms YS-U d2-61 | 第1期 | 7,467 | 14,555 |
+| CB-23 Colonia Bridge | Rohini | 第1期 | 7,692 | 14,315 |
+| CB-24 Colonia Bridge | Nyeajaae SC-B b33-7 | 第1期 | 8,139 | 13,864 |
+| CB-25 Colonia Bridge | Nyeajaae NB-Q b52-14 | 第1期 | 8,607 | 13,397 |
+| CB-26 Passarola | Flyiedge VN-W c4-51 | 第2期 | 9,028 | 12,976 |
+| CB-27 Stargazer's Legacy | Flyiedge KP-K b27-6 | 第2期 | 9,475 | 12,528 |
+| CB-28 Red Panda Rest Stop | Flyiedge JE-Z b46-9 | 第2期 | 9,954 | 12,049 |
+| CB-29 P.T.N. Profit's Prophet | Skaude DR-A c2-1 | 第2期 | 10,377 | 11,627 |
+| CB-30 Ironstar Varangia | Skaude ZK-X e1-203 | 第2期 | 10,825 | 11,185 |
+| CB-31 Leaping Frog | Skaudai GM-S b35-5 | 第2期 | 11,245 | 10,770 |
+| CB-32 Song of Deimos | Skaudai AO-V b47-0 | 第2期 | 11,522 | 10,493 |
+| CB-33 Jewel of Pirigen | Skaudai CH-B d14-34 | 第2期 | 11,797 | 10,220 |
+| CB-34 Hotel Canonnia | Prua Phoe MI-B b17-5 | 第2期 | 12,216 | 9,799 |
+| CB-35 Amanogawa Tenjin | Prua Phoe VF-M d8-1046 | 第2期 | 12,633 | 9,386 |
+| CB-36 Reaper's Respite | Prua Phoe PI-I b55-3 | 第2期 | 13,098 | 8,916 |
+| CB-37 Mami Wata | Clooku VJ-E b16-27 | 第2期 | 13,568 | 8,443 |
+| CB-38 Senner's Triumphal Rush | Clooku AA-Q b37-41 | 第2期 | 14,035 | 7,973 |
+| CB-39 Dumont's Demoiselle | Clooku QA-E c28-713 | 第2期 | 14,454 | 7,561 |
+| CB-40 MANLALAKBAY | Stuelou UT-E b17-51 | 第2期 | 14,920 | 7,100 |
+| CB-41 S. Daskalova | Stuelou VV-X c17-395 | 第2期 | 15,306 | 6,718 |
+| CB-42 Colonia's Endeavour | Gandharvi | 第2期 | — | — |
+| CB-43 PBO Headquarters | Blua Eaec RD-Z d1-1228 | 第2期 | 16,070 | 5,962 |
+| CB-44 Entire Prize | Blua Eaec WW-E c14-1293 | 第2期 | 16,455 | 5,579 |
+| CB-45 Inter Mundos | Blua Eaec US-Z b46-4 | 第2期 | 16,896 | 5,132 |
+| CB-46 Viride Umbrella | Boelts ZN-Y b5-69 | 第2期 | 17,348 | 4,677 |
+| CB-47 Manatee Lounge | Boelts UB-P b24-98 | 第2期 | 17,788 | 4,238 |
+| CB-48 The Butinière | Boelts YK-P c21-5 | 第2期 | 18,224 | 3,798 |
+| CB-49 Lajeado | Eoch Flyuae PL-D c138 | 第2期 | 18,687 | 3,324 |
+| CB-50 The Green Star | Eoch Flyuae ZU-Y b17-16 | 第2期 | 19,100 | 2,907 |
+| CB-51 Constellation | Kashyapa | 第2期 | 19,470 | 2,532 |
+| CB-52 Nikita Orbital | Eoch Flyuae QK-E d12-2118 | 第1期 | 19,923 | 2,081 |
+| CB-53 Aburaya | Dryio Flyuae KV-P b8-112 | 第1期 | 20,370 | 1,637 |
+| CB-54 Hussars Inn | Dryooe Flyou NQ-G b27-103 | 第1期 | 20,821 | 1,193 |
+| CB-55 V.I.T.R.I.O.L | Dryooe Flyou WB-T b47-10 | 第1期 | 21,306 | 704 |
+| CB-56 Colonia Bridge | Eol Prou GE-A c1-291 | 第1期 | 21,659 | 343 |
+
+**6 座 Colonia Bridge Ocellus 星港**（均建在同一星系的 CB 巨船旁，距离沿用该星系记录）：
+
+| 星港 | 星系 | 同星系巨船 | 距 Sol | 距 Colonia |
+|------|------|------------|--------|------------|
+| Zerreiss Station | Pru Euq WO-D b53-8 | CB-4 Danieros Serenity | 1,387 | 20,665 |
+| Helgrind Gateway | NGC 6530 Sector ZE-X b2-0 | CB-11 Junoo's Leap | 4,215 | 18,115 |
+| Vladmir McDoogle's Triumph | Flyiedge VN-W c4-51 | CB-26 Passarola | 9,028 | 12,976 |
+| Canonn Complex | Prua Phoe MI-B b17-5 | CB-34 Hotel Canonnia | 12,216 | 9,799 |
+| Promium Relay | Blua Eaec WW-E c14-1293 | CB-44 Entire Prize | 16,455 | 5,579 |
+| Venatores Hub | Eoch Flyuae QK-E d12-2118 | CB-52 Nikita Orbital | 19,923 | 2,081 |
+
+> **注意**：原表 `CB-12 The Plutonium Pearl` 与 `CB-42 Colonia's Endeavour` 未给出距离，记“—”。表中还混有非 Bridge 的顺路站点（Mammon Monitoring Facility、Hillary Depot、Eagle Sector Secure Facility、Caravanserai 等 Colonia Connection / Blue Star Line / Detention Centre / Asteroid Base），它们不属于 56+6 的 Colonia Bridge 工程。距离为社区记录，不保证随版本更新。
 ## 日志与景点
 
 - **Tourist Beacon**：全银河 700+ 处，多为纯文本日志。

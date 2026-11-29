@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] colonia-bridge-all-ports | 入库 Colonia Bridge 全部站点
+
+**操作类型**: 数据查证 + 入库（用户要求“全部站点位”）
+
+**修改文件**: `wiki/exploration.md` — 补给节新增“**Colonia Bridge 全部站点**”：按 Fandom ED Wiki「Colonia Connection Highway」镜像（页面最后编辑 2026-01-20，CC BY-SA）解析完整表格，列出 **56 艘 CB 巨船**（编号/名称、星系、阶段、距 Sol、距 Colonia）与 **6 座 Ocellus 星港**（星港、星系、同星系巨船、距离）。工程背景：3307-10-07 启动，第一期 30 艘、第二期 26 艘、第三期 6 座星港、第四期补服务；3308-01-27 时整条 highway 有 65 个有人星系 / 82 个港口。注明 CB-12、CB-42 原表无距离、非 Bridge 顺路站点不计入、距离为社区记录。
+
+**佐证**: [Colonia Connection Highway 镜像](https://elite.mistflux.co.uk/wiki/Colonia_Connection_Highway) + 官方 Galnet 三期公告（Twin Initiatives / Project Extended / Additional Services Planned）。解析由脚本从表格 83 行提取，56 艘巨船全部编号对齐。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] dssa-star-carriers | 入库 DSSA / STAR 深空补给航母
 
 **操作类型**: 数据查证 + 入库（用户选择此清单优先）
