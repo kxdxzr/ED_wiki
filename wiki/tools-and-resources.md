@@ -312,7 +312,8 @@ type: entity
 > 来源：[EDCodex](https://edcodex.info/) / [EDAstro API 说明](https://edastro.com/api-details.html) / [数据来源说明](https://edastro.com/datasources.html)。
 
 - **EDCodex**：社区维护的第三方工具、论坛帖、视频与社区站/维基"完整列表"，支持搜索与多个 RSS（登录后可个性化），提供公开 API；附带 Elite Dangerous 时间线、飞船与资料片索引、签名生成器；注册用户可提交条目、收藏与管理，作者可认领条目。**注意**：社区维护，条目可能过时（站点有状态标记）。
-- **EDAstro**：交互式银河图与星区查看器、地图/图表库、Galactic Records、旅行史视频生成器、探索提示与飞船模板、舰船命名生成器；约 **2.08 亿星系**社区数据库，有公开 API，支持 EDMC / EDDiscovery / EDDN 上传；GEC 社区测绘项目。**注意**：依赖玩家上报，站点明示数据"可能不完全准确"，非 Frontier 官方。
+- **EDAstro**：交互式银河图与星区查看器、地图/图表库、Galactic Records、旅行史视频生成器、探索提示与飞船模板、舰船命名生成器；约 **2.08 亿星系**社区数据库，有公开 API，支持 EDMC / EDDiscovery / EDDN 上传；同时托管下述 GEC 社区 POI 目录。**注意**：依赖玩家上报，站点明示数据"可能不完全准确"，非 Frontier 官方。
+- **GEC（Galactic Exploration Catalog，银河探索目录）**：托管在 EDAstro 的社区 **POI（兴趣点）** 共享系统，玩家投稿有趣、美丽、稀有或异常的**永久性**地标（临时/会消失的现场不予收录），按类别（Community、Deep Space Outpost、Green Gas Giants、Nebulae、Notable Stellar Phenomena、Planetary Features、Sights and Scenery、Stellar Features、Tourist Beacons 等）与银河区域浏览；有管理员审批、探索者 **1–5 星评分**与员工精选、`Report POI` 报错机制，提交时若该星系在 EDSM 有 GMP 条目会自动关联。公开 API：`/gec/json/all`、`/combined`（GEC+GMP）、`/rare`、`/single/{ID}`、`/nearest/{x}/{y}/{z}`、`/categories`、`/stats`，采用 EDSM 的 GMP-JSON 格式；EDMC / EDDiscovery 支持上传数据。投稿要求：英文、附截图、地表坐标、不得重复或过度投稿、避免商业名/流行文化/在世人物命名。**内容许可 CC BY-NC-SA 3.0**（与本库 CC BY-NC-SA 4.0 同系列兼容，但引用具体条目文字仍须保留原署名并以相同方式共享），非 Frontier 官方。主页 https://edastro.com/gec ；规则 https://edastro.com/gec/rules ；API 说明 https://edastro.com/gec/APIinfo 。
 ## 相关页面
 
 - [[new-player-guide]] — 新手入门（含基本工具推荐）
