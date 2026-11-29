@@ -51,7 +51,7 @@ date: 2026-11-11
 | Open / PG / Solo | Open / Private Group / Solo | 三种游戏模式：开放、私密组、单机；BGS 社区规范以所在团体规则为准。 | [[new-player-guide]]、[[pvp]] |
 | NEWP | New Pilots Initiative | 新手玩家组织，带新人入门与 BGS。 | [[player-groups]]、[[new-player-guide]] |
 | PTN | Pilots Trade Network | 玩家贸易/承包组织，订单主要在其 Discord 发布。 | [[tools-and-resources]]、[[trade-optimization]] |
-| FCOC | Fleet Carrier Owners Club | 舰队航母服务与承包社区；另有免费航母班车（Bubble ↔ Colonia 等）。 | [[tools-and-resources]]、[[fleet-carriers]] |
+| FCOC | Fleet Carrier Owners Club | 舰队航母玩家社区，包含免费航母班车（Bubble ↔ Colonia 等）及航母服务、承包交流；Discord：https://discord.gg/fcoc；Reddit：https://www.reddit.com/r/FCOC/。 | [[tools-and-resources]]、[[fleet-carriers]] |
 | GCI | Galactic Combat Initiative | PvP 赛事与知识分享社区。 | [[tools-and-resources]]、[[pvp]] |
 | PMF | Player Minor Faction | 玩家小派系（玩家申请创建的 NPC 派系）。 | [[factions]]、[[bgs]] |
 | MF | Minor Faction | 小派系，星系内除超级势力外的本地派系。 | [[factions]] |
@@ -1168,7 +1168,7 @@ date: 2026-11-11
 
 | 中文     | 英文                             | 中文释义                                                                     | 英文释义                                                                                                                                       |
 | -------- | -------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Inara    | INARA                            | 最全面的精英危险社区数据库——派系追踪、市场数据、指挥官档案、工程材料清单     | The most comprehensive Elite Dangerous community database — faction tracking, market data, commander profiles, engineering material checklists |
+| Inara    | INARA                            | 精英危险社区数据库——派系追踪、市场数据、指挥官档案、工程材料清单；网址：https://inara.cz/elite/ | Elite Dangerous community database — faction tracking, market data, commander profiles, engineering material checklists |
 | EDSM     | Elite Dangerous Star Map         | 社区驱动的银河地图——记录探索数据、星系信息和舰队追踪                         | Community-driven galaxy map — exploration data logging, system info, and fleet tracking                                                        |
 | EDMC     | Elite Dangerous Market Connector | 后台工具——将游戏数据上传至Inara/EDSM使社区数据库保持更新                     | Background tool — uploads game data to Inara/EDSM to keep community databases current                                                          |
 | Spansh   | Spansh                           | 多工具网站——中子星路线规划、财富之路、掠夺品定位器等                         | Multi-tool website — Neutron Router, Road to Riches, Loot Finder, Nearest and other tools                                                                     |
