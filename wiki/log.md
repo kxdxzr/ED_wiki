@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-11-29] low-heat-silent | 修正热信号方向并补充低温/静默细节
+
+**操作类型**: 错误修正 + 概念补充（用户问“低温和静默呢”）
+
+**修改文件**: `wiki/ship-operations.md` “热信号与走私/战斗应用”节：
+- **修正方向性错误**：原文“高热量时 NPC/玩家更难通过传感器锁定你”写反了——**高热量会让传感器在更远距离发现你、热追踪武器更易锁定**，压低热信号才是隐蔽手段（来源：[Fandom Silent Running](https://elite-dangerous.fandom.com/wiki/Silent_Running)）。
+- 静默飞行补全：散热口关闭、热信号骤降、护盾立即关闭且不回充、内部温度上升须配散热片。
+- 低温/冷船思路：低排放发电厂（Low Emissions G5 热效率 −65%、质量 +20%、发电容量 −15%）、少用高热武器、关停无用模块；用途（走私/AX/PvP）与反制（Emissive Munitions）。
+- 修正“Heat Sink + Silent Running 数秒内完全消失在雷达上”为“大幅降低被扫描概率，但非完全消失”。
+- AX Cold Orbit <20% 保留并指向 [[anti-xeno]]。
+
+**备注**: 与新增的“船体温度（热量）机制”节互补。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] hull-temperature | 补充船体温度（热量）机制
 
 **操作类型**: 概念补充（用户问“船体温度相关信息有么”）
