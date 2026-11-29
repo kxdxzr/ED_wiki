@@ -125,6 +125,8 @@ type: entity
 | Rail Gun | 固定 | 2 | B | 412,800 | 4.0 | 1.63 | 5.11 | 50.04 | 41.53 | 100 | 3,000 | 1 | 80 | 1.0 |
 | Imperial Hammer Rail Gun | 固定 | 2 | B | 619,200 | 4.0 | 1.63 | 2.00 | 61.36 | 15.00 | 100 | 3,000 | 3 | 240 | 1.2 |
 
+> **油弹（Plasma Slug）— Railgun 版**：每发 **0.022 t** 燃料（约 45 发/吨）、伤害 **−10%**、热负荷 **−40%**、弹药上限 −100%。停靠 **3R 可以补油**（CMDR Kaelzen 2026-11-29 实测），高级弹药（“金币弹”）可长期保留；跳出星系经提问用户与 CMDR Kaelzen 一致认为可行（待更多核对）。其他武器/消耗品的高级弹药需在 **Advanced Maintenance** 补充。完整机制见 [[engineering-experimental#Plasma Slug（油弹）油耗]]。
+
 ## Plasma Accelerator（hpa）— 5 个变体
 
 | 名称 | 挂点 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | PD 消耗 (MW) | DPS | 单发伤害 | 穿透 | 射程 (m) | 弹匣 | 总弹药 | 装填 (s) |
@@ -134,6 +136,8 @@ type: entity
 | Advanced Plasma Accelerator | 固定 | 3 | B | 4,576,800 | 8.0 | 1.97 | 5.50 | 28.67 | 34.40 | 100 | 3,500 | 20 | 300 | 6.0 |
 | Mk II Plasma Shock Accelerator | 固定 | 3 | B | 4,612,670 | 8.0 | 1.51 | 0.92 | 109.30 | 13.90 | 60 | 3,000 | 18 | 0 | 5.0 |
 | Plasma Accelerator | 固定 | 4 | A | 13,793,600 | 16.0 | 2.63 | 21.04 | 31.31 | 125.25 | 100 | 3,500 | 5 | 100 | 6.0 |
+
+> **油弹（Plasma Slug）— PA 版**：每发 **0.022 t** 燃料、伤害 **−10%**、弹药上限 −100%（**没有**磁轨炮版的 −40% 热负荷）。停靠 **3R 只能维修，不能补弹药和油**，维持高级弹药（“金币弹”）必须靠油勺补油（CMDR Kaelzen 2026-11-29 实测）；跳出星系经提问用户与 CMDR Kaelzen 一致认为可行（待更多核对）。完整机制与两把武器的差异见 [[engineering-experimental#Plasma Slug（油弹）油耗]]。
 
 ## Missile Rack（hmr）— 10 个变体
 
@@ -302,7 +306,7 @@ type: entity
 - **Railgun**：即时命中，伤害 66.7% 热能 + 33.3% 动能，穿甲 100；穿透极强，通常直接命中内部模块而不是船体。衰减 1,000 m、最大 3,000 m，蓄力与发热高、弹匣小。
 - **Plasma Accelerator**：弹速 875 m/s，衰减 2,000 m、最大 3,500 m；伤害约 60% 绝对 + 20% 热能 + 20% 动能，受抗性影响小，但 PD 消耗与发热极高，连射容易过热。
 - **Advanced Plasma Accelerator** 弹匣 20 / 总弹 300，单发伤害较低但持续输出更灵活；**Mk II Plasma Shock Accelerator** 弹速 1,200 m/s、衰减 2,500 m，是较新的变体。
-- **Plasma Slug（油弹，实验效果）**：Plasma Accelerator 与 Railgun 可用，把弹药换成飞船燃料；每发 **0.022 t**（约 **45 发/吨**），按装填弹数扣油，5 发 PA 弹匣装满约 0.11 t。伤害 -10%，磁轨炮版另有热负荷 -40%。逐武器油耗与每吨伤害见 [[engineering-experimental]]。
+- **Plasma Slug（油弹，实验效果）**：Plasma Accelerator 与 Railgun 可用，把弹药换成飞船燃料；每发 **0.022 t**（约 **45 发/吨**），按装填弹数扣油，5 发 PA 弹匣装满约 0.11 t。伤害 -10%，磁轨炮版另有热负荷 -40%。两把武器在停靠 3R / 油勺补油上的差异见各自武器节与 [[engineering-experimental#Plasma Slug（油弹）油耗]]。
 
 ### 爆炸与部署物
 
