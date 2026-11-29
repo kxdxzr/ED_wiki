@@ -49,6 +49,26 @@ type: entity
 - **用途**: 飞船配置模拟器——在购买和改造前模拟飞船各项性能
 - EDSY提供更详细的能量/热量数值计算
 
+## 综合筛选：Elite Dangerous Filter
+
+> **本库维护者 CMDR kxdxzr 开发的社区工具**，与 Frontier 无关。[GitHub](https://github.com/kxdxzr/Elite_dangerous_Filter) · [Releases](https://github.com/kxdxzr/Elite_dangerous_Filter/releases/latest)（GPL-3.0-only；早期 MIT 授权仍有效）。Windows x64 EXE 可直接下载（当前 v0.1.4），**无需安装 Python 或 API 密钥**；也可 Python 3.10+ 从源码运行（`python filter_gui.py`，仅需 tkinter）。未签名，Windows 可能提示 Unknown publisher / SmartScreen——请从项目 release 页下载并用 `certutil -hashfile EliteDangerousFilter.exe SHA256` 对照 `SHA256SUMS.txt`。数据目录 `%LOCALAPPDATA%\EliteDangerousFilter`，升级前先备份（beta 与 stable 共用该目录）。
+
+| 功能 | 说明 |
+|------|------|
+| 自由组合条件筛选 | 以多个参考星系的距离、交集与外部范围，叠加站点设施、经济、派系与数据新鲜度；**同行内多项为 OR、不同行为 AND**；模块按已确认的 class/rating 组合筛选；行星与独立环带分组、站点/派系数量、最近有人星系距离等条件可组合 |
+| 满配站点查询 | 按已知目录核对**同一站点**是否同时有全部所需模块（含折扣、AX、Universal 控制器、Merc、舰船/装甲、Guardian 经纪人要求）；**排除航母与 Stronghold Carrier** |
+| 工程师沿途采购 | 为每件物品单独指定规格，找一座能一次买齐、**且在你前往 25 位飞船工程师的路上**的站点；可比较停机坪、到达距离、数据新鲜度与折扣 |
+| 殖民候选 | 按区域、邻近有人空间、价值、行星与环带筛选零人口、明确无许可、无站点的星系。**注意**：当前"无站点"检查仍包含普通航母（只排除纯航母星系），不支持建造槽位计数；候选不等于一定可宣称 |
+| 海盗猎场（测试中） | 结合 EDTools 任务配对与站点记录、Spansh 派系/控制势力、源站可达性与目标环带；最小任务派系数设为 0 可查任务目录外的 RES 星系。**不是实时任务板** |
+| 稀有商品目标 | 142 个来源条目 / 138 个星系，按星系分组并按关联势力筛选，另有实验性的中子星对齐几何过滤 |
+| 航母停泊参考 | 按记录到的航母数量上限筛 ≤50 ly 内星系——**不是实时空位** |
+| 中点系统 | 找靠近两个参考星系几何中点的星系，并显示到两端的距离 |
+| 会话与导出 | 中英切换、System/Light/Dark 外观、条件保存与会话恢复、CSV 导出（前 5 行为作者/项目/版本/时区时间/项目 URL 的来源信息，不能硬编码跳过 6 行） |
+
+**数据来源**：Spansh（星系/站点/派系/天体）、EDSM（坐标与同市场装备身份佐证）、EDTools / CMDR VicTic（任务配对与 RES/CNB 记录，非实时任务 API）、Inara（稀有商品目标模板）。
+
+> **重要限制**：数据不保证实时或全银河完整；首次全量扫描可能数分钟到十几分钟（默认以 Sol 中心 20,000 ly 内的最宽名单起步，主要覆盖 Bubble）；后续条件复用本地库存，换参考星系只补缺失坐标，扩大半径不会发现名单外站点。库存缓存会显示年龄，付款前须在游戏内核实。**折扣**只用公开的通用规则、不叠加；选势力时工程师采购会单独标注"最高等级个人武器折扣"假设，选 None 则只按公共折扣。**规划不是航线**：工程师额外跳跃是估算，中子对齐只做几何判断。完整中子路线规划已拆到独立项目 `Elite_dangerous_Neutron_Planner`，本工具不再内置。
+
 ## 探索工具
 
 | 工具 | 用途 |
