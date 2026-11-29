@@ -56,9 +56,27 @@ type: entity
 | **[Elite Observatory](https://observatory.xjph.net/)**（含 [BioInsights](https://edjp.colacube.net/observatory) 插件） | 外星生物学识别、高价值生物自动筛选 |
 | **[Exploration Buddy (EDEB)](https://www.panostrede.de/EDEB/)** | 探索辅助、首次发现追踪 |
 | **[EDDiscovery](https://github.com/EDDiscovery/EDDiscovery)** | 船长日志+3D星图。50+面板追踪旅行/战斗/贸易/等级。语音输出+识别 |
-| **[SRV Survey](https://github.com/njthomson/SrvSurvey)** | 地表探索叠加层——有机体扫描位置与下次采样距离、经纬度目标导航、Guardian 遗迹/建筑的物品与已访问区域追踪 |
+| **[SRV Survey](https://github.com/njthomson/SrvSurvey)** | 地表探索叠加层——有机体采样、经纬导航、Guardian 遗址、探索估值等，详见下方功能详解 |
 | **[EDSM (Elite Dangerous Star Map)](https://www.edsm.net/)**（[星系搜索](https://www.edsm.net/en/search/systems) / [路线规划](https://www.edsm.net/en/route) / [远征](https://www.edsm.net/en/expeditions)） | 星系数据库、远征日志、社区活动 |
 | **[EDISON](https://forums.frontier.co.uk/threads/e-d-i-s-o-n-orbital-and-surface-navigation-waypoints.372326/)**（[EDCodex](https://edcodex.info/?m=tools&entry=431)，论坛发布帖） | 行星坐标导航——读取 Journal 的坐标/朝向/高度，计算到 waypoint 的轨道或地表航线；语音播报+游戏内 overlay，可导入坐标表。Horizons 时代工具（v5.1，2019），新版本兼容性需自行验证 |
+
+### SRV Survey 功能详解
+
+> 来源：[SRV Survey GitHub](https://github.com/njthomson/SrvSurvey) / [项目 Wiki](https://github.com/njthomson/SrvSurvey/wiki)（GPL-3.0，独立第三方工具）。原理：读取 PC 版游戏写入的 Journal 日志，按事件在游戏画面上叠加窗口并实时更新；多数功能全自动，启动后无需操作，窗口在相关事件触发时出现、不再需要时自动关闭，各窗口可在设置里单独关闭。安装：推荐 Microsoft Store 签名版（更新较慢但更稳）；GitHub Releases 未签名版更新频繁（解压运行 setup.exe，升级需先手动卸载旧版，但保留设置与调查数据）；也可直接解压运行 exe（Downloads 目录可能被防火墙/杀软拦截）。
+
+| 功能 | 说明 |
+|------|------|
+| 外生物学扫描 | 记录每次有机体扫描位置与 CCR（下次采样所需距离），追踪预计收益；可用游戏内本地消息命令 `+tus` / `+bac` 等按属名前缀添加命名追踪点（每名最多 4 个、按距离排序），`-<名>` / `=<名>` / `--<名>` / `---` 分别删除最近 / 最远 / 该组全部 / 所有组 |
+| 物种预测 | 到访行星前预估可能出现的有机信号类型 |
+| 地面坐标导航 | 设置目标经纬度后，靠近可着陆天体时出现距离与朝向箭头（相对当前船头方向；接近时变黄，提示进入轨道滑翔） |
+| Guardian 遗址 | 追踪已访问区域和物品位置，提供**交互式地图**；支持设定站点类型（Alpha/Beta/Gamma）、遗物塔朝向、备注、航拍辅助与截图整理 |
+| Ram Tah 任务助手 | 显示任务所需日志与材料，用交互式地图指引正确的碑柱 |
+| 探索收益 | 扫描时实时显示探索/生物收益估值，追踪飞行距离，在星图之外查看行星详情 |
+| 范围搜索 | 球形搜索（设定中心星系与半径，星图叠加窗口显示目标是否在范围内）；盒状（boxel）搜索标注为开发中 |
+| 人类定居点地图 | 交互地图标出建筑与 POI（警报控制台、数据端口、医疗包、电池等） |
+| 截图整理 | Guardian 站点截图自动加站点编号 / 经纬度 / 朝向水印并写入文件名；航拍辅助帮助从固定高度拍整站，按 Alpha / Beta / Gamma 分文件夹；Alpha 站点可旋转以适配横屏截图的竖构图 |
+| 消息命令 | 游戏内本地聊天发命令控制：`.target here/on/off`、`.note`、`.site`、`.heading`、`.tower`、`.empty`、`.aerial`、`.map`、`.aim`、`.kill`；Canonn Landscape 远征另有 `.submit` / `.nextSystem` |
+| 其他 | 项目 Wiki 另列 Colonisation System Update Tool、Codex Bingo、自定义叠加层位置、搜索空间等页面 |
 
 ## 语音与 AI 助手
 
