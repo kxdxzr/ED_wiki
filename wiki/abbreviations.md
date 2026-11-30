@@ -688,7 +688,7 @@ date: 2026-11-11
 | 超巡航辅助       | Supercruise Assist                 | 自动控制超巡航飞行至选定目的地——包含超空间跳跃后自动油门归零(Hyperspace Dethrottle)功能。所有新购飞船默认预装 | Automatically controls supercruise travel to a selected destination — includes Hyperspace Dethrottle option. Pre-installed by default on all newly-purchased ships        |
 | 备用燃料箱       | Auxiliary Fuel Tank                | 可选内部模块——增加额外氢燃料容量，延长总跳跃航程                                                              | Optional internal module — adds extra hydrogen fuel capacity, extending total jump range between refuels                                                                  |
 
-| 探索扫描仪（基础/中级/高级） | Basic / Intermediate / Advanced Discovery Scanner | 可选内部模块（Class 1）——扫描后揭示星系内的天体；基础/中级/高级三档扫描范围递增；自3.3更新起所有飞船预装基础版 | Optional internal module (Class 1) that reveals stellar bodies in a system on scan; three grades with increasing scan range — Basic (pre-installed on all ships since Update 3.3), Intermediate and Advanced |
+| 探索扫描仪（旧版基础/中级/高级，已移除） | Basic / Intermediate / Advanced Discovery Scanner | **3.3（Beyond Chapter Four）之前的旧版可选内部模块**，三档扫描范围递增；3.3 起统一为所有飞船内置、无等级的 Discovery Scanner，旧变体仅用于历史配船解析，见 [[modules]] | Pre-3.3 optional internal module (Class 1) with three grades of increasing scan range; removed in Update 3.3 (Beyond Chapter Four), replaced by a single integrated scanner on all ships; old variants only kept for historical loadout parsing |
 
 #### 无人机控制器 (Limpet Controllers)
 

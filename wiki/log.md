@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-30] discovery-scanner-no-levels | 修正 Discovery Scanner 等级过时表述
+
+**操作类型**: 错误修正（用户指出：D-Scan 不应有等级）
+
+**修改文件**:
+- `wiki/exploration.md` — 扫描工具链 FSS 条原写"Discovery Scanner 等级只影响自动揭示距离，不影响数据价值"，改为：当前 D-Scan 与 FSS 均为**所有飞船内置、无等级**（旧版 Basic/Intermediate/Advanced 三档已于 3.3 移除），数据价值由扫描深度决定（Honk 底价 ＜ FSS 完整扫描 ＜ DSS 测绘），与模块等级无关。
+- `wiki/abbreviations.md` — 旧词条"探索扫描仪（基础/中级/高级）"标注为 **3.3 前旧版、已移除**，仅用于历史配船解析，指向 [[modules]]。
+
+**佐证**: [Discovery Scanner（Fandom ED Wiki 镜像，最后编辑 2026-05-25）](https://elite.mistflux.co.uk/wiki/Discovery_Scanner) — "All ships come equipped with a Discovery Scanner by default"；"Prior to Elite Dangerous: Beyond Chapter Four (3.3), the Discovery Scanner was an optional internal module with three variants... The old variants were removed with the Beyond Chapter Four update".
+
+**备注**: 原句来自建立 exploration 页的早期提交（`8c4b0a4`），无单独来源记录；wiki 内部本就自相矛盾（`abbreviations.md` 另一词条已写"所有飞船默认配备"、`modules.md` 已记旧变体内置化）。本条只改机制表述，不动 Honk 底价等数值。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-30] merc-gear-attributes | 更新 EDSY 快照并入库红币装备属性
 
 **操作类型**: 数据更新 + 入库（用户指出红币 MRP 等属性未入库、要求更新 EDSY 数据）
