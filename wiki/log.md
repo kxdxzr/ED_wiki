@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-11-30] explorer-rank-srv-wording | 修正探索等级 SRV 推进的翻译歧义
+
+**操作类型**: 翻译纠错（用户质疑"SRV 是小车，怎么远离 Sol"）
+
+**修改文件**: `wiki/exploration.md` — 等级章节原写"远离 Sol 驾驶 SRV、发现新材料、完成 VIP 客运任务等也有少量进度"，改为按 Fandom 原文重译：等级主要按出售星图数据利润计算；其他推进方式为驾驶 SRV（所处星系离 Sol 越远推进越多，明确注明指在远离 Sol 的星系里开 SRV、不是开着 SRV 离开 Sol）、行星/卫星表面采集材料（首次发现新材料有**显著加成**）、VIP 客运任务。
+
+**佐证**: [Explorer（Fandom ED Wiki 镜像）](https://elite.mistflux.co.uk/wiki/Explorer) Ranks 段原文："Other applicable activities include driving an SRV (further away from Sol increases the progression), collecting materials on the surface of a planet or moon (a significant bonus is awarded upon discovering a new material), and by successfully completing VIP passenger transport missions." 同类说法亦见 [Frontier 论坛](https://forums.frontier.co.uk/threads/exploration-elite.563997) 与 [Reddit](https://www.reddit.com/r/EliteDangerous/comments/4zthil/exploration_rank_from_srv_driving)。
+
+**备注**: 原句来自建站早期提交 `8c4b0a4`，无单独来源记录。两处翻译偏差已修：①"远离 Sol 驾驶 SRV"易读成"把 SRV 开远"，原文是"在离 Sol 越远的星系里开 SRV 推进越多"；②"发现新材料"被误列为"少量进度"，原文为 **significant bonus（显著加成）**。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-30] merc-gear-max-stats-only | 红币装备改为只列满级实际属性
 
 **操作类型**: 结构改写 + 数值纠错（用户："红币装备只提供满级属性即可"）
