@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-30] merc-gear-attributes | 更新 EDSY 快照并入库红币装备属性
+
+**操作类型**: 数据更新 + 入库（用户指出红币 MRP 等属性未入库、要求更新 EDSY 数据）
+
+**修改文件**:
+- `raw/engineering/edsy-engineering.json` — 重新抓取 EDSY `eddb.js`（HTTP Last-Modified **2026-11-21**，2026-11-30 抓取）；核对 21 条 Merc/预改造蓝图（6 Merc + 14 预改造 + 1 不完整），**唯一数值变化**是 `icr_xcr` Extended Cargo Rack：由 G5（+3.13/12.5/18.75/25/34.38%）改为 **maxGrade 4（+10/17.2/26.5/37.5%）**。其余红币 G1–G5 数值（含 `imrp_hd` MRP、`cpd_b`/`cpd_uf` PD、`ifs_sre` 油勺、各武器）与旧版一致；用户记忆中"EDSY 现在有 G5"属实——Merc/预改造蓝图本就有完整 G5。
+- `wiki/engineering.md` — MercGear 段新增「**红币装备满级（G5）效果速查**」表：21 个蓝图的 G5 关键效果集中一处可查，标注 `iss_lrd` 探针半径 EDSY `+1` 为笔误（按 +100%/40）、`bstsize` 为固定值、Exposing Seeker 仅 G1、Extended Cargo Rack 上限 G4。
+- `wiki/engineering-blueprints.md` — `icr_xcr` 属性表改为 G4 口径（+10/17.2/26.5/**+37.5%**），G5 列标"已废弃"，附数据更新说明。
+- `wiki/modules-optional.md` — MRP 段新增「红币 Heavy Duty MRP（推算基础值）」小节：普通 5D MRP（16 t / 350 完整度 / 60% 防护）+ Almanac G1 修正（Mass +25% / Integrity +2.5% / DamageProtection +2.5%）推算 G1 基础约 **20 t / 358.75 / 61.5%**，G5 满级约 40 t / 448.4 / 76.9%；明确标注为推算、非官方独立数值。
+
+**佐证**: EDSY `https://edsy.org/eddb.js`（Last-Modified 2026-11-21，2026-11-30 抓取，经 node vm 提取核对）、Almanac-Core `data/ships/pre-engineered.jsonc`（13 个 mercenary 条目，2026-11）、Inara 红币单价（见既有条目）。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-30] credits-smtf-separate-paragraph | 中队鸣谢拆为独立段落
 
 **操作类型**: 排版调整（用户认为与 CMDR 个人鸣谢混在一段不合适）

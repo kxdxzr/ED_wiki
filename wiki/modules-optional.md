@@ -236,6 +236,16 @@ AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%
 | Module Reinforcement Package | 5 | D | 450,000 | 16.0 | 60.0% |
 | Guardian Module Reinforcement Package | 5 | D | 995,330 | 16.0 | 60.0% |
 
+### 红币 Heavy Duty MRP（MercGear，推算基础值）
+
+> EDSY 的 stock 模块表只收录普通与 Guardian MRP，**没有独立的红币模块条目**。红币 **Heavy Duty Module Reinforcement Package**（5D，450 红币）本质是"普通 5D MRP + 预改造 G1 修正"，下表的 G1 基础值由普通 5D MRP（质量 16 t / 完整度 350 / 防护 60%）叠加 Almanac `pre-engineered.jsonc` 的 G1 修正（Mass +25%、Integrity +2.5%、DamageProtection +2.5%）**推算**而来，**非官方独立数值**，以游戏内为准。逐级 G1→G5 改造加成见 [[engineering-blueprints#Heavy Duty（重型）]]。
+
+| 名称 | 级别 | 评级 | 购买价 | 质量 (t) | 完整度 | 模块防护 (%) |
+|------|------|------|--------|------|------|------|
+| Heavy Duty Module Reinforcement Package（G1 推算） | 5 | D | 450 红币 | 20.0 | 358.75 | 61.5% |
+
+> 升满 G5 时（质量 +100%、完整度 +25%、防护 +25%，相对 G1 基础）约为 **质量 40 t / 完整度 448.4 / 防护 76.9%**，同为推算值。
+
 ## Meta-Alloy Hull Reinforcement（imahrp）— 10 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 船体强化 | 腐蚀抗性 |
