@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-30] credits-smtf | 鸣谢 Skyline Monopoly Task Force 中队
+
+**操作类型**: 鸣谢补充（用户要求；此前于 2026-11-29 曾添加后按用户要求撤回，本次为重新添加）
+
+**修改文件**: `README.md`、`wiki/index.md` — 两份「鸣谢」段同步加入：感谢 **Skyline Monopoly Task Force (SMTF)** 中队在查错过程中帮助发现知识库中的潜在错误、过时与缺失信息。
+
+**备注**: 用户本人为该中队管理层；中队老大未明确表态、另一位管理认为没问题，用户决定添加。纯鸣谢文字，不涉及数据或事实结论；CC BY-NC-SA 4.0 下署名/鸣谢为鼓励项。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-29] colonization-guide-raw-removal | 移除殖民手册 raw 全文
 
 **操作类型**: 版权风险控制（用户要求）
