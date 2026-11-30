@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-30] development-page | 新建开发页与核心制作人
+
+**操作类型**: 新建页面 + 数据查证（用户问"游戏主要制作人的信息有没有"）
+
+**修改文件**:
+- `wiki/development.md`（新建）— 「开发与主要制作人」：核心制作人表（David Braben 创始人/前总监 2022-08 卸任、Piers Jackson 现任总监、Gauthier Verquerre 现任制作人；其他常见名字 Adam Woods/Michael Brookes/作曲 Erasmus Talbot、Jim Croft、Dan Millidge 仅提及不逐一列）；开发背景（COBRA 引擎、Kickstarter £1,578,316/25,681 人、2014–2017 各平台发行、2014-11-14 取消离线模式、Horizons/Odyssey 资料片）；相关页面与来源。
+- `wiki/index.md` — 背景设定节新增 `development` 条目。
+
+**佐证**: [Wikipedia: Elite Dangerous（开发团队 infobox）](https://en.wikipedia.org/wiki/Elite_Dangerous)、[Fandom ED Wiki 镜像: Elite Dangerous](https://elite.mistflux.co.uk/wiki/Elite_Dangerous)、[Frontier 论坛五周年回顾](https://forums.frontier.co.uk/threads/celebrating-5-years-of-elite-dangerous.533151)，查询于 2026-11-30。
+
+**备注**: 用户选择只入库核心几人，不列 Wikipedia 完整约 30 人名单（人员会流动、对玩法知识库价值有限）。此前 wiki 仅在 `lore.md:71` 提到 1984 年原版 Braben/Bell，无现代制作人信息。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-30] community-festivals | 入库 Booze Cruise 与官方年度节日
 
 **操作类型**: 数据查证 + 入库（用户提及"银河之巅有一个酒水节"，要求周期性活动、不要一次性周年庆）
