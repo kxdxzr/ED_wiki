@@ -82,7 +82,7 @@ date: 2026-11-22
 | [[exobiology]] | 外星生物学 (Exobiology)——Odyssey 采样职业：Artemis 套装 + Genetic Sampler 三样本流程、Codex 扫描与出售、Vista Genomics 出售规则（首录 ×5）、高价值物种表（最高 19.01M/95.05M）、CCR 克隆群落距离、等级阈值（Directionless→Elite V ~30.9B）；完整 22 属 121 种见 [[alien-species]] |
 | [[alien-species]] | 外星生物全物种表——智慧物种（人类/Thargoid/守护者/Constructs/Mudlark）、Thargoid 阶层与 4 级 12 变体舰船、4 种无人机、Spire/Barnacle/Surface Site、Guardian Sentinel；行星可采样 22 属 121 种（价值/首录/CCR）；11 属 38 型太空软体动物、20 属 70 型荚/树/水晶、6 类 53 型能量异常；稀有/特有/已灭绝物种 |
 | [[alien-sites]] | 外星遗迹与站点导航——Thargoid Surface Site 10 处坐标与 Device 激活、Barnacle/Matrix、45 处休眠 Spire（10 处坐标）、8 艘 Titan 墓地与掉落、HIP 22460；Guardian Ancient Ruins 8 系统（Ram Tah 1.11 亿任务）、小型结构 17 处模块蓝图 + 武器站点、30 组 Beacon→大型结构（Vessel 蓝图）、Sentinel 战法与推荐路线 |
-| [[supercruise-hyperspace]] | 超巡航与超空间跳跃——Low/High Wake 机制差异、超巡航速度与锁定范围表（2/2.5/5 km）、全舰 Mass Lock Factor 表（Carrier 未知→主力舰 100→小船 6）、MLF 只拖慢低跳充能（5 秒→30–80+ 秒）、高跳燃料公式与评级/等级常数、喷射锥助推（中子星 ×4/白矮 ×1.25）、FSD Injection 合成、拦截判定（逃生向量/投降规则）、Hyperdiction |
+| [[supercruise-hyperspace]] | 超巡航与超空间跳跃——Low/High Wake 机制差异、超巡航速度与锁定范围表（2/2.5/5 km）、全舰 Mass Lock Factor 表（Carrier 未知→主力舰 100→小船 6）、MLF 只拖慢低跳充能（5 秒→30–80+ 秒）、高跳燃料公式与评级/等级常数、喷射锥助推（中子星 ×4/白矮 ×1.5（+50%））、FSD Injection 合成、拦截判定（逃生向量/投降规则）、Hyperdiction |
 | [[guardian-technology]] | 守护者技术 (Guardian)——Tech Broker 解锁机制、23 项解锁材料总表（Module/Weapon/Vessel 蓝图线）、FSD Booster C1–C5 +4/6/7.75/9.25/10.5 ly（EDSY 2026-10-21）、HRP/MRP/SRP 数值表（E/D 双评级 + 腐蚀抗）、Guardian 武器 DPS（Gauss 48.2/84.3）、Nanite Torpedo、材料获取流程与 Anti-Guardian Zone |
 
 ## 背景设定（世界观与历史）

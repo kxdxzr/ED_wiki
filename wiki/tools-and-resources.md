@@ -51,7 +51,7 @@ type: entity
 
 ## 综合筛选：Elite Dangerous Filter
 
-> **本库维护者 CMDR kxdxzr 开发的社区工具**，与 Frontier 无关。[GitHub](https://github.com/kxdxzr/Elite_dangerous_Filter) · [Releases](https://github.com/kxdxzr/Elite_dangerous_Filter/releases/latest)（GPL-3.0-only；早期 MIT 授权仍有效）。Windows x64 EXE 可直接下载（当前 v0.1.4），**无需安装 Python 或 API 密钥**；也可 Python 3.10+ 从源码运行（`python filter_gui.py`，仅需 tkinter）。未签名，Windows 可能提示 Unknown publisher / SmartScreen——请从项目 release 页下载并用 `certutil -hashfile EliteDangerousFilter.exe SHA256` 对照 `SHA256SUMS.txt`。数据目录 `%LOCALAPPDATA%\EliteDangerousFilter`，升级前先备份（beta 与 stable 共用该目录）。
+> **本库维护者 CMDR kxdxzr 开发的社区工具**，与 Frontier 无关。[GitHub](https://github.com/kxdxzr/Elite_dangerous_Filter) · [Releases](https://github.com/kxdxzr/Elite_dangerous_Filter/releases/latest)（GPL-3.0-only；早期 MIT 授权仍有效）。Windows x64 EXE 可直接下载（版本号见上方 Releases 链接），**无需安装 Python 或 API 密钥**；也可 Python 3.10+ 从源码运行（`python filter_gui.py`，仅需 tkinter）。未签名，Windows 可能提示 Unknown publisher / SmartScreen——请从项目 release 页下载并用 `certutil -hashfile EliteDangerousFilter.exe SHA256` 对照 `SHA256SUMS.txt`。数据目录 `%LOCALAPPDATA%\EliteDangerousFilter`，升级前先备份（beta 与 stable 共用该目录）。
 
 | 功能 | 说明 |
 |------|------|

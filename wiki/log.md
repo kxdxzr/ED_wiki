@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-30] stale-sweep-1130 | 过时内容与索引修正
+
+**操作类型**: 定期严筛 + 修正（用户："再想想可能还有什么过时和遗留内容"）
+
+**修改文件**:
+- `wiki/index.md` — `supercruise-hyperspace` 摘要残留旧数值"白矮 ×1.25"，改为 **×1.5（+50%）**（正文与 `abbreviations.md:1124` 早已修正，仅索引漏改）。
+- `wiki/tools-and-resources.md` — 维护者工具"当前 v0.1.4"改为"版本号见 Releases 链接"（版本号随发布变化，避免写死过时）。
+- `wiki/factions.md` — Ngalinn↔Mainani 快递"可能仍可用"改为**已基本失效**（用户口径：截至 3312 年末殖民潮已覆盖该区域；经典两站快递不再稳定，仅作历史参考）。
+- `wiki/ships.md` — 两处 EDSY 来源行补注"本地快照 2026-10-21；线上已更新至 2026-11-21，本表数值取自本地快照"（只改时效标注，未重算数值表）。
+
+**备注**: 按 `data-freshness.md` 的严筛方法（旧年份 + 强断言 + 排除自注）复核，其余命中的条目均自带"待核实/社区口径/已过时"标注，符合规范，未改。用户提到的 PvP 约架规则（`pvp.md`）、Multicrew/NPC 船员（`ship-operations.md`）、Limpet 控制器（`modules-optional.md` 9 类 + 功能总览）经核查**均已完整入库**，非遗漏，故未重复建页。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-30] development-page | 新建开发页与核心制作人
 
 **操作类型**: 新建页面 + 数据查证（用户问"游戏主要制作人的信息有没有"）
