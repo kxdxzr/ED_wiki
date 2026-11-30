@@ -840,10 +840,12 @@ Operations 版本（4.4.0.0）引入，改造需要 **Merc Coins**。Merc 蓝图
 
 > 下表属性行为 EDSY 旧版 G1–G5 记录；当前游戏内对应 **G2 +17.2% / G3 +26.6% / G4 +34.4%**。
 
-| 属性 | G1 | G2 | G3 | G4 | G5 |
+| 属性 | G1 | G2 | G3 | G4 | G5（已废弃） |
 |------|---|---|---|---|---|
-| Cargo Capacity（货舱容量） | +3.13% | +12.5% | +18.75% | +25% | +34.38% |
-| **材料（每次 roll）** | — | 1× Mechanical Scrap、1× Vanadium、1× Manganese | 1× Mechanical Scrap、1× Vanadium、1× Niobium | 1× Mechanical Equipment、1× High Density Composites、1× Tin、1× Niobium | 1× Mechanical Equipment、1× Mechanical Components、1× Proprietary Composites、1× Military Supercapacitors |
+| Cargo Capacity（货舱容量） | +10% | +17.2% | +26.5% | **+37.5%** | — |
+| **材料（每次 roll）** | — | 1× Mechanical Scrap、1× Vanadium、1× Manganese | 1× Mechanical Scrap、1× Vanadium、1× Niobium | 1× Mechanical Equipment、1× High Density Composites、1× Tin、1× Niobium | — |
+
+> **数据更新（2026-11-30）**：EDSY 2026-11-21 版将 `icr_xcr` 改为 **maxGrade 4**，G1–G4 货舱容量 +10% / +17.2% / +26.5% / **+37.5%**，不再有 G5 行。旧快照（2026-10-21）记 G1–G5 为 +3.13% / +12.5% / +18.75% / +25% / +34.38%，已废弃。红币单价仍按 Inara 2026-11 现值（G4 +34.4% 为游戏内显示，与 EDSY +37.5% 略有差异，以游戏内为准）。
 
 ### Heavy Duty（重型）
 

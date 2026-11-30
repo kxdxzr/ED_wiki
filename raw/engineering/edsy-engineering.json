@@ -2,9 +2,9 @@
   "source": {
     "name": "EDSY eddb.js",
     "url": "https://edsy.org/eddb.js",
-    "httpLastModified": "2026-10-21",
-    "fetched": "2026-11-09",
-    "note": "Blueprint/expeffect data extracted from EDSY client data. Values are high-roll percentages relative to stock module attributes; materials are per roll. kind classifies blueprints; mercOnly means the blueprint is restricted to MercGear modules; preEngineeredOnly means it is an upgrade path for pre-engineered variants; guardianVariantsOnly means appliedTo module families refer to their Guardian variants. appliedTo excludes pre-engineered-only module families; preEngineeredAppliedTo lists those families."
+    "httpLastModified": "2026-11-21",
+    "fetched": "2026-11-30",
+    "note": "Blueprint/expeffect data extracted from EDSY client data. Values are high-roll percentages relative to stock module attributes; materials are per roll. kind classifies blueprints; mercOnly means the blueprint is restricted to MercGear modules; preEngineeredOnly means it is an upgrade path for pre-engineered variants; guardianVariantsOnly means appliedTo module families refer to their Guardian variants. appliedTo excludes pre-engineered-only module families; preEngineeredAppliedTo lists those families. Refetched 2026-11-30: the only value change vs 2026-10-21 is icr_xcr (Extended Cargo Rack) now maxGrade 4 (+37.5% at G4); other merc/pre values unchanged."
   },
   "counts": {
     "blueprintsTotal": 87,
@@ -10536,7 +10536,7 @@
       "id": "icr_xcr",
       "name": "Extended Cargo Rack",
       "nameZh": "扩展货舱",
-      "maxGrade": 5,
+      "maxGrade": 4,
       "kind": "merc",
       "category": "merc",
       "mercOnly": true,
@@ -10547,11 +10547,10 @@
           "labelEn": "Cargo Capacity",
           "labelZh": "货舱容量",
           "values": [
-            3.125,
-            12.5,
-            18.75,
-            25,
-            34.375
+            10,
+            17.2,
+            26.5,
+            37.5
           ]
         }
       },
@@ -10621,31 +10620,6 @@
             {
               "id": "nio",
               "name": "Niobium",
-              "quantity": 1
-            }
-          ]
-        },
-        {
-          "grade": 5,
-          "items": [
-            {
-              "id": "meeq",
-              "name": "Mechanical Equipment",
-              "quantity": 1
-            },
-            {
-              "id": "meco",
-              "name": "Mechanical Components",
-              "quantity": 1
-            },
-            {
-              "id": "prco",
-              "name": "Proprietary Composites",
-              "quantity": 1
-            },
-            {
-              "id": "misu",
-              "name": "Military Supercapacitors",
               "quantity": 1
             }
           ]
