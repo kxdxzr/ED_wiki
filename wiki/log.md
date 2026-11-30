@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-11-30] credits-smtf-separate-paragraph | 中队鸣谢拆为独立段落
+
+**操作类型**: 排版调整（用户认为与 CMDR 个人鸣谢混在一段不合适）
+
+**修改文件**: `README.md`、`wiki/index.md` — 鸣谢段拆为两段：第一段保留 CMDR 个人鸣谢与 helium mixture optimal 的搭建说明；第二段单独致谢 **Skyline Monopoly Task Force (SMTF)** 中队并附队徽图片。文字内容不变，仅段落结构变化。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-30] smtf-logo-asset | 加入 SMTF 队徽静态图
 
 **操作类型**: 资源入库（用户选择方案 C）
