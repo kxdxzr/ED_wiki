@@ -213,6 +213,58 @@ Bubble 内**确实存在**间距小于 **1 ly** 的星系对。用 EDSM 以 Sol 
 
 > 银河之巅（HIP 58832）虽已建有 **Rackham's Peak**，但常规飞船仍无法自行跃迁抵达，详见上方“著名星系”表。
 
+### 社区活动：Booze Cruise（酒水巡游）
+
+> 来源：[PTN Booze Cruise 指南](https://pilotstradenetwork.com/guides/booze-cruise)（社区指南，需加入 PTN Discord 参与）、[官方 Galnet：Rackham's Peak Outpost Marks Galactic Zenith](https://www.elitedangerous.com/news/galnet/rackhams-peak-outpost-marks-galactic-zenith)、[Frontier 论坛讨论](https://forums.frontier.co.uk/threads/exploration-elite.563997)。社区/玩家活动，非 Frontier 官方固定日程。
+
+**Booze Cruise（酒水巡游）** 是围绕银河之巅 **Rackham's Peak**（HIP 58832）的周期性社区贸易活动：当空间站所属派系 **Rackham Capital Investments** 宣布 **Public Holiday（公共假日）** 时，站点会以远高于银河均价的价格收购酒类，持续约 **48 小时**。这是 BGS 驱动的事件，**没有固定时间表**，由 **PTN（Pilots Trade Network）** 的 Sommelier 团队协调，通常每月一次左右（曾因 BGS 状态或假期中断）。活动本质是"押注"——假日不一定如期出现。
+
+**价格与利润**（公共假日期间）：
+
+| 项 | 数值 |
+|----|------|
+| 平时酒类收购价 | 约 **33,000 Cr/吨**（已是非典型高价） |
+| 公共假日收购价 | **>270,000 Cr/吨**（PTN 指南按 256,000 Cr/吨算利润） |
+| 280 t 货舱 Python 单趟利润 | 约 **+7,200 万 Cr**（280 × 256k） |
+| 400 t 货舱 Type-8 单趟利润 | 约 **+1.02 亿 Cr**（400 × 256k） |
+| 航母运 20,000 吨酒 | 总收益 **>55 亿 Cr** |
+| 装满一台航母（22,000 t 酒 + 3,784 t 氚）的前期成本 | 约 **4.84 亿 Cr**（酒 2.2 亿 + 氚 2.66 亿）；酒航母运营者**收支平衡、不赚不亏**，靠社区回馈参与 |
+
+**关键机制与限制**：
+- **只有 Rackham's Peak**（N-0）收高价酒；站点**只有 M/S 停机坪、没有 L 坪**，所以运货船用 **Python（280 t）或 Type-8（384–400 t）**最合适，大型货船无法停靠站点（只能在航母间转运）。
+- 站点离 Sol 约 5,000 ly、位于银道面上方，多数航段超出常规 FSD 航程，**只能靠舰队航母抵达**；航母上下单程约 6 小时（至少 12 小时跳跃、每跳间隔 ≥21 分钟）。
+- **梯子航线（Ladder）**：从 Bubble 到 Rackham's Peak 依次经过 N-15 → … → N-0；常用节点 **N-0 HIP 58832（Peak）**、**N-1 HD 105341**（航母瓶颈）、**N-2 HD 104495**（集结）、**N-3 HIP 57784**（停车）、**N-8 HD 102000**。被卡在 N-1/N-2/N-3 时可申请 `@Hitchhiker` 角色等便车。
+- **返回方式**：坐航母下去；或"手铐法"——在站点悬停着陆坪被击落 → 付 rebuy + 小额罚款 → 在 Col 285 Sector YG-Y b16-1（距 Sol 140 ly）重生；或攻击清白船只后自首（无 rebuy，在监狱船重生，但武器会在 Rackham's Peak 被卖掉）；或自毁不付 rebuy 换 Sidewinder（永久失去原船）。
+- 站点只有 **1 个 M 停机坪且被 NPC 占用**，停靠需反复请求，最好在 Solo 模式交易。
+
+> ⚠️ 本表为社区指南数据（PTN，2026 年口径），价格随 BGS 与游戏版本波动；活动是否发生、何时发生以 **PTN Discord** 与游戏内 BGS 状态为准。参与需加入 PTN Discord（`#booze-cruise-status` 看状态、`#booze-cruise-departures` 找便车）。详见 [[tools-and-resources]] 的 PTN 条目。
+
+### 官方年度节日与活动
+
+> 来源：[Frontier 万圣节活动公告（2022）](https://www.elitedangerous.com/en-US/news/elite-dangerous-halloween-event-2022)、[年末 Holiday Event（3309，社区记录）](https://www.reddit.com/r/EliteDangerous/comments/18iys79/3309_holiday_event_15th_dec_to_4th_jan_festive/)、[Holiday（Fandom ED Wiki 镜像，CC BY-SA）](https://elite.mistflux.co.uk/wiki/Holiday)。以下分"现实中的年度官方活动"与"世界观中的年度节日"两类；每年具体内容不同，以当年 Galnet / 官方公告为准。
+
+**现实中的年度官方活动**（Frontier 举办，游戏内参与）：
+
+| 活动 | 时间 | 形式 |
+|------|------|------|
+| **万圣节事件（Halloween Event）** | 每年 10 月 | 通过 Galnet 放线索、解谜揭露"Bubble 公民悲剧"剧情，解开可得 **4 件独特外观**；历年主题不同（2022 年 10 月 20 日起每周四给线索） |
+| **年末假日活动（Holiday Event）** | 约 12 月中至次年 1 月初 | Frontier 年末直播、节日主题涂装、**Twitch Drops**、**免费 ARX** 倒计时、社区送礼任务（如 Sandra's Workshop 快递节日礼物）、慈善单曲等；具体内容每年变化 |
+
+**世界观中的年度节日**（Galnet / 本地新闻固定条目，部分触发 CG 或商店活动）：
+
+| 节日 | 日期 | 频率 | 庆祝范围 |
+|------|------|------|----------|
+| 新年（New Year's Day） | 1 月 1 日 | 每年 | 全银河 |
+| 帝国日（Empire Day） | 1 月 2 日 | 每年 | 帝国 |
+| 林肯诞辰 | 2 月 12 日 | 每年 | Sol（Abraham Lincoln 空间站） |
+| 情人节（Valentine's Day） | 2 月 14 日 | 每年 | 全银河（曾触发慈善 CG） |
+| Kumo 致敬日 | 7 月 2 日 | 每年 | Kumo Crew 领地（向海盗王 Archon Delaine 献礼） |
+| Walden Day | 8 月 10 日 | 每年 | Lave（3265 年 Walden 遇刺后已不再庆祝） |
+| Planetfall | 12 月 21 日 | 每年 | Eotienses（首个地表定居点周年） |
+| 圣诞节（Christmas） | 12 月 25 日 | 每年 | 联邦、联盟及部分独立星系 |
+
+> 另有一次性的大活动不在此列（如 Colonia 十周年、Distant Worlds 远征系列已见 [[player-groups]]、Galactic Summit 等）；它们不是"每年固定"的活动。
+
 ## 著名星云
 
 | 星云 | 距 Sol | 看点 |

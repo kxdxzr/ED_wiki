@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-30] community-festivals | 入库 Booze Cruise 与官方年度节日
+
+**操作类型**: 数据查证 + 入库（用户提及"银河之巅有一个酒水节"，要求周期性活动、不要一次性周年庆）
+
+**修改文件**:
+- `wiki/galaxy.md` — 银河之巅条目后新增两节：①「社区活动：**Booze Cruise（酒水巡游）**」——BGS 公共假日使 Rackham's Peak 酒类收购价从约 33k 涨到 >270k Cr/吨（48 小时），PTN Sommelier 团队协调、无固定时间表；价格与利润表（Python 280t 约 +7,200 万、Type-8 400t 约 +1.02 亿、航母 22k 酒前期约 4.84 亿收支平衡）；关键机制（仅 M/S 坪、只能靠航母抵达、梯子航线 N-0～N-16、手铐法/自毁等返回方式、单 M 坪停靠技巧）。②「**官方年度节日与活动**」——现实年度官方活动（万圣节解谜送 4 件外观、年末 Holiday Event 的 Twitch Drops/免费 ARX/送礼任务）+ 世界观年度节日表（新年、帝国日、情人节、Kumo 致敬日、Walden Day、Planetfall、圣诞节等 8 项），并注明一次性活动（Colonia 十周年、Distant Worlds、Galactic Summit）不在此列。
+- `wiki/index.md` — `galaxy` 摘要加入 Booze Cruise 与官方年度节日。
+
+**佐证**: [PTN Booze Cruise 指南](https://pilotstradenetwork.com/guides/booze-cruise)、[官方 Galnet：Rackham's Peak Outpost Marks Galactic Zenith](https://www.elitedangerous.com/news/galnet/rackhams-peak-outpost-marks-galactic-zenith)、[Frontier 万圣节公告](https://www.elitedangerous.com/en-US/news/elite-dangerous-halloween-event-2022)、[年末 Holiday Event 社区记录](https://www.reddit.com/r/EliteDangerous/comments/18iys79/3309_holiday_event_15th_dec_to_4th_jan_festive/)、[Holiday（Fandom 镜像，CC BY-SA）](https://elite.mistflux.co.uk/wiki/Holiday)，查询于 2026-11-30。
+
+**备注**: 用户明确不要一次性周年庆（Colonia 十周年那种），故只收周期性活动。Booze Cruise 为社区/BGS 驱动、非固定日程；节日内容每年不同，均注明以当年 Galnet/官方公告为准。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-30] explorer-rank-srv-wording | 修正探索等级 SRV 推进的翻译歧义
 
 **操作类型**: 翻译纠错（用户质疑"SRV 是小车，怎么远离 Sol"）
