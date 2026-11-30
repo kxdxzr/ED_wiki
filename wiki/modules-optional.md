@@ -236,15 +236,16 @@ AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%
 | Module Reinforcement Package | 5 | D | 450,000 | 16.0 | 60.0% |
 | Guardian Module Reinforcement Package | 5 | D | 995,330 | 16.0 | 60.0% |
 
-### 红币 Heavy Duty MRP（MercGear，推算基础值）
+### 红币 Heavy Duty MRP（MercGear，满级推算值）
 
-> EDSY 的 stock 模块表只收录普通与 Guardian MRP，**没有独立的红币模块条目**。红币 **Heavy Duty Module Reinforcement Package**（5D，450 红币）本质是"普通 5D MRP + 预改造 G1 修正"，下表的 G1 基础值由普通 5D MRP（质量 16 t / 完整度 350 / 防护 60%）叠加 Almanac `pre-engineered.jsonc` 的 G1 修正（Mass +25%、Integrity +2.5%、DamageProtection +2.5%）**推算**而来，**非官方独立数值**，以游戏内为准。逐级 G1→G5 改造加成见 [[engineering-blueprints#Heavy Duty（重型）]]。
+> EDSY 的 stock 模块表只收录普通与 Guardian MRP，**没有独立的红币模块条目**。红币 **Heavy Duty Module Reinforcement Package**（5D，450 红币）本质是"普通 5D MRP + 预改造"。EDSY 的 G5 百分比是**相对 stock 的累计值**（已含 G1–G4），所以满级实际值 = 普通 5D MRP stock（质量 16 t / 完整度 350 / 防护 60%）× (1 + G5%) = 质量 ×2、完整度 ×1.25、防护 ×1.25。以下是**推算值**，非官方独立数值，以游戏内为准。其他红币装备的满级实际值见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]]。
 
 | 名称 | 级别 | 评级 | 购买价 | 质量 (t) | 完整度 | 模块防护 (%) |
 |------|------|------|--------|------|------|------|
-| Heavy Duty Module Reinforcement Package（G1 推算） | 5 | D | 450 红币 | 20.0 | 358.75 | 61.5% |
+| Heavy Duty Module Reinforcement Package（G1 买入） | 5 | D | 450 红币 | 20.0 | 358.75 | 61.5% |
+| Heavy Duty Module Reinforcement Package（G5 满级） | 5 | D | +190 红币魔改 | **32.0** | **437.5** | **75.0%** |
 
-> 升满 G5 时（质量 +100%、完整度 +25%、防护 +25%，相对 G1 基础）约为 **质量 40 t / 完整度 448.4 / 防护 76.9%**，同为推算值。
+> 注：G1 买入状态 stock × (1+G1%) = 20 t / 358.75 / 61.5%；G5 满级 stock × (1+G5%) = 32 t / 437.5 / 75%（**不是**在 G1 基础上再乘 G5，之前版本那样算会重复叠加，已修正）。
 
 ## Meta-Alloy Hull Reinforcement（imahrp）— 10 个变体
 
@@ -315,7 +316,7 @@ AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%
 - **Shielded（`misc_sh`，常规）**：G5 完整性 +300%，代价是**功耗翻倍**。燃料勺极少受损，完整性收益基本为零，纯亏——**不要改**。
 - **Scoop Rate Enhanced（`ifs_sre`）**：可直接应用于普通燃料勺，不存在需要另购的 Merc 燃料勺模块（用户更正）；改造需要 Merc Coins。G5 汲取速率 **+50%**、功耗 +15%，按需选择。
 
-**结论**：普通燃料勺可不改；很在意加油速度且愿意花 Merc Coins 时，可直接考虑 Scoop Rate Enhanced。逐级数值见 [[engineering-blueprints#Scoop Rate Enhanced（燃料勺速率增强）]]。
+**结论**：普通燃料勺可不改；很在意加油速度且愿意花 Merc Coins 时，可直接考虑 Scoop Rate Enhanced。逐级数值见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]]。
 
 ## Guardian FSD Booster（ifsdb）— 5 个变体
 

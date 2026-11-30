@@ -182,7 +182,7 @@ Rapid Phase 是 Operations 4.4 的预改造 Multi-Cannon 变体，不能用普�
 | 蓝图 ID | `wpn_rp` |
 | 适用 | 仅 Rapid Phase Multi-Cannon 预改造变体 |
 | 效果 | +每轮投射量、弹匣容量、射速；−最大射程、+抖动 |
-| 完整数值 | [[engineering-blueprints#Rapid Phase（快速相位）]] |
+| 完整数值 | [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]] |
 
 **Overcharged（过充）G1-G5**
 
@@ -630,7 +630,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | **Double Screaming Fragment Cannon** | 1E 万向 | 800 | 415 | **1215** | +弹量/弹匣/连发/装弹速度。−射程/射速。近距离爆发输出 |
 | **Double Screaming Fragment Cannon** | 3C 万向 | 950 | 415 | **1365** | 同上，大型版本；单发爆发更高，价格也更贵 |
 | **Long Range Mining Laser** | 1D 固定 | 450 | 190 | **640** | +射程/−功耗/热负荷。−完整性/伤害。矿工福音——更远距离开采 |
-| **Rapid Phase Multi-Cannon** | 2E 固定 | 850 | 370 | **1220** | +每轮投射量/弹匣/射速。−射程/+抖动。完整蓝图见 [[engineering-blueprints#Rapid Phase（快速相位）]] |
+| **Rapid Phase Multi-Cannon** | 2E 固定 | 850 | 370 | **1220** | +每轮投射量/弹匣/射速。−射程/+抖动。完整蓝图见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]] |
 | **Drag Seeker Missile Rack** | 2B 固定 | 800 | 330 | **1130** | +弹量/弹匣/射速。+质量/功耗。高效导弹平台 |
 | **Lightweight Thermal Seeker Missile Rack** | 2B 固定 | 800 | 330 | **1130** | +弹量/弹匣/射速。−质量/功耗。探索/轻量化配置 |
 | **Lockdown Seeker Missile Rack** | 2B 固定 | 800 | 330 | **1130** | +弹量/完整性/−热负荷。−射速/伤害。持久战导弹平台 |
@@ -643,38 +643,15 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 > 上表前 10 行为 4.4.0.0 初始的 8 种武器（Double Screaming Fragment Cannon 与 Lockdown Seeker 各有 2 个规格）；High-Yield Enzyme、Exposing Missiles、Overloaded Beam、Regenerative Burst、Force Impact 为当前游戏内新增的 MercGear 武器。所有 `魔改总消耗` 按每级 g 次 roll 的基准计算；完整逐级数值见 [[engineering-blueprints]] 对应小节。带 `*` 的 Exposing Missiles 魔改值仅见 Almanac 2026-08 快照，Inara 现页为占位值，待游戏内核实。
 
-### 红币装备满级（G5）效果速查
+### 红币装备满级属性
 
-> 来源：EDSY `eddb.js`（HTTP Last-Modified 2026-11-21，2026-11-30 重新抓取核对）的 Merc/预改造蓝图 G5 高 roll 值，汇总自 [[engineering-blueprints]] 的 21 条蓝图（6 Merc + 14 预改造 + 1 不完整）。以下均为**相对模块 stock 值的百分比修正**，不是最终绝对值；G1–G4 逐级值见各蓝图小节。
+> 各红币/预改造装备的**满级实际属性**（stock → G5）统一见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]]，本页不再重复列出百分比加成。价格见上方三张表。
 
-| 蓝图（ID） | G5 关键效果 |
-|-----------|------------|
-| Heavy Duty MRP (`imrp_hd`) | 质量 +100%、完整度 +25%、模块防护 +25% |
-| Balanced PD (`cpd_b`) | 功耗 −10%、WEP/ENG/SYS 容量 +21% / 充能 +23%，质量 +10%、完整度 −5% |
-| Support Focused PD (`cpd_uf`) | ENG/SYS 容量 +45% / 充能 +45% / +40%，WEP 容量 −25% / 充能 −20% |
-| Scoop Rate Enhanced (`ifs_sre`) | 油勺速率 +50%、功耗 +15% |
-| Extended Cargo Rack (`icr_xcr`) | 货舱容量 +37.5%（**当前上限 G4**，非 G5；旧快照记 G5 +34.4% 已废弃） |
-| Long Range DSS (`iss_lrd`) | 探针半径 **+100% → 40**（EDSY 数组末位记 `+1` 为笔误，按游戏内 40 处理） |
-| Plasma Conversion (`wpn_pc`) | 功耗 +40%、伤害 −11%、热能占比 84.5%、绝对伤害占比 15.5% |
-| Double Screaming（`wpn_dscr`，尖叫喷） | 连发速率 18 发/秒、连发弹数设为 2、弹匣 +166.6%、备弹 +67.8%；质量 +60%、射程 −7.5% |
-| Drag Seeker (`wpn_drsk`) | 弹匣 +200%、备弹 +200%、质量 +150%、连发间隔 −20% |
-| Enduring Feedback (`wpn_ef`) | 射程 +100%、备弹 +100%、连发间隔 −97.9%、伤害 −12% |
-| Force Impact (`wpn_fi`) | 动能/爆炸占比各 50%、备弹 +60%、伤害 −35% |
-| Far-Reaching (`wpn_fr`) | 射程 +400%、衰减起点 +400%，功耗/热负荷 −50% |
-| High-Yield (`wpn_hy`) | 弹匣 +100%、备弹 +20%、质量 +60% |
-| Lightweight Thermal Seeker (`wpn_lwts`) | 质量 −90%、功耗 −20%、弹匣 +100% |
-| Lockdown (`wpn_ld`) | 完整度 +100%、伤害 +35%、穿透 +40%、弹匣 +100% |
-| Long Range Mining Laser (`wpn_lrml`) | 射程 +400%、热负荷 −83%、伤害 −5% |
-| Overloaded (`wpn_ol`) | 伤害 +100%、功耗/电容 +100%、热负荷 +71.4% |
-| Rapid Phase (`wpn_rp`) | 弹匣 +300%、备弹 +204.8%、射程 −50%、抖动 +3 |
-| Regenerative (`wpn_reg`) | 伤害 +40%、射程 +100%、电容 +55% |
-| Exposing Seeker (`wpn_exp`) | **仅 G1 数据**：质量 +35%、热负荷 +104%；G2–G5 待核实 |
-
-> 注：`bstsize`（连发弹数）等"设为固定值"类属性以游戏内显示为准；EDSY 百分比为高 roll 值。`iss_lrd` 探针半径的 `+1` 系 EDSY 数组笔误，wiki 统一按 +100%/40 记。
+> 口径提示：EDSY 的 G5 值是**相对 stock 的累计百分比**，满级实际值 = stock × (1 + G5%)，不要重复叠加 G1。`连发速率` / `连发弹数` / 占比类为固定值。以游戏内工程师界面为准。
 
 **喷子（Fragment Cannon）：Double Screaming（双啸 / 尖叫喷，红币预改造）**
 
-> 用户口径（2026-11-10）：Fragment Cannon 除 OC + Screening Shell 外，另一个推荐是 Merc Coins（红币）预改造 **Double Screaming**，社区也称 **“尖叫喷”**，**爆发输出非常高**，适合近距离一轮爆发。G5 数据：连发速率 18 发/秒、连发弹数 2、弹匣 +166.6%、总弹量 +67.8%；代价是最大射程 −7.5%、质量 +60%。完整逐级数值见 [[engineering-blueprints#Double Screaming（双啸）]]。
+> 用户口径（2026-11-10）：Fragment Cannon 除 OC + Screening Shell 外，另一个推荐是 Merc Coins（红币）预改造 **Double Screaming**，社区也称 **“尖叫喷”**，**爆发输出非常高**，适合近距离一轮爆发。G5 数据：连发速率 18 发/秒、连发弹数 2、弹匣 +166.6%、总弹量 +67.8%；代价是最大射程 −7.5%、质量 +60%。完整逐级数值见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]]。
 
 ### 预改造核心模块 (Pre-Engineered Core Modules)
 

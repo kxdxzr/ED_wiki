@@ -798,339 +798,37 @@ Multi-Cannon 另有 **Merc Coins 预改造变体 Rapid Phase**（`wpn_rp`）。�
 | Explosive Resistance（爆炸抗性） | -4% | -6% | -8% | -10% | -12% |
 | **材料（每次 roll）** | 1× Heat Conduction Wiring | 1× Nickel、1× Heat Dispersion Plate | 1× Salvaged Alloys、1× Vanadium、1× Heat Exchangers | 1× Galvanising Alloys、1× Tungsten、1× Heat Vanes | 1× Phase Alloys、1× Molybdenum、1× Proto Heat Radiators |
 
-## Merc 蓝图（6 条）
-
-Operations 版本（4.4.0.0）引入，改造需要 **Merc Coins**。Merc 蓝图只能用于对应的 **MercGear 模块**，不会把普通模块变成 Merc 变体；其中 Plasma Conversion 仅适用于光束/脉冲/爆裂激光的 Merc 变体。
-
-> **红币总消耗口径**：每级需要 g 次 roll（G2 2 次、G3 3 次、G4 4 次、G5 5 次），总消耗 = Σ(g × 该级每次 roll 红币)。MercGear 买入即为 G1，因此通常只计 G2–G5；工程师关系不足时可能需要更多 roll。
-
-> **MC 的 Merc Coins 升级不是 Plasma Conversion**：可升级的 MC 是预改造 **Rapid Phase**（`wpn_rp`），其蓝图归入下方预改造段；Plasma Conversion 仅限激光。
-
-### Plasma Conversion（等离子转化）
-
-**蓝图 ID**：`wpn_pc` ｜ **适用**：仅 Merc 模块（光束激光、爆裂激光、脉冲激光）
-
-**红币消耗**：每次 roll G1 10 / G2 15 / G3 20 / G4 25 / G5 30；G1–G5 全程 **350**。若模块买入时已带 G1，则从 G2 起算 **340**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Power Draw（功耗） | +5% | +10% | +20% | +30% | +40% |
-| Damage（伤害） | -3% | -5% | -7% | -9% | -11% |
-| Thermal Damage（热能伤害占比） | 设为 96.1% | 设为 93.4% | 设为 90.6% | 设为 87.6% | 设为 84.5% |
-| Absolute Damage（绝对伤害占比） | 设为 3.9% | 设为 6.6% | 设为 9.4% | 设为 12.4% | 设为 15.5% |
-| **材料（每次 roll）** | 1× Phosphorus、1× Heat Conduction Wiring | 1× Heat Conduction Wiring、1× Heat Dispersion Plate | 1× Heat Dispersion Plate、1× Phase Alloys | 1× Heat Dispersion Plate、1× Phase Alloys、1× Refined Focus Crystals、1× Configurable Components | 1× Technetium、1× Thermic Alloys、1× Military Supercapacitors、1× Modified Embedded Firmware |
-
-### Scoop Rate Enhanced（燃料勺速率增强）
-
-**蓝图 ID**：`ifs_sre` ｜ **适用**：普通燃料勺；不存在需要另购的 Merc 燃料勺模块（用户更正）。
-
-**红币消耗**：每次 roll G1 10 / G2 15 / G3 20 / G4 25 / G5 30；G1–G5 全程 **350**。普通燃料勺可直接应用，无需购买 Merc 模块。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Scoop Rate（燃料勺速率） | +10% | +20% | +30% | +40% | +50% |
-| Power Draw（功耗） | +3% | +6% | +9% | +12% | +15% |
-| **材料（每次 roll）** | 1× Phosphorus、1× Grid Resistors | 1× Chromium、1× Grid Resistors、1× Chemical Processors | 1× Chromium、1× Chemical Processors、1× Conductive Ceramics | 2× Chemical Processors、1× Chemical Distillery、1× Proto Light Alloys | 1× Tellurium、1× Chemical Manipulators、1× Proto Heat Radiators、1× Proto Radiolic Alloys |
-
-### Extended Cargo Rack（扩展货舱）
-
-**蓝图 ID**：`icr_xcr` ｜ **适用**：仅 Merc 模块（货舱架）
-
-**红币消耗**：每次 roll G2 15 / G3 20 / G4 40（Inara 2026-11-14）；游戏内上限 G4，G2–G4 总消耗 **250**。模组价格 **550** → 合计 **800**。Almanac 2026-08 快照与 EDSY 仍保留旧版 5 / 10 / 15（另有旧 G5 30）和 G5 行；以游戏内/Inara 现值为准。
-
-> 下表属性行为 EDSY 旧版 G1–G5 记录；当前游戏内对应 **G2 +17.2% / G3 +26.6% / G4 +34.4%**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5（已废弃） |
-|------|---|---|---|---|---|
-| Cargo Capacity（货舱容量） | +10% | +17.2% | +26.5% | **+37.5%** | — |
-| **材料（每次 roll）** | — | 1× Mechanical Scrap、1× Vanadium、1× Manganese | 1× Mechanical Scrap、1× Vanadium、1× Niobium | 1× Mechanical Equipment、1× High Density Composites、1× Tin、1× Niobium | — |
-
-> **数据更新（2026-11-30）**：EDSY 2026-11-21 版将 `icr_xcr` 改为 **maxGrade 4**，G1–G4 货舱容量 +10% / +17.2% / +26.5% / **+37.5%**，不再有 G5 行。旧快照（2026-10-21）记 G1–G5 为 +3.13% / +12.5% / +18.75% / +25% / +34.38%，已废弃。红币单价仍按 Inara 2026-11 现值（G4 +34.4% 为游戏内显示，与 EDSY +37.5% 略有差异，以游戏内为准）。
-
-### Heavy Duty（重型）
-
-**蓝图 ID**：`imrp_hd` ｜ **适用**：仅 Merc 模块（MRP）
-
-**红币消耗**：每次 roll G2 5 / G3 5 / G4 10 / G5 25；G2–G5 总消耗 **190**。模组价格 **450** → 合计 **640**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Mass（质量） | +25% | +33.3% | +50% | +75.2% | +100% |
-| Integrity（完整度） | +2.5% | +8.3% | +12.5% | +18.8% | +25% |
-| Module Protection（模块伤害防护） | +2.5% | +8.3% | +12.5% | +18.8% | +25% |
-| **材料（每次 roll）** | — | 1× Carbon、1× Iron、1× Shield Emitters | 1× Iron、1× Shield Emitters、1× High Density Composites | 1× Shield Emitters、1× High Density Composites、1× Proprietary Composites、1× Tungsten | 1× Compound Shielding、1× Ruthenium、1× Proto Heat Radiators、1× Core Dynamics Composites |
-
-### Balanced（均衡）
-
-**蓝图 ID**：`cpd_b` ｜ **适用**：仅 Merc 模块（能量分配器）
-
-**红币消耗**：每次 roll G2 5 / G3 10 / G4 15 / G5 25；G2–G5 总消耗 **225**。模组价格 **500**（5A）→ 合计 **725**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Mass（质量） | +2.5% | +3.3% | +5% | +7.52% | +10% |
-| Integrity（完整度） | -1.2% | -1.7% | -2.5% | -3.8% | -5% |
-| Power Draw（功耗） | -1% | -3.3% | -5% | -7.5% | -10% |
-| Weapons Capacity（WEP 电容容量） | +2.1% | +7% | +10.5% | +15.8% | +21% |
-| Weapons Recharge（WEP 电容充能） | +2.3% | +7.7% | +11.5% | +17.3% | +23% |
-| Engines Capacity（ENG 电容容量） | +2.1% | +7% | +10.5% | +15.8% | +21% |
-| Engines Recharge（ENG 电容充能） | +2.3% | +7.7% | +11.5% | +17.3% | +23% |
-| Systems Capacity（SYS 电容容量） | +2.1% | +7% | +10.5% | +15.8% | +21% |
-| Systems Recharge（SYS 电容充能） | +2.3% | +7.7% | +11.5% | +17.3% | +23% |
-| **材料（每次 roll）** | — | 1× Sulphur、1× Specialised Legacy Firmware、1× Chemical Processors | 1× Specialised Legacy Firmware、1× Chemical Processors、1× High Density Composites | 1× Chemical Processors、1× High Density Composites、1× Selenium、1× Chemical Manipulators | 1× Proprietary Composites、1× Chemical Manipulators、1× Military Supercapacitors、1× Exquisite Focus Crystals |
-
-### Support Focused（支援聚焦）
-
-**蓝图 ID**：`cpd_uf` ｜ **适用**：仅 Merc 模块（能量分配器）
-
-**红币消耗**：每次 roll G2 5 / G3 5 / G4 10 / G5 15；G2–G5 总消耗 **140**。模组价格按规格 **300–550** → 合计 **440–690**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Weapons Capacity（WEP 电容容量） | -6.24% | -8.3% | -12.5% | -18.8% | -25% |
-| Weapons Recharge（WEP 电容充能） | -5% | -5.6% | -10% | -15% | -20% |
-| Engines Capacity（ENG 电容容量） | +4.5% | +15% | +22.5% | +33.8% | +45% |
-| Engines Recharge（ENG 电容充能） | +4% | +13.3% | +20% | +30% | +45% |
-| Systems Capacity（SYS 电容容量） | +4.5% | +15% | +22.5% | +33.8% | +45% |
-| Systems Recharge（SYS 电容充能） | +4% | +13.3% | +20% | +30% | +40% |
-| **材料（每次 roll）** | — | 1× Sulphur、1× Specialised Legacy Firmware、1× Conductive Components | 1× Anomalous Bulk Scan Data、1× Chromium、1× Electrochemical Arrays | 1× Unidentified Scan Archives、1× Modified Consumer Firmware、1× Selenium、1× Polymer Capacitors | 1× Classified Scan Databanks、1× Cadmium、1× Proprietary Composites、1× Military Supercapacitors |
-
-## 预改造模块蓝图（14 条）
-
-这些蓝图用于**预改造模块**（CG 奖励、科技 broker、MercGear 预改造装备）的 G2-G5 升级路径，不能像普通工程师蓝图那样从 G1 开始应用。G1 材料为空表示模块自带该等级；`—` 表示 EDSY 未给出材料。
-
-MercGear 预改造装备（如 Multi-Cannon **Rapid Phase**、**Long Range Mining Laser**）的升级消耗 **Merc Coins**，与普通工程师蓝图的材料体系不同。下文的 `红币消耗` 均按每级 g 次 roll 计算：`模组价格 + G2–G5 魔改总消耗 = 合计`。
-
-> ⚠️ 预改造蓝图的数值由 EDSY 按升级路径记录，G1 通常对应模块自带等级，部分条目（如 `wpn_lrml` 的热负荷）与 Inara/游戏内显示存在差异；冲突时以游戏内工程师界面为准。
-
-### Enduring Feedback（持久反馈）
-
-**蓝图 ID**：`wpn_ef` ｜ **适用**：仅预改造变体（磁轨炮）
-
-**红币消耗**：每次 roll G2 10 / G3 15 / G4 25 / G5 50；G2–G5 总消耗 **415**。模组价格 **950** → 合计 **1365**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Mass（质量） | +22.5% | +30% | +45% | +67.7% | +90% |
-| Power Draw（功耗） | +8.7% | +11.7% | +17.5% | +26.3% | +35% |
-| Damage（伤害） | +17.4% | +12% | +5.8% | -17.1% | -12% |
-| Burst Interval（连发间隔） | -9.9% | -32.6% | -48.9% | -73.5% | -97.9% |
-| Thermal Load（热负荷） | +60% | +44.5% | +33.3% | +16.5% | 0% |
-| Maximum Range（最大射程） | +10% | +33.3% | +50% | +75.2% | +100% |
-| Damage Falloff Start（伤害衰减起点） | +32% | +300% | +350% | +425.6% | +500% |
-| Ammo Maximum（最大弹药量） | +10% | +32.5% | +50% | +75% | +100% |
-| Reload Time（装填时间） | +6.2% | +8.3% | +12.5% | +18.8% | +25% |
-| **材料（每次 roll）** | — | 1× Mechanical Scrap、1× Sulphur、1× Modified Consumer Firmware | 1× Sulphur、1× Modified Consumer Firmware、1× Niobium | 1× Modified Consumer Firmware、1× Niobium、1× Conductive Polymers、1× Tin | 1× Mechanical Components、1× Thermic Alloys、1× Military Supercapacitors、1× Biotech Conductors |
-
-### Far-Reaching（远达）
-
-**蓝图 ID**：`wpn_fr` ｜ **适用**：仅预改造变体（采矿/磨蚀工具）
-
-**红币消耗**：每次 roll G2 5 / G3 5 / G4 10 / G5 20；G2–G5 总消耗 **165**。模组价格 **400** → 合计 **565**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Integrity（完整度） | 0% | -16.7% | -25% | -37.6% | -50% |
-| Power Draw（功耗） | -12.5% | -16.7% | -25% | -37.6% | -50% |
-| Distributor Draw（电容消耗） | -12.5% | -16.7% | -25% | -37.6% | -50% |
-| Thermal Load（热负荷） | -5% | -16.7% | -25% | -37.6% | -50% |
-| Maximum Range（最大射程） | +40% | +133.3% | +200% | +300% | +400% |
-| Damage Falloff Start（伤害衰减起点） | -58% | +133.3% | +200% | +300% | +400% |
-| **材料（每次 roll）** | — | 1× Sulphur、1× Heat Dispersion Plate、1× Modified Consumer Firmware | 1× Chromium、1× Modified Consumer Firmware、1× Heat Exchangers | 1× Modified Consumer Firmware、1× Conductive Polymers、1× Selenium、1× Heat Vanes | 1× Cracked Industrial Firmware、1× Thermic Alloys、1× Biotech Conductors、1× Proto Heat Radiators |
-
-### Double Screaming（双啸）
-
-**社区别名**：**尖叫喷**（常见于中文社区检索）
-
-**蓝图 ID**：`wpn_dscr` ｜ **适用**：仅预改造变体（破片炮）
-
-**红币消耗**：每次 roll G2 10 / G3 15 / G4 25 / G5 50；G2–G5 总消耗 **415**。模组价格：小型 **800**（合计 **1215**）/ 大型 **950**（合计 **1365**）。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Mass（质量） | +15% | +20% | +30% | +45.1% | +60% |
-| Power Draw（功耗） | +5% | +6.7% | +10% | +15% | +20% |
-| Maximum Range（最大射程） | -2.5% | -2.5% | -3.3% | -5% | -7.5% |
-| Burst Rate of Fire（连发速率） | 设为 1.4 发/秒 | 设为 5 发/秒 | 设为 7.7 发/秒 | 设为 12.3 发/秒 | 设为 18 发/秒 |
-| Burst Size（连发弹数） | 设为 2 发 | 设为 2 发 | 设为 2 发 | 设为 2 发 | 设为 2 发 |
-| Ammo Clip Size（弹匣容量） | +33.3% | +33.3% | +33.3% | +100% | +166.6% |
-| Ammo Maximum（最大弹药量） | +6.66% | +22.2% | +33.9% | +51.1% | +67.8% |
-| **材料（每次 roll）** | — | 1× Carbon、1× Mechanical Scrap、1× Mechanical Equipment | 1× Carbon、1× Mechanical Equipment、1× Tin | 1× Vanadium、1× Cracked Industrial Firmware、1× Mechanical Components、1× Security Firmware Patch | 1× High Density Composites、1× Mechanical Components、1× Configurable Components、1× Modified Embedded Firmware |
-
-> 用户口径（2026-11-10）：这是 Fragment Cannon（喷子）的高爆发选择，社区也称 **“尖叫喷”**，近距离一轮爆发输出非常高；配合 Merc Coins（红币）升级。与 OC + Screening Shell 是两种不同取向。
-
-### Long Range Mining Laser（远距采矿激光）
-
-**蓝图 ID**：`wpn_lrml` ｜ **适用**：仅预改造变体（采矿/磨蚀工具）
-
-**红币消耗**：每次 roll G2 5 / G3 5 / G4 10 / G5 25；G2–G5 总消耗 **190**。模组价格 **450** → 合计 **640**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Integrity（完整度） | -12.5% | -1.7% | -25% | -37.6% | -50% |
-| Power Draw（功耗） | -5% | -1.7% | -25% | -37.6% | -50% |
-| Damage（伤害） | -5% | -5% | -5% | -5% | -5% |
-| Distributor Draw（电容消耗） | -5% | -1.7% | -25% | -37.6% | -50% |
-| Thermal Load（热负荷） | -8.3% | -27.66% | -41.5% | -62.4% | -83% |
-| Maximum Range（最大射程） | +40% | +133.3% | +200% | +300% | +400% |
-| Damage Falloff Start（伤害衰减起点） | -30% | +288.9% | +400% | +567.9% | +733.3% |
-| **材料（每次 roll）** | — | 1× Sulphur、1× Heat Dispersion Plate、1× Modified Consumer Firmware | 1× Chromium、1× Modified Consumer Firmware、1× Heat Exchangers | 1× Modified Consumer Firmware、1× Conductive Polymers、1× Selenium、1× Heat Vanes | 1× Cracked Industrial Firmware、1× Thermic Alloys、1× Biotech Conductors、1× Proto Heat Radiators |
-
-### Rapid Phase（快速相位）
-
-**蓝图 ID**：`wpn_rp` ｜ **适用**：仅预改造变体（多管炮）
-
-**红币消耗**：每次 roll G2 10 / G3 15 / G4 20 / G5 45；G2–G5 总消耗 **370**。模组价格 **850** → 合计 **1220**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Maximum Range（最大射程） | -12.5% | -16.6% | -25% | -37.6% | -50% |
-| Burst Interval（连发间隔） | -7.1% | -9.5% | -14.3% | -21.5% | -28.6% |
-| Ammo Clip Size（弹匣容量） | +30% | +100% | +150% | +226% | +300% |
-| Ammo Maximum（最大弹药量） | +20.46% | +68.2% | +102.4% | +154% | +204.8% |
-| Rounds per Shot（每发弹丸数） | +0 发 | +0 发 | +1 发 | +1 发 | +2 发 |
-| Jitter（散射角） | +0.75° | +1.25° | +1.5° | +2.26° | +3° |
-| Damage Falloff Start（伤害衰减起点） | -84.25% | -50% | -32.5% | -15.5% | -10% |
-| **材料（每次 roll）** | — | 1× Mechanical Scrap、1× Heat Dispersion Plate、1× Conductive Components | 1× Specialised Legacy Firmware、1× Mechanical Equipment、1× Precipitated Alloys | 1× Modified Consumer Firmware、1× Mechanical Components、1× Conductive Ceramics、1× Thermic Alloys | 1× Precipitated Alloys、1× Configurable Components、1× Conductive Ceramics、1× Technetium |
-
-### Drag Seeker（拖拽追踪）
-
-**蓝图 ID**：`wpn_drsk` ｜ **适用**：仅预改造变体（导弹）
-
-**红币消耗**：每次 roll G2 10 / G3 10 / G4 20 / G5 40；G2–G5 总消耗 **330**。模组价格 **800** → 合计 **1130**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Mass（质量） | +37.5% | +50% | +75% | +112.75% | +150% |
-| Power Draw（功耗） | +5.75% | +8.25% | +12.5% | +18.75% | +25% |
-| Distributor Draw（电容消耗） | +12.5% | +13.9% | +20.9% | +31.4% | +41.7% |
-| Burst Interval（连发间隔） | -4% | -6.5% | -10% | -15% | -20% |
-| Ammo Clip Size（弹匣容量） | +33.3% | +66.67% | +100% | +150% | +200% |
-| Ammo Maximum（最大弹药量） | +16.67% | +66.67% | +100% | +150% | +200% |
-| **材料（每次 roll）** | — | 1× Mechanical Scrap、1× Vanadium、1× Heat Dispersion Plate | 1× Mechanical Scrap、1× Mechanical Equipment、1× Precipitated Alloys | 1× Modified Consumer Firmware、1× Mechanical Components、1× High Density Composites、1× Thermic Alloys | 1× Mechanical Components、1× Proprietary Composites、1× Technetium、1× Military Supercapacitors |
-
-### Lightweight Thermal Seeker（轻型热追踪）
-
-**蓝图 ID**：`wpn_lwts` ｜ **适用**：仅预改造变体（导弹）
-
-**红币消耗**：每次 roll G2 10 / G3 10 / G4 20 / G5 40；G2–G5 总消耗 **330**。模组价格 **800** → 合计 **1130**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Mass（质量） | -9% | -30% | -45% | -67.7% | -90% |
-| Integrity（完整度） | -15% | -20% | -30% | -45% | -60% |
-| Power Draw（功耗） | -2% | -6.7% | -10% | -15% | -20% |
-| Distributor Draw（电容消耗） | -4% | -13.3% | -20% | -30% | -40% |
-| Burst Interval（连发间隔） | -2% | -3.5% | -5% | -7.5% | -10% |
-| Ammo Clip Size（弹匣容量） | +16.67% | +33.3% | +50% | +83.3% | +100% |
-| Ammo Maximum（最大弹药量） | +5.56% | +33.3% | +50% | +72.2% | +100% |
-| **材料（每次 roll）** | — | 1× Mechanical Scrap、1× Vanadium、1× Manganese | 1× Mechanical Scrap、1× Mechanical Equipment、1× Conductive Ceramics | 1× Modified Consumer Firmware、1× Phase Alloys、1× Proto Light Alloys、1× Thermic Alloys | 1× Mechanical Components、1× Proto Light Alloys、1× Proto Radiolic Alloys、1× Military Supercapacitors |
-
-### Lockdown（锁定）
-
-**蓝图 ID**：`wpn_ld` ｜ **适用**：仅预改造变体（导弹）
-
-**红币消耗**：中型每次 roll G2 10 / G3 10 / G4 20 / G5 40，总 **330**，模组 **800** → 合计 **1130**；大型 G2 10 / G3 15 / G4 25 / G5 45，总 **390**，模组 **900** → 合计 **1290**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Mass（质量） | +30% | +40% | +60% | +90.2% | +120% |
-| Integrity（完整度） | +10% | +33.3% | +50% | +75.2% | +100% |
-| Power Draw（功耗） | +7.5% | +10% | +15% | +22.6% | +30% |
-| Damage（伤害） | +3.5% | +11.7% | +17.4% | +26.3% | +35% |
-| Thermal Load（热负荷） | -1% | -3.3% | -5% | -7.5% | -10% |
-| Armour Piercing（穿透力） | +4% | +13.3% | +20% | +30% | +40% |
-| Burst Interval（连发间隔） | -1% | -3.4% | -5% | -7.5% | -10% |
-| Ammo Clip Size（弹匣容量） | +16.6% | +33.3% | +50% | +83.3% | +100% |
-| Ammo Maximum（最大弹药量） | +8.3% | +33.3% | +50% | +72.2% | +100% |
-| **材料（每次 roll）** | — | 1× Mechanical Scrap、1× Nickel、1× Vanadium | 1× Mechanical Scrap、1× Mechanical Equipment、1× Tungsten | 1× Modified Consumer Firmware、1× Tungsten、1× Molybdenum、1× Thermic Alloys | 1× Mechanical Components、1× Molybdenum、1× Technetium、1× Military Supercapacitors |
-
-### High-Yield（高爆）
-
-**蓝图 ID**：`wpn_hy` ｜ **适用**：仅预改造变体（实验性武器）
-
-**红币消耗**：每次 roll G2 10 / G3 15 / G4 20 / G5 45；G2–G5 总消耗 **370**。模组价格 **850** → 合计 **1220**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Mass（质量） | +15% | +20% | +30% | +45.1% | +60% |
-| Power Draw（功耗） | +5% | +6.7% | +10% | +15% | +20% |
-| Damage（伤害） | +5% | 0% | 0% | 0% | 0% |
-| Ammo Clip Size（弹匣容量） | +12.5% | +100% | +100% | +100% | +100% |
-| Ammo Maximum（最大弹药量） | +1.6% | 0% | 0% | 0% | +20% |
-| **材料（每次 roll）** | — | 1× Mechanical Scrap、1× Vanadium、1× Conductive Components | 1× Mechanical Scrap、1× Vanadium、1× Electrochemical Arrays | 1× Mechanical Equipment、1× High Density Composites、1× Tin、1× Polymer Capacitors | 1× Mechanical Components、1× Proprietary Composites、1× Modified Embedded Firmware、1× Military Supercapacitors |
-
-### Force Impact（力冲击）
-
-**蓝图 ID**：`wpn_fi` ｜ **适用**：仅预改造变体（加农炮）
-
-**红币消耗**：每次 roll G2 10 / G3 15 / G4 20 / G5 45；G2–G5 总消耗 **370**。模组价格 **850** → 合计 **1220**。EDSY 材料列为空，红币成本来自 Inara/Almanac。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Mass（质量） | +25% | +33.33% | +50% | +75.19% | +100% |
-| Power Draw（功耗） | +15% | +20% | +30% | +45.11% | +60% |
-| Damage（伤害） | -35% | -35% | -35% | -35% | -35% |
-| Distributor Draw（电容消耗） | +10% | +13.33% | +20% | +30.08% | +40% |
-| Burst Interval（连发间隔） | +16.66% | +25% | +30% | +38.9% | +52.9% |
-| Ammo Clip Size（弹匣容量） | +16.66% | +16.66% | +33.33% | +33.33% | +50% |
-| Ammo Maximum（最大弹药量） | +5.8% | +20% | +30% | +45% | +60% |
-| Kinetic Damage（动能伤害占比） | 设为 50% | 设为 50% | 设为 50% | 设为 50% | 设为 50% |
-| Explosive Damage（爆炸伤害占比） | 设为 50% | 设为 50% | 设为 50% | 设为 50% | 设为 50% |
-| **材料（每次 roll）** | — | — | — | — | — |
-
-### Overloaded（过载）
-
-**蓝图 ID**：`wpn_ol` ｜ **适用**：仅预改造变体（光束激光）
-
-**红币消耗**：每次 roll G2 10 / G3 15 / G4 25 / G5 50；G2–G5 总消耗 **415**。模组价格 **950** → 合计 **1365**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Mass（质量） | +50% | +66.6% | +100% | +150.4% | +200% |
-| Power Draw（功耗） | +12.5% | +16.7% | +25% | +37.6% | +50% |
-| Damage（伤害） | +10% | +33.3% | +50% | +75.2% | +100% |
-| Distributor Draw（电容消耗） | +25% | +33.3% | +50% | +75.2% | +100% |
-| Thermal Load（热负荷） | +9.5% | +23.8% | +31.7% | +47.5% | +71.4% |
-| **材料（每次 roll）** | — | 1× Chromium、1× Conductive Components、1× Nickel | 1× Chromium、1× Conductive Components、1× Electrochemical Arrays | 1× Electrochemical Arrays、1× High Density Composites、1× Polymer Capacitors、1× Focus Crystals | 1× Zirconium、1× Military Supercapacitors、1× Modified Embedded Firmware、1× Focus Crystals |
-
-### Regenerative（再生）
-
-**蓝图 ID**：`wpn_reg` ｜ **适用**：仅预改造变体（爆裂激光）
-
-**红币消耗**：每次 roll G2 10 / G3 10 / G4 20 / G5 40；G2–G5 总消耗 **330**。模组价格 **750** → 合计 **1080**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Power Draw（功耗） | +5% | +6.66% | +10% | +15.04% | +20% |
-| Damage（伤害） | +4% | +13.3% | +20% | +30% | +40% |
-| Distributor Draw（电容消耗） | +13.8% | +18.33% | +27.5% | +41.35% | +55% |
-| Maximum Range（最大射程） | +10% | +33.33% | +50% | +75.19% | +100% |
-| Burst Interval（连发间隔） | -2.5% | -8.25% | -12.5% | -18.8% | -25% |
-| Damage Falloff Start（伤害衰减起点） | -47.2% | +113.3% | +260% | +532.3% | +860% |
-| **材料（每次 roll）** | — | 1× Nickel、1× Modified Consumer Firmware、1× Conductive Components | 1× Nickel、1× Conductive Components、1× Electrochemical Arrays | 1× Electrochemical Arrays、1× Conductive Ceramics、1× Polymer Capacitors、1× Refined Focus Crystals | 1× Polymer Capacitors、1× Conductive Polymers、1× Modified Embedded Firmware、1× Shielding Sensors |
-
-### Expanded Cargo Rack（扩容货舱）
-
-**蓝图 ID**：`icr_ecr` ｜ **适用**：仅预改造变体（货舱架）
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Cargo Capacity（货舱容量） | +7% | +14% | +21% | +28% | +35% |
-| **材料（每次 roll）** | — | — | — | — | — |
-
-### Long Range（长距离）
-
-**蓝图 ID**：`iss_lrd` ｜ **适用**：仅 Merc 模块（MercGear 的 Long Range Detailed Surface Scanner）
-
-**红币消耗**：每次 roll G2 5 / G3 5 / G4 10 / G5 20；G2–G5 总消耗 **165**。模组价格 **350** → 合计 **515**。
-
-| 属性 | G1 | G2 | G3 | G4 | G5 |
-|------|---|---|---|---|---|
-| Probe Radius（探针半径） | +10% | +33% | +50% | +75.2% | +100% |
-| **材料（每次 roll）** | — | 1× Mechanical Scrap、1× Germanium、1× Modified Consumer Firmware | 1× Mechanical Scrap、1× Germanium、1× Phase Alloys | 1× Mechanical Equipment、1× Niobium、1× Phase Alloys、1× Proto Light Alloys | 1× Mechanical Equipment、1× Mechanical Components、1× Tin、1× Proto Radiolic Alloys |
-
-> G5 的 **+100%** 按 Inara 蓝图 205 修正（EDSY 原始数据为 `1`，明显笔误）；最终探针半径 = 20 × (1 + 100%) = **40**。普通 DSS 不能应用该蓝图；人类科技商的 V1 是独立预改模块（两次 G5，最终 40）。
+## Merc 与预改造装备（满级实际属性）
+
+> 本节只列**满级实际属性**，不再列 G1–G5 逐级百分比表。来源：[EDSY `eddb.js`](https://edsy.org/eddb.js)（HTTP Last-Modified 2026-11-21，2026-11-30 抓取核对），红币单价来自 Almanac-Core / Inara（2026-11）。满级实际值 = 普通版 stock 基础值 × (1 + EDSY G5 高 roll %)；`连发速率` / `连发弹数` / `弹丸数` / `抖动` / 占比类为**固定值**（直接取 EDSY 值，不是百分比），以游戏内工程师界面为准。无对应 stock 的条目只列 EDSY 百分比。
+
+> ⚠️ EDSY 百分比是**相对 stock 的累计值**，不是逐级叠加；G5 已包含 G1–G4 的修正，不要重复乘 G1。游戏内实际 roll 可能低于高 roll 值，以工程师界面为准。
+
+| 装备 | 满级实际属性（stock → G5） | 模组价 / 魔改总消耗 | 备注 |
+|------|----------------------------|---------------------|------|
+| Heavy Duty MRP (5D) | 质量 16→32.0; 完整度 350→437.5; 模块防护 60→75.0 | 450 红币 / 190 | 仅 Merc MRP |
+| Balanced PD (5A) | 质量 20→22.0; 完整度 106→100.7; 功耗 0.74→0.666; WEP容量 41→49.6; WEP充能 4.3→5.289; ENG容量 29→35.1; ENG充能 2.5→3.075; SYS容量 29→35.1; SYS充能 2.5→3.075 | 500 红币 / 225 | 仅 Merc PD |
+| Support Focused PD (3D/3A/4D/4A/6A) | WEP容量 18→13.5; WEP充能 2.1→1.68; ENG容量 14→20.3; ENG充能 1→1.45; SYS容量 14→20.3; SYS充能 1→1.4 | 300–550 红币 / 140 | 各规格基础值不同，表以 3D 为例 |
+| Scoop Rate Enhanced（油勺） | 汲取速率 +50%; 功耗 +15% | —（普通油勺可直接改造） / 350 | 按 G1 买入计 340；无独立模块 |
+| Extended Cargo Rack (6E) | 货舱容量 64→88.0 | 550 红币 / 250 (G2–G4) | 游戏内上限 G4，+37.5% |
+| Long Range DSS | 探针半径 20→40.0 | 350 红币 / 165 | 仅 Merc DSS；EDSY 数组末位 +1 为笔误，按 +100% |
+| Far-Reaching Abrasion Blaster | 完整度 40→20.0; 功耗 0.34→0.17; 电容消耗 2→1; 热负荷 2→1; 射程 1000→5,000; 衰减起点 1000→5,000 | 400 红币 / 165 | 采矿工具 |
+| High-Yield Enzyme Missile Rack | 质量 4→6.4; 功耗 1.2→1.44; 伤害 5→5; 弹匣 8→16.0; 备弹 64→76.8 | 850 红币 / 370 | — |
+| Double Screaming Fragment Cannon (1E) | 质量 2→3.2; 功耗 0.59→0.708; 射程 2000→1,850; 连发速率 18; 连发弹数 2; 弹匣 3→7.998; 备弹 180→302.0 | 800 红币 / 415 | 连发速率/弹数为固定值 |
+| Long Range Mining Laser | 完整度 40→20.0; 功耗 0.5→0.25; 伤害 2→1.9; 电容消耗 1.5→0.75; 热负荷 2→0.34; 射程 500→2,500; 衰减起点 300→2,500 | 450 红币 / 190 | — |
+| Rapid Phase Multi-Cannon | 射程 4000→2,000; 连发间隔 0.14→0.09996; 弹匣 100→400.0; 备弹 2100→6,401; 弹丸数 2; 抖动 3; 衰减起点 2000→1,800 | 850 红币 / 370 | 弹丸数/抖动为固定值 |
+| Enduring Feedback Rail Gun | 质量 4→7.6; 功耗 1.63→2.2005; 伤害 41.5→36.5; 连发间隔 0.83→0.01743; 热负荷 20→20.0; 射程 3000→6,000; 衰减起点 1000→6,000; 备弹 80→160.0; 装填 1→1.25 | 950 红币 / 415 | 内置 Feedback Cascade |
+| Drag Seeker Missile Rack | 质量 4→10.0; 功耗 1.2→1.5; 电容消耗 0.24→0.34008; 连发间隔 3→2.4; 弹匣 6→18.0; 备弹 18→54.0 | 800 红币 / 330 | — |
+| Lightweight Thermal Seeker | 质量 4→0.4; 完整度 51→20.4; 功耗 1.2→0.96; 电容消耗 0.24→0.144; 连发间隔 3→2.7; 弹匣 6→12.0; 备弹 18→36.0 | 800 红币 / 330 | — |
+| Lockdown Seeker Missile Rack | 质量 4→8.8; 完整度 51→102.0; 功耗 1.2→1.56; 伤害 40→54.0; 热负荷 3.6→3.24; 穿透 60→84.0; 连发间隔 3→2.7; 弹匣 6→12.0; 备弹 18→36.0 | 800 红币 / 330 | 3A 规格基础值更高 |
+| Overloaded Beam Laser | 质量 16→48.0; 功耗 2.61→3.915; 伤害 41.4→82.8; 电容消耗 8.19→16.4; 热负荷 9.93→17.0 | 950 红币 / 415 | — |
+| Regenerative Burst Laser | 功耗 1.04→1.248; 伤害 2.45→3.43; 电容消耗 0.49→0.7595; 射程 3000→6,000; 连发间隔 0.56→0.42; 衰减起点 500→4,800 | 750 红币 / 330 | — |
+| Force Impact Cannon | 质量 +100%; 功耗 +60%; 伤害 −35%; 电容消耗 +40%; 连发间隔 +52.9%; 弹匣 +50%; 备弹 +60%; 动能占比 50% / 爆炸占比 50% | 850 红币 / 370 | 无对应普通武器 stock；仅列 EDSY 百分比 |
+| Exposing Missiles | 质量 8→10.8; 功耗 1.62→1.8225; 伤害 40→38.4; 热负荷 3.6→7.344; 连发间隔 3→2.895; 弹匣 6→6.9996; 备弹 36→38.0; 装填 12→11.4 | 800 红币 / 330* | 仅 G1 数据，G2–G5 待核实 |
+| Plasma Conversion（光束激光） | 功耗 +40%; 伤害 −11%; 热能占比 84.5% / 绝对伤害占比 15.5% | —（普通激光可直接改造） / 350 | 按 G1 买入计 340；占比为固定值 |
+| Expanded Cargo Rack（扩容货舱） | 货舱容量 +35% | — / — | CG/科技 broker 预改，非 Merc |
+
+> 价格口径：`模组价` 为 Outfitting 购买 MercGear 变体的红币价；`魔改总消耗` 为 G2–G5 红币总额（每级 g 次 roll，Σ g × 单价）。见 [[engineering#MercGear — Merc Coins 改造项目]] 的价格表。
 
 ## 装饰性与未实装条目
 

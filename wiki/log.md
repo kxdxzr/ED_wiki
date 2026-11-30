@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-11-30] merc-gear-max-stats-only | 红币装备改为只列满级实际属性
+
+**操作类型**: 结构改写 + 数值纠错（用户："红币装备只提供满级属性即可"）
+
+**修改文件**:
+- `wiki/engineering-blueprints.md` — 原「Merc 蓝图（6 条）」+「预改造模块蓝图（14 条）」共 20 个小节的 **G1–G5 逐级百分比表 + 每级材料表整段删除**，替换为统一的「**Merc 与预改造装备（满级实际属性）**」表（21 行）：只列**满级实际属性**（stock → G5）、模组价 / 魔改总消耗、备注。满级实际值 = 普通版 stock × (1 + EDSY G5 高 roll %)；`连发速率` / `连发弹数` / `弹丸数` / `抖动` / 占比类为固定值（直接取 EDSY），无对应 stock 的条目（Force Impact、油勺、Plasma Conversion 等）只列百分比。
+- `wiki/engineering.md` — 「红币装备满级（G5）效果速查」百分比表删除，改为一句指向 `engineering-blueprints` 新节的链接 + 口径提示；4 处指向已删锚点的链接（Rapid Phase ×2、Double Screaming、Scoop Rate Enhanced）改指新节。
+- `wiki/modules-optional.md` — 修正上一轮写错的 Heavy Duty MRP 满级推算：旧值 40 t / 448.4 / 76.9% 属**重复叠加 G1 与 G5**（EDSY 百分比是相对 stock 的累计值，G5 已含 G1–G4）；正确满级 = 16×2 = **32 t** / 350×1.25 = **437.5** / 60×1.25 = **75%**。表格拆为 G1 买入行（20 t / 358.75 / 61.5%）与 G5 满级行，并注明不可重复乘 G1。
+- `wiki/index.md` — `engineering-blueprints` 摘要更新：62 常规蓝图保留 G1–G5 表，6 Merc + 14 预改造 + 1 不完整改为满级实际属性表。
+
+**佐证**: EDSY `eddb.js`（Last-Modified 2026-11-21）+ Almanac-Core `pre-engineered.jsonc`（fdname → 基础武器 stock 映射）+ `raw/module/h*.json`（各武器 stock 数值）。满级值由脚本计算（`stock × (1+G5%)`），`iss_lrd` 探针半径特判 +100%（EDSY `+1` 笔误），`bstsize` / `bstrof` 等固定值直接取 EDSY。
+
+**备注**: 用户口径——满级实际值比逐级百分比更实用。所有满级值标注为基于 EDSY 高 roll 的推算，游戏内实际 roll 可能更低，以工程师界面为准。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-30] discovery-scanner-no-levels | 修正 Discovery Scanner 等级过时表述
 
 **操作类型**: 错误修正（用户指出：D-Scan 不应有等级）
