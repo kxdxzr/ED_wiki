@@ -8,6 +8,7 @@
 
 ```
 input/                              # 待导入暂存区
+assets/                             # 图片资源（SMTF 队徽 WebP 静态图）
 raw/                                # 原始资料永久存档（LLM只读）
   game_lore.md                      # 完整世界观与历史背景（545行，12章）
   engineers-database.md             # 全工程师原始数据库（25飞船+13地面）

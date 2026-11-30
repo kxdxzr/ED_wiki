@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-11-30] smtf-logo-asset | 加入 SMTF 队徽静态图
+
+**操作类型**: 资源入库（用户选择方案 C）
+
+**修改文件**:
+- `assets/smtf-logo.webp`（新建）— 由本地 `关键词图片/SMTF.gif`（1311×1334、376 KB、单帧调色板 GIF）用 Pillow 转静态 WebP：缩至 393×400、quality 88、method 6，输出 **43.5 KB**（原图 KB 的约 11.6%，不进动画帧）。
+- `README.md` — 目录结构表新增 `assets/`；鸣谢段 SMTF 文字下用 `<img src="assets/smtf-logo.webp" width="160">` 显示队徽。
+- `wiki/index.md` — 鸣谢段同步显示队徽（相对路径 `../assets/smtf-logo.webp`）。
+- `CLAUDE.md` — 目录结构说明新增 `assets/` 条目。
+
+**备注**: 队徽权利归 Skyline Monopoly Task Force 自身（用户为该中队管理层，另一位管理认可、老大未明确反对），非第三方授权材料。转换只做缩放与格式转换，未改动图案。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-30] credits-smtf | 鸣谢 Skyline Monopoly Task Force 中队
 
 **操作类型**: 鸣谢补充（用户要求；此前于 2026-11-29 曾添加后按用户要求撤回，本次为重新添加）

@@ -18,6 +18,7 @@
 | `wiki/` | 整理后的知识库正文（实体页、概念页、资料摘要页） |
 | `raw/` | 原始资料归档：官方更新日志、术语表、工程清单、游戏数据快照等（只读，供核对）。来源与权利逐项说明见 `raw/README.md` |
 | `input/` | 待导入的暂存材料 |
+| `assets/` | 图片资源（SMTF 队徽 WebP 静态图） |
 | `audit/` | 链接/表格/数据一致性检查报告 |
 | `skill/`、`CLAUDE.md`、`system_prompt.md` | 知识库维护流程与 Agent 提示词 |
 
@@ -45,6 +46,8 @@
 ## 鸣谢
 
 感谢 **CMDR leonora**、**CMDR AVE-Dorolis**、**CMDR SAMAR!TAN**、**CMDR Kaelzen** 等玩家分享经验；**helium mixture optimal** 完成了本知识库的搭建，当前的修改与维护是在其基础上进行的。感谢 **Skyline Monopoly Task Force (SMTF)** 中队在查错过程中帮助发现知识库中的潜在错误、过时与缺失信息。本知识库建立在社区玩家的整理、讨论与实测之上。
+
+<img src="assets/smtf-logo.webp" width="160" alt="Skyline Monopoly Task Force 队徽">
 
 本库由 **[CMDR kxdxzr](https://inara.cz/elite/cmdr/476457/)** 维护。
 
