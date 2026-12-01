@@ -755,7 +755,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 - **Refinery**：把采集的碎片精炼为商品；bin 数量决定可同时处理的矿物种类。
 - **Cargo Rack**：普通货舱；Corrosion Resistant 型才能安全运输 Thargoid Sensor 等腐蚀性货物。
 - **Experimental Weapon Stabiliser**：提高可装实验/AX 武器数量（C3 为 5、C5 为 6），每船只能装一个。
-- **Guardian FSD Booster**：提供固定 ly 跳跃加成，需 Technology Broker 解锁，不能做常规工程改造。
+- **守护者FSD助推器（Guardian FSD Booster）**：提供固定 ly 跳跃加成，需科技经纪商解锁，不能做常规工程改造。
 
 ## 数据说明
 
