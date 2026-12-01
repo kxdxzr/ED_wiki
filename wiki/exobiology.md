@@ -43,7 +43,7 @@ type: entity
 
 - 用 Inara / EDSM 按大气类型、重力、恒星类筛选目标天体（见 [[tools-and-resources]]）；星系图恒星过滤见 [[galaxy-map]]
 - 生物有**聚集性**：某一星域出现某种生物群，邻近星系大概率同样出现；收藏好用的系统反复光顾
-- 部分属/物种有专属条件（Anemone 只在 B/O 类恒星；Electricae Pluma 需 A V / 中子星 / 白矮星，Radialem 需近星云；Bark Mound 靠星云；脑树多见于**守护者（Guardian）**遗迹（社区推测，非绝对）；Thargoid 物种只在 Thargoid Spire 附近）——**完整环境表见 [[alien-species]] 的“行星可采样生物”属总览与“物种级专属条件”**。
+- 部分属/物种有专属条件（Anemone 只在 B/O 类恒星；Electricae Pluma 需 A V / 中子星 / 白矮星，Radialem 需近星云；Bark Mound 靠星云；脑树多见于**守护者（Guardian）**遗迹（社区推测，非绝对）；**八角（Thargoid）**物种只在八角尖塔（Thargoid Spire）附近）——**完整环境表见 [[alien-species]] 的“行星可采样生物”属总览与“物种级专属条件”**。
 - 崎岖地形的物种多数适合 SRV/SLV 巡逻后下船采集
 
 ## 出售价值
@@ -96,7 +96,7 @@ type: entity
 | Stratum | 1.36M–19.01M | 500 |
 | Tubus | 2.42M–11.87M | 800 |
 | Tussock | 1.00M–19.01M | 200 |
-| Thargoid（Spires / Mega Barnacles / Coral Tree / Coral Root） | 1.90M–2.31M | 100 |
+| 八角（Spires / Mega Barnacles / Coral Tree / Coral Root） | 1.90M–2.31M | 100 |
 
 > **环境/重力/温度/恒星类需求以 [[alien-species]] 的“行星可采样生物”属总览、“恒星型与花色变体”、“物种级专属条件”与“高价值物种的具体环境”为准**（例：Fonticulua Fluctus 的 Oxygen 冰世界、Anemone 的 B/O 类恒星、Electricae Pluma 的 A V/中子星、Aleoida 的 CO2/氨大气与 ≤0.27g）。**恒星型主要决定花色而非能否生成**，且 Concha Biconcavis、Fumerola Extremus 等高价值种是材料决定型——详见 [[alien-species]] 的 Canonn 恒星型节。本表只做价值速查，避免两页各维护一份环境数据。
 （完整逐物种表见 [[alien-species]]；基础价以 Canonn 价目表为准、EDEXO 交叉核对，Fandom "Exobiology Sample Values and Details" 仅作补充。）
@@ -129,7 +129,7 @@ type: entity
 - 等级体系总览见 [[ranks]]；Exobiology Elite 同样解锁 Shinrarta Dezhra 许可
 - 探索工具链（Honk/FSS/DSS）与数据出售见 [[exploration]]；地表操作见 [[ship-operations]]
 - Odyssey 地面玩法总览见 [[odyssey]]；套装与手持装备见 [[modules-optional]]（Odyssey 装备节）
-- Thargoid Spire 相关物种与 AX 环境见 [[anti-xeno]]
+- 八角尖塔相关物种与 AX 环境见 [[anti-xeno]]
 
 ## 版本历史
 
