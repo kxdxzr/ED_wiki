@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-01] keep-genus-names | 属种名保留英文
+
+**操作类型**: 译名范围修正（用户："属种名保留"）
+
+**修改文件**: `wiki/exobiology.md` — 「各属价值范围」表中 83 行"脑树"改回属名原文 `Brain Tree`；属名表其余行（Aleoida、Anemone、Bacterium、Bark Mound、Cactoida 等）本就保留英文。高价值物种表的完整物种名（Fonticulua Fluctus、Concha Biconcavis 等）亦保留原文。
+
+**备注**: 规则明确：属名/种名（及 Canonn、Fandom 等组织名、CCR/DSS 等缩写）保留英文；只翻译有明确中文译名的通用术语（月神套装、基因采样器、维斯塔基因组学、脑树〔泛指材料农场〕、八角、守护者、首踩、首录等）。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-01] thargoid-bawu-translation | 八角译名补充到试点页
 
 **操作类型**: 译名补充（用户："Guardian → 守护者、Thargoid → 八角"）
