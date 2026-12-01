@@ -112,7 +112,7 @@ date: 2026-11-22
 
 | 页面 | 摘要 |
 |------|------|
-| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations、八角=Thargoid）、玩法与信号缩写（BGS/AX/AXI/CZ/RES/CNB/NAV/USS/NHSS/HGE/CG/PMF/MF/SRV/SLF/SLV/SCB/KWS/CP）、Thargoid 专名汉化（拦截者/侦察者/Cyclops/Basilisk/Medusa/Hydra/Orthrus、Titan/Maelstrom/Spire、Glaive/Scythe/Banshee/Revenant、Caustic=腐蚀）、探索天体缩写（ELW/WW/AW/HMC/MR/GG/FD/FM/FF/R2R/DSSA/KGBFOAM）、Powerplay 十二势力简称（ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG）、BGS 状态与 Powerplay 等级中英对照、Odyssey 套装与地点（探索甲/工程甲/战斗甲、Pioneer/Vista/Apex/Frontline）、飞船昵称与简称（可儿/安娜/卡特/卡卡鲸/里海/帝国鹰/隼/滚船、FDL/DBX/AspX/FAS/FDS/FGS/T6–T10/iCourier/iClipper/iCutter、响尾蛇/眼镜蛇/蟒蛇/金环蛇/秃鹫等）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面；模组/武器简写部分参考 Bilibili 专栏《简写注释①》（2025-07-17）；并附 **700+ 条全量中英文术语对照表**（来自 `raw/glossary-zh-en.md`，2026-12-01 补足） |
+| [[abbreviations]] | 中文社区常用简写速查——通用前缀（M-/G-/瓜）、通用术语（魔改=工程师改造、红币=Merc Coins、Ops=Operations、八角=Thargoid）、玩法与信号缩写（BGS/AX/AXI/CZ/RES/CNB/NAV/USS/NHSS/HGE/CG/PMF/MF/SRV/SLF/SLV/SCB/KWS/CP）、Thargoid 专名汉化（拦截者/侦察者/Cyclops/Basilisk/Medusa/Hydra/Orthrus、Titan/Maelstrom/Spire、Glaive/Scythe/Banshee/Revenant、Caustic=腐蚀）、探索天体缩写（ELW/WW/AW/HMC/MR/GG/FD/FM/FF/R2R/DSSA/KGBFOAM）、Powerplay 十二势力简称（ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG）、BGS 状态与 Powerplay 等级中英对照、Odyssey 套装与地点（探索甲/工程甲/战斗甲、Pioneer/Vista/Apex/Frontline）、飞船昵称与简称（可儿/安娜/卡特/卡卡鲸/里海/帝国鹰/隼/滚船、FDL/DBX/AspX/FAS/FDS/FGS/T6–T10/iCourier/iClipper/iCutter、响尾蛇/眼镜蛇/蟒蛇/金环蛇/秃鹫等）、模组（PP/PD/DSS/FSS/MRP/HRP/FSDB/AFM/推子/公主盾/点防/盾扩/帽贝）与武器（MC/PA/APA/瓜PA/RG/喷子/尖叫喷/总统喷/瓜喷/李狗蛋/和谐炮/突击炮）的中英文全称、含义与相关页面；模组/武器简写部分参考 Bilibili 专栏《简写注释①》（2025-07-17）；并附 **400+ 条全量中英文术语对照表**（来自 `raw/glossary-zh-en.md`，2026-07-24） |
 
 ## 链接与索引
 
@@ -132,6 +132,6 @@ date: 2026-11-22
 | `raw/materials/` | Fandom 材料目录——146 种材料（28 原始 + 71 制造 + 47 编码），含等级、工程/合成用途、来源 |
 | `raw/ship/_fandom_supplement.json` | 49 艘飞船的 Fandom 描述性补充——制造商、年份、尺寸、座位、SCO、游戏内描述；数值仍以 EDSY 为准 |
 | `raw/module/` | EDSY 模块数据库——965 个变体 / 68 个类型，含核心、可选、功能、武器模块的完整 stock 数值 |
-| `raw/glossary-zh-en.md` | 中英文术语对照表——33 章、四列格式（中文/英文/中文释义/英文释义）、约 690 条术语（2026-12-01 补足）。含全量舰船模块（核心/可选/功能/武器/采矿/AX）、全飞船型号、FTL 技术演进史、近期新增社区词（Booze Cruise / 金币弹 / 红币 / 制作人等） |
+| `raw/glossary-zh-en.md` | 中英文术语对照表——廿五章连续编号、四列格式（中文/英文/中文释义/英文释义）、~400+条术语。含全量舰船模块（核心/可选/功能/武器/采矿/AX）、全飞船型号、FTL技术演进史 |
 | `raw/audit20260723/` | 2026-07-20 全页面验证审计报告（24份） |
 | `raw/update logs/` | 官方更新补丁归档（2025-11-11 → 2026-07-02） |
