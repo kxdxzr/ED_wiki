@@ -5,17 +5,6 @@ type: log
 
 # 操作日志
 
-## [2026-12-01] glossary-backfill | 缩写表词条回填术语表并补充近期内容
-
-**操作类型**: 数据补全（用户："glossary-zh-en.md 需要进一步补足"、"缩写表里的内容加回术语表，然后开始补充术语表"）
-
-**修改文件**:
-- `raw/glossary-zh-en.md` — 新增 **61 行**（约 589→691 条）：①将 `wiki/abbreviations.md` 速查表中术语表缺失的社区词/工具/机制词回填（EDDN/EDDI/TTS/EDHM/EDEB/Miner's Tool/NEWP/PTN/FCOC/GCI、魔改、犀牛、SLV、腿子/步战材料、园艺、肉身登船、热船/热模块、船体结构完整度/船体耐久度、装甲硬度/穿透评级、BP/GGG/FD/DSSA/BEZ、Thargoid 尖塔/长刃/镰刀/报丧女妖/亡魂/拦截者/侦察者、PESCO/TDC/FSDB、MGPC/MGSC、Zemina Torval/Nakato Kaine、Profile Analyzer 等）；②补近期新增内容（Booze Cruise / 公共假日 / 年度节日 / Law & Disorder / Record Cleaner / Copperhead / 金币弹 / 双啸 / Ana2 / Big 3 / David Braben / ED Filter / SrvSurvey / 满级属性 / Heavy Duty MRP 等）。按主题插入 14 个对应章节（§1/9/11/13/14/15/16/17/19/21/22/23/25/26）。
-- `wiki/abbreviations.md` — 全量术语对照表节同步新增 **77 行**（708 条）；节的说明改为"约 700 条"并标注 2026-12-01 补足。
-- `wiki/index.md` — abbreviations 摘要"400+"改为"700+ 条"；raw 资料表条目改为"33 章、约 690 条（2026-12-01 补足）"并列举近期新增词。
-
-**备注**: 经比对，缩写表速查部分 220 条中约 49 条的英文头词在术语表中缺失，其中排除表头行与格式差异项后，按 33 章归位插入；Thargoid 两列倒序条目已按"中文|英文|释义|英文释义"正确格式重写。raw 与 wiki 对照表分别 691 / 708 条（差额为 wiki 原有补充行）。用户将审阅后再决定是否调整。校验 `python audit/check_wiki.py` 为 0 errors。
-
 ## [2026-11-30] stale-sweep-1130 | 过时内容与索引修正
 
 **操作类型**: 定期严筛 + 修正（用户："再想想可能还有什么过时和遗留内容"）
