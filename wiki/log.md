@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-01] glossary-zh-names | 统一中文译名并补充 RES 描述
+
+**操作类型**: 译名统一（用户修改，用户口径"以我为准"）
+
+**修改文件**: `raw/glossary-zh-en.md` — 用户审阅术语表后统一中文译名，共 14 处：①译名更正——`动力装置→发电厂`（Power Plant）、`提取→采矿`（Extraction）、`肮脏驱动→脏推`（Dirty Drives）、`轨道炮→磁轨炮`（Railgun）、`进阶多管炮→高级多管炮`（Advanced Multi-Cannon）、`作战多用途控制器→行动多用途控制器`、`舰载战斗机→舰载机`（SLF）；②补中文名——Imperial Eagle→帝国鹰、Kestrel Mk II→红隼、Dolphin→海豚、Corsair→海盗船、ShinrartaDezhra→创世；③`金币弹` 英文由 `Premium Ammo / Plasma Slug` 改为 `Premium Ammo`（强调并非 Plasma Slug 专属）；④将原 `危险级资源提取点（HazRES）` 改为通用 `资源提取点（Resource Extraction Site）`，并由助手按其要求补充中英描述（行星环内持久信号点、Low/High/HazRES 三档、赏金狩猎主场兼提升矿物产出；口径取自 [[bounty-hunting]] 与 [[abbreviations]]）。同一编辑过程还包含编辑器自动列宽对齐（纯格式）。
+
+**备注**: 用户曾两次修改这批译名——第一次被助手的 `git revert e2773cc` 连带撤销（助手误用 `git add -A` 把用户未提交改动裹进自己的提交），第二次为当前工作区改动，已确认保留。后续 git 操作只 `git add` 指定文件，不再使用 `git add -A` / `revert` / `reset` 触碰用户改动。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-01] glossary-join-tables | 合并术语表续表到主表
 
 **操作类型**: 格式修复（用户："应该是不创建新表格而是接上之前的表格吧"）
