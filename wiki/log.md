@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-12-01] glossary-backfill-v2 | 缩写表词条回填术语表并补充近期内容（重做）
+
+**操作类型**: 数据补全（用户："glossary-zh-en.md 需要进一步补足"、"缩写表里的内容加回术语表，然后开始补充术语表"；审阅时发现首次插入格式错误，已 revert `eea960c` 后重做）
+
+**修改文件**:
+- `raw/glossary-zh-en.md` — 新增 **75 行**（589→691 条）：缩写表速查部分缺失词回填（EDDN/EDDI/TTS/EDHM/EDEB/Miner's Tool/NEWP/PTN/FCOC/GCI、魔改、Vessel Hangar/Rhino/SLV、腿子/步战材料、热船/热模块、船体结构完整度/耐久度、装甲硬度/穿透评级、BP/GGG/FD/DSSA/BEZ、Thargoid 尖塔/长刃/镰刀/报丧女妖/亡魂/拦截者/侦察者、PESCO/TDC/FSDB、MGPC/MGSC、Zemina Torval/Nakato Kaine、Profile Analyzer 等）+ 近期新增（Booze Cruise、公共假日(社区活动)、年度节日、Law & Disorder、Record Cleaner、Copperhead、金币弹、双啸、Ana2、Big 3、David Braben、ED Filter、SrvSurvey、Heavy Duty MRP、满级属性等），按主题精确插入 15 个章节。
+- `wiki/abbreviations.md` — 全量对照表节同步 +75 行（692 条）；说明改为"约 690 条"并标注 2026-12-01 补足。
+- `wiki/index.md` — abbreviations 摘要"400+"改为"690 条"；raw 资料表条目改为"33 章、约 690 条（2026-12-01 补足）"。
+
+**格式教训**: 首次脚本按"章节编号映射"定位导致部分行插到错误章节（§25/§26 词跑进 §22、§1 新行落到 `---` 之后），已全部 revert 重做。v2 按文件各自标题原文精确切分章节、在表格最后一行后插入；§1/§9/§25 末尾有 `---` 分隔符的插到分隔符之前。校验确认新增行均为 4 列且位于表格内（wiki 速查部分原有的 2 列/6 列 Thargoid 与 Powerplay 表非本次改动）。
+
+**备注**: 用户将审阅后再决定是否调整。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-11-30] stale-sweep-1130 | 过时内容与索引修正
 
 **操作类型**: 定期严筛 + 修正（用户："再想想可能还有什么过时和遗留内容"）
