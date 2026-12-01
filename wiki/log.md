@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-01] sync-raw-glossary-to-wiki | 将 raw 术语表同步回 wiki
+
+**操作类型**: 数据同步（用户："把 raw 同步回 wiki"）
+
+**修改文件**: `wiki/abbreviations.md` — 全量中英文术语对照表节整段替换为 `raw/glossary-zh-en.md` 的正文（raw 的 `## N.` → wiki 的 `### N.`、`### 小节` → `#### 小节`，955 行）；保留本页前面的常用缩写速查表与节标题/说明段不变。同步后 raw 与 wiki 对照表节的译名完全一致（发电厂/动力装置、采矿/提取、脏推、磁轨炮、红隼、金币弹、资源提取点描述等）。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-01] glossary-zh-names | 统一中文译名并补充 RES 描述
 
 **操作类型**: 译名统一（用户修改，用户口径"以我为准"）
