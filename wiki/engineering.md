@@ -553,7 +553,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 守护者模块是一次性解锁——解锁后可在任意 Guardian Technology Broker 处用 Cr 购买任意等级和数量。
 
-### 守护者 FSD 助推器 (Guardian FSD Booster) ⭐ 最重要
+### 守护者FSD增强 (Guardian FSD Booster) ⭐ 最重要
 
 提供 **+4.0 ~ +10.5 ly** 固定跳跃距离加成（按 Class 1-5）。与工程改造、中子超充和 FSD 注入**叠加**。
 

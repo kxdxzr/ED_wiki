@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-01] rename-guardian-fsd | 守护者FSD助推器 → 守护者FSD增强
+
+**操作类型**: 译名统一（用户："守护者FSD增强吧"）
+
+**修改文件**: 全库 13 处（含带空格写法"守护者 FSD 助推器"）：`wiki/abbreviations.md`（对照表 2 处）、`wiki/galaxy.md`、`wiki/guardian-technology.md`、`wiki/modules-optional.md`、`wiki/ship-operations.md`、`wiki/ships.md`（2）、`wiki/source-ed-steam-beginner-guide.md`、`wiki/engineering.md`、`wiki/modules.md`、`raw/glossary-zh-en.md`（2）。`log.md` 中 4 处为历史记录，按不改写原则保留。
+
+**备注**: 对应英文 Guardian FSD Booster 不变；校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-01] translate-small-pages | 11 页通用术语翻译与模块名整体中文化
 
 **操作类型**: 术语翻译（逐页推进第三批，用户："Guardian FSD Booster 这种应该整体翻译成中文"）
