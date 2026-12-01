@@ -27,6 +27,14 @@ type: reference
 | ARX               | ARX                      | 高级货币，用于飞船涂装、船舰套件和抢先体验飞船                       | Premium currency for ship paint jobs, ship kits, and early-access ships           |
 
 ---
+| 酒水巡游 / 酒水节 | Booze Cruise | 银河之巅 Rackham's Peak 的社区贸易活动：公共假日酒价暴涨（>27 万 Cr/吨），PTN 组织、航母运酒、48 小时；BGS 驱动、无固定日程 | Community trading event at Rackham's Peak: public holiday spikes alcohol prices (>270k Cr/t), organised by PTN via fleet carriers for 48 hours; BGS-driven, no fixed schedule |
+| 公共假日 | Public Holiday | BGS 派系状态：站点所属派系宣布假日，触动特殊市场（如 Rackham's Peak 高价收酒） | BGS faction state: a station's controlling faction declares a holiday, triggering special markets (e.g. high alcohol prices at Rackham's Peak) |
+| 年度节日 / 假日活动 | Annual / Holiday Event | Frontier 每年活动：万圣节 Galnet 解谜送外观、年末 Holiday Event（Twitch Drops/免费 ARX/送礼任务）；世界观另有新年、帝国日、圣诞节等 | Frontier's annual events: Halloween Galnet puzzle with cosmetics, year-end Holiday Event (Twitch Drops, free ARX, gift deliveries); lore holidays include New Year, Empire Day, Christmas |
+| 执法与秩序 | Law & Disorder | 2026-12-09 大型更新：UCB、KWS 移除、五档犯罪、船体恶名度、Record Cleaner、Criminal 星系、Copperhead 新船、FSD Destabiliser / Scanner Scrambler | Major 2026-12-09 update: Universal Crime Bounties, KWS removal, 5 crime tiers, notoriety on ship, Record Cleaner, Criminal systems, Copperhead ship, FSD Destabiliser / Scanner Scrambler |
+| 记录清理 | Record Cleaner | Law & Disorder 新增服务：清除通缉/犯罪记录（以更新后游戏内规则为准） | New service in Law & Disorder that clears wanted/criminal records (rules per in-game update) |
+| 铜头蛇 | Copperhead | Law & Disorder（2026-12-09）加入的新船 | New ship added in Law & Disorder (2026-12-09) |
+| 魔改 | Engineering Modification | 通过工程师对模块做 G1–G5 改造并附加实验效果；泛指工程改造后的配置 | Module upgrades via Engineers (grades G1–G5) with experimental effects; generally any engineered configuration |
+
 
 ## 2. 背景模拟 (BGS)
 
@@ -373,6 +381,12 @@ type: reference
 | 通用多用途控制器       | Universal Multi Limpet Controller  | 全能控制器——具备全部8种无人机功能。需Class 7槽位（仅大型舰船可装），重125–140吨 | All-in-one controller with all 8 limpet functions. Requires Class 7 slot (large ships only), weighs 125–140 tonnes               |
 
 ---
+| 舰载机库 / 载具机库 | Vessel Hangar | C5–C7 机库，装载 SLF / SLV；旧称 Fighter Hangar | C5–C7 bay carrying SLFs / SLVs; formerly Fighter Hangar |
+| 犀牛 | Rhino | Vodel 大型地表采矿 SRV：60,387 Cr、72 t 货舱、Planetary Mineral Scanner、最多 6 台并行 Mining Rig；需 Large Planetary Vehicle Hangar（Mk II 为更轻变体） | Vodel's large surface-mining SRV: 60,387 Cr, 72 t cargo, Planetary Mineral Scanner, up to 6 parallel Mining Rigs; requires Large Planetary Vehicle Hangar (Mk II is a lighter variant) |
+| 舰载小艇 | Ship-Launched Vessel (SLV) | 如 Nomad，从 Vessel Hangar 部署 | Small vehicle such as Nomad, deployed from a Vessel Hangar |
+| Heavy Duty 模块加固包 | Heavy Duty Module Reinforcement Package | 红币 MercGear 的 5D MRP 变体；满级相对 stock 质量 ×2、完整度 ×1.25、防护 ×1.25（推算） | MercGear 5D MRP variant; at max grade mass ×2, integrity ×1.25, module protection ×1.25 relative to stock (computed) |
+| 满级属性 | Max-grade (G5) stats | 工程/预改造升到 G5 后的实际数值；本库红币装备统一按 stock × (1+G5%) 推算（EDSY 高 roll） | Actual stats at grade G5; merc gear in this wiki is computed as stock × (1+G5%) from EDSY high-roll values |
+
 
 ## 10. 功能模块 (Utility Mounts)
 
@@ -478,6 +492,9 @@ type: reference
 
 | 改良版AX多管炮 | Enhanced AX Multi-Cannon | 伤害与弹速更高的AX多管炮改良版（含万向节版本），救援巨舰Cr购买 | AX Multi-Cannon variant with higher damage and faster projectile speed; gimballed variant available; purchased with Cr at Rescue Megaships |
 | 改良版AX导弹挂架 | Enhanced AX Missile Rack | 伤害与飞行速度更高的AX直射导弹改良版，救援巨舰Cr购买 | Dumbfire AX missile rack variant with higher damage and faster missile speed; purchased with Cr at Rescue Megaships |
+| 金币弹 | Premium Ammo / Plasma Slug | 社区黑话，因高级弹药图标为金色圆片得名；并非 Plasma Slug 专属，所有高级弹药均通过 Advanced Maintenance（高级维护）而非 Synthesis 获取 | Community slang for premium ammo (gold icon); not exclusive to Plasma Slug; all premium ammo comes from Advanced Maintenance, not Synthesis |
+| 双啸 / 尖叫喷 | Double Screaming | Fragment Cannon 的红币（Merc Coins）预改造变体，近距离爆发输出极高；社区称“尖叫喷” | Merc pre-engineered Fragment Cannon variant with very high close-range burst damage; community nickname |
+
 
 ## 12. 舰载战斗机 (Ship-Launched Fighters)
 
@@ -554,6 +571,11 @@ type: reference
 | Caspian Explorer | Caspian Explorer | 大型探索——210/290 m/s, MNV:2, 护盾:500MJ, 装甲:345, 船体:950T, MLF:21, Crew:4, HP:[C3/C2/C2/C2/C2/C2/C2], Util:6, Opt:[C7/C6/C6/C5/C5/C5/C5/C4/C4/C3/C2/C1/C1/C1], Cr 194,861,290 | Large explorer — 210/290 m/s, MNV:2, Shield:500MJ, Armour:345, Hull:950T, MLF:21, Crew:4, HP:[C3/C2/C2/C2/C2/C2/C2], Util:6, Opt:[C7/C6/C6/C5/C5/C5/C5/C4/C4/C3/C2/C1/C1/C1], Cr 194,861,290 |
 | Imperial Cutter | Imperial Cutter | 大型旗舰——200/320 m/s, MNV:?, 护盾:600MJ, 装甲:400, 船体:1100T, MLF:26, Crew:3, HP:[C4/C3/C3/C2/C2/C2/C2], Util:8, Opt:[C8/C8/C6/C6/C6/C5/C5/C4/C3/C1], Cr 208,969,450 | Large flagship — 200/320 m/s, MNV:0, Shield:600MJ, Armour:400, Hull:1100T, MLF:26, Crew:3, HP:[C4/C3/C3/C2/C2/C2/C2], Util:8, Opt:[C8/C8/C6/C6/C6/C5/C5/C4/C3/C1], Cr 208,969,450 |
 | Panther Clipper Mk II | Panther Clipper Mk II | 大型旗舰——180/250 m/s, MNV:?, 护盾:350MJ, 装甲:620, 船体:1200T, MLF:25, Crew:4, HP:[C3/C3/C2/C2/C2/C2/C1/C1/C1/C1], Util:6, Opt:[C8/C8/C7/C7/C6/C6/C6/C5/C5/C4/C2/C1], Cr 301,348,585 | Large flagship — 180/250 m/s, MNV:0, Shield:350MJ, Armour:620, Hull:1200T, MLF:25, Crew:4, HP:[C3/C3/C2/C2/C2/C2/C1/C1/C1/C1], Util:6, Opt:[C8/C8/C7/C7/C6/C6/C6/C5/C5/C4/C2/C1], Cr 301,348,585 |
+| 安娜2 | Anaconda Mk II | Anaconda 的 Mk II 变体，社区简称 Ana2（Ana + Mk II）；750 t 货舱、C8 配电、Mk II 采矿优化硬点 | Anaconda Mk II, community shorthand Ana2; 750 t cargo, class 8 distributor, Mk II mining-optimised hardpoints |
+| 响尾蛇 | Sidewinder Mk I | 新手船 | Starter ship |
+| 鹰 | Eagle Mk II | 小型战斗船（注意“隼”是 Kestrel Mk II，不是 Eagle） | Small combat ship (note: “隼” refers to Kestrel Mk II, not Eagle) |
+| 三大 / Big 3 | Big Three | 英文社区对 Anaconda + Imperial Cutter + Federal Corvette 三艘大型船的统称（历史俗称）；新三大为 Caspian Explorer + PC2 + Ana2（社区口径） | English-community term for Anaconda + Imperial Cutter + Federal Corvette; “New Big 3” = Caspian Explorer + PC2 + Ana2 (community usage) |
+
 
 ## 14. 工程改造 (Engineering)
 
@@ -586,6 +608,8 @@ type: reference
 | 热扩散 | Thermal Spread | 通用实验效果——将热量从船体热信号转移为模块热输出，降低被扫描概率 | Common experimental effect — shifts heat generation from ship heat signature to module heat output |
 | 轻量化 | Stripped Down | 通用实验效果——降低模块质量约15%，代价是完整性下降 | Common experimental effect — reduces module mass by up to ~15% at the cost of reduced integrity |
 | 科技经纪商 | Tech Broker | 用稀有材料/数据兑换守护者、人类科技与预改造模块的NPC服务（含人类科技经纪商 Human Tech Broker） | NPC service that unlocks Guardian, Human and pre-engineered modules in exchange for rare materials/data |
+| 红币 | Merc Coins | Operations 专属货币，兑换 MercGear 预改造装备/蓝图与地面装备改装；上限 9,999，每周软上限 1,000 | Operations-exclusive currency for MercGear pre-engineered gear, blueprints and on-foot upgrades; cap 9,999, weekly soft cap 1,000 |
+
 
 ## 15. 奥德赛地面玩法 (Odyssey)
 
@@ -608,6 +632,12 @@ type: reference
 | 音频掩蔽 | Audio Masking | 地面武器工程改装——掩蔽武器音效（常见于Manticore等离子武器） | On-foot weapon engineering mod — masks weapon audio (used on plasma weapons); related to suppressed audio |
 | 维斯塔基因组学 | Vista Genomics | 站点大厅购买外星生物学数据的服务；出售数据可快速恢复所属派系声望，但不影响BGS影响力 | Station concourse service that buys exobiology data; sales boost reputation with the station's owner faction but do not affect BGS influence |
 | 能量连接工具 | Energy Link | 地面工具——在配电板、插座与设备间抽取/转移电力 | On-foot tool — extracts/transfers power between panels, sockets and stations |
+| 腿子 / 步行战斗 | legs / on-foot combat | 社区黑话：Odyssey 的步行战斗（地面 CZ、定居点突袭、Operations 步战段） | Community slang for Odyssey on-foot combat (ground CZs, settlement raids, Operations on-foot stages) |
+| 步战材料 / 奥德赛材料 | Odyssey materials | 套装与手持武器工程用的独立材料池（Assets/Goods/Data），不用于飞船模块；俗称腿子材料 | Separate material pool for suit & weapon engineering (Assets/Goods/Data), not for ship modules |
+| 酒保 | Bartender | Odyssey 站点服务，用资产/商品/数据兑换材料 | Odyssey station service that barters assets/goods/data for materials |
+| 肉身登船 | Physical boarding | 先组 Team，在站台电梯或地表登上队友飞船；可下船、开 SRV | Join a Team then physically board a teammate's ship via station lift or surface; can disembark and drive an SRV |
+| 轮廓分析仪 | Profile Analyzer | 地面工具，扫描人员档案与权限 | On-foot tool that scans personnel profiles and clearance levels |
+
 
 ## 16. 势力玩法 (PowerPlay)
 
@@ -651,6 +681,9 @@ type: reference
 | 扩张中星系 | Expansion System | PP 2.0 状态：势力在无主星系已达到冲突阈值但控制分数未达标；周期末若维持则转为Exploited | PP 2.0 state: a Power has reached the Conflict Threshold in an Unoccupied system but not enough Control Score; converts to Exploited at cycle end if sustained |
 | 势力专属模块 | Power-Specific Modules | 势力玩法专属模块（棱形护盾、协和炮等）；PP 2.0 中所有势力最终提供全部模块，仅解锁顺序不同（与忠诚等级挂钩） | Modules exclusive to Powerplay (Prismatic Shields, Concord Cannon, etc.); in PP 2.0 all Powers eventually offer all modules — only the unlock order differs, tied to Loyalty Rank |
 | 控制半径 | Control Radius | 控制星系影响力的作用半径：Exploited 支撑约15ly、Fortified 20ly、Stronghold 30ly | Range within which a control system exerts influence: Exploited support ~15 ly, Fortified 20 ly, Stronghold 30 ly |
+| 泽米娜·托瓦尔 | Zemina Torval | Powerplay 势力，帝国参议员、Torval Mining CEO；缩写 ZT | Powerplay faction, Imperial Senator and CEO of Torval Mining; abbreviation ZT |
+| 纳卡托·凯恩 | Nakato Kaine | Powerplay 势力，联盟议员；缩写 NK | Powerplay faction, Alliance councillor; abbreviation NK |
+
 
 ## 17. 治安与犯罪 (Security & Crime)
 
@@ -672,6 +705,10 @@ type: reference
 | 全能警探 | Omnipol | 高地面恶名时出动的精锐地面执法部队，游戏中最强地面战力 | Elite on-foot enforcement force dispatched at high ground notoriety; strongest ground combat units |
 | 系统安保飞船 | System Authority Ship (SAS) | 巡逻星系与站点的执法飞船，响应犯罪、执行罚款与赏金；数量随治安等级变化 | Police ships that patrol systems and stations, respond to crimes, and enforce fines/bounties; presence scales with system security level |
 | 拘留中心 | Detention Centre | 背负赏金被击毁或自首后重生的监狱设施，通常远离活动区域 | Prison facility where players respawn after being killed/arrested with active bounties; usually far from active areas |
+| 热船 / 热模块 | Hot Ship / Hot Module | 带未清除赏金或罚款的飞船/模块；转卖价降低，热模块不能装到干净飞船 | Ship/module with outstanding bounty or fine; reduced resale value, hot modules cannot be fitted to clean ships |
+| 船体结构完整度 | Ship Integrity | 日常飞行累积的隐藏磨损值；0% 时船体耐久上限降至 70%，需站点 Advanced Maintenance 单独修复 | Hidden wear from normal flight; at 0% hull strength cap drops to 70%; repaired at station Advanced Maintenance |
+| 船体耐久度 | Hull Strength / Hull Integrity | 战斗中的船体血量，HUD 显示红色百分比，归零飞船被摧毁 | Combat hull hit points, shown as red percentage on HUD; ship is destroyed at zero |
+
 
 ## 18. 采矿 (Mining)
 
@@ -720,6 +757,12 @@ type: reference
 ---
 
 | 首次发现 | First Discovery | 首个出售某星系/天体星图数据的指挥官——永久署名并获得额外Cr奖励 | Being the first CMDR to sell cartographic data for a system/body permanently records your CMDR name on it and grants bonus credits |
+| 比格尔角 | Beagle Point | 最著名远航终点之一（The Abyss，距 Sol 65,279 ly）；口语 BP 指该目的地 | One of the most famous long-haul destinations (The Abyss, 65,279 ly from Sol); “BP” colloquially means this destination |
+| 绿色气态巨行星 | Green Gas Giant (GGG) | 稀有着色变体，不是独立天体类别，常用于打卡/拍照 | Rare colouration variant, not a separate body class; popular photo target |
+| 首发现 | First Discovered (FD) | FSS 首扫标签，出售数据后署名 | FSS first-discovery tag, credited after selling data |
+| 深空支援阵列 | Deep Space Support Array (DSSA) | 社区航母补给网络，每个 galactic region 至少一台救援/补给航母 | Community carrier network with at least one rescue/support carrier per galactic region |
+| 天体禁区 | Body Exclusion Zone (BEZ) | 超巡撞上会被强制退出并受损；Y 型褐矮星与白矮星最易误判 | Supercruise collision forces a drop and damage; Y-class brown dwarfs and white dwarfs are easily misjudged |
+
 
 ## 20. 舰队航母 (Fleet Carriers)
 
@@ -763,6 +806,14 @@ type: reference
 | Thargoid 侦察机 | Thargoid Scout | 小型Thargoid战斗舰，四种变体（Marauder/Regenerator/Inciter/Berserker）；常见于NHSS及Maelstrom周围，强度远低于Interceptor | Small agile Thargoid combat vessel with four variants (Marauder, Regenerator, Inciter, Berserker); found in NHSS and around Maelstroms; far weaker than Interceptors |
 | 泰坦级母舰 | Thargoid Titan | 泰坦级Thargoid母舰，藏于Maelstrom中心；3308–3310年共8艘入侵泡泡区，最后一艘Cocijo于3310年12月17日在Sol被摧毁 | Enormous Thargoid mothership housed inside a Maelstrom; 8 Titans invaded the Bubble 3308–3310; the last (Cocijo) was destroyed at Sol on 17 Dec 3310 |
 | Orthrus | Orthrus | 罕见的非战斗型Interceptor变体（3305年起被目击），见人即逃 | Rare non-combat Interceptor variant sighted since 3305; flees when approached |
+| 尖塔 | Spire | 泰坦地表结构，可采 Thargoid 生物样本 | Titan surface structure where Thargoid biological samples can be harvested |
+| 长刃 | Glaive | Thargoid 猎手（Hunter）变体 | Thargoid Hunter variant |
+| 镰刀 | Scythe | Thargoid 猎手（Hunter）变体 | Thargoid Hunter variant |
+| 报丧女妖 | Banshee | 泰坦/地面区域单位 | Titan / surface-area Thargoid unit |
+| 亡魂 | Revenant | 地面单位 | On-foot Thargoid unit |
+| 拦截者 | Interceptor | 大型 Thargoid 战舰；变体按强度 Cyclops → Basilisk → Medusa → Hydra | Large Thargoid warship; variants by strength: Cyclops → Basilisk → Medusa → Hydra |
+| 侦察者 | Scout | 小型 Thargoid 单位，通常成群出现 | Small Thargoid unit, usually seen in swarms |
+
 
 ## 22. 超光速引擎技术演进 (FTL Technology Evolution)
 
@@ -787,6 +838,10 @@ type: reference
 
 | 银河合作社 | Galactic Cooperative (GalCop) | 垄断Quirium燃料制造的星际政府；3174年解散致Quirium配方永久丢失 | Interstellar government that monopolised Quirium fuel production; its collapse in 3174 permanently lost the Quirium formula |
 | 误跳 | Misjump | Faraway时代的跳跃事故：偏离航线，风险含"原子重组"与"时间错位"，部分飞船数十年后重现 | Faraway-era jump error deviating from the plotted course; risks included atomic reconfiguration and temporal displacement; some ships reappeared decades later |
+| 预改造 SCO FSD | PESCO / Pre-Engineered SCO Frame Shift Drive (V1) | 人类科技经纪商用 Titan Drive Component 等兑换的预改造 SCO FSD，自带 G5 Increased Range | Pre-engineered SCO FSD from Human Tech Broker using Titan Drive Components; comes with G5 Increased Range |
+| 泰坦驱动组件 | Titan Drive Component (TDC) | 死亡 Titan 残骸打捞的腐蚀性商品，用于兑换 PESCO FSD；需耐腐蚀货架 | Corrosive commodity salvaged from destroyed Titan wrecks, used to obtain PESCO FSD; needs corrosion-resistant cargo rack |
+| FSD 增幅器 | Frame Shift Drive Booster (FSDB) | 守护者装备，提供额外固定数值的 FSD 跳跃距离加成 | Guardian module granting a flat bonus to FSD jump range |
+
 
 ## 23. 守护者科技 (Guardian Technology)
 
@@ -810,6 +865,9 @@ type: reference
 | 守护者材料 | Guardian Materials | 守护者电池/电容/科技零件/残骸零件/哨兵武器零件——解锁守护者模块与武器所需材料 | Guardian Power Cell, Power Conduit, Technology Component, Wreckage Components, Sentinel Weapon Parts — materials from Guardian sites required to unlock Guardian modules and weapons |
 | 方尖碑 | Obelisk | 远古遗迹中的数据方尖碑——扫描获取Pattern Obelisk Data | Data-holding monoliths at Guardian ruins; scanned to obtain Pattern Obelisk Data |
 | 守护者巨石网络 | Monolith Network | 守护者的星际超光速通讯与计算网络，其文明基石 | The Guardians' interstellar FTL communication and computing network, cornerstone of their civilisation |
+| 改良守护者等离子充能器 | Modified Guardian Plasma Charger (MGPC) | 预改造守护者等离子充能器，伤害极高、配电要求高；Type-11 因 C7 配电宽裕适合 | Pre-engineered Guardian Plasma Charger with very high damage and power demands; Type-11 suits it with its class 7 distributor |
+| 改良守护者破片炮 | Modified Guardian Shard Cannon (MGSC) | 预改造守护者破片炮，配电消耗低可多装（AX 常见 6 门），需 Mbooni 许可 | Pre-engineered Guardian Shard Cannon with low distributor draw (AX often fits 6); requires Mbooni permit |
+
 
 ## 24. 军衔与声望 (Naval Rank & Reputation)
 
@@ -836,6 +894,20 @@ type: reference
 | 船体海豹 | Hull Seals                       | 玩家自组织船体维修救援服务——使用Repair Limpet在深空修复受损飞船              | Player-organised hull repair rescue service — uses Repair Limpets to fix damaged ships in deep space                                           |
 
 ---
+| 精英危险过滤器 | Elite Dangerous Filter | 本库维护者 CMDR kxdxzr 开发的社区工具：星系/站点自由组合筛选、满配站点与工程师沿途采购、殖民候选/海盗猎场/稀有商品；Windows EXE | Community tool by CMDR kxdxzr: free combination filters for systems/stations, fully-outfitted station and engineer routing, colonisation candidates, pirate hunt, rare commodities; Windows EXE |
+| SrvSurvey | SrvSurvey | 读取 Journal 在画面叠加实时信息窗口的独立工具（GPL-3.0）：外生物学、导航、工程与殖民采购辅助 | Independent Journal-reading overlay tool (GPL-3.0) for exobiology, navigation, engineering and colonisation logistics |
+| 大卫·布拉本 | David Braben | Frontier Developments 创始人、前 ED 游戏总监（2022-08 卸任），1984 原版 Elite 共同作者；现任总监 Piers Jackson、制作人 Gauthier Verquerre | Frontier co-founder and former ED director (stepped down 2022-08), co-creator of the 1984 original Elite; current director Piers Jackson, producer Gauthier Verquerre |
+| EDDN | Elite Dangerous Data Network | 玩家数据上报网络，EDMC 等工具把市场/星系数据传到 Inara、EDSM 等 | Player data network relaying market/system data from EDMC to Inara, EDSM, etc. |
+| EDDI | Elite Dangerous Data Interface | 语音伴随工具，事件播报与 VoiceAttack 集成 | Voice companion tool with event announcements and VoiceAttack integration |
+| TTS | Text-to-Speech | 语音合成，EDDI / EDCoPilot 用它播报事件 | Speech synthesis used by EDDI / EDCoPilot for event announcements |
+| EDHM / EDHM UI | Elite Dangerous HUD Mod | 改 HUD 配色的外部工具（EDHM UI 为图形界面） | External tool for recolouring the HUD (EDHM UI is its GUI) |
+| EDEB | Exploration Buddy | 探索辅助工具，追踪首次发现与高价值天体 | Exploration aid tracking first discoveries and high-value bodies |
+| Miner's Tool | Miner's Tool | 采矿工具站（edtools.cc/miner），查最近矿种热点重叠 | Mining tool site (edtools.cc/miner) for finding nearby hotspot overlaps |
+| 新手飞行员倡议 | New Pilots Initiative (NEWP) | 新手玩家组织，带新人入门与 BGS | Player organisation helping newcomers with the game and BGS |
+| 飞行员贸易网络 | Pilots Trade Network (PTN) | 玩家贸易/承包组织，订单主要在其 Discord 发布；组织酒水巡游等社区活动 | Player trading/contracting organisation whose orders are mainly on its Discord; organises Booze Cruise and other events |
+| 舰队航母车主俱乐部 | Fleet Carrier Owners Club (FCOC) | 航母玩家社区，含免费航母班车（Bubble ↔ Colonia 等）、航母服务与承包交流 | Carrier-owner community with free carrier shuttles (Bubble ↔ Colonia), carrier services and contract discussion |
+| 银河战斗倡议 | Galactic Combat Initiative (GCI) | PvP 赛事与知识分享社区 | PvP events and knowledge-sharing community |
+
 
 ## 26. 损伤与抗性类型 (Damage & Resistance Types)
 
@@ -854,6 +926,9 @@ type: reference
 ---
 
 | 反异形损伤 | AX Damage (Anti-Xeno Damage) | AX武器的专属伤害类型——对Thargoid全额伤害、对人类飞船伤害大减，独立于热/动/爆/绝对体系 | Damage type of AX weapons — full damage vs. Thargoid vessels but reduced effectiveness vs. human ships; independent of the thermal/kinetic/explosive/absolute system |
+| 装甲硬度 | Armour Hardness | 由船型决定的船体抗穿透能力；武器穿透低于它时船体伤害衰减 | Ship-specific resistance to penetration; hull damage falls off when weapon piercing is lower |
+| 穿透评级 | Armour Pierce Rating | 武器穿透装甲的能力，与装甲硬度比较后决定船体伤害 | A weapon's ability to pierce armour, compared against armour hardness to determine hull damage |
+
 
 ## 27. 任务类型 (Mission Types)
 
