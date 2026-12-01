@@ -71,7 +71,7 @@ type: entity
 
 ### 增加跳跃距离
 - FSD工程改造（最重要，见 [[engineering]]）
-- 守护者FSD增强(Guardian FSD Booster)
+- 守护者FSD增强器(Guardian FSD Booster)
 - 轻型化配置（D级部件、减少负重）
 - **FSD注入合成**: 使用材料临时增加25%/50%/100%跳跃距离
 

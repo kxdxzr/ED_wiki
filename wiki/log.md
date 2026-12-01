@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-01] rename-guardian-fsd-final | 守护者FSD增强 → 守护者FSD增强器
+
+**操作类型**: 译名微调（用户："守护者FSD增强器吧"）
+
+**修改文件**: 全库 13 处，将上一轮的"守护者FSD增强"统一改为"守护者FSD增强器"（对照表、galaxy、guardian-technology、modules-optional、ship-operations、ships ×2、source-ed-steam-beginner-guide、engineering、modules、raw glossary ×2）。`log.md` 历史记录保留原写法不改写。
+
+**备注**: 英文 Guardian FSD Booster 不变；校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-01] rename-guardian-fsd | 守护者FSD助推器 → 守护者FSD增强
 
 **操作类型**: 译名统一（用户："守护者FSD增强吧"）

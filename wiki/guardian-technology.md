@@ -55,7 +55,7 @@ type: entity
 
 > 来源：EDSY `eddb.js`（2026-10-21）。Guardian Hybrid 发电/配电的完整原装数值表已收录在 [[modules-core]]（Hybrid 发电输出约为人造同级 A 的约 +20%，配电网电容略优且发热更低），此处不重复。
 
-### 守护者FSD增强（Guardian FSD Booster）（最重要的解锁目标）
+### 守护者FSD增强器（Guardian FSD Booster）（最重要的解锁目标）
 
 跳跃距离为**绝对加成**（ly），不是百分比；所有等级质量仅 1.3t、完整度 32、启动 15 秒。
 
