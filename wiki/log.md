@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-01] thargoid-bawu-translation | 八角译名补充到试点页
+
+**操作类型**: 译名补充（用户："Guardian → 守护者、Thargoid → 八角"）
+
+**修改文件**: `wiki/exobiology.md` — 4 处 Thargoid 按"首次标注中英、后续中文"改写：46 行首次出现写**八角（Thargoid）**（同句 Thargoid Spire 写"八角尖塔（Thargoid Spire）"）、99 行高价值物种表行首改"八角"、132 行改"八角尖塔"。Guardian 在 46 行已是"守护者（Guardian）"，符合口径无需再改。
+
+**备注**: 该译名将随试点页审阅结果推广到其他实体页时沿用。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-01] translate-exobiology-pilot | 外生物学页英译中试点（首次标注英文、后续中文）
 
 **操作类型**: 术语翻译试点（用户："缩写保留吧，主要是英文单词"，并定译名 Brain Trees→脑树、First Footfall→首踩）
