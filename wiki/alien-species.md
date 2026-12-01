@@ -8,7 +8,7 @@ date: 2026-11-20
 
 ## 概述
 
-本页是精英：危险外星生物的**总目录**：从智慧物种、Thargoid 的舰船与阶层，到可采样的行星生物、太空软体动物、荚/树/水晶与能量异常。采样机制、价值和等级见 [[exobiology]]；Thargoid 战斗配置见 [[anti-xeno]]；远古史与战争见 [[lore]]；守护者遗迹与科技见 [[guardian-technology]]。
+本页是精英：危险外星生物的**总目录**：从智慧物种、**八角（Thargoid）**的舰船与阶层，到可采样的行星生物、太空软体动物、荚/树/水晶与能量异常。采样机制、价值和等级见 [[exobiology]]；八角战斗配置见 [[anti-xeno]]；远古史与战争见 [[lore]]；守护者遗迹与科技见 [[guardian-technology]]。
 
 > **数据口径**：分类与物种名以 Fandom ED Wiki 的 `Species`、`Exobiology Sample Values and Details`（2026-06-21 修订，2026-11-20 抓取）及各属页面为主；可采样物种共 **22 属 121 种**（EDEXO 按 **25 属 126 种**统计：将 Thargoid 拆为 Barnacles / Coral / Spires 并单列 Ingensradices；物种集合一致，仅分类口径不同）。Thargoid 阶层部分来自 INRA 记录与 Codex，属于“游戏内可信但非全知”的资料。太空生物的花色变体常按星域分布，命名不统一。
 
@@ -16,11 +16,11 @@ date: 2026-11-20
 
 | 大类 | 主要类群 | 已知数量 | 可否采样 | 典型位置 | 相关页 |
 |------|----------|----------|----------|----------|--------|
-| 智慧物种 | 人类、Thargoid、守护者、Constructs | 4 个确认 + 1 个已灭绝 + 2 个未知痕迹 | — | 全银河 | [[lore]]、[[factions]] |
-| Thargoid 舰船 | Scout / Hunter / Interceptor / Titan | 4 级 12 变体 | 组织样本 | 信号源、Maelstrom、Spire | [[anti-xeno]] |
-| Thargoid 无人机 | Banshee / Revenant / Scavenger / Thargon | 4 种 | 部分材料 | Spire、定居点、Surface Site | [[anti-xeno]] |
+| 智慧物种 | 人类、八角、守护者、Constructs | 4 个确认 + 1 个已灭绝 + 2 个未知痕迹 | — | 全银河 | [[lore]]、[[factions]] |
+| 八角舰船 | Scout / Hunter / Interceptor / Titan | 4 级 12 变体 | 组织样本 | 信号源、Maelstrom、Spire | [[anti-xeno]] |
+| 八角无人机 | Banshee / Revenant / Scavenger / Thargon | 4 种 | 部分材料 | Spire、定居点、Surface Site | [[anti-xeno]] |
 | 守护者造物 | Constructs、Guardian Sentinel | 2 类 | — | Guardian Structure | [[guardian-technology]] |
-| 行星可采样生物 | 22 属 | 121 种 | ✅ Genetic Sampler | 薄大气/无大气天体 | [[exobiology]] |
+| 行星可采样生物 | 22 属 | 121 种 | ✅ 基因采样器 | 薄大气/无大气天体 | [[exobiology]] |
 | 太空软体动物 | 11 属 | 38 型 | ❌ 成分扫描/研究 limpet | Notable Stellar Phenomena | 本页 |
 | 太空荚/树/水晶 | 20 属 | 70 型 | 部分可采 | NSP、星云、无大气地表 | 本页 |
 | 能量生命/异常 | E/K/L/P/Q/T 型 | 53 型 | ❌ 成分扫描 | Lagrange Cloud | 本页 |
@@ -28,22 +28,22 @@ date: 2026-11-20
 
 ## 智慧物种
 
-银河系中已确认的智慧物种极少。除人类外，只有 Thargoid 确认存活；守护者与其 Constructs 已灭绝/失踪；Mudlark 在人类殖民早期被意外灭绝；另有两条未知智慧物种的间接痕迹。
+银河系中已确认的智慧物种极少。除人类外，只有八角确认存活；守护者与其 Constructs 已灭绝/失踪；Mudlark 在人类殖民早期被意外灭绝；另有两条未知智慧物种的间接痕迹。
 
 | 物种 | 状态 | 分类/外形 | 说明 |
 |------|------|-----------|------|
 | **人类 (Human)** | 现存 | 哺乳类人形 | 起源于 Sol/Earth；3300 年代已分布于 Bubble、Colonia 与外围殖民地 |
-| **Thargoid** | 现存 | 昆虫型太空文明 | 银河系唯一确认现存的非人类智慧物种；蜂巢社会、极强领地意识；详见下文 |
+| **八角（Thargoid）** | 现存 | 昆虫型太空文明 | 银河系唯一确认现存的非人类智慧物种；蜂巢社会、极强领地意识；详见下文 |
 | **守护者 (Guardian)** | 约 100–200 万年前灭绝 | 人形，*Homo Custos* | 红皮肤、前臂切割脊；Monolith Network 与 Constructs 的创造者；被自己的 AI 反噬 |
 | **Constructs** | 现状未知 | 有自我意识的机器 | 守护者民用/军用 AI；民用 Constructs 主导了对守护者的灭绝行动 |
 | **Mudlark** | 24 世纪灭绝 | 智慧物种，Achenar 6d 原住民 | 被人类殖民者携带的细菌灭绝；其灭绝成为联邦进攻 Achenar 的借口之一 |
 | **未知物种 A/B** | 未确认 | 未知 | 由 **Martian Relic** 与 **Soontill Relics** 等文物暗示；无活体记录 |
 
-> **术语注意**：游戏内 “species” 同时用于生物学物种、Thargoid 舰船变体和太空生物花色变体。本页按“生物分类 → 游戏内变体”两层并列，避免把变体误当独立物种。
+> **术语注意**：游戏内 “species” 同时用于生物学物种、八角舰船变体和太空生物花色变体。本页按“生物分类 → 游戏内变体”两层并列，避免把变体误当独立物种。
 
-## Thargoid 全分类
+## 八角（Thargoid）全分类
 
-Thargoid 是数百万年历史的昆虫型太空文明，同时存在于正常空间与 Witchspace。人类对它的了解主要来自战斗观测、INRA 解密记录与少数被俘个体。
+八角是数百万年历史的昆虫型太空文明，同时存在于正常空间与 Witchspace。人类对它的了解主要来自战斗观测、INRA 解密记录与少数被俘个体。
 
 ### 社会阶层
 
@@ -54,7 +54,7 @@ Thargoid 是数百万年历史的昆虫型太空文明，同时存在于正常�
 | **Drone（工蜂/ drone）** | 劳动、安全、战斗 | 初级智能，维护蜂巢环境；Queen 视其为可消耗品；已识别 4 种（见下表） |
 | **Soldier / Worker / Regent** | 未确认 | 仅见于数据挖掘与推测，未在正式游戏中确认 |
 
-> Thargoid 的繁殖方式尚未完全解密：Queen 可能与其他 Queen 有性繁殖产生 Princess，也可无性繁殖产生 drone；有证据表明老年 drone 会被淘汰。
+> 八角的繁殖方式尚未完全解密：Queen 可能与其他 Queen 有性繁殖产生 Princess，也可无性繁殖产生 drone；有证据表明老年 drone 会被淘汰。
 
 ### 舰船
 
@@ -77,7 +77,7 @@ Thargoid 是数百万年历史的昆虫型太空文明，同时存在于正常�
 
 #### Titan（已全部摧毁）
 
-8 艘 Titan 均以地球神话雷神命名：**Taranis、Leigong、Indra、Oya、Thor、Raijin、Hadad、Cocijo**。Taranis 于 3310-03-02 首杀；Cocijo 于 3310-12-18 在 Sol 被毁，第二次 Thargoid 战争结束。Titan 残骸是 SCO FSD 等逆向工程技术的来源。详见 [[lore]] 与 [[anti-xeno]]。
+8 艘 Titan 均以地球神话雷神命名：**Taranis、Leigong、Indra、Oya、Thor、Raijin、Hadad、Cocijo**。Taranis 于 3310-03-02 首杀；Cocijo 于 3310-12-18 在 Sol 被毁，第二次八角战争结束。Titan 残骸是 SCO FSD 等逆向工程技术的来源。详见 [[lore]] 与 [[anti-xeno]]。
 
 ### 无人机与地面单位
 
@@ -113,7 +113,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 
 ## 行星可采样生物（22 属 121 种）
 
-这些是可用 **Genetic Sampler** 采样、卖给 Vista Genomics 的物种。**同一行星同一属只能找到一种**；同一物种需采 3 个样本，样本间距不得小于该属的克隆群落距离（CCR）。首次记录（First Logged）奖励为表内基础值的 **×5**。完整采样流程见 [[exobiology]]。
+这些是可用**基因采样器（Genetic Sampler）**采样、卖给**维斯塔基因组学（Vista Genomics）**的物种。**同一行星同一属只能找到一种**；同一物种需采 3 个样本，样本间距不得小于该属的克隆群落距离（CCR）。**首录（First Logged）**奖励为表内基础值的 **×5**。完整采样流程见 [[exobiology]]。
 
 ### 属总览
 
@@ -124,7 +124,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Anemone | 8 | 1,499,900 | 100 | 无大气或薄大气，以 B/O 类恒星为主（部分种见于 A 型巨星） |
 | Bacterium | 13 | 1,000,000–8,418,000 | 500 | 任何行星类型；暗色水洼状 |
 | Bark Mound | 1 | 1,471,900 | 100 | 星云附近；生长物可采材料 |
-| Brain Tree | 8 | 1,593,700 | 100 | 无大气且有火山活动的行星；多见于 Guardian 遗迹的喷出坑附近（关联性为社区推测，非绝对）；除 Roseum 外需系统有 ELW 或水基气巨；按物种还有温度/地体条件 |
+| Brain Tree | 8 | 1,593,700 | 100 | 无大气且有火山活动的行星；多见于守护者遗迹的喷出坑附近（关联性为社区推测，非绝对）；除 Roseum 外需系统有 ELW 或水基气巨；按物种还有温度/地体条件 |
 | Cactoida | 5 | 2,483,600–16,202,800 | 300 | HMC/Rocky 丘陵 |
 | Clypeus | 3 | 8,418,000–16,202,800 | 150 | Rocky/HMC，>190K，水/CO₂ 大气，≤0.27g |
 | Concha | 4 | 2,352,400–19,010,800 | 150 | Rocky/丘陵 |
@@ -140,7 +140,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Stratum | 8 | 1,362,000–19,010,800 | 500 | 平坦区域 |
 | Tubus | 5 | 2,415,500–11,873,200 | 800 | 平原 |
 | Tussock | 15 | 1,000,000–19,010,800 | 200 | Rocky，平原/山地 |
-| Thargoid（Spires/Mega Barnacles/Coral Tree/Coral Root） | 4 | 1,896,800–2,313,500 | 100 | Thargoid Spire |
+| 八角（Spires/Mega Barnacles/Coral Tree/Coral Root） | 4 | 1,896,800–2,313,500 | 100 | 八角尖塔（Thargoid Spire） |
 
 ### 恒星型与花色变体（Canonn）
 
@@ -152,7 +152,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 
 花色缩写（Canonn）：Am 紫水晶、Aq 海蓝、Bl 蓝、Co 钴蓝、Cy 青、Em 翡翠、Go 金、Gr 绿、Gy 灰、In 靛、Li 青柠、Mg 品红、Mr 栗、Mu 桑葚、Mv 淡紫、Oc 赭、Or 橙、Pe 桃、Re 红、Sg 鼠尾草绿、Te 青绿、Tu 绿松石、Ye 黄。
 
-> **花色不影响收益**：Vista Genomics 按**物种**定价（见 [[exobiology]] 与下方全物种明细表），同一物种的不同花色卖价完全相同；唯一的价格倍率是 **First Logged（首次记录）×5**。Fandom 旧表里 Anemone Croceum 3,399,800 等数值是物种的过时定价，**不是花色溢价**，已按 Canonn 修正为 1,499,900。花色只影响 Codex 收集与辨识，不影响信用币收益。
+> **花色不影响收益**：维斯塔基因组学按**物种**定价（见 [[exobiology]] 与下方全物种明细表），同一物种的不同花色卖价完全相同；唯一的价格倍率是**首录（First Logged）×5**。Fandom 旧表里 Anemone Croceum 3,399,800 等数值是物种的过时定价，**不是花色溢价**，已按 Canonn 修正为 1,499,900。花色只影响 Codex 收集与辨识，不影响信用币收益。
 
 **属级变体决定方式**：
 
@@ -217,9 +217,9 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 | Brain Tree | 多见于 **Guardian 遗迹**附近的喷出坑（关联性为社区推测，非绝对）；需求见属总览；与 [[engineering]] 的 G4 材料农场是同一类生物 |
 | Thargoid（Spires/Mega Barnacles/Coral Tree/Coral Root） | 只在 **Thargoid Spire** 附近 |
 
-### Brain Tree 各物种环境
+### 脑树（Brain Tree）各物种环境
 
-**属级共性**：只在**无大气且有火山活动**的行星/卫星上，多见于 Guardian 遗迹附近的喷出坑及其辐射纹中（与遗迹的关联为社区推测，并非绝对）；树群按坐标直飞即可，材料农场不需要 DSS 生物信号（见 [[engineering]]）。CCR 100 m。
+**属级共性**：只在**无大气且有火山活动**的行星/卫星上，多见于守护者遗迹附近的喷出坑及其辐射纹中（与遗迹的关联为社区推测，并非绝对）；树群按坐标直飞即可，材料农场不需要 DSS 生物信号（见 [[engineering]]）。CCR 100 m。
 
 | 物种（Codex） | 温度 | 系统需 ELW 或水基气巨 | 地体类型 |
 |---------------|------|----------------------|----------|
@@ -364,7 +364,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 
 ## 太空生物
 
-太空生物栖息于 **Notable Stellar Phenomena（NSP）**、Lagrange Cloud 与星云。它们不能用 Genetic Sampler 采样；用 **短程成分扫描仪（Short Range Composition Scanner）** 记入 Codex，部分可用 **研究 limpet（Research Limpet）** 提取组织材料。
+太空生物栖息于 **Notable Stellar Phenomena（NSP）**、Lagrange Cloud 与星云。它们不能用基因采样器采样；用 **短程成分扫描仪（Short Range Composition Scanner）** 记入 Codex，部分可用 **研究 limpet（Research Limpet）** 提取组织材料。
 
 ### 软体动物（11 属 38 型）
 
@@ -448,22 +448,22 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 
 | 目标 | 工具 | 要点 |
 |------|------|------|
-| 行星可采样生物 | Artemis 套装 + Genetic Sampler | 同一属每行星仅一种；3 样本；间距 ≥ CCR；First Logged ×5 |
+| 行星可采样生物 | 月神套装 + 基因采样器 | 同一属每行星仅一种；3 样本；间距 ≥ CCR；首录 ×5 |
 | 太空软体动物/荚/树 | 短程成分扫描仪 | 记入 Codex；部分可用 Research Limpet 取组织 |
 | 太空水晶/矿物球 | 短程成分扫描仪 | 不是 Genetic Sampler 目标；晶体可含原材料 |
 | 能量异常 | 短程成分扫描仪 | Q 型需先激怒；K 型保持距离 |
 | Thargoid 舰船 | 战斗/扫描 | 组织样本、Heart、材料；见 [[anti-xeno]] |
 | Guardian Sentinel | 战斗/扫描 | 遗迹防御无人机；见 [[guardian-technology]] |
 
-> **Codex 与 First Footfall**：首次登录某天体（First Footfall）会保证该天体上的物种此前无人采过，从而吃到 First Logged ×5。想刷外生物收益，优先找无 First Footfall 的薄大气天体。
+> **Codex 与首踩**：首次登录某天体（首踩 First Footfall）会保证该天体上的物种此前无人采过，从而吃到首录 ×5。想刷外生物收益，优先找无首踩的薄大气天体。
 
 ## 相关页面
 
 - [[exobiology]] — 采样流程、价值、等级与装备
 - [[anti-xeno]] — Thargoid 变体、AX 武器与 Titan 战法
 - [[guardian-technology]] — 守护者遗迹、Sentinel、材料与 Tech Broker
-- [[alien-sites]] — Thargoid/Guardian 站点坐标、掉落与推荐路线
-- [[lore]] — 守护者/Thargoid 远古史与两次 Thargoid 战争
+- [[alien-sites]] — 八角/守护者站点坐标、掉落与推荐路线
+- [[lore]] — 守护者/八角远古史与两次八角战争
 - [[odyssey]] — 地面玩法、套装与手持装备
 - [[signal-sources]] — NHSS、AX 冲突区与信号类型
 - [[galaxy]] — 星域、星云与著名生物地点
