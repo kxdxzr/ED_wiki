@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-01] translate-alien-species | 外星生物总目录页英译中
+
+**操作类型**: 术语翻译（逐页推进第二页，承接 `translate-exobiology-pilot`）
+
+**修改文件**: `wiki/alien-species.md` — 25 处，按"首次标注中英、后续中文"：八角（Thargoid）、守护者（Guardian）、基因采样器（Genetic Sampler）、维斯塔基因组学（Vista Genomics）、月神套装（Artemis）、首录（First Logged）、首踩（First Footfall）、脑树（Brain Tree，泛指）、八角尖塔（Thargoid Spire）。等级/表格中的**属名、物种名与结构专名保留英文**（Brain Tree 属行、Thargoid Heart/Spire/Barnacle/Egg、Guardian Sentinel/Structure、Banshee/Scavenger 等），缩写（CCR/DSS/NSP）保留。
+
+**备注**: 属种名保留原则由用户明确。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-01] keep-genus-names | 属种名保留英文
 
 **操作类型**: 译名范围修正（用户："属种名保留"）
