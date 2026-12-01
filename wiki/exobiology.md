@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-外星生物学是 Odyssey 实装的 Pilots Federation 认可职业（见 [[ranks]]）：穿 **Artemis 套装**（唯一可装 Genetic Sampler 的套装）用**基因采样器（Genetic Sampler）**在行星表面采集外星物种样本，卖给 **Vista Genomics**（Pioneer Supplies 所在站/哨站的 Vista Genomics Lab 售卖柜台）换信用点。高风险高回报高投入的远程玩法，与星图探索（[[exploration]]）配套：**详细地表扫描器（DSS）**是找到生物信号的前提。完整 22 属 121 种目录见 [[alien-species]]。
+外星生物学是 Odyssey 实装的 Pilots Federation 认可职业（见 [[ranks]]）：穿**月神套装（Artemis）**（唯一可装**基因采样器（Genetic Sampler）**的套装）在行星表面采集外星物种样本，卖给**维斯塔基因组学（Vista Genomics）**（先驱补给所在站/哨站的维斯塔基因组学实验室柜台）换信用点。高风险高回报高投入的远程玩法，与星图探索（[[exploration]]）配套：**详细地表扫描器（DSS）**是找到生物信号的前提。完整 22 属 121 种目录见 [[alien-species]]。
 
 风险提示：**舰船被毁 = 未售出的全部外生物数据与探索数据清零**，可能损失数天/数周进度；舰船被毁前务必先回有人空间出售。Solo/私人群组可避免玩家拦截（NPC 拦截见 [[supercruise-hyperspace]]）。
 
@@ -15,7 +15,7 @@ type: entity
 
 ## 前置条件
 
-- **Artemis 套装** + **Genetic Sampler**：Pioneer Supplies 购买（采样器默认按键 5）
+- **月神套装 + 基因采样器**：先驱补给购买（采样器默认按键 5）
 - **DSS（详细地表扫描器）**：探测行星表面的 Biological 信号（FSS 全系标配，DSS 需自装）
 - 推荐载具：小落点船（Imperial Courier / Dolphin / Diamondback Explorer / Cobra Mk V，见 [[ships]]）贴地掠过地表搜索；**Nomad SLV**（Mk I/II Vessel Bay 释放，2026-11-05 起可用信用币购买）最适合小落点/崎岖地形，Mk II Biological Scanner 可在舱内脉冲扫描并把未采样个体标绿（仍须下船采样）
 - 有 **Drake-Class Carrier**（[[fleet-carriers]]）随队可跳过燃料/跳距/维修的顾虑
@@ -23,34 +23,34 @@ type: entity
 
 ## 采样流程
 
-1. **找天体**：星系视图筛选有大气且可着陆的行星；行星信息 Features 栏列出 Biological 信号数；优先找无 First Footfall 的原始天体
+1. **找天体**：星系视图筛选有大气且可着陆的行星；行星信息 Features 栏列出 Biological 信号数；优先找无**首踩（First Footfall）**标签的原始天体
 2. **测绘认色**：DSS 全覆盖测绘后，分析模式下蓝区 = 该物种可出现区域（二值指示，不是密度热图）；多物种信号常重叠，优先选蓝区**表面积最小**的物种
 3. **落地采样**：进战斗模式在蓝区内选平地落地（Nomad 除外）；下船对准个体按住采样；**同一物种需采 3 个样本**，样本间距离不得小于该物种的**克隆群落距离（CCR）**（100–1000 m 视属而定），太近报"insufficient diversity"
-4. **出售**：凑满 3 样本形成完整样本后到 Vista Genomics 出售；等级按每笔交易的"Organic Data 利润"累计
+4. **出售**：凑满 3 样本形成完整样本后到维斯塔基因组学出售；等级按每笔交易的"有机数据（Organic Data）利润"累计
 
-> 材料农场的 Brain Trees / 水晶碎片点位不靠 DSS 生物信号：**Biological Signals 是旧版本机制**，现版本按坐标直飞，见 [[engineering]] 的“飞船材料最佳获取点”。材料农场的 Brain Trees 与可采样的 Brain Tree 属是同一类地表生物，只是用途不同（刷材料不用采样，采样则走本页流程）。
+> 材料农场的**脑树（Brain Trees）**/ 水晶碎片点位不靠 DSS 生物信号：**Biological Signals 是旧版本机制**，现版本按坐标直飞，见 [[engineering]] 的“飞船材料最佳获取点”。材料农场的脑树与可采样的脑树属是同一类地表生物，只是用途不同（刷材料不用采样，采样则走本页流程）。
 
 采样技巧：采样完成后等采样器替换动画结束再采下一个；部分物种（Bacterium）只有从空中/夜视才看得见，Bacterium 约在 200 m 处是暗色水洼、100 m 内显本色；Fungoida 长在高山侧面。**同一行星同一属（Genus）只能找到一种（Species）**。
 
 ### Codex 扫描
 
 - DSS 探到生物信号后，蓝色热区只表示**该生物可能出现**，确切位置要看内部面板 **CODEX → DISCOVERIES → BIOLOGICAL AND GEOLOGICAL → ORGANIC STRUCTURES** 的线索。
-- 采样时使用 **Artemis** 套装的 Genetic Sampler（默认 `5`），右键区域扫描，绿色可采；蓝色=同种群落重复样本，**紫红色=另一种生物，采了会烧掉未分析样本**。
-- 同一种生物需在**三处不同群落**采样才能分析；分析后的样本可到站点 **Vista Genomics** 出售。
+- 采样时使用月神套装的基因采样器（默认 `5`），右键区域扫描，绿色可采；蓝色=同种群落重复样本，**紫红色=另一种生物，采了会烧掉未分析样本**。
+- 同一种生物需在**三处不同群落**采样才能分析；分析后的样本可到站点的维斯塔基因组学出售。
 - **上传 Codex**：飞船与 SRV 自带 **Short Range Composition Scanner**，需在开火组绑定并切到分析模式；对准生命体或特殊地质长按扫描键即可上传。回站后在 Contacts → 本地派系 → **CODEX DISCOVERIES** 出售数据。
 
 ## 物种查找
 
 - 用 Inara / EDSM 按大气类型、重力、恒星类筛选目标天体（见 [[tools-and-resources]]）；星系图恒星过滤见 [[galaxy-map]]
 - 生物有**聚集性**：某一星域出现某种生物群，邻近星系大概率同样出现；收藏好用的系统反复光顾
-- 部分属/物种有专属条件（Anemone 只在 B/O 类恒星；Electricae Pluma 需 A V / 中子星 / 白矮星，Radialem 需近星云；Bark Mound 靠星云；Brain Tree 多见于 Guardian 遗迹（社区推测，非绝对）；Thargoid 物种只在 Thargoid Spire 附近）——**完整环境表见 [[alien-species]] 的“行星可采样生物”属总览与“物种级专属条件”**。
+- 部分属/物种有专属条件（Anemone 只在 B/O 类恒星；Electricae Pluma 需 A V / 中子星 / 白矮星，Radialem 需近星云；Bark Mound 靠星云；脑树多见于**守护者（Guardian）**遗迹（社区推测，非绝对）；Thargoid 物种只在 Thargoid Spire 附近）——**完整环境表见 [[alien-species]] 的“行星可采样生物”属总览与“物种级专属条件”**。
 - 崎岖地形的物种多数适合 SRV/SLV 巡逻后下船采集
 
 ## 出售价值
 
 > 来源：Fandom Exobiologist 页（2026-11-11 抓取）。部分带 * 的数值可能过期。
 
-**First Logged（首次提交）奖励 ×5**：首次交某物种样本的指挥官获得 基础值 + 400% 奖励；Second Footfall 之后的天体无法保证首录。First Footfall 天体保证该物种此前无人采过。
+**首录（First Logged）奖励 ×5**：首次交某物种样本的指挥官获得 基础值 + 400% 奖励；第二次踩踏（Second Footfall）之后的天体无法保证首录。**首踩（First Footfall）**天体保证该物种此前无人采过。
 
 ### 高价值物种（基础值，单次首录收益 = ×5）
 
@@ -80,7 +80,7 @@ type: entity
 | Anemone | 1.50M | 100 |
 | Bacterium | 1.00M–8.42M | 500 |
 | Bark Mound | 1.47M | 100 |
-| Brain Tree | 1.59M | 100 |
+| 脑树 | 1.59M | 100 |
 | Cactoida | 2.48M–16.20M | 300 |
 | Clypeus | 8.42M–16.20M | 150 |
 | Concha | 2.35M–19.01M | 150 |
@@ -103,19 +103,19 @@ type: entity
 
 ## 外星生物学等级（Exobiologist 等级）
 
-按向 Vista Genomics 出售 Organic Data 的**累计利润**提升等级；阈值为社区统计（Aunty Sledge 2023，Update 14 后口径），**Frontier 从未发布官方精确表**，各来源数值存在分歧，均应以游戏内进度为准。
+按向维斯塔基因组学出售有机数据的**累计利润**提升等级；阈值为社区统计（Aunty Sledge 2023，Update 14 后口径），**Frontier 从未发布官方精确表**，各来源数值存在分歧，均应以游戏内进度为准。
 
 | 等级 | 累计利润 (Cr) | 套装贴花解锁 |
 |------|---------------|--------------|
-| Directionless | 0 | Artemis 身体绿色 |
-| Mostly Directionless | 22,500,000 | Artemis 四肢/躯干绿色 |
-| Compiler | 83,475,000 | Artemis 头盔绿色 |
-| Collector | 210,560,000 | Artemis 身体蓝色 |
-| Cataloguer | 532,800,000 | Artemis 四肢/躯干蓝色 |
-| Taxonomist | 1,144,000,000 | Artemis 头盔蓝色 |
-| Ecologist | 2,262,600,000 | Artemis 身体红色 |
-| Geneticist | 3,996,000,000 | Artemis 四肢/躯干红色 |
-| Elite | 8,425,000,000 | Artemis 头盔红色 |
+| Directionless | 0 | 月神套装·身体绿色贴花 |
+| Mostly Directionless | 22,500,000 | 月神套装·四肢/躯干绿色贴花 |
+| Compiler | 83,475,000 | 月神套装·头盔绿色贴花 |
+| Collector | 210,560,000 | 月神套装·身体蓝色贴花 |
+| Cataloguer | 532,800,000 | 月神套装·四肢/躯干蓝色贴花 |
+| Taxonomist | 1,144,000,000 | 月神套装·头盔蓝色贴花 |
+| Ecologist | 2,262,600,000 | 月神套装·身体红色贴花 |
+| Geneticist | 3,996,000,000 | 月神套装·四肢/躯干红色贴花 |
+| Elite | 8,425,000,000 | 月神套装·头盔红色贴花 |
 | Elite I | 12,969,000,000 | — |
 | Elite II | 17,425,000,000 | — |
 | Elite III | 21,925,000,000 | — |
@@ -133,6 +133,6 @@ type: entity
 
 ## 版本历史
 
-- Odyssey（2021-05）：Exobiologist 职业、Artemis 套装、Genetic Sampler 与等级实装
+- Odyssey（2021-05）：Exobiologist 职业、月神套装、基因采样器与等级实装
 - Update 14（2022-11）后：等级阈值按 Aunty Sledge 2023 社区统计口径更新
 - 3312-06（2026-06-30）：Nomad SLV 与 Mk II Biological Scanner 随 Operations 推出（ARX 抢先体验）；3312-11-05（2026-11-05）起可用信用币购买

@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-01] translate-exobiology-pilot | 外生物学页英译中试点（首次标注英文、后续中文）
+
+**操作类型**: 术语翻译试点（用户："缩写保留吧，主要是英文单词"，并定译名 Brain Trees→脑树、First Footfall→首踩）
+
+**修改文件**: `wiki/exobiology.md` — 21 处，按"每个术语在本页首次出现标注『中文（English）』、后续只用中文"改写。采用用户口径与新译名：`Artemis→月神套装`、`Genetic Sampler→基因采样器`、`Vista Genomics→维斯塔基因组学`、`Pioneer Supplies→先驱补给`、`Brain Trees→脑树`、`First Footfall→首踩`、`First Logged→首录`、`Second Footfall→第二次踩踏`、`Organic Data→有机数据`、`Guardian→守护者`。等级表的"套装贴花解锁"列由含混的"Artemis 身体绿色"改为"月神套装·身体绿色贴花"等可读格式。
+
+**范围控制**: 缩写（CCR / DSS / FSS / NSP 等）与属种名（Anemone、Bacterium、Tussock、Concha 等）、组织名（Canonn、Fandom、Frontier）**保留英文**，不强行翻译。全库映射表因 Power/Extraction/Basic 等歧义词不宜自动替换，改为逐页人工审阅渐进推进；本页为试点，用户审阅后再决定是否推广到其他实体页。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-01] sync-raw-glossary-to-wiki | 将 raw 术语表同步回 wiki
 
 **操作类型**: 数据同步（用户："把 raw 同步回 wiki"）
