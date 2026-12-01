@@ -80,7 +80,7 @@ type: entity
 | Anemone | 1.50M | 100 |
 | Bacterium | 1.00M–8.42M | 500 |
 | Bark Mound | 1.47M | 100 |
-| 脑树 | 1.59M | 100 |
+| Brain Tree | 1.59M | 100 |
 | Cactoida | 2.48M–16.20M | 300 |
 | Clypeus | 8.42M–16.20M | 150 |
 | Concha | 2.35M–19.01M | 150 |
