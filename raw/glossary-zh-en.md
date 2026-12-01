@@ -91,7 +91,6 @@ type: reference
 | 谋杀（清白击杀） | Murder (Clean Kill)         | 在非战争状态下击杀非通缉目标——所有负面行动中权重最高。战争/内战期间无效                    | Killing a non-wanted target outside war; highest-weighted negative action. Ineffective during War/Civil War                                    |
 | 走私             | Smuggling                   | 将非法或被盗商品卖入黑市。降低非无政府主义派系影响力，但提升无政府主义派系影响力           | Selling illegal/stolen goods on the black market. Lowers non-anarchy factions' influence, raises anarchy factions'                             |
 | 卡特税           | Cutter Tax (Bulk Sales Tax) | 社区俚语——当空间站需求量 < 货船舱容×4时触发的渐进式售价惩罚。Imperial Cutter大货舱最易触发 | Community slang — progressive price penalty when station demand < cargo capacity × 4. The Imperial Cutter's large hold triggers it most easily |
-
 | 扩张 | Expansion | BGS状态：派系影响力超过75%触发。待定约5天/活跃5–7天，结算时源星系被强制扣减15%影响力；派系扩张至邻近空星系，或入侵满员（7派系）星系 | BGS state triggered when a faction's influence exceeds 75% in a system. Pending ~5d, active 5–7d, then a 15% influence "tax" is deducted from the origin system; the faction expands into a nearby unoccupied system, or invades a full 7-faction system |
 | 无状态 | None | 无其他状态激活时的默认状态，经济/治安滑块处于中点 | The default state when no other state is active; both sliders sit at their centre point |
 | 入侵 | Invasion | 派系扩张进入已满员（7派系）星系时触发：扩张方临时成为第8派系并与星系内最弱的非本土派系强制开战，败者被驱逐出星系 | When a faction expands into a system already at the 7-faction cap, it temporarily becomes the 8th faction and immediately enters a forced War with the weakest eligible non-home faction; the loser is expelled from the system |
@@ -141,7 +140,6 @@ type: reference
 | 冷却       | Cooldown            | 状态结束后的强制等待期——同类型状态在此期间无法再次触发                                                                                   | Mandatory waiting period after a state ends; same state type cannot re-trigger during this time                                                                   |
 | 状态优先级 | State Priority      | 多个状态竞争时的结算顺序：冲突 > 扩张 > 撤退 > 其他经济/治安状态。高优先级状态阻止低优先级触发                                           | Order of resolution when multiple states compete: Conflicts (War/Civil War/Elections) > Expansion/Investment/Retreat > other Economic/Security states (Boom, Bust, Famine, Outbreak, Lockdown, Civil Unrest). Higher-priority states block lower ones from triggering and can interrupt them |
 | 反异形状态 | AX States (Defunct) | Thargoid战争期间的专属状态——预警(Alert)、入侵(Invasion)、控制(Control)、复苏(Recovery)。3310年12月战争结束后全银河系不再标记此类状态星系 | Thargoid War-exclusive states — Alert, Invasion, Control, Recovery. No galaxy systems are flagged with these states since the war ended December 3310             |
-
 | 已失效状态 | Defunct States (Cold War, Revolution, Trade War, Technological Leap, Incursion, Infested, Historic Event, Colonization) | 早期服务器代码中存在但从未实装或已被移除的状态，现行游戏中不会出现 | States recorded in earlier server code but never shipped or since removed; cannot occur in the current game |
 
 ---
@@ -156,7 +154,6 @@ type: reference
 | 专制类 / 独裁类 | Autocrats    | 独裁、封建、赞助、监狱殖民地（有时含神权）。与同理念派系=选举 | Dictatorship, Feudal, Patronage, Prison Colony (sometimes Theocracy). Same-ethos = Elections     |
 | 企业类 / 公司类 | Corporations | 仅含公司制。与同理念派系=选举                                 | Only Corporate. Same-ethos = Elections                                                           |
 | 社会类          | Social       | 共产主义、邦联、合作、民主（有时含神权）。与同理念派系=选举   | Communism, Confederacy, Cooperative, Democracy (sometimes Theocracy). Same-ethos = Elections     |
-
 | 政府理念 | Government Ethos | BGS中将政府类型归为四类（犯罪/专制/企业/社会）的概念，决定冲突为战争还是选举；与PowerPlay"势力理念"不同概念 | BGS concept grouping government types into four categories (Criminals/Autocrats/Corporations/Social) that determines War vs Election conflict type; distinct from PowerPlay Ethos |
 
 ### 政府类型
@@ -199,7 +196,6 @@ type: reference
 | 殖民信标    | Colonisation Beacon      | 宣称后需在24小时内部署到目标星系，殖民飞船随后到达                                   | Must be deployed to the target system within 24 hours of claiming; the colonisation ship then arrives                                           |
 | 独占期      | Exclusive Period         | 防"偷宣称"机制：架构师独占30分钟 + 中队独占额外23.5小时 = 总计24小时                 | Anti-claim-sniping mechanism: 30 min Architect exclusive + 23.5 hrs Squadron exclusive = 24 hrs total                                           |
 | 基础设施税  | Infrastructure Tax       | 主港口建材量在标准建造表之上额外增加15–35%（即约115–135%标准量），后续设施无此税收   | Primary port material requirements are inflated above the standard build table — the official colonisation handbook states 117–125%; the inflation applies only to the primary port, subsequent facilities are exempt. Note: the term "Infrastructure Tax" and the 15–35% figure could not be verified in official patch notes or the handbook                   |
-
 | 殖民宣称费 | Claim Fee | 在殖民联系人处宣称星系的一次性2500万Cr费用；宣称失败或取消不退费 | One-time 25,000,000 Cr fee paid at the Colonisation Contact to claim a system; non-refundable if the claim fails or is cancelled |
 | 星系殖民巨舰 | Colonisation Ship | 殖民信标部署后跳跃至建造点的巨型施工船，主港口建材需运抵该船 | The colossal ship that jumps into the construction site after the Colonisation Beacon is deployed, receiving materials to build the primary port |
 | 搭桥 / 桥梁 | Bridge / Bridging | 通过一串相邻15光年内、先建前哨站的"垫脚石"星系逐步延伸宣称，到达超出直接宣称范围的目标星系；桥接前哨站建成后常被弃置 | Building a chain of claimed outpost systems, each within 15 ly of the previous, to reach a distant target system beyond direct claim range; bridging outposts are often abandoned after serving their purpose |
@@ -214,7 +210,6 @@ type: reference
 | 聚居地   | Settlement           | Odyssey地面设施。6种类型×3种尺寸(小/中/大)。T1小/中型生成T2 CP，T2大型为唯一1:2 CP转换设施 | Odyssey surface facility. 6 types × 3 sizes (S/M/L). T1 S/M generates T2 CP; T2 L is the only 1:2 CP converter (1 T2→2 T3)           |
 | 枢纽     | Hub                  | T2行星设施。9种类型，提供1:1 T2→T3 CP转换。强度0.8的强链接（对比T1设施的0.4）              | Tier-2 planetary facility. 9 types; 1:1 T2→T3 CP conversion. Strong Link strength of 0.8 (vs. 0.4 for T1)                            |
 | 轨道设施 | Orbital Installation | 不可停靠的太空设施。13种类型，提供弱链接(+0.05)和特定服务解锁条件                          | Non-dockable space installation. 13 types; provides Weak Links (+0.05) and unlocks specific services                                 |
-
 | 支援设施 | Support Facility | 由较低级港口转换（或原本即非港口）的设施，不再作为市场，转而提供强/弱链接与建筑点 | A facility that has been converted from a lower-tier port (or built as a non-port facility) providing strong/weak links and CP generation instead of functioning as a market port |
 | 前置条件 | Prerequisite | 某些设施需先建特定其他设施才能建造（如军事聚居地是军事设施的前置）；前置条件按星系独立计算 | Some facilities require other specific facilities to be built first (e.g., Military Settlement before Military Installation); prerequisites apply per system |
 
@@ -226,7 +221,6 @@ type: reference
 | 弱链     | Weak Link         | 跨天体（同星系内）的低强度经济链接。固定值每个0.05，不受修正值影响，不限数量            | Low-strength cross-body (within same system) economic link. Fixed +0.05 each, unaffected by modifiers, unlimited                   |
 | 蚕食     | Cannibalization   | 社区术语——一个经济类型生产的商品被另一个经济类型消费，导致市场供应被"吃掉"              | Community term — one economy type's produced goods consumed by another, "eating" the market supply                                 |
 | 经济污染 | Economy Pollution | 社区术语——非预期的弱链或天体特征注入不受欢迎的经济影响力，稀释目标市场的纯度            | Community term — unintended weak links or body modifiers injecting unwanted economic influence, diluting market purity             |
-
 | 本地天体 | Local Body | 建筑直接连接的天体（不含其卫星）；决定强链如何形成、修正值何处适用、殖民地经济继承哪种类型 | The celestial body a construction is directly attached to (excluding its moons); determines strong link formation, modifier applicability, and Colony Economy inheritance |
 | 专用港口 | Specialized Port | 所有非"殖民地经济"的港口——有固有经济类型、不随天体继承，但市场仍受强/弱链影响 | Any port whose economy is not "Colony" — has an inherent economy type and does not inherit from the local body, but its market can still be affected by strong/weak links |
 
@@ -281,9 +275,6 @@ type: reference
 | 可地球化天体      | Terraformable Body             | 可被地球化改造的天体。对农业施加+0.40提升                                         | Body capable of being terraformed. Provides a positive Agriculture effect (strong links boosted per local guide §7; the +0.40 value could not be verified in local sources)                                                                |
 | 主要/原始资源等级 | Major/Pristine Reserves        | 高星球资源等级。对提取、工业、精炼强链接提供+0.40提升                             | High planetary reserve level (Major/Pristine). Boosts Extraction, Industrial and Refinery strong links (per local guide; the +0.40 value could not be verified in local sources)                                  |
 | 低/枯竭资源等级   | Low/Depleted Reserves          | 低星球资源等级。对提取、工业、精炼强链接施加-0.40惩罚                             | Low planetary reserve level (Low/Depleted). Applies a penalty to Extraction, Industrial and Refinery strong links (per local guide; the -0.40 value could not be verified in local sources)                                  |
-
----
-
 | 富金属世界 | Rich Metal World | 富金属岩质天体。基础可继承经济：提取 | Metal-rich rocky planet. Base economy overlay: Extraction |
 | 岩石天体 | Rocky Planet | 岩石天体。基础可继承经济：精炼 | Rocky planet. Base economy overlay: Refinery |
 | 岩冰天体 | Rocky-Ice Planet | 岩冰天体。基础可继承经济：工业、精炼 | Mixed rocky/icy planet. Base economy overlay: Industrial, Refinery |
@@ -305,9 +296,6 @@ type: reference
 | 动力分配器   | Power Distributor       | 控制SYS(系统)/ENG(引擎)/WEP(武器)三路能量分配。决定各电容器的容量和充能速率。充能增强(Charge Enhanced)+超充能(Super Conduits)为通用推荐 | Controls SYS/ENG/WEP energy distribution. Determines capacitor capacity and recharge rate per pip. Charge Enhanced + Super Conduits is the universal recommendation                                        |
 | 传感器       | Sensors                 | 探测周围空间内的舰船和可扫描目标。长距离改造可提升目标分辨距离；轻型化为标配（省重）                                                    | Detects ships and scannable targets in surrounding space. Long Range mod extends target resolution distance; Lightweight is standard (weight saving)                                                       |
 | 燃料箱       | Fuel Tank               | 存储用于FSD跳跃和超巡航的氢燃料。标准燃料箱不可更改，可选内部模块可添加额外的辅助燃料箱                                                 | Stores hydrogen fuel for FSD jumps and supercruise. Standard tank is fixed; additional auxiliary fuel tanks can be added in optional internal slots                                                        |
-
----
-
 | 燃料罐 | Fuel Tank | 8个核心内部模块之一，储存FSD氢燃料，可换尺寸不可移除 | One of the 8 core internal modules; stores hydrogen fuel for the FSD; size can be changed but the slot cannot be emptied |
 | 超巡航过充FSD | SCO FSD (Supercruise Overcharge FSD) | 第六代超光速引擎（3310年），Achilles Aerospace 基于 Titan Taranis 残骸逆向工程，支持超巡航过充 | Sixth-generation FTL drive (3310), reverse-engineered by Achilles Aerospace from the wreck of Titan Taranis; adds supercruise overcharge mode (full history in §22) |
 
@@ -356,7 +344,6 @@ type: reference
 | 高级停靠电脑     | Advanced Docking Computer          | 自动停靠和自动起飞。自2019年4月更新起所有新购小型飞船默认预装                                                 | Automates both docking and launch. Pre-installed by default on all newly-purchased small ships since April 2019 Update                                                    |
 | 超巡航辅助       | Supercruise Assist                 | 自动控制超巡航飞行至选定目的地——包含超空间跳跃后自动油门归零(Hyperspace Dethrottle)功能。所有新购飞船默认预装 | Automatically controls supercruise travel to a selected destination — includes Hyperspace Dethrottle option. Pre-installed by default on all newly-purchased ships        |
 | 备用燃料箱       | Auxiliary Fuel Tank                | 可选内部模块——增加额外氢燃料容量，延长总跳跃航程                                                              | Optional internal module — adds extra hydrogen fuel capacity, extending total jump range between refuels                                                                  |
-
 | 探索扫描仪（基础/中级/高级） | Basic / Intermediate / Advanced Discovery Scanner | 可选内部模块（Class 1）——扫描后揭示星系内的天体；基础/中级/高级三档扫描范围递增；自3.3更新起所有飞船预装基础版 | Optional internal module (Class 1) that reveals stellar bodies in a system on scan; three grades with increasing scan range — Basic (pre-installed on all ships since Update 3.3), Intermediate and Advanced |
 
 ### 无人机控制器 (Limpet Controllers)
@@ -407,9 +394,6 @@ type: reference
 | 停机力场中和器     | Shutdown Field Neutraliser      | 对抗Thargoid Interceptor的EMP停机脉冲。在脉冲抵达前按住充能直到脉冲波经过                  | Counters the Thargoid Interceptor's EMP shutdown pulse. Hold to charge before the pulse hits until the wave passes (Interceptor trigger mechanics in §21)                                                  |
 | Thargoid脉冲中和器 | Thargoid Pulse Neutraliser      | 对抗Titan级母舰的巨型脉冲波（非Interceptor SFN）。从Rescue Megaship用Cr购买                | Counters the Titan-class mothership's giant pulse wave (different from Interceptor SFN). Purchased with Cr from Rescue Megaships                                    |
 | 腐蚀性水槽         | Caustic Sink                    | 吸收Thargoid腐蚀性气体伤害——类似Heat Sink但针对腐蚀物质。Titan战斗核心装备                 | Absorbs Thargoid caustic gas damage — analogous to Heat Sink but for caustic substances. Core Titan combat equipment                                                |
-
----
-
 | 增强型异种扫描仪 | Enhanced Xeno Scanner | C级功能模块——异种扫描仪的增强版，对Thargoid舰船的扫描速度更快、距离更远 | C-rated utility scanner — improved variant of the Xeno Scanner with faster scan speed and longer scan range against Thargoid vessels |
 | 脉冲波异种扫描仪 | Pulse Wave Xeno Scanner | C级功能模块——异种扫描仪的高级变体（质量3吨、功耗1.0MW）；具体功能未能核实 | C-rated utility scanner — advanced Xeno Scanner variant (mass 3 t, power draw 1.0 MW); precise function details unverified |
 
@@ -434,7 +418,6 @@ type: reference
 | 轨道炮       | Railgun            | 固定式电磁加速炮——高穿透力、高伤害、击中后产生额外热量。仅固定挂载。充能时间短         | Fixed electromagnetic accelerator — high penetration, high damage, applies extra heat on hit. Fixed mount only. Short charge time |
 | 等离子加速器 | Plasma Accelerator | 固定式投射类武器——发射等离子球。绝对伤害（无视抗性），极高热负荷。仅固定挂载           | Fixed-mount projectile weapon — fires plasma orbs dealing 60% absolute damage (ignores resistances) plus 20% thermal and 20% kinetic damage. Extreme heat load. Fixed mount only     |
 | 碎片炮       | Fragment Cannon    | 散射弹丸——近距离爆发伤害极高。原理类似霰弹枪。固定和万向节可选                         | Scatter-shot pellets — extremely high close-range burst damage. Essentially a shotgun. Fixed and gimbal available                 |
-
 | 进阶多管炮 | Advanced Multi-Cannon | 可装填合成AX弹药的进阶多管炮——可在普通/AX弹药间切换，仅固定挂载 | Multi-Cannon variant that can load synthesised anti-xeno ammunition — switches between standard and AX ammo; fixed mount only |
 
 ### 爆炸类武器 (Explosive Weapons)
@@ -448,7 +431,6 @@ type: reference
 | 箭弹发射器   | Flechette Launcher           | 发射穿透船体的微型投掷物——直接伤害内部模块。固定挂载                               | Fires hull-penetrating micro-projectiles — directly damages internal modules. Fixed mount (official name: Remote Release Flechette Launcher)                              |
 | 冲击炮       | Shock Cannon                 | 高速自动动能炮——每次击中后伤害递增但热量也随之上升。需节奏管理                     | High-speed automatic kinetic cannon — damage ramps up with each hit but heat also rises. Requires rhythm management    |
 | 酶化导弹挂架 | Enzyme Missile Rack          | 持续腐蚀性伤害导弹——造成持续船体伤害。Powerplay解锁                                | Dumbfire missiles with low impact damage but a persistent caustic burn that corrodes the target's hull over time (applies only on hull damage; no effect vs. Thargoid hulls). Human Tech Broker unlock; counts toward the experimental weapon limit — not a PowerPlay module                                     |
-
 | 制导导弹挂架 | Seeker Missile Rack | 发射自动追踪（热追踪）导弹的挂架——与标准无制导导弹挂架为独立模块，弹药有限 | Guided missile launcher — fires heat-seeking missiles with limited ammo; a separate module from the standard dumbfire Missile Rack |
 | 冲击水雷发射器 | Shock Mine Launcher | 伤害极低但能以冲击力干扰、制乱爆炸范围内飞船的水雷发射器——区域封锁/辅助用 | Mine Launcher variant dealing minimal damage but disrupting and destabilising ships caught in the blast — utility/area-denial mines |
 | Mk II 等离子冲击加速器 | Mk II Plasma Shock Accelerator | Patch 4.3.1.0新增——连发式冲击炮变体，等离子伤害类型+内置Plasma Slug功能 | New weapon added in Patch 4.3.1.0 — burst-fire Shock Cannon with plasma damage type and built-in Plasma Slug functionality |
@@ -464,7 +446,6 @@ type: reference
 | 震波装药发射器 | Seismic Charge Launcher          | 烈性弹头——炸开含深部核心矿床的裂隙小行星。装药可在Contacts面板解除武装                       | High-yield warhead designed to fracture certain asteroids for deep-core deposits. Charges can be disarmed via Contacts panel            |
 | 采矿长矛       | Mining Lance                     | Powerplay派系限定固定武器——兼具2,000m超长射程采矿激光和基础防御光束激光功能。8 DPS           | Powerplay faction-locked fixed weapon — extended-range (2,000m) mining laser with basic beam-laser defence capability. 8 DPS            |
 | 采矿连发器     | Mining Volley Repeater           | 高精度采矿工具——发射弹丸最大化碎片产量，可产生更高密度的矿物碎片。Type-11 Prospector专属     | Precision mining tool — fires projectiles maximising fragment yield; can produce higher-density fragments. Type-11 Prospector exclusive |
-
 | 改良型采矿激光 | Modified Mining Laser | 预改版C1采矿激光——自带Long Range改造（2,500m射程、低分配器消耗）；由特定巨兽船人类科技代理商提供 | Pre-engineered Class 1 Mining Laser with Long Range modifications (2,500 m max range, reduced distributor draw); available from Human Technology Brokers at specific megaships |
 
 ### 反异形武器 (Anti-Xeno Weapons)
@@ -486,9 +467,6 @@ type: reference
 | Enforcer 多管炮 | Enforcer Cannon | Pranav Antal PowerPlay解锁——小型多管炮变体，单发高伤害 | Pranav Antal PowerPlay unlock — small (Class 1) Multi-Cannon variant with higher DPS and longer range/falloff than a standard Multi-Cannon |
 | Retributor 光束激光 | Retributor Beam Laser | Edmund Mahon PowerPlay解锁——光束激光变体，击中时传递热量至目标 | Edmund Mahon PowerPlay unlock — Beam Laser variant that transfers heat to the target |
 | Concord Cannon | Concord Cannon | PP 2.0新增势力专属加农炮变体 | PP 2.0 new Power-specific Cannon variant |
-
----
-
 | 改良版AX多管炮 | Enhanced AX Multi-Cannon | 伤害与弹速更高的AX多管炮改良版（含万向节版本），救援巨舰Cr购买 | AX Multi-Cannon variant with higher damage and faster projectile speed; gimballed variant available; purchased with Cr at Rescue Megaships |
 | 改良版AX导弹挂架 | Enhanced AX Missile Rack | 伤害与飞行速度更高的AX直射导弹改良版，救援巨舰Cr购买 | Dumbfire AX missile rack variant with higher damage and faster missile speed; purchased with Cr at Rescue Megaships |
 | 金币弹 | Premium Ammo / Plasma Slug | 社区黑话，因高级弹药图标为金色圆片得名；并非 Plasma Slug 专属，所有高级弹药均通过 Advanced Maintenance（高级维护）而非 Synthesis 获取 | Community slang for premium ammo (gold icon); not exclusive to Plasma Slug; all premium ammo comes from Advanced Maintenance, not Synthesis |
@@ -599,9 +577,6 @@ type: reference
 | 双重加固       | Double Braced                  | 模块加固效果——增加模块完整性，减少模块被击毁概率                                                                                     | Module reinforcement effect — increases module integrity, reducing the chance of modules being destroyed                                                           |
 | 预改造模块     | Pre-Engineered Module          | 通过MercGear(Merc Coins)或Human Tech Broker获得的预工程改造模块——拥有固定改造和实验效果组合。如MercGear Long Range DSS(+40%探针范围) | Modules with fixed engineering and experimental effects obtained via MercGear (Merc Coins) or Human Tech Brokers. e.g. MercGear Long Range DSS (+40% probe radius) |
 | 实验武器稳定器 | Experimental Weapon Stabiliser | Class 5可选内部模块——允许在单艘飞船上同时安装最多6件AX武器。AX战斗必需                                                               | Class 5 optional internal — allows mounting up to 6 AX weapons simultaneously on a ship. AX combat essential                                                       |
-
----
-
 | 深度充能 | Deep Charge | FSD实验效果——增加单跳最大距离但消耗更多燃料。G4以下推荐，G5用Mass Manager | FSD experimental effect — increases maximum jump range at the cost of larger fuel consumption; recommended for G1–G3 FSDs, while Mass Manager is better at G4+ |
 | 超导线圈 | Super Conduits | 电力分配器实验效果——提升电容与充能率 | Power Distributor experimental effect — increases distributor capacity and recharge |
 | 热扩散 | Thermal Spread | 通用实验效果——将热量从船体热信号转移为模块热输出，降低被扫描概率 | Common experimental effect — shifts heat generation from ship heat signature to module heat output |
@@ -625,9 +600,6 @@ type: reference
 | 前线解决方案 | Frontline Solutions       | 地面CZ穿梭机服务提供商——在站点大厅预订前往地面战斗区域                                          | Ground CZ shuttle service provider — book transport to ground combat zones from station concourses                                                                                |
 | 基因采样工具 | Genetic Sampler           | 月神套装专属工具——用于采集外星生物样本供Vista Genomics出售                                      | Artemis Suit exclusive tool — collects biological samples for sale to Vista Genomics                                                                                              |
 | 电弧切割器   | Arc Cutter                | 独行侠套装专属工具——切割打开面板和储物柜                                                        | Maverick Suit exclusive tool — cuts open panels and lockers                                                                                                                       |
-
----
-
 | 消音器 | Noise Suppressor | 地面武器工程改装——显著减小开火音量（射程128m，Patch 4.3.3.0自40m提升） | On-foot weapon engineering mod — greatly reduces firing audio range (128m since Patch 4.3.3.0, was 40m) |
 | 音频掩蔽 | Audio Masking | 地面武器工程改装——掩蔽武器音效（常见于Manticore等离子武器） | On-foot weapon engineering mod — masks weapon audio (used on plasma weapons); related to suppressed audio |
 | 维斯塔基因组学 | Vista Genomics | 站点大厅购买外星生物学数据的服务；出售数据可快速恢复所属派系声望，但不影响BGS影响力 | Station concourse service that buys exobiology data; sales boost reputation with the station's owner faction but do not affect BGS influence |
@@ -673,9 +645,6 @@ type: reference
 | 要塞航母       | Stronghold Carrier         | 势力专属NPC母舰——仅出现在要塞星系。提供精良市场和配船服务（仅对该势力宣誓指挥官开放）                         | Power-specific NPC mothership — only appears in Stronghold systems. Offers refined market and outfitting (exclusively to pledged commanders)              |
 | 战略视图       | Strategic View             | Galaxy Map模式——高亮显示选定星系控制范围内的所有星系（含非势力星系和前线星系）                                | Galaxy Map toggle highlighting all systems in a selected system's control range, including non-Power and frontline systems                                |
 | 排行榜         | Leaderboard                | 每个势力按Merits排名的指挥官排行榜——每周期顶尖表现者获信用点奖励                                              | Per-Power ranking of commanders by Merits earned. Top performers receive credit rewards each cycle                                                        |
-
----
-
 | 忠诚等级 | Loyalty Rank | 势力内指挥官的等级进度（0–100级），基于累计Merits提升；解锁势力专属模块（最高34级）与等级加成；叛变时清零 | Per-Power commander progression (Rank 0–100) based on total Merits earned; unlocks Power-specific modules (up to Rank 34) and rank perks; resets on defection |
 | 无主星系 | Unoccupied System | PP 2.0 官方状态名——未被任何势力控制的星系；是争夺(Acquisition)的目标；失去支撑的Exploited星系周期末退回此状态 | Official PP 2.0 state for systems not controlled by any Power; target of Acquisition; an unsupported Exploited system reverts to this state at cycle end |
 | 扩张中星系 | Expansion System | PP 2.0 状态：势力在无主星系已达到冲突阈值但控制分数未达标；周期末若维持则转为Exploited | PP 2.0 state: a Power has reached the Conflict Threshold in an Unoccupied system but not enough Control Score; converts to Exploited at cycle end if sustained |
@@ -698,9 +667,6 @@ type: reference
 | 邮件槽              | Mail Slot                        | 空间站进出通道——面朝气闸时空间站逆时针旋转。阻挡邮件槽=违规停船→罚款→死刑                              | Station access corridor — stations rotate anti-clockwise when facing the airlock. Blocking it = Loitering → Fine → Death                                     |
 | 禁火区              | No-Fire Zone                     | 空间站禁火区——开火罚款。射击空间站本身将引来防御火力快速击毙                                           | Station weapon-free zone — firing incurs fines. Shooting the station itself attracts defence-fire that will rapidly kill                                     |
 | 违规停船            | Loitering                        | 阻挡空间站出入口或悬停他人停机坪——警告→罚款→死刑。#1新手死亡原因                                       | Blocking the station mail slot or access corridor (Loitering) — Warning → Fine → Death if not cleared. Note: hovering over another ship's landing pad is formally "Trespassing", a separate offence (see Trespassing entry). Commonly cited as the #1 cause of new player deaths                                               |
-
----
-
 | 侵入停机坪 | Trespassing | 未经许可悬停或降落在他人停机坪的违法行为——警告→罚款→击毁。与违规停船(Loitering)是两类违规 | Offence of hovering over or landing on another ship's landing pad without permission — Warning → Fine → Death; distinct from Loitering |
 | 全能警探 | Omnipol | 高地面恶名时出动的精锐地面执法部队，游戏中最强地面战力 | Elite on-foot enforcement force dispatched at high ground notoriety; strongest ground combat units |
 | 系统安保飞船 | System Authority Ship (SAS) | 巡逻星系与站点的执法飞船，响应犯罪、执行罚款与赏金；数量随治安等级变化 | Police ships that patrol systems and stations, respond to crimes, and enforce fines/bounties; presence scales with system security level |
@@ -719,9 +685,6 @@ type: reference
 | 热区             | Hotspot                | 行星环中特定矿物集中的区域——DSS扫描后可见。重叠热区可大幅提高目标矿物产量                                           | Area of concentrated specific minerals in a planetary ring — revealed by DSS scanning. Overlapping hotspots dramatically boost target mineral yield            |
 | 深部核心         | Deep Core              | 仅有裂隙小行星内部含有的高价值矿物沉积——需震波装药开采                                                              | High-value mineral deposits found only inside fissure asteroids — extracted with Seismic Charges                                                               |
 | 无人机           | Limpet (Drone)         | 一次性程序化遥控无人机——采矿需收集型+探矿型。存储于货架中，按吨计                                                   | Disposable programmable remote drones — Collector + Prospector needed for mining. Stored in cargo racks by ton                                                 |
-
----
-
 | 重叠热区 | Overlapping Hotspot | 同种矿物两个以上热区的重叠区域，可大幅提升该矿物产量 | Region where two or more hotspots of the same mineral overlap, dramatically boosting yield for that mineral |
 
 ## 19. 探索与扫描 (Exploration & Scanning)
@@ -753,9 +716,6 @@ type: reference
 | 热信号               | Heat Signature                     | 飞船热辐射百分比。<20%时Thargoid难以追踪。走私和Thargoid生存的核心概念         | Ship thermal radiation percentage. Thargoids struggle to track below 20%. Core concept for smuggling & Thargoid survival                  |
 | 合成                 | Synthesis                          | 在右面板消耗材料合成FSD注入/弹药/SRV燃料/散热片/无人机等                       | Consume materials via the right-hand panel to synthesise FSD injections, ammo, SRV fuel, heat sinks, limpets, etc. (full synthesis list in §32)                        |
 | 重登录               | Relog (Exit to Main Menu)          | 退出至主菜单再重新登录——重置实例使HGE/Jameson/Guardian站点材料重生             | Exit to main menu and re-enter — resets instance to respawn materials at HGE/Jameson/Guardian sites                                       |
-
----
-
 | 首次发现 | First Discovery | 首个出售某星系/天体星图数据的指挥官——永久署名并获得额外Cr奖励 | Being the first CMDR to sell cartographic data for a system/body permanently records your CMDR name on it and grants bonus credits |
 | 比格尔角 | Beagle Point | 最著名远航终点之一（The Abyss，距 Sol 65,279 ly）；口语 BP 指该目的地 | Famous long-haul destination (The Abyss, 65,279 ly from Sol); “BP” colloquially means this destination |
 | 绿色气态巨行星 | Green Gas Giant (GGG) | 稀有着色变体，不是独立天体类别，常用于打卡/拍照 | Rare colouration variant, not a separate body class; popular photo target |
@@ -778,9 +738,6 @@ type: reference
 | 法拉格特级战列巡洋舰 | Farragut-Class Battle Cruiser | 联邦主力舰——Core Dynamics制造。超过2km长。20门激光炮塔+8门舷炮                                                              | Federal capital ship — built by Core Dynamics. Over 2km long. 20 laser turrets + 8 broadside cannons                                                             |
 | 庄严级拦截舰         | Majestic-Class Interdictor    | 帝国主力舰——Gutamaya制造。略低于2km。14座双联轨道炮+3门光束激光。旋转环人工重力                                             | Imperial capital ship — built by Gutamaya. Just under 2km. 14 twin railguns + 3 beam lasers. Rotating ring artificial gravity                                    |
 | 伦敦条约             | London Treaty                 | 3278–3302年限制主力舰建造的国际条约。Senator Patreus于3302年退出→条约瓦解                                                   | 3278–3302 international treaty limiting capital ship construction. Senator Patreus withdrew in 3302 → treaty collapsed                                           |
-
----
-
 | 航母维护费 | Fleet Carrier Upkeep | 每周维护费：基础5M起，全服务约26.7M/周；不付则欠费，欠费超2.5亿自动退役 | Weekly cost from 5M Cr (base vessel) up to ~26.7M Cr with all services; unpaid upkeep accrues debt; debt over 250M Cr triggers auto-decommission |
 | 航母跳跃 | Fleet Carrier Jump | 航母超空间跳跃：最大500 ly（载重超约23,000t时降至约480 ly），消耗氚，跳跃前充能序列较长 | Hyperspace jump of up to 500 ly (minimum ~480 ly when over ~23,000 t carried), fuelled by Tritium, with a long pre-jump charge sequence |
 
@@ -800,9 +757,6 @@ type: reference
 | 救援巨型飞船        | Rescue Megaship            | 所有AX模块现在此处用Cr购买（无需材料解锁）                                                        | Human AX weapons and utilities are purchased here with Cr (no material unlocks needed), e.g. Enhanced AX Multi-Cannon, Enhanced AX Missile Rack, Remote Release Flak, Caustic Sink, SFN, Xeno Scanner — limit 4 AX experimental modules per ship. Guardian weapons are not sold here                                                                                             |
 | Maelstrom 风暴      | Thargoid Maelstrom         | Titan周围的腐蚀性气体云——腐蚀性水槽(Caustic Sink)必需装备。中心为Titan所在的小行星带安全区        | Caustic gas cloud surrounding a Titan — Caustic Sink essential. Centre is an asteroid belt safe zone where the Titan resides                                           |
 | Thargoid 超空间拦截 | Thargoid Hyperdiction      | Interceptor在超空间跳跃中强行拉出飞船→停机脉冲→扫描。战后入侵区域Thargoid始终敌对                 | Interceptor forcibly pulls ship from hyperspace jump → shutdown pulse → scan. Since the war ended, remaining Thargoids are permanently hostile to all ships                             |
-
----
-
 | Thargoid 侦察机 | Thargoid Scout | 小型Thargoid战斗舰，四种变体（Marauder/Regenerator/Inciter/Berserker）；常见于NHSS及Maelstrom周围，强度远低于Interceptor | Small agile Thargoid combat vessel with four variants (Marauder, Regenerator, Inciter, Berserker); found in NHSS and around Maelstroms; far weaker than Interceptors |
 | 泰坦级母舰 | Thargoid Titan | 泰坦级Thargoid母舰，藏于Maelstrom中心；3308–3310年共8艘入侵泡泡区，最后一艘Cocijo于3310年12月17日在Sol被摧毁 | Enormous Thargoid mothership housed inside a Maelstrom; 8 Titans invaded the Bubble 3308–3310; the last (Cocijo) was destroyed at Sol on 17 Dec 3310 |
 | Orthrus | Orthrus | 罕见的非战斗型Interceptor变体（3305年起被目击），见人即逃 | Rare non-combat Interceptor variant sighted since 3305; flees when approached |
@@ -833,9 +787,6 @@ type: reference
 | FSD超级充能        | FSD Supercharging          | 飞入中子星/白矮星喷流锥获得临时跳跃加成。中子星+300%(×4)，白矮星+50%(×1.5)。每次~1% FSD耐久损耗                                             | Flying into neutron star/white dwarf jet cones for temporary jump boost. Neutron +300% (×4), White Dwarf +50% (×1.5). ~1% FSD integrity loss per use                                                                                |
 | FSD注入合成        | FSD Injection Synthesis    | 使用材料临时增加跳跃距离：基础+25%/标准+50%/高级+100%。单次跳跃消耗，不与中子星超充叠加                                                     | Material-based temporary jump range boost: Basic +25% / Standard +50% / Premium +100%. Single-jump consumption, does not stack with neutron boost                                                                                   |
 | SCO优化飞船        | SCO-Optimised Ships        | Mandalay / Cobra Mk V / Python Mk II / Type-8 / Type-11 / Corsair / Panther Clipper Mk II——大幅减少SCO过充的油耗、发热和失控                | All ships released from Python Mk II onwards are SCO-optimised: Mandalay / Cobra Mk V / Python Mk II / Type-8 / Type-11 / Corsair / Panther Clipper Mk II / Kestrel Mk II / Lynx Highliner / Caspian Explorer / Nomad — dramatically reducing SCO overcharge fuel use, heat, and loss of control                                                                  |
-
----
-
 | 银河合作社 | Galactic Cooperative (GalCop) | 垄断Quirium燃料制造的星际政府；3174年解散致Quirium配方永久丢失 | Interstellar government that monopolised Quirium fuel production; its collapse in 3174 permanently lost the Quirium formula |
 | 误跳 | Misjump | Faraway时代的跳跃事故：偏离航线，风险含"原子重组"与"时间错位"，部分飞船数十年后重现 | Faraway-era jump error deviating from the plotted course; risks included atomic reconfiguration and temporal displacement; some ships reappeared decades later |
 | 预改造 SCO FSD | PESCO / Pre-Engineered SCO Frame Shift Drive (V1) | 人类科技经纪商用 Titan Drive Component 等兑换的预改造 SCO FSD，自带 G5 Increased Range | Pre-engineered SCO FSD from Human Tech Broker using Titan Drive Components; comes with G5 Increased Range |
@@ -858,9 +809,6 @@ type: reference
 | HGE             | High Grade Emissions | G5制造材料主要信号源——按星系状态/人口在Inara上筛选定位                                                       | Primary source of G5 Manufactured materials — filter by system state/population on Inara to locate                                               |
 | Jameson坠毁点   | Jameson Crash Site   | HIP 12099 1B——Cobra MkIII坠毁残骸。9个扫描点，编码材料最佳来源                                               | HIP 12099 1B — crashed Cobra MkIII. 9 scan points, the best source of Encoded materials                                                          |
 | 脑形树          | Brain Trees          | 行星有机结构——Flak+无人机收集碎片。原始材料(Raw)最高效获取方式                                               | Planetary organic structures — use Flak + limpets to collect fragments. Most efficient Raw material method                                       |
-
----
-
 | 守护者战机 | Guardian Fighters (XG7 Trident / XG8 Javelin / XG9 Lance) | 基于守护者科技的舰载战斗机（Ram Tah开发）；需Vessel蓝图与Ancient Key在守护者科技经纪人处解锁 | Guardian-tech Ship-Launched Fighters developed from Guardian technology (Ram Tah); unlocked with Vessel Blueprints and Ancient Keys at Guardian Tech Brokers |
 | 守护者材料 | Guardian Materials | 守护者电池/电容/科技零件/残骸零件/哨兵武器零件——解锁守护者模块与武器所需材料 | Guardian Power Cell, Power Conduit, Technology Component, Wreckage Components, Sentinel Weapon Parts — materials from Guardian sites required to unlock Guardian modules and weapons |
 | 方尖碑 | Obelisk | 远古遗迹中的数据方尖碑——扫描获取Pattern Obelisk Data | Data-holding monoliths at Guardian ruins; scanned to obtain Pattern Obelisk Data |
@@ -922,9 +870,6 @@ type: reference
 | 动能抗性 | Kinetic Resistance | 降低来自弹道武器的伤害百分比 | Reduces damage percentage from ballistic weapons |
 | 爆炸抗性 | Explosive/Blast Resistance | 降低来自爆炸类武器的伤害百分比 | Reduces damage percentage from explosive weapons |
 | 抗性硬上限 | Resistance Cap | Patch 4.3.0.1起——护盾和船体抗性最大值锁定为75%（所有类型合计） | Since Patch 4.3.0.1 — engineering resistances (shield and hull) hard-capped at 75% per damage type (thermal/kinetic/explosive/caustic capped separately, not as a combined total) |
-
----
-
 | 反异形损伤 | AX Damage (Anti-Xeno Damage) | AX武器的专属伤害类型——对Thargoid全额伤害、对人类飞船伤害大减，独立于热/动/爆/绝对体系 | Damage type of AX weapons — full damage vs. Thargoid vessels but reduced effectiveness vs. human ships; independent of the thermal/kinetic/explosive/absolute system |
 | 装甲硬度 | Armour Hardness | 由船型决定的船体抗穿透能力；武器穿透低于它时船体伤害衰减 | Ship-specific resistance to penetration; hull damage falls off when weapon piercing is lower |
 | 穿透评级 | Armour Pierce Rating | 武器穿透装甲的能力，与装甲硬度比较后决定船体伤害 | A weapon's ability to pierce armour, compared against armour hardness to determine hull damage |
@@ -947,9 +892,6 @@ type: reference
 | 地面扫描任务 | Surface Scan Mission | 使用SRV或飞船数据链接扫描器扫描地面数据点 | Use SRV or ship Data Link Scanner to scan surface data points |
 | 搜救任务 | Search & Rescue | 回收逃生舱、黑匣子等太空残骸物品并交付给搜救联系人 | Recover escape pods, black boxes, and other space debris and deliver to Search & Rescue contacts |
 | 即时场景 | Instant Scenario | 进入信号源时触发的随机任务事件——完成/失败均影响BGS | Random mission events triggered when entering signal sources — completion/failure both affect the BGS |
-
----
-
 | 联合作战任务 | Wing Mission | 2–4人组队（编队）共享任务——目标与奖励共享，含屠杀、货运、赏金猎杀等类型 | Multiplayer co-op missions for wings (2–4 players) with shared objectives and rewards — massacres, deliveries, bounty hunts, etc. |
 | 走私任务 | Smuggling Mission | 将非法或被盗商品运至指定黑市交付，需规避安检扫描 | Deliver illegal or stolen goods to a designated black market, avoiding security scans |
 | 掠夺任务 | Piracy Mission | 截停并迫使目标货船弃货（或击毁回收）——非法任务，可能累积赏金 | Interdict and disable target cargo ships, forcing them to drop cargo or destroying them to collect it — illegal, may incur bounties |
@@ -965,9 +907,6 @@ type: reference
 | 物资分发中心 | Commodity Distribution Center | 饥荒状态星系专属——快速扫描跃迁信号和大量影响力任务的最佳场所 | Exclusive to Famine-state systems — the best location for scanning wake signals and farming influence missions |
 | 非人类信号源 | Non-Human Signal Source (NHSS) | Thargoid遭遇信号源——威胁等级(Threat 3-9)决定Interceptor变体和数量 | Thargoid encounter signal source — threat level (3-9) determines Interceptor variant and quantity |
 | 反异形冲突区域信号 | AX Conflict Zone (AXCZ) | 地面站或太空中的Thargoid战斗区域信号——Scout→Interceptor→Hydra连续波次 | Thargoid combat zone signal at surface stations or in space — Scout→Interceptor→Hydra continuous waves (see §21 AX Conflict Zone) |
-
----
-
 | 战斗余波 | Combat Aftermath | 近期战斗残骸信号源——可回收材料与货物，偶有逃生舱 | Signal source with wreckage of a recent battle — salvageable materials, cargo, occasionally escape pods |
 | 护航队信号源 | Convoy Dispersal Pattern | NPC护航队信号源——货船与护卫编队，可交易/袭击/回收 | Signal source where an NPC convoy (cargo ships with escorts) is dispersed — trade, piracy, or salvage opportunities |
 | 炮火信号源 | Weapon Fire Detected | 交战舰船信号源——可介入战斗获取赏金 | Signal source showing ships engaged in combat — intervene for bounty hunting |
@@ -985,9 +924,6 @@ type: reference
 | 巨型飞船 | Megaship | 大型不可停靠/可停靠的巨型飞船——用于货运、客运、救援和军事用途 | Large dockable/non-dockable megaships — used for cargo, passenger, rescue, and military purposes |
 | 救援巨型飞船 | Rescue Megaship | 专门出售AX模块的巨型飞船——用Cr直接购买，无需材料解锁 | Megaship dedicated to selling AX modules — purchased directly with Cr, no material unlocks required |
 | 技术经纪人 | Technology Broker | 空间站NPC——用材料解锁守护者模块、Human Tech Broker模块和预改造装备 | Station NPC — unlocks Guardian modules, Human Tech Broker modules, and pre-engineered equipment using materials |
-
----
-
 | 资本舰 | Capital Ship | 超级大国资本舰（联邦Farragut战列巡洋舰/帝国Majestic拦截舰）——战争区域出现，不可停靠 | Superpower capital ships (Farragut Battle Cruiser, Majestic Class Interdictor) — appear in war zones, non-dockable |
 
 ## 30. 飞船制造商 (Ship Manufacturers)
@@ -1016,9 +952,6 @@ type: reference
 | 科技经纪人 | Human Tech Broker | 空间站NPC——使用材料解锁特殊模块（如抗腐蚀货架、预改造DSS、实验武器稳定器） | Station NPC — uses materials to unlock special modules (e.g. Corrosion Resistant Cargo Rack, pre-engineered DSS, Experimental Weapon Stabiliser) |
 | 守护者科技经纪人 | Guardian Tech Broker | 空间站NPC——使用守护者蓝图碎片和材料解锁守护者模块和武器 | Station NPC — uses Guardian blueprint fragments and materials to unlock Guardian modules and weapons |
 | 预改造模块 | Pre-Engineered Module | 通过MercGear(Merc Coins)、Human Tech Broker或Community Goal获得的固定工程改造模块 | Module with fixed engineering obtained via MercGear (Merc Coins), Human Tech Brokers, or Community Goals |
-
----
-
 | 晶体碎屑 | Crystalline Shards | 行星表面晶体碎屑点（如HIP 36601）——高等级原始材料密集来源 | Planetary geological sites (e.g., HIP 36601) yielding dense high-grade Raw materials |
 | 树皮堆 | Bark Mounds | 行星表面树皮状地质堆——可采集含高等级在内的原始材料 | Planetary geological formations yielding Raw materials, including high grades |
 
@@ -1035,9 +968,6 @@ type: reference
 | AFMU补充合成 | AFMU Refill Synthesis | 补充自动现场维修单元(AFMU)维修弹药（+100%维修速度） | Replenish AFMU repair ammo (+100% repair speed) |
 | 无人机合成 | Limpet Synthesis | 在货舱中合成4架无人机（无需停靠空间站购买） | Synthesise 4 limpets into cargo hold (no need to dock and purchase) |
 | 生命维持合成 | Life Support Synthesis | 紧急氧气补充——重置紧急氧气倒计时 | Emergency oxygen refill — resets the emergency O₂ countdown |
-
----
-
 | 扩容弹药合成 | High Capacity Ammo Synthesis | 弹药容量+50%的弹药合成——适用于多管炮/加农炮等弹药武器 | Replenishes ammo with +50% capacity for ammo-based weapons (multicannons, cannons, etc.) |
 | 地面合成 | On-Foot Synthesis | Odyssey地面装备合成——武器弹药、护盾电池、医疗包、生命维持与能量电池 | Odyssey synthesis for on-foot equipment — weapon ammo, shield cells, health packs, life support, and energy cells |
 
