@@ -188,7 +188,7 @@ Community Goals (CG) 是全体玩家合作的游戏级事件——**每周四开
 | 方法 | 大致效率 / 要求 | 要点 |
 |------|-----------------|------|
 | **AX 战斗（组队）** | 极高；需熟练队员与专用 AX 船 | 见 [[anti-xeno]] |
-| **外星生物学取样** | 离 Bubble 约 1,000 ly 以上找 First Footfall；高价值物种 | Artemis 套装 + 油勺探索船 + SCO；用 Elite Observatory / EDEB 识别，见 [[exobiology]]、[[tools-and-resources]] |
+| **外星生物学取样** | 离 Bubble 约 1,000 ly 以上找首踩；高价值物种 | 月神套装 + 油勺探索船 + SCO；用 Elite Observatory / EDEB 识别，见 [[exobiology]]、[[tools-and-resources]] |
 | **可叠加的团队采矿任务** | 满四人小队、与发布派系 Allied，可接 5,000 万 Cr 级任务；每日数亿至数十亿 | 需大型货船（T9/Anaconda/Cutter）；在 Inara 找扩张状态、高人口、有工业+农业大站的星系；Gurabru → Yukpenon 为指南推荐对；舰队航母 + 快速装载可翻倍，见 [[trade-optimization#航母快速装载法]] |
 | **承接玩家雇佣运殖民建材** | 常见报价约 **20,000–100,000 Cr/吨**，按距离浮动；**上限最多约 100,000 Cr/吨**（用户口径，旧记录写 10万–20万，但 20万 到不了）；PTN 最低约 1万 Cr/吨 | 接受其他玩家/中队的承包商订单，把建材送到殖民工地；**主要从 PTN 等组织的 Discord 频道接单**（[PTN Discord](https://discord.gg/ptn)），也可用 Inara、QQ/微信群；见 [[trade-optimization#承包商社区]]、[[tools-and-resources#承包商与货运社区]] |
 | **高利润贸易路线** | 大型货船，单价利润 >30,000 Cr/吨时约 8,000 万–1 亿 Cr/小时 | Inara 贸易路线筛选：单程在满载跳跃内、数据 ≤2 天、买卖两端 ≥5,000 单位、目的地大停机坪 |

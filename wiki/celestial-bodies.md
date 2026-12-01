@@ -160,11 +160,11 @@ Journal 文档还列有 `Exotic`、`Nebula`、`Rogue Planet`、`Stellar Remnant 
 | 术语 | 中文 | 说明 |
 |------|------|------|
 | Dwarf planet | 矮行星 | 质量足以成球但未清空轨道；**不是独立扫描类别**：游戏内 Pluto 为 Rocky body，Eris/Haumea/Makemake 为 Icy body，Orcus/Salacia/Quaoar 为 Rocky Ice world |
-| Moon / Natural satellite | 卫星 | 绕行星运行；无/稀薄大气时通常可着陆、可首足，扫描价值按自身类型计算 |
+| Moon / Natural satellite | 卫星 | 绕行星运行；无/稀薄大气时通常可着陆、可首踩，扫描价值按自身类型计算 |
 | Binary planet | 双行星 | 质心位于两颗行星之外时，两者都算行星 |
 | Tidally locked | 潮汐锁定 | 自转周期与公转同步，一面永昼一面永夜；稀有特征 |
 | Tenuous atmosphere | 稀薄大气 | 约 0.001–0.099 atm（游戏内显示 Thin / Hot thin）；仅 Odyssey 可降落，需 **Advanced Planetary Approach Suite**（Odyssey 下新购船默认自带） |
-| Landable | 可着陆 | 限 Rocky / HMC / Icy / Rocky Ice（及无大气 Metal-rich）；无大气或 ≤0.1 atm 稀薄大气；首次踏足获得 First Footfall |
+| Landable | 可着陆 | 限 Rocky / HMC / Icy / Rocky Ice（及无大气 Metal-rich）；无大气或 ≤0.1 atm 稀薄大气；首次踏足获得首踩（First Footfall） |
 | Terraforming Candidate | 地球化候选 | 位于宜居带、可被改造；殖民选系的重要目标池 |
 | Volcanism | 火山/地质活动 | 岩石岩浆（Rocky Magma）、水岩浆（Water Magma）、水汽喷泉（Water Geysers）、甲烷岩浆（Methane Magma）等；与地表材料/生物分布相关 |
 | Thick fog | 浓雾 | 极稀有视觉效果：岩体水大气在食区内的气溶胶雾（如 HIP 87621 2 B B） |

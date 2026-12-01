@@ -277,7 +277,7 @@ Bubble 内**确实存在**间距小于 **1 ly** 的星系对。用 EDSM 以 Sol 
 
 - **发现与测绘**：扫描天体后回站卖给 Universal Cartographics；首次发现（First Discovered）与首次测绘（First Mapped）有额外署名与奖励。
 - **Codex**：记录发现、星区、生物与工程条目，也是查看银河区域划分的入口。
-- **跳跃范围**：远航前优先解决 FSD 工程与 Guardian FSD Booster，见 [[fsd-technology]]、[[engineering]]。
+- **跳跃范围**：远航前优先解决 FSD 工程与 守护者FSD助推器（Guardian FSD Booster），见 [[fsd-technology]]、[[engineering]]。
 - **补给**：Bubble 外站点稀少，燃料管理与自救见 [[ship-operations]]；长距离移动可用 [[fleet-carriers]]。
 - **殖民**：3310 年后玩家可在 Bubble 外建立新定居点，见 [[colonization]]。
 

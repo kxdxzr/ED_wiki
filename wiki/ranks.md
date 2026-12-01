@@ -66,7 +66,7 @@ type: entity
 | **Explorer** | 向 Universal Cartographics 出售星图数据；SRV、材料、VIP 客运也有帮助 | Elite 3.2 亿 Cr；Elite V 约 18.84 亿 Cr |
 | **CQC** | 在 CQC 比赛中获得经验 | Elite 368.5 万经验；Elite V 2,211 万 |
 | **Mercenary** | 地面战斗/潜入任务、击杀定居点人员、Frontline Solutions 战斗债券 | Elite 15.5 亿 Cr；Elite V 81.18 亿 Cr |
-| **Exobiologist** | 向 Vista Genomics 出售完整生物样本 | Elite 84.25 亿 Cr；Elite V 约 305.5 亿 Cr |
+| **Exobiologist** | 向维斯塔基因组学出售完整生物样本 | Elite 84.25 亿 Cr；Elite V 约 305.5 亿 Cr |
 
 > Combat 的经验值与目标战斗等级相关：Harmless 击杀 Elite 收益很大，Deadly 击杀低于 Expert 的目标则没有收益；因此战斗等级较低的飞行员挑战强敌升级更快。
 

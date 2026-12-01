@@ -136,7 +136,7 @@ Beyond 3.3 起探索工具统一在**分析模式**（Analysis Mode）下工作�
 
 > 来源：[DSSA 公开航母表（Elite Dangerous Utilities，数据取自 DSSA Spreadsheet）](https://edutilities.redsupergiant.uk/customtable/display?id=dssa) / [DSSA 论坛帖](https://forums.frontier.co.uk/threads/the-deep-space-support-array-dssa-a-fleetcomm-initiative.540166/) / [FCOC STAR 倡议公告](https://forums.frontier.co.uk/threads/introducing-the-star-strategic-tritium-rescue-initiative.600140)。距 Sol 距离由 Spansh `/api/systems/search` 逐星系查询（2026-11-29）。
 
-**DSSA（Deep Space Support Array）** 是 FleetComm 发起的社区项目：在银河各区域部署常驻玩家航母，提供接近标准空间站的服务（维修、军械库、船坞、配船、Universal Cartographics、Vista Genomics、酒吧、Pioneer Services 等），供深空探索者补给、修船、卖数据。**STAR（Strategic Tritium & Rescue）** 由 FCOC、DSSA、Fuel Rats 与 Hull Seals 联合运营，维护约 30 个带氚的补给站与救援航母，并从 Bubble / Colonia Bridge 运送补贴氚。STAR 的氚补给站清单在 FCOC Discord 的 `#tritium-depots` 频道（见 [[tools-and-resources]] 的 FCOC 条目），官网无公开完整表。
+**DSSA（Deep Space Support Array）** 是 FleetComm 发起的社区项目：在银河各区域部署常驻玩家航母，提供接近标准空间站的服务（维修、军械库、船坞、配船、Universal Cartographics、维斯塔基因组学（Vista Genomics）、酒吧、Pioneer Services 等），供深空探索者补给、修船、卖数据。**STAR（Strategic Tritium & Rescue）** 由 FCOC、DSSA、Fuel Rats 与 Hull Seals 联合运营，维护约 30 个带氚的补给站与救援航母，并从 Bubble / Colonia Bridge 运送补贴氚。STAR 的氚补给站清单在 FCOC Discord 的 `#tritium-depots` 频道（见 [[tools-and-resources]] 的 FCOC 条目），官网无公开完整表。
 
 下表是从 DSSA 公开表（97 条）中挑出的 **20 台代表性航母**；"捐赠"列是该航母请求的物品，不是已确认库存：
 
@@ -250,18 +250,18 @@ Beyond 3.3 起探索工具统一在**分析模式**（Analysis Mode）下工作�
 - **地标星系**：银河之巅（HIP 58832 / Rackham's Peak）、Collection of Wonders、Great Annihilator、Mitterand Hollow 等见 [[galaxy]]。
 - **废弃聚居地**：INRA 基地、Project Dynasty 站点等，含音频日志（AX 剧情线相关，见 [[anti-xeno]]）。
 - **世代飞船（Generation Ship）**：全部可通过 Ship Log Uplink 下载音频日志（背景见 [[fsd-technology]]）。
-- 着陆与足迹：默认 **Planetary Approach Suite** 可降零大气天体；**Advanced Planetary Approach Suite** 可降 0–0.1 atm 微弱大气天体。无人天体着陆自动获得 **First Footfall（首足）** 标签并有探索加成；离 Bubble 越远原始天体越多。
+- 着陆与足迹：默认 **Planetary Approach Suite** 可降零大气天体；**Advanced Planetary Approach Suite** 可降 0–0.1 atm 微弱大气天体。无人天体着陆自动获得 **首踩（First Footfall）**标签并有探索加成；离 Bubble 越远原始天体越多。
 
 ## 与其他系统的关系
 
 - **VIP 客运任务**：完成 VIP 观光任务计入探索等级进度（见 [[missions]]）。
 - **行星与大气**：行星档案字段、大气类型/成分与可着陆条件见 [[celestial-bodies#大气与可着陆条件]]。
 - **地球化候选**：探索发现的 Terraforming Candidate 星系是殖民扩张的目标池（见 [[colonization]]、[[colonization-planning]]）。
-- **外星生物学**：Odyssey 的太空生物采样出售给 Vista Genomics，独立于 Universal Cartographics（见 [[exobiology]]）。
+- **外星生物学**：Odyssey 的太空生物采样出售给维斯塔基因组学，独立于 Universal Cartographics（见 [[exobiology]]）。
 - **探索船推荐**：见 [[ships]]（探索船分类与 SCO 优化船）。
 
 ## 版本历史
 
 - Beyond 3.3（2018-12）：Analysis Mode 重做探索玩法，Honk/FSS/DSS 三件套成型，效率奖励与首绘加成实装。
-- Odyssey（2021-05）：探索 Elite I–V 威望等级实装；First Footfall 实装。
+- Odyssey（2021-05）：探索 Elite I–V 威望等级实装；首踩实装。
 - 2020：社区 DSSA 深空航母网络完工。

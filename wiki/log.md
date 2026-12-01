@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-12-01] translate-small-pages | 11 页通用术语翻译与模块名整体中文化
+
+**操作类型**: 术语翻译（逐页推进第三批，用户："Guardian FSD Booster 这种应该整体翻译成中文"）
+
+**修改文件**（11 页）:
+- `wiki/ships.md` — 基因采样器（Genetic Sampler）、守护者FSD助推器（Guardian FSD Booster，首次标注、后续中文）
+- `wiki/galaxy.md`、`wiki/guardian-technology.md`、`wiki/modules-optional.md`（正文 758 行，章节标题保留英文锚点） — Guardian FSD Booster → 守护者FSD助推器（首次标注）
+- `wiki/exploration.md` — 维斯塔基因组学（Vista Genomics）、首踩（First Footfall，含"首足"旧译统一）
+- `wiki/celestial-bodies.md` — 首踩（含"可首足"→"可首踩"）
+- `wiki/facilities.md`、`wiki/influence-management.md`、`wiki/bgs-manipulation.md`、`wiki/ranks.md` — Vista Genomics → 维斯塔基因组学
+- `wiki/new-player-guide.md` — 首踩、月神套装（Artemis）
+
+**备注**: 用户明确"有中文译名的完整模块名/专名整体翻译"，故 Guardian FSD Booster → 守护者FSD助推器（对照表既定译名），不再保留英文。属名/物种名与缩写仍保留英文。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-01] translate-alien-species | 外星生物总目录页英译中
 
 **操作类型**: 术语翻译（逐页推进第二页，承接 `translate-exobiology-pilot`）
