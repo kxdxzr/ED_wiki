@@ -39,7 +39,7 @@ type: entity
 
 ## 守护者科技
 
-Guardian 模块、武器和 XG7/XG8/XG9 舰载机需要 Guardian Technology Broker 解锁，材料总表、遗迹流程与按次购买的 Modified 武器见 [[guardian-technology]]。
+Guardian 模块、武器和 XG7/XG8/XG9 舰载机需要守护者科技经纪人（Guardian Technology Broker）解锁，材料总表、遗迹流程与按次购买的 Modified 武器见 [[guardian-technology]]。
 
 ## 其它解锁渠道
 
@@ -49,7 +49,7 @@ Guardian 模块、武器和 XG7/XG8/XG9 舰载机需要 Guardian Technology Brok
 | 飞行员等级 / Elite | Shinrarta Dezhra 许可、Jameson Memorial 折扣、贴花 | [[ranks]]、[[permits]] |
 | 海军军衔 | Federal Corvette、Imperial Cutter 等专属飞船与 Sol / Achenar 许可 | [[ranks]]、[[permits]] |
 | CG / 限时活动 | 部分武器/模块与许可，活动结束后可能绝版 | [[powerplay]]、[[permits]] |
-| Merc Coins（红币） | MercGear 预改造武器/核心/可选模块与地面装备改装 | [[operations]]、[[engineering-blueprints]] |
+| 红币（Merc Coins） | MercGear 预改造武器/核心/可选模块与地面装备改装 | [[operations]]、[[engineering-blueprints]] |
 | 完成工程师/任务链 | 工程师邀请、专用模块购买权、部分稀有商品 | [[engineering]]、[[missions]] |
 
 ## 相关页面

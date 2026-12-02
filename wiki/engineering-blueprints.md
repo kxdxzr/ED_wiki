@@ -18,8 +18,8 @@ date: 2026-11-09
 | 常规可选内部 | 14 | 护盾生成器、护盾电池、FSD 拦截器、HRP、表面扫描仪 |
 | 常规功能模块 | 11 | 护盾增强器、弹药容量、扫描仪 |
 | 常规装甲板 | 5 | 5 种抗性/重型/轻型化 |
-| Merc 蓝图 | 6 | 需要 Merc Coins；仅用于对应的 MercGear 模块 |
-| 预改造模块蓝图 | 14 | 预改造模块的 G2-G5 升级路径；MercGear 变体消耗 Merc Coins |
+| Merc 蓝图 | 6 | 需要红币（Merc Coins）；仅用于对应的 MercGear 模块 |
+| 预改造模块蓝图 | 14 | 预改造模块的 G2-G5 升级路径；MercGear 变体消耗红币 |
 | 装饰性蓝图 | 4 | Decorative Green/Pink/Red/Yellow；不纳入常规表 |
 | 未实装/不完整 | 1 | Exposing Seeker；EDSY 仅有 G1 数据且无材料 |
 | **合计** | **87** | EDSY `eddb.blueprint` 全量 |
@@ -40,7 +40,7 @@ date: 2026-11-09
 
 武器蓝图对所有适用武器共享同一套百分比修正；不同武器的 stock 基础值不同，最终绝对值按 [[modules-weapons]] 的基础值计算。
 
-Multi-Cannon 另有 **Merc Coins 预改造变体 Rapid Phase**（`wpn_rp`）。它属于预改造模块蓝图，不能对普通 MC 从 G1 应用；详见下方《预改造模块蓝图》。
+Multi-Cannon 另有 **红币预改造变体 Rapid Phase**（`wpn_rp`）。它属于预改造模块蓝图，不能对普通 MC 从 G1 应用；详见下方《预改造模块蓝图》。
 
 ### Overcharged（过充）
 

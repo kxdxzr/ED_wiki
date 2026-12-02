@@ -23,13 +23,13 @@ Community Goal（CG，社区目标）是全体玩家合作的全服事件：**�
 | 贸易 | 购买/运输指定商品 | CG 站 Commodities Market |
 | 赏金狩猎 | 击杀通缉船，收集赏金券 | CG 站 Authority Contact |
 | 战争 | 在 Conflict Zone 战斗，收集战斗债券 | CG 站 Combat Bond Contact |
-| 探索 | 扫描星系、测绘行星 | CG 站 Universal Cartographics |
+| 探索 | 扫描星系、测绘行星 | CG 站宇宙测绘学（Universal Cartographics） |
 | 数据 / 材料 | 提交 Encoded / Manufactured / Raw 材料 | CG 站 Research Contact |
 
 ## 贡献档位与奖励
 
 - 奖励档位现行多为 **Top 100% → 75% → 50% → 25% + Top 10 CMDRs**（5 档；旧 CG 曾另有 Top 10% 档）；达到最低门槛（如交货 1 吨、击杀 1 艘、扫描 1 次）即可拿 Top 100% 档。
-- **个人奖励**：信用币（Top 100% 档现行常见 **7,000 万 Cr**）、**Merc Coins**（2026-11 CG 实例：Top 75% 可得 150 MC）、飞船/模块折扣、专属涂装与贴花、双工程改造模块。
+- **个人奖励**：信用币（Top 100% 档现行常见 **7,000 万 Cr**）、**红币（Merc Coins）**（2026-11 CG 实例：Top 75% 可得 150 MC）、飞船/模块折扣、专属涂装与贴花、双工程改造模块。
 - **全球奖励**：全服贡献达标后建设新空间站/巨型飞船、解锁新服务、推进剧情。
 - 战争 CG 要先看清**正确的交战方**，交错了不算贡献。
 

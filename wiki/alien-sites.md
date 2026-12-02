@@ -88,7 +88,7 @@ date: 2026-11-20
 战后 **45 处全部进入休眠**：生产设施停摆，区域内不再有敌对飞船。仍可前往：
 - 巨型花瓣可以降落；花瓣底部的神经簇可过载，产出 Thargoid 材料。
 - 可采样 **Thargoid Spires、Mega Barnacles、Coral Tree、Coral Root**（见 [[alien-species]]）。
-- 地表还有类似 Barnacle 的工业枢纽与大型珊瑚簇，可用 Artemis 套装扫描。
+- 地表还有类似 Barnacle 的工业枢纽与大型珊瑚簇，可用月神套装（Artemis）扫描。
 
 | 系统 | 行星 | 距离 (ls) | 坐标 (Lat, Long) |
 |------|------|-----------|------------------|
@@ -262,7 +262,7 @@ Ancient Ruins 是 Guardian 的星际通信网络遗迹，3302-10-27 在 **Synuef
 - [[galaxy]] — 星域、星云与著名地点
 - [[signal-sources]] — NHSS、AX 冲突区与信号类型
 - [[materials]] — 原材料、编码材料与工程
-- [[odyssey]] — 地面玩法、Artemis/Dominator 套装与 SRV
+- [[odyssey]] — 地面玩法、月神套装/Dominator 套装与 SRV
 
 ## 来源
 

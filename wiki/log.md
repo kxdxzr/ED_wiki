@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] translate-batch-4 | 第四批通用术语中文化
+
+**操作类型**: 术语翻译（沿用"首次标注中英、后续中文"；属种名与数据表内游戏原名保留英文）
+
+**修改文件**（14 页）:
+- `wiki/engineering.md`（24 处）— 脑树（Brain Trees）、红币（Merc Coins）、月神套装（Artemis）/基因采样器、守护者科技经纪人（Guardian Technology Broker）。章节标题「MercGear — Merc Coins 改造项目」因有 3 处外链锚点保留英文
+- `wiki/modules-utility.md`（17 处）— 概述与「机制补充」散文：脉冲波分析仪、赏金券扫描仪、货舱扫描仪、异种扫描仪、尾流扫描仪、护盾增强器、干扰弹发射器、散热片发射器、点防御、停机力场中和器、八角脉冲中和器、腐蚀性水槽发射器。表格「名称」列保留英文（页面说明已改写为"表格保留英文名便于与 EDSY 核对；正文用中文译名"）
+- `wiki/odyssey-materials.md`（7）、`wiki/odyssey.md`（5）、`wiki/fleet-carriers.md`（4）、`wiki/operations.md`（5）、`wiki/community-goals.md`（2）、`wiki/ranks.md`（2）、`wiki/engineering-blueprints.md`（4）、`wiki/unlockables.md`（2）、`wiki/tools-and-resources.md`（2）、`wiki/alien-sites.md`（2）、`wiki/squadrons.md`（1）、`wiki/conflict-zones.md`（1）— 月神套装（Artemis）、红币（Merc Coins）、维斯塔基因组学（Vista Genomics）、宇宙测绘学（Universal Cartographics）、基因采样器、首踩（First Footfall）、守护者科技经纪人等
+
+**备注**: 数据表服务名/模块名与专有名词（INARA Technology Broker、Fandom 来源页名、玩家组织名等）保留英文；`player-groups.md` 的 Artemis 是星系名，未改。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] restore-hidden-exceptions | 恢复 7 个隐藏模块的例外
 
 **操作类型**: 数据库清理后续调整（用户："Mk II Ablative 装甲 加回去吧，32/64的耐腐蚀货舱应该是活动奖励我记得"；经选项确认加回装甲 + Cap 32/64）
