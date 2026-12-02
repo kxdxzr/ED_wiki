@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] translate-batch-8 | 第八批：飞船操作页术语
+
+**操作类型**: 术语翻译（继续本地提交不推送）
+
+**修改文件**: `wiki/ship-operations.md` — 发电厂（Power Plant）×7、高跳（High Wake）×8、低跳（Low Wake）×5、静默飞行（Silent Running）×3、生命维持系统（Life Support）×5、舰载机库（Vessel Hangar）×6、水世界（Water World）×1、质量锁定（Mass Lock）/质量锁定系数（Mass Lock Factor）；修正旧译"动力装置"为发电厂，清理重复英文标注与多余空格。
+
+**备注**: 正则替换跳过已有中英标注；校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] translate-batch-7 | 第七批：社区组织与服务（含燃油鼠译名）
 
 **操作类型**: 术语翻译（用户："燃料鼠->燃油鼠"；继续本地提交不推送）
