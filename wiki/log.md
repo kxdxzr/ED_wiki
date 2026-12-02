@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] wolf-rayet-translation | Wolf-Rayet → 沃尔夫-拉叶
+
+**操作类型**: 译名统一（用户："Wolf-Rayet = 沃尔夫-拉叶"）
+
+**修改文件**: `wiki/celestial-bodies.md`（6 处，含分类表首次标注、章节标题、亚型表、稀有度说明）、`wiki/alien-species.md`（恒星型列表）、`wiki/exploration.md`、`wiki/index.md`（首次标注中英、后续中文）。`raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 的「19. 探索与扫描」补词条「沃尔夫-拉叶 | Wolf-Rayet」。
+
+**备注**: `wiki/log.md` 历史记录中的 Wolf-Rayet 按不改写原则保留；`wiki/rare-commodities.md` 的「Wolf Fesh（沃尔夫鱼片）」是另一商品名，不属本词。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] remove-hidden-modules | 移除 hidden:1 隐藏模块
 
 **操作类型**: 数据库清理（用户："需要移除所有json里 hidden：1的模块，隐藏模块不入库"）
