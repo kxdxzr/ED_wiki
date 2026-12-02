@@ -84,6 +84,18 @@
     "eddbid": 1699
   },
   {
+    "id": 551,
+    "mtype": "icr",
+    "cost": 0,
+    "name": "Anti-Corrosion Cargo Rack (Cap: 32)",
+    "class": 5,
+    "rating": "E",
+    "cargocap": 32,
+    "fdid": 128957069,
+    "fdname": "Int_CorrosionProofCargoRack_Size5_Class1",
+    "eddbid": null
+  },
+  {
     "id": 550,
     "mtype": "icr",
     "cost": 111570,
@@ -94,6 +106,18 @@
     "fdid": 128064342,
     "fdname": "Int_CargoRack_Size5_Class1",
     "eddbid": 1195
+  },
+  {
+    "id": 651,
+    "mtype": "icr",
+    "cost": 0,
+    "name": "Anti-Corrosion Cargo Rack (Cap: 64)",
+    "class": 6,
+    "rating": "E",
+    "cargocap": 64,
+    "fdid": null,
+    "fdname": "Int_CorrosionProofCargoRack_Size6_Class1",
+    "eddbid": null
   },
   {
     "id": 650,

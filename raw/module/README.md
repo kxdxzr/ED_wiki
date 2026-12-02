@@ -2,9 +2,9 @@
 
 **Source**: EDSY (edsy.org) eddb.js — last modified 2026-10-21
 **Extraction date**: 2026-11-07
-**Total module variants**: 944 across 68 module types（另有 `isbs.json` 保留 3 个已内置化的 Discovery Scanner 旧变体）
+**Total module variants**: 951 across 68 module types（另有 `isbs.json` 保留 3 个已内置化的 Discovery Scanner 旧变体）
 
-> `hidden: 1` 的隐藏模块不入库——已从单类文件与 `_index.json`/`_by_type.json` 中移除（2026-12-02，共 21 个）。后续抓取 EDSY 数据时同样需过滤隐藏模块。
+> `hidden: 1` 的隐藏模块不入库——2026-12-02 从单类文件与 `_index.json`/`_by_type.json` 中移除 21 个，随后按用户决定恢复其中 7 个并去掉 `hidden` 标记：5 个 Mk II Ablative 装甲（Anaconda Mk II / Caspian Explorer 船专属）+ Anti-Corrosion Cargo Rack (Cap: 32/64)（社区目标奖励）。其余 14 个（Cap: 4 防腐货舱、Vessel/PVH 机库的船专属副本、Limpet Control）保持移除。后续抓取 EDSY 数据时同样需过滤隐藏模块，再按此例外清单恢复。
 
 ## File Structure
 
@@ -36,7 +36,7 @@ Do not treat `pwrdraw` and `distdraw` as the same attribute.
 | cpd | Power Distributor / Guardian Hybrid Power Distributor | 48 |
 | cs | Sensors | 40 |
 | cft | Fuel Tank | 8 |
-| cbh | Bulkheads / Armour | 5 |
+| cbh | Bulkheads / Armour | 10 |
 | cch | Cargo Hatch | 1 |
 
 ### Optional Internals
@@ -53,7 +53,7 @@ Do not treat `pwrdraw` and `distdraw` as the same attribute.
 | ifs | Fuel Scoop | 40 |
 | ifsdb | Guardian FSD Booster | 5 |
 | iss | Detailed Surface Scanner | 1 |
-| icr | Cargo Rack | 14 |
+| icr | Cargo Rack | 16 |
 | ir | Refinery | 20 |
 | isbs | Discovery Scanner (Basic/Intermediate/Advanced) — legacy, now built-in | 3 |
 | ifsdi | Frame Shift Drive Interdictor | 20 |
