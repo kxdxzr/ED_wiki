@@ -236,6 +236,8 @@ AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%
 | Module Reinforcement Package | 5 | D | 450,000 | 16.0 | 60.0% |
 | Guardian Module Reinforcement Package | 5 | D | 995,330 | 16.0 | 60.0% |
 
+> **机制澄清（"模块保护"不是护盾）**：内部模块本身**没有护盾**，也没有"来自所在槽护盾"的加成。MRP 的「模块保护 %」是**伤害重定向比例**：武器穿透船体命中模块时，该比例的内部模块伤害被导入 MRP 自身的**完整度池**（如普通 5D 为 350），MRP 完整度耗尽即烧毁失效，可用 AFMU 或站点维修恢复。它不会自动回充，也不提供船体或护盾强度加成。多个 MRP 叠加但收益递减：1 个 D 级约 60%、2 个约 84%、3 个约 93%（NEWP 配装指南）；守护者 MRP 还额外抵御八角拦截机的 HUD 干扰与强制模块重启。若见到"为所在槽的护盾提供额外模块保护"的说法，那是把 MRP 与**守护者护盾增强包（GSRP，提升护盾总强度）**混淆，或只是"像护盾一样保护模块"的比喻。来源：NEWP Shipyard & Outfitting 指南、Fandom 游戏内描述（2026-12-02 核对）。
+
 ### 红币 Heavy Duty MRP（MercGear，满级推算值）
 
 > EDSY 的 stock 模块表只收录普通与 Guardian MRP，**没有独立的红币模块条目**。红币 **Heavy Duty Module Reinforcement Package**（5D，450 红币）本质是"普通 5D MRP + 预改造"。EDSY 的 G5 百分比是**相对 stock 的累计值**（已含 G1–G4），所以满级实际值 = 普通 5D MRP stock（质量 16 t / 完整度 350 / 防护 60%）× (1 + G5%) = 质量 ×2、完整度 ×1.25、防护 ×1.25。以下是**推算值**，非官方独立数值，以游戏内为准。其他红币装备的满级实际值见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]]。
