@@ -279,7 +279,7 @@ Proteus Wave 灾难后，**8 个“Stargoids”**（后称 **Maelstroms**）从 
 | 时间 | 事件 |
 |------|------|
 | 3309 | 飞行员发现 Maelstrom 核心的 Titan；Palin 与 Ram Tah 研究出 **Guardian Nanite Torpedo**，攻击散热口（heat vents）迫使 Titan 暴露热核 |
-| 3309–3310 | 8 艘 Titan 深入 Bubble 腹地；AXI 与独立飞行员成为主要防线，装备纳米鱼雷、腐蚀性水槽、脉冲中和器 |
+| 3309–3310 | 8 艘 Titan 深入 Bubble 腹地；AXI 与独立飞行员成为主要防线，装备纳米鱼雷、腐蚀吸收器、脉冲中和器 |
 | **3310-03-02** | **Taranis** 成为首艘被摧毁的 Titan；残骸后来被 Achilles Aerospace 用于 SCO FSD 研发 |
 | 3310 年内 | 其余 Titan 逐艘被摧毁 |
 | 3310-11-28 | 最后一艘 **Cocijo** 转向核心区，Sol 开始预防性撤离 |

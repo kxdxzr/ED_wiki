@@ -78,7 +78,7 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，社�
 **Titan Drive Component（TDC）** 是关键门槛：
 
 - **来源**：只能在**死亡 Titan 的残骸区**打捞（Titan Graveyard，见 [[alien-sites]]）；扫描货运船也可能发现载荷，可用 Manifest Scanner 识别。
-- **风险**：TDC 是**腐蚀性货物**，在货舱中会产生周期性腐蚀伤害，可能损坏模块甚至货舱门导致丢失。务必装 **Corrosion Resistant Cargo Rack**（见 [[modules-optional#耐腐蚀货舱--抗腐蚀货架]]），并带 Caustic Sink + Collector Limpet。
+- **风险**：TDC 是**腐蚀性货物**，在货舱中会产生周期性腐蚀伤害，可能损坏模块甚至货舱门导致丢失。务必装 **Corrosion Resistant Cargo Rack**（见 [[modules-optional#耐腐蚀货舱--抗腐蚀货架]]），并带腐蚀吸收器（Caustic Sink）+ Collector Limpet。
 - **建议打法（用户口径）**：用**高速小船**带 **RG（Rail Gun）**定点击毁残骸区里不需要的材料/货物——清掉非 TDC 掉落物后更容易刷新出新的掉落（包括 TDC）。同时装 **Point Defence（点防）**拦截海盗的**破舱无人机（Hatch Breaker Limpet）**，避免货舱被撬、TDC 被偷。相关模块见 [[modules-weapons]]、[[modules-utility]]。
 - **用途**：除 PESCO 外没有其他工程用途；商品条目见 [[commodities]]。
 

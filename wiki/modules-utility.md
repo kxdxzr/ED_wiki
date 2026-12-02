@@ -15,7 +15,7 @@ type: entity
 
 > **使用场景**：脉冲波分析仪（Pulse Wave Analyser）只能**在常规空间、分析模式**下使用；赏金券扫描仪（Kill Warrant Scanner）、货舱扫描仪（Manifest Scanner）与异种扫描仪（Xeno Scanner）系列也只能**在常规空间**对目标使用。尾流扫描仪（Frame Shift Wake Scanner）在**常规空间与超巡**都能用，刷 Encoded 材料通常在超巡中扫描 wake。
 
-> **PD 消耗**：本页只有干扰弹发射器（Chaff Launcher）、散热片发射器（Heat Sink Launcher）与腐蚀性水槽发射器（Caustic Sink Launcher）在 EDSY 中有 `distdraw`（MW，按每次使用计），列在下表；其他 Utility 在 EDSY 中没有该字段，故不列 PD 列。它与发电厂 Power Draw 是不同属性，不能混称。
+> **PD 消耗**：本页只有干扰弹发射器（Chaff Launcher）、散热片发射器（Heat Sink Launcher）与腐蚀吸收器发射器（Caustic Sink Launcher）在 EDSY 中有 `distdraw`（MW，按每次使用计），列在下表；其他 Utility 在 EDSY 中没有该字段，故不列 PD 列。它与发电厂 Power Draw 是不同属性，不能混称。
 
 ## Shield Booster（usb）— 5 个变体
 
@@ -120,7 +120,7 @@ type: entity
 - **停机力场中和器（Shutdown Field Neutraliser）**：提前充能，在 Thargoid Interceptor 的 shutdown field 命中时保护飞船；没有工程改造选项。
 - **八角脉冲中和器（Thargoid Pulse Neutraliser）**：专用于 Maelstrom 冲击波；充能时间比停机力场中和器更长、活动 PD 消耗更高，必须在冲击波到达前充满，否则不提供保护。
 - **异种扫描仪 / 中和器系列**：异种扫描仪、增强型异种扫描仪（Enhanced Xeno Scanner）、脉冲波异种扫描仪、停机力场中和器、八角脉冲中和器均没有常规工程改造选项。
-- **腐蚀性水槽发射器**：自动吸收 caustic 伤害，装满后需手动弹出更换；可在空间站补充或合成。
+- **腐蚀吸收器发射器**（社区俗称**腐蚀片发射器**）：自动吸收 caustic 伤害，装满后需手动弹出更换；可在空间站补充或合成。
 
 ## 数据说明
 
