@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] mrp-heat-note | MRP 不阻抗过热模块伤害
+
+**操作类型**: 机制澄清补充（用户："加上注释，不能阻抗过热模组伤害"）
+
+**修改文件**: `wiki/modules-optional.md` MRP 机制澄清段与 `wiki/abbreviations.md` MRP 速查条目，均补注「不能阻抗过热造成的模块伤害——热量导致的模块损坏不进入 MRP 的伤害重定向，只能靠降温和散热管理预防」。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] mrp-clarify | 澄清 MRP 的"模块保护"不是护盾
 
 **操作类型**: 机制澄清（用户问："MRP 为所在槽的护盾提供额外模块保护，这个护盾是哪里来的？"）
