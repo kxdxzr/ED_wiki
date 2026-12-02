@@ -148,7 +148,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 
 **关键区分**：恒星型决定的是**花色变体**，不是"只有该恒星才能出这个物种"。对恒星决定型物种，系统内恒星光谱型与花色有**属级一一对应规则**（同一属所有物种共用）；表中空格表示 Canonn 未记录到该星型下的花色，**不等于绝对不能生成**。材料决定型物种的花色由行星地壳中的特定材料决定，**不能用星型推断**。
 
-已知会影响花色的 15 种恒星型：主序 **O/B/A/F/G/K/M**，以及 **L、T、TTS（T Tauri）、Ae（Herbig Ae/Be）、Y、W（Wolf-Rayet）、D（白矮星）、N（中子星）**；约 **70%** 的 Odyssey 物种属恒星决定型。
+已知会影响花色的 15 种恒星型：主序 **O/B/A/F/G/K/M**，以及 **L、T、TTS（T Tauri）、Ae（Herbig Ae/Be）、Y、W（沃尔夫-拉叶 Wolf-Rayet）、D（白矮星）、N（中子星）**；约 **70%** 的 Odyssey 物种属恒星决定型。
 
 花色缩写（Canonn）：Am 紫水晶、Aq 海蓝、Bl 蓝、Co 钴蓝、Cy 青、Em 翡翠、Go 金、Gr 绿、Gy 灰、In 靛、Li 青柠、Mg 品红、Mr 栗、Mu 桑葚、Mv 淡紫、Oc 赭、Or 橙、Pe 桃、Re 红、Sg 鼠尾草绿、Te 青绿、Tu 绿松石、Ye 黄。
 
