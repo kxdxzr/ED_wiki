@@ -228,7 +228,7 @@ type: entity
 - **低温 / 冷船思路**：用低排放发电厂（Low Emissions G5：热效率 **−65%**、质量 +20%、发电容量 −15%，见 [[engineering-blueprints#Low Emissions（低排放）]]）、少用高热武器（光束/PA）、关停无用模块来压低产热；代价通常是火力与发电余量下降。低热信号在走私（避开扫描）、AX（热信号 <20% 降低追踪）、PvP（隐蔽接近）都有价值；**Emissive Munitions（发光弹药）**可反制冷船——命中后大幅提高目标信号特征。
 - 走私时结合 **Heat Sink + Silent Running** 可大幅降低被扫描概率，但**不是完全从雷达消失**——距离过近或热量回升仍会被发现。
 - 反复 Boost 会显著增加热量——需要散热片管理。
-- Thargoid 遭遇中保持热信号 **<20%** 可显著降低被追踪概率（Cold Orbit，见 [[anti-xeno]]）。
+- Thargoid 遭遇中保持热信号 **<20%** 可显著降低被追踪概率（冷环（Cold Orbit），见 [[anti-xeno]]）。
 
 ## 空间站服务速查
 
@@ -275,7 +275,7 @@ type: entity
 | **Shield Booster**                   | 防御    | 增加护盾总容量。**不加速充能**——充能时间不变但要充的总量增加                       |
 | **Chaff Launcher**                   | 防御    | 干扰Gimballed/Turret武器追踪(~5秒)。Fixed免疫。备弹3+合成              |
 | **Point Defence**                    | 防御    | 自动射击来袭导弹/鱼雷/无人机。**顶置**最佳——上方的导弹都能拦截                     |
-| **Heat Sink Launcher**               | 防御    | 瞬间降温至接近零——Cold Orbit+走私核心。备弹3+合成。Sirius预改造=+2备弹         |
+| **Heat Sink Launcher**               | 防御    | 瞬间降温至接近零——冷环+走私核心。备弹3+合成。Sirius预改造=+2备弹         |
 | **ECM**                              | 防御    | **按住**充能干扰来袭导弹和无人机。                                     |
 | **Shutdown Field Neutraliser (SFN)** | 防御/AX | 对抗Interceptor EMP停机脉冲。**按住**直到脉冲波过。有效范围Odyssey~3km      |
 | **Thargoid Pulse Neutraliser**       | 防御/AX | 对抗Titan巨型脉冲波（非Interceptor SFN——两者不同）                    |
