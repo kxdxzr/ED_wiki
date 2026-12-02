@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] remove-hidden-modules | 移除 hidden:1 隐藏模块
+
+**操作类型**: 数据库清理（用户："需要移除所有json里 hidden：1的模块，隐藏模块不入库"）
+
+**修改文件**: `raw/module/` 下 7 个 JSON —— 单类文件 `cbh.json`（10→5）、`icr.json`（17→14）、`ifh.json`（12→6）、`ihblc.json`（21→20）、`ipvh.json`（18→12），聚合文件 `_index.json`、`_by_type.json`（各 965→944）。共移除 **21 个**隐藏模块：Mk II Ablative 系列装甲 ×5、Anti-Corrosion Cargo Rack ×3、Limpet Control ×1、Large/Mk II Large Planetary Vehicle Hangar ×6、Vessel/Mk II Vessel Hangar ×6。`raw/module/README.md` 总数 965→944、对应类型变体数同步，并补注"隐藏模块不入库、后续抓取需过滤"。
+
+**备注**: 移前已做结构化检查，其他 JSON（飞船配置、模块字段）无对这些模块 ID 的数值引用；回写格式 `json.dumps(indent=2, ensure_ascii=False)` 与原文件一致（已验证 round-trip 无差异）。全库 `raw/module/` 已无 `"hidden"` 字段。用户在本轮对 `wiki/ship-operations.md` 的描述改动随本次一并提交。
+
 ## [2026-12-01] rename-guardian-fsd-final | 守护者FSD增强 → 守护者FSD增强器
 
 **操作类型**: 译名微调（用户："守护者FSD增强器吧"）

@@ -119,28 +119,6 @@
     "eddbid": 1211
   },
   {
-    "id": 26191,
-    "mtype": "ihblc",
-    "cost": 18040,
-    "name": "Limpet Control",
-    "class": 1,
-    "rating": "I",
-    "integ": 20,
-    "pwrdraw": 0.4,
-    "boottime": 0,
-    "maxlimpet": 2,
-    "lpactrng": 1000,
-    "limpettime": 60,
-    "maxspd": 200,
-    "hacktime": 5,
-    "mincargo": 1,
-    "maxcargo": 2,
-    "fdid": 128066402,
-    "fdname": "Int_DroneControl_ResourceSiphon",
-    "eddbid": 1803,
-    "hidden": 1
-  },
-  {
     "id": 26350,
     "mtype": "ihblc",
     "cost": 5400,

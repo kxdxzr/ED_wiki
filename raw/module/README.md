@@ -2,7 +2,9 @@
 
 **Source**: EDSY (edsy.org) eddb.js — last modified 2026-10-21
 **Extraction date**: 2026-11-07
-**Total module variants**: 965 across 68 module types（另有 `isbs.json` 保留 3 个已内置化的 Discovery Scanner 旧变体）
+**Total module variants**: 944 across 68 module types（另有 `isbs.json` 保留 3 个已内置化的 Discovery Scanner 旧变体）
+
+> `hidden: 1` 的隐藏模块不入库——已从单类文件与 `_index.json`/`_by_type.json` 中移除（2026-12-02，共 21 个）。后续抓取 EDSY 数据时同样需过滤隐藏模块。
 
 ## File Structure
 
@@ -34,7 +36,7 @@ Do not treat `pwrdraw` and `distdraw` as the same attribute.
 | cpd | Power Distributor / Guardian Hybrid Power Distributor | 48 |
 | cs | Sensors | 40 |
 | cft | Fuel Tank | 8 |
-| cbh | Bulkheads / Armour | 10 |
+| cbh | Bulkheads / Armour | 5 |
 | cch | Cargo Hatch | 1 |
 
 ### Optional Internals
@@ -51,7 +53,7 @@ Do not treat `pwrdraw` and `distdraw` as the same attribute.
 | ifs | Fuel Scoop | 40 |
 | ifsdb | Guardian FSD Booster | 5 |
 | iss | Detailed Surface Scanner | 1 |
-| icr | Cargo Rack | 17 |
+| icr | Cargo Rack | 14 |
 | ir | Refinery | 20 |
 | isbs | Discovery Scanner (Basic/Intermediate/Advanced) — legacy, now built-in | 3 |
 | ifsdi | Frame Shift Drive Interdictor | 20 |
@@ -60,14 +62,14 @@ Do not treat `pwrdraw` and `distdraw` as the same attribute.
 | iplc | Prospector Limpet Controller | 20 |
 | irlc | Repair Limpet Controller | 20 |
 | iftlc | Fuel Transfer Limpet Controller | 20 |
-| ihblc | Hatch Breaker Limpet Controller | 21 |
+| ihblc | Hatch Breaker Limpet Controller | 20 |
 | idlc | Decontamination Limpet Controller | 4 |
 | inlc | Recon Limpet Controller | 4 |
 | islc | Research Limpet Controller | 1 |
 | imlc | Multi Limpet Controllers (6 types) | 11 |
 | ipc | Passenger Cabin | 23 |
-| ipvh | Planetary Vehicle Hangar | 18 |
-| ifh | Vessel Hangar (Fighter Bay) | 12 |
+| ipvh | Planetary Vehicle Hangar | 12 |
+| ifh | Vessel Hangar (Fighter Bay) | 6 |
 | ifa | Flight Assist | 3 |
 
 ### Utility Mounts
