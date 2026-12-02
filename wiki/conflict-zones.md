@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-冲突区是星系内两个小派系处于 **War（战争）/ Civil War（内战）** 状态时出现的临时战斗场地，分为两种形态：
+冲突区是星系内两个小派系处于 **战争（War）/ 内战（Civil War）** 状态时出现的临时战斗场地，分为两种形态：
 
 - **太空冲突区**（Conflict Zone (Signal Source)）——舰船混战的临时信号源
 - **地面冲突区**（Conflict Zone (On Foot)）——Odyssey 中围绕定居点的步兵争夺战
@@ -20,7 +20,7 @@ type: entity
 
 ### 出现条件
 
-- 仅出现在有派系处于 War / Civil War 状态的星系；星系图中可见
+- 仅出现在有派系处于 War / 内战 状态的星系；星系图中可见
 - 人口越多的星系越容易成为冲突中心
 - 任何设施/派系状态为 War 的星系**必有**冲突区
 - 比资源开采点（RES）更难找；超级巡航中 1000 Ls 内自动显示在导航面板（站内不显示）
@@ -99,11 +99,11 @@ AX 相关单位详见 [[anti-xeno]]。
 
 ### 加入方式
 
-**方式一：Frontline Solutions（推荐，可重生）**
+**方式一：前线解决方案（Frontline Solutions，推荐，可重生）**
 
-1. 在星系图筛选 War / Civil War 星系
+1. 在星系图筛选 War / 内战 星系
 2. 在该星系的空间站或地面港口降落
-3. 大厅（Concourse）的 Frontline Solutions 桌台报名
+3. 大厅（Concourse）的 前线解决方案 桌台报名
 4. 选择带 CZ 图标的行星 → 选择定居点 → 选边
 5. 从 FS 桌台旁的专用电梯登上 FS 穿梭机（由 Vulture 改装），与最多 5 名其他玩家/NPC 一起被空投进战场
 
@@ -134,20 +134,20 @@ AX 相关单位详见 [[anti-xeno]]。
 ### 指挥官装备建议（Fandom 口径）
 
 - 套装选 **Dominator**（耐久与携带量）；CZ 内**无可搜刮 Assets/Goods**，Maverick 价值低；月神套装（Artemis）/Flight 套装太脆，避免使用
-- 至少带**一把动能 + 一把激光**；Arc Cutter 可用于进入断电建筑
-- 对舰最佳手持武器是 Karma L-6；舰船对地面目标普遍乏力，但 Missile Rack / Pack-Hound 的爆炸溅射适合打步兵
+- 至少带**一把动能 + 一把激光**；电弧切割器（Arc Cutter） 可用于进入断电建筑
+- 对舰最佳手持武器是 Karma L-6；舰船对地面目标普遍乏力，但 导弹挂架（Missile Rack） / Pack-Hound 的爆炸溅射适合打步兵
 
 ### 其他要点
 
 - 地面 CZ **不是副本**：其他玩家可随时开船、SRV、SLF 闯入支援任意一方；闯入载具会被防御炮塔和 Enforcer 攻击
-- 定居点断电时需 Energylink（可能还需 Arc Cutter）开门；警报被禁用时门对双方开放
+- 定居点断电时需 Energylink（可能还需 电弧切割器）开门；警报被禁用时门对双方开放
 - 地面冲突区**无悬赏、无战利品**；Power 没有地面 CZ（Powers 不与小派系结盟）
 - 重伤后立即在 FS 降落穿梭机上重生，可俯瞰地图并趁下降换装
 
 ## 势力冲突区 (Power CZ)
 
 - Powerplay 1.3 加入；进入后被自动指派到**所宣誓的 Power** 一方；若参战双方都没有本 Power，则可自由选边
-- Power CZ 的债券以 Power 名义发行（如 Pranav Antal），只能在该 Power 的 **Stronghold Carrier** 的 Combat Bond Contact 兑现；详见 [[powerplay]]
+- Power CZ 的债券以 Power 名义发行（如 Pranav Antal），只能在该 Power 的 **要塞航母（Stronghold Carrier）** 的 战斗债券 Contact 兑现；详见 [[powerplay]]
 
 ## AX 冲突区 (AX Conflict Zone)
 
@@ -157,7 +157,7 @@ AX 相关单位详见 [[anti-xeno]]。
 
 ## 与 BGS 的关系
 
-- 太空/地面 CZ 都计入 **War / Civil War** 的每日胜负判定；平局决胜因子也与 CZ 表现相关，详见 [[conflict-management]]
+- 太空/地面 CZ 都计入 **War / 内战** 的每日胜负判定；平局决胜因子也与 CZ 表现相关，详见 [[conflict-management]]
 - 屠杀（Massacre）任务常以 CZ（游戏内称 warzone）为目标，可同时赚债券，详见 [[missions]]
 - 战争类社区目标（CG）在 CZ 交战斗债券，必须在 CG 站点兑现，见 [[new-player-guide]]
 
@@ -179,5 +179,5 @@ AX 相关单位详见 [[anti-xeno]]。
 
 ## 来源
 
-- Fandom ED Wiki：Conflict Zone (Signal Source)、Conflict Zone (On Foot)、AX Conflict Zone、Bonds（2026-11-11 抓取）
-- 冲突区术语沿用中文社区习惯叫法（冲突区/地面冲突区）；Frontline Solutions 游戏内中文作“前线解决方案”
+- Fandom ED Wiki：Conflict Zone (Signal Source)、Conflict Zone (On Foot)、反异形战区（AX Conflict Zone）、Bonds（2026-11-11 抓取）
+- 冲突区术语沿用中文社区习惯叫法（冲突区/地面冲突区）；前线解决方案 游戏内中文作“前线解决方案”

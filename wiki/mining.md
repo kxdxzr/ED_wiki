@@ -11,7 +11,7 @@ date: 2026-11-20
 采矿是精英：危险中获取矿物和金属的核心活动，同时也是BGS贸易桶的重要组成部分。当前版本有两条并行的采矿线：
 
 - **太空采矿**：飞船在行星环或小行星带作业，分 **激光**（表面矿床）、**次表层导弹**、**核心爆破** 三种取矿方式。
-- **地表热点采矿**：4.4.1.0（2026-09-02）随 **Rhino SRV** 加入，用轨道 DSS 找地表矿点，部署 **Mining Rig** 自动抽取，再用 Rhino 的货舱与精炼厂回收。
+- **地表热点采矿**：4.4.1.0（2026-09-02）随 **Rhino SRV** 加入，用轨道 DSS 找地表矿点，部署 **Mining Rig** 自动抽取，再用 Rhino 的货舱与精炼厂（Refinery）回收。
 
 采矿是一种稳定的信用币来源，也用于获取工程改造材料（原始类）。BGS 中采矿活动属于贸易桶，可在当地产生影响力效应。参见 [[bgs-manipulation]]。
 
@@ -21,7 +21,7 @@ date: 2026-11-20
 
 | 矿床 | 位置 | 对应工具 | 要点 |
 |------|------|----------|------|
-| **表面矿床 (Surface Deposit)** | 小行星表面 | Mining Laser / Mining Volley Repeater | 最基础、最稳定的取矿方式；碎片用货舱勺或收集无人机回收 |
+| **表面矿床 (Surface Deposit)** | 小行星表面 | Mining Laser / Mining Volley Repeater | 最基础、最稳定的取矿方式；碎片用货舱勺或收集无人机（Collector Limpet）回收 |
 | **次表层矿床 (Sub-surface Deposit)** | 小行星浅层 | Sub-surface Displacement Missile | 导弹钻入后按住扳机，在界面提示的最佳时机释放；C1 弹药少，优先 C2 |
 | **深层核心 (Deep Core)** | 小行星核心 | Seismic Charge Launcher + Abrasion Blaster | 向裂缝装药并调到最佳当量后引爆；裂开后用磨料爆破器打掉表面矿床 |
 | **地表热点 (Surface Deposit)** | 可着陆行星表面 | Rhino + Mining Rig | 轨道 DSS 发现紫色信号；部署钻机自动抽取，Rhino 回收并精炼 |
@@ -29,10 +29,10 @@ date: 2026-11-20
 辅助装备：
 
 - **Detailed Surface Scanner (DSS)**：向行星环发射探针可显示热点；对可着陆行星扫描可发现地表采矿信号。
-- **Pulse Wave Analyser**：在环带中脉冲扫描，高亮有可采矿床（尤其核心）的小行星。
+- **脉冲波分析仪（Pulse Wave Analyser）**：在环带中脉冲扫描，高亮有可采矿床（尤其核心）的小行星。
 - **Prospector Limpet**：查看小行星成分与矿床位置；勘探过的岩石产量提升（社区实测：E 1.5× / D 2× / C 2.5× / B 3× / A 3.5×，Frontier 未公布）。
-- **Collector Limpet**：自动收集碎片，是吨/小时的关键。
-- **Refinery**：把碎片精炼成商品；高级精炼厂最多 10 个料仓，可同时处理多种矿。
+- **收集无人机**：自动收集碎片，是吨/小时的关键。
+- **精炼厂**：把碎片精炼成商品；高级精炼厂最多 10 个料仓，可同时处理多种矿。
 - **Cargo Scoop / Cargo Rack**：收集碎片与装载成品。
 
 ## 采矿方式
@@ -158,7 +158,7 @@ date: 2026-11-20
 | Thortveitite | Minerals | 129,763 | — | — | ✔ | — | — | 203,892 / 1,038,104 |
 | Uraninite | Minerals | 2,957 | — | — | ✔ | — | — | 3,006 / 17,166 |
 
-> 地表表来自 Frontier 论坛 `Rhino Surface Hotspot list`（Connor11223，2026-09-04），经 Fandom `Miner` 转载；**表内均价/最高是社区统计的成交价，不是银河均价**，会随经济类型、需求与 BGS 状态大幅波动。最高价常见于需求叠加（Investment / Civil Liberty / Pirate Attack 等）或偏远高价站。
+> 地表表来自 Frontier 论坛 `Rhino Surface Hotspot list`（Connor11223，2026-09-04），经 Fandom `Miner` 转载；**表内均价/最高是社区统计的成交价，不是银河均价**，会随经济类型、需求与 BGS 状态大幅波动。最高价常见于需求叠加（Investment / 安居乐业（Civil Liberty） / 海盗袭击（Pirate Attack） 等）或偏远高价站。
 
 ## 价格与收益观察
 
@@ -169,7 +169,7 @@ date: 2026-11-20
 
 ## 采矿船推荐
 
-> 当前版本的默认答案是 **Type-11 Prospector**。它是唯一为采矿专门设计的飞船，专属武器与无人机控制器通常让它的吨/小时效率高于通用船。需要大型船时选 **Anaconda Mk II**——它是唯一能装 Mining Volley Repeater 的大型船，750 t 货舱 + C8 配电 + SCO 优化；Cutter / Panther Clipper Mk II 仅在特定货量需求下考虑。
+> 当前版本的默认答案是 **Type-11 Prospector**。它是唯一为采矿专门设计的飞船，专属武器与无人机控制器通常让它的吨/小时效率高于通用船。需要大型船时选 **Anaconda Mk II**——它是唯一能装 采矿连发器（Mining Volley Repeater） 的大型船，750 t 货舱 + C8 配电 + SCO 优化；Cutter / Panther Clipper Mk II 仅在特定货量需求下考虑。
 
 ### Type-11 Prospector（首选）
 
@@ -184,9 +184,9 @@ date: 2026-11-20
 
 **专属优势**：
 
-- **Mining Volley Repeater**（C3 大型采矿硬点；Anaconda Mk II 也可装）：发射激光弹丸，提高碎片数量与高密度碎片概率；单靠它就能高效采完一颗小行星，不需要再堆普通采矿激光。
-- **Mk II Mining Multi-Limpet Controller（5A）**：14 架无人机，采集/勘探二合一，一台顶多台普通控制器，省下槽位给货架。**这是 T11 相比 Anaconda Mk II 的核心优势**：Ana2 装不了 T11 专属的 5A Mk II 控制器（EDSY `reserved` 仅 T11），只能用普通控制器拼收集量——C3 Mining 多用途 4 架、7C/A Universal 8 架，或 Class 5/7 专用收集控制器 3/4 架。即使 Ana2 能装 2 门 Mining Volley Repeater，收集效率也难以匹配双 Repeater 的碎片产出（用户口径，实际取决于具体配装）。
-- **MGPC 载体**：C7 配电在中型船里相对宽裕，因此 T11 也是 **MGPC（Modified Guardian Plasma Charger，预改造守护者等离子充能器）** 不错的载体——该武器伤害极高，对配电余量要求较高；AX 用法见 [[anti-xeno]]。
+- **采矿连发器**（C3 大型采矿硬点；Anaconda Mk II 也可装）：发射激光弹丸，提高碎片数量与高密度碎片概率；单靠它就能高效采完一颗小行星，不需要再堆普通采矿激光。
+- **Mk II 采矿多用途无人机控制器（Mk II Mining Multi-Limpet Controller，5A）**：14 架无人机，采集/勘探二合一，一台顶多台普通控制器，省下槽位给货架。**这是 T11 相比 Anaconda Mk II 的核心优势**：Ana2 装不了 T11 专属的 5A Mk II 控制器（EDSY `reserved` 仅 T11），只能用普通控制器拼收集量——C3 Mining 多用途 4 架、7C/A Universal 8 架，或 Class 5/7 专用收集控制器 3/4 架。即使 Ana2 能装 2 门 采矿连发器，收集效率也难以匹配双 Repeater 的碎片产出（用户口径，实际取决于具体配装）。
+- **MGPC 载体**：C7 配电在中型船里相对宽裕，因此 T11 也是 **MGPC（Modified 守护者等离子充能器（Guardian Plasma Charger），预改造守护者等离子充能器）** 不错的载体——该武器伤害极高，对配电余量要求较高；AX 用法见 [[anti-xeno]]。
 - 12 个可选内部 + C7 配电 + 中型停机坪：容量、持续输出与出售点选择三者兼顾，且不换装即可切换激光/核心/次表层采矿。
 - 机动性足以钻进核心爆破后的碎块堆，不像传统大型矿船那样笨重。
 
@@ -206,8 +206,8 @@ date: 2026-11-20
 | 最大货舱 | **750 t**（默认 208 t） |
 | 其他 | SCO 优化、8 个功能挂载、4 人船员、可载舰载机 |
 
-- 与 T11 同样能装 **Mining Volley Repeater**，但货舱约为 T11 的 2.6 倍，适合长时间单点开采、减少回站。
-- 没有 T11 专属的 5A Mk II 采矿多用途无人机控制器（14 架）；可用 C3 Mining 多用途（4 架）、7C/A Universal（8 架）或 Class 5/7 专用收集控制器（3/4 架）组合，但收集量仍受限，难以匹配 2 门 Mining Volley Repeater 的碎片产出（见上方 Type-11 Prospector 节）。
+- 与 T11 同样能装 **采矿连发器**，但货舱约为 T11 的 2.6 倍，适合长时间单点开采、减少回站。
+- 没有 T11 专属的 5A Mk II 采矿多用途无人机控制器（14 架）；可用 C3 Mining 多用途（4 架）、7C/A Universal（8 架）或 Class 5/7 专用收集控制器（3/4 架）组合，但收集量仍受限，难以匹配 2 门 采矿连发器 的碎片产出（见上方 Type-11 Prospector 节）。
 - 船体大、转向慢，在**海盗密集的 Haz RES**（主要以击杀海盗的战斗场景为主）不如中型船灵活；纯核心爆破仍优先 T11 / Python。
 
 ### 按需求选择
@@ -283,7 +283,7 @@ date: 2026-11-20
 **4. 装备细节**
 
 - **Prospector 必须 A 级**：等级越高，单块岩石出的碎片越多；**Multi Limpet Controller 不要当 Prospector 用**（C 级会显著减少碎片），只拿它当 collector 可以。
-- **T11 专属**：Mining Volley Repeater 自带额外碎片，不要再装普通采矿激光；瞄准避免打碎碎片或打到自己，也不建议带战斗机/武器。
+- **T11 专属**：采矿连发器 自带额外碎片，不要再装普通采矿激光；瞄准避免打碎碎片或打到自己，也不建议带战斗机/武器。
 - 把搜集的碎片加入 Ignore 列表，避免精炼槽被不想要的矿堵住。
 
 **5. 卖点与航行**

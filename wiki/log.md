@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] translate-batch-10 | 第十批：采矿/战区/势力/武器页
+
+**操作类型**: 术语翻译（继续本地提交不推送）
+
+**修改文件**:
+- `wiki/mining.md` — 采矿连发器、Mk II 采矿多用途无人机控制器、守护者等离子充能器、脉冲波分析仪、震波装药发射器、磨料爆破器、收集无人机、采矿激光、精炼厂、海盗袭击、安居乐业、投资
+- `wiki/conflict-zones.md` — 内战（Civil War）、前线解决方案、战斗债券、反异形战区、电弧切割器、导弹挂架、要塞航母、屠杀（Massacre）
+- `wiki/powerplay.md` — 势力联系人（Power Contact）、要塞航母（Stronghold Carrier）×4
+- `wiki/modules-weapons.md` — 机制散文中的武器名中文化（碎片炮、等离子加速器、导弹挂架、鱼雷发射器、水雷发射器、采矿激光、守护者碎片炮、AX 多管炮、冲击炮、科技经纪商等）；10 个章节标题统一为「中文（English，代号）」
+
+**备注**: 表格内英文原名保留；修正了重复标注（如"内战（Civil War）（内战）"）。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] translate-batch-9 | 第九批：探索与核心模块术语
 
 **操作类型**: 术语翻译（继续本地提交不推送）
