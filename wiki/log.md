@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] rename-interceptor | 拦截者 → 拦截机
+
+**操作类型**: 译名修正（用户："拦截者->拦截机"）
+
+**修改文件**: `wiki/anti-xeno.md`（13）、`wiki/abbreviations.md`（2）、`wiki/commodities.md`（5，商品描述中的 Thargoid Interceptor-class）、`wiki/index.md`（1，Thargoid 专名汉化列表）、`raw/glossary-zh-en.md`（1）
+
+**备注**: `wiki/supercruise-hyperspace.md` 的"拦截者"指执行拦截的飞船（执法舰/赏金猎人/海盗），不是 Thargoid Interceptor 舰种，故保留；`log.md` 历史记录不改写。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] rename-final-terms | 冷环 / 强化AX多管炮 / 救援巨舰
 
 **操作类型**: 译名修正（用户："低温轨道是冷环"、"Enhanced AX 多管炮译作强化AX多管炮吧"、"救援巨型飞船=救援巨舰"）
