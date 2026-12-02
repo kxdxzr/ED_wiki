@@ -28,7 +28,7 @@ type: entity
 
 ## 超巡航 (Supercruise)
 
-星系内的超光速航行方式。进入/退出需在无质量锁定(mass lock)状态下进行。
+星系内的超光速航行方式。进入/退出需在无质量锁定（Mass Lock）(mass lock)状态下进行。
 
 ### 关键数字
 
@@ -105,7 +105,7 @@ type: entity
 
 ### 燃料耗尽
 
-燃料完全耗尽 → Power Plant 停机 → 飞船失去动力，只能依靠：
+燃料完全耗尽 → 发电厂（Power Plant） 停机 → 飞船失去动力，只能依靠：
 
 - **Fuel Transfer Limpet Controller**：其他玩家用无人机为你输油
 - **Fuel Rats**：玩家救援组织，https://fuelrats.com/
@@ -174,8 +174,8 @@ type: entity
 
 ### 正常热管理
 
-- 飞船正常运行时温度约25-35%（因船型、Power Plant 等级和模块负载而异）
-- **静默飞行(Silent Running)**: 关闭散热口，热信号降到最低→适合走私，但内部温度持续上升且**护盾立即关闭**
+- 飞船正常运行时温度约25-35%（因船型、发电厂 等级和模块负载而异）
+- **静默飞行（Silent Running）(Silent Running)**: 关闭散热口，热信号降到最低→适合走私，但内部温度持续上升且**护盾立即关闭**
 - **散热片(Heat Sink)**: 将飞船热量快速转移至一次性散热块并弹出——瞬间降温至接近零。每架发射器备弹3发，可在空间站补充或通过合成重装
 
 ### 船体温度（热量）机制
@@ -201,32 +201,32 @@ type: entity
 #### 逃生流程
 
 1. **对准远离恒星方向** —— 垂直于恒星表面。油门拉满
-2. **立即发射第一块散热片** —— 在温度被压下来的**瞬间**开始充能 FSD 至 Low Wake（超巡航）
+2. **立即发射第一块散热片** —— 在温度被压下来的**瞬间**开始充能 FSD 至 低跳（Low Wake）（超巡航）
 3. **恒星辐射会继续加热** —— 散热片只能暂时压住温度。必须在第一个散热片的冷却窗口内完成 FSD 充能
 4. **第一块不够就连续发射** —— 充能到一半温度突破危险线时发射第二块延缓。不要等温度到100%才射——提前发射
 5. **散热片耗尽时立即合成** —— `右面板 → Inventory → Synthesis → Heat Sink`。探索和长途船应提前储备合成材料
-6. **不要尝试 High Wake** —— 低Wake充能时间更短（5秒 vs 15秒），在禁区里每多一秒都可能致命
+6. **不要尝试 高跳（High Wake）** —— 低Wake充能时间更短（5秒 vs 15秒），在禁区里每多一秒都可能致命
 
 #### 无散热片 = 死亡
 
 - KGBFOAM 恒星中：如果非常接近禁区边缘，可以尝试以最小角度飞出禁区，但需要足够的热容量支撑整个过程。希望渺茫
-- 非 KGBFOAM 恒星中：没有油勺可采集燃料的恒星类型禁区=**立即死亡**——温度会持续突破 100%，模块开始损坏→Hull开始受损→船毁。唯一的例外是探索配置极高的散热船（低排放 Power Plant + 散热片）
+- 非 KGBFOAM 恒星中：没有油勺可采集燃料的恒星类型禁区=**立即死亡**——温度会持续突破 100%，模块开始损坏→Hull开始受损→船毁。唯一的例外是探索配置极高的散热船（低排放 发电厂 + 散热片）
 
 > 💡 **预防胜于逃生**：超巡航中保持油门在蓝色区域（75%）。当"IMPACT"警告闪烁时立即减速至零并转向远离恒星。如果不确定能否安全离开恒星的引力，先停下来仔细规划角度再前进。
 
 ### 天篷破裂与氧气耗尽
 
-- 天篷破裂后，**紧急氧气倒计时开始**——时间取决于 Life Support 模块的评级（D级=7分30秒，A级=25分钟）
-- 立即通过 `右面板 → Inventory → Synthesis → Life Support` 合成补充氧气——一次 Premium 合成可完全重置倒计时
+- 天篷破裂后，**紧急氧气倒计时开始**——时间取决于 生命维持系统（Life Support） 模块的评级（D级=7分30秒，A级=25分钟）
+- 立即通过 `右面板 → Inventory → Synthesis → 生命维持系统` 合成补充氧气——一次 Premium 合成可完全重置倒计时
 - 始终在深空探索前储备合成材料（**Iron + Nickel** 为 Basic 级）
 - 氧气耗尽=立即死亡。不可逆
 
 ### 热信号与走私/战斗应用
 
 - **高热量 = 更容易被发现**（旧版本此处理解反了）：热信号越高，其他船的传感器能在越远距离发现你，热追踪武器也更容易锁定；压低热信号才是隐蔽手段。
-- **静默飞行（Silent Running）**：关闭散热口 → 热信号骤降、更难被扫描与锁定；但**护盾立即关闭且不再回充**，内部温度持续上升，须配合散热片并适时关闭。来源：[Fandom Silent Running](https://elite-dangerous.fandom.com/wiki/Silent_Running)。
+- **静默飞行（Silent Running）**：关闭散热口 → 热信号骤降、更难被扫描与锁定；但**护盾立即关闭且不再回充**，内部温度持续上升，须配合散热片并适时关闭。来源：[Fandom 静默飞行](https://elite-dangerous.fandom.com/wiki/Silent_Running)。
 - **低温 / 冷船思路**：用低排放发电厂（Low Emissions G5：热效率 **−65%**、质量 +20%、发电容量 −15%，见 [[engineering-blueprints#Low Emissions（低排放）]]）、少用高热武器（光束/PA）、关停无用模块来压低产热；代价通常是火力与发电余量下降。低热信号在走私（避开扫描）、AX（热信号 <20% 降低追踪）、PvP（隐蔽接近）都有价值；**Emissive Munitions（发光弹药）**可反制冷船——命中后大幅提高目标信号特征。
-- 走私时结合 **Heat Sink + Silent Running** 可大幅降低被扫描概率，但**不是完全从雷达消失**——距离过近或热量回升仍会被发现。
+- 走私时结合 **Heat Sink + 静默飞行** 可大幅降低被扫描概率，但**不是完全从雷达消失**——距离过近或热量回升仍会被发现。
 - 反复 Boost 会显著增加热量——需要散热片管理。
 - Thargoid 遭遇中保持热信号 **<20%** 可显著降低被追踪概率（冷环（Cold Orbit），见 [[anti-xeno]]）。
 
@@ -302,17 +302,17 @@ type: entity
 ### A 级优先级（按重要性排列）
 
 1. **FSD (Frame Shift Drive)** — 总是先 A 级。跳跃距离是最大的生活质量因素
-2. **Power Plant** — 为后续 A 级模块供电
+2. **发电厂** — 为后续 A 级模块供电
 3. **Thrusters** — 速度和机动性的核心
 4. **Power Distributor** — 助推频率、武器射击、护盾充能
 5. **其余模块** — 按配置需求
 
-> **D 级模块的最佳用途**: Life Support 和 Sensors 在大多数配置中保持 D 级（省重）。**绝不能降级 FSD**——将较小的 FSD 装入更大的槽位会彻底摧毁跳跃距离。
+> **D 级模块的最佳用途**: 生命维持系统 和 Sensors 在大多数配置中保持 D 级（省重）。**绝不能降级 FSD**——将较小的 FSD 装入更大的槽位会彻底摧毁跳跃距离。
 
 ### 标准配置公式
 
-- 探索船：全 D + FSD A + Power Plant A（最小尺寸）
-- 战斗船：全 A + Life Support/Sensors D
+- 探索船：全 D + FSD A + 发电厂 A（最小尺寸）
+- 战斗船：全 A + 生命维持系统/Sensors D
 - 运输船：FSD A + Thrusters A + Distributor A + 其余 D
 
 ## 武器瞄准方式 (Fixed / Gimballed / Turret)
@@ -426,7 +426,7 @@ type: entity
 
 ### 子系统锁定
 
-锁定目标后，按 `Y`/`U` 循环子系统——**Power Plant**（动力装置）是最常被锁定的 PvE/PvP 击杀加速目标。Gimballed 武器会自动瞄准被选中的子系统。专门把 Power Plant 作为首要目标、打爆模块以摧毁敌船的打法，社区称为“园艺”（planting）。
+锁定目标后，按 `Y`/`U` 循环子系统——**发电厂**（动力装置）是最常被锁定的 PvE/PvP 击杀加速目标。Gimballed 武器会自动瞄准被选中的子系统。专门把 发电厂 作为首要目标、打爆模块以摧毁敌船的打法，社区称为“园艺”（planting）。
 
 ## 拾取与丢弃
 
@@ -514,13 +514,13 @@ type: entity
 
 ### Ship-Launched Fighter（SLF，舰载战斗机）
 
-- **机库**：需要 **Vessel Hangar**（旧称 Fighter Hangar，C5–C7，仅部分船能装），同时可装 SLF 与 SLV（Nomad）。详细规格见 [[modules-optional]]。
+- **机库**：需要 **舰载机库（Vessel Hangar）**（旧称 Fighter Hangar，C5–C7，仅部分船能装），同时可装 SLF 与 SLV（Nomad）。详细规格见 [[modules-optional]]。
 
 | 机库               | 机库位 | 总补充次数     | 备注               |
 | ---------------- | ---:| ---------:| ---------------- |
-| C5 Vessel Hangar | 1   | 6         | 最便宜；Keelback 即可用 |
-| C6 Vessel Hangar | 2   | 16（每库 8）  | 一库炸了可立刻放另一库      |
-| C7 Vessel Hangar | 2   | 30（每库 15） | 续航最长             |
+| C5 舰载机库 | 1   | 6         | 最便宜；Keelback 即可用 |
+| C6 舰载机库 | 2   | 16（每库 8）  | 一库炸了可立刻放另一库      |
+| C7 舰载机库 | 2   | 30（每库 15） | 续航最长             |
 
 - **补充**：战斗机被击毁后，机库用 **80 秒** 3D 打印一架；C6/C7 有 2 个机库位，可轮流部署。回站 **Restock** 按 **1,030 Cr/架** 补满次数（不是 Outfitting）。
 - **部署限制**：
@@ -540,7 +540,7 @@ type: entity
 | XG8 Javelin | Ram Tah / Guardian | Shard Cannon |
 | XG9 Lance   | Ram Tah / Guardian | Gauss Cannon |
 
-> Guardian 战斗机在 Technology Broker 用 Vessel 蓝图碎片等解锁，**装在普通 Vessel Hangar 即可**，不需要专门机库。解锁材料见 [[guardian-technology]]。
+> Guardian 战斗机在 Technology Broker 用 Vessel 蓝图碎片等解锁，**装在普通 舰载机库 即可**，不需要专门机库。解锁材料见 [[guardian-technology]]。
 
 - **指令**：默认小键盘 `0`–`6`，可在 Options → Ship Controls → Fighter Orders 改键。
 
@@ -557,7 +557,7 @@ type: entity
 
 ### Nomad（SLV，舰载小艇）
 
-2026-06-30 随 Operations 推出、2026-11-05 起可用信用币购买的首艘 **SLV**，存在 **Vessel Bay / Vessel Hangar** 中。与战斗型 SLF 不同：它可着陆、有内部空间、带 Mk II Biological Scanner 用于地表生物采样；单座、仅船主可驾驶、无 FSD。**完整规格、可部署母船列表、机制与来源见 [[ships#Nomad（舰载探索小艇 / SLV）]]**；采样用法见 [[exobiology]]。
+2026-06-30 随 Operations 推出、2026-11-05 起可用信用币购买的首艘 **SLV**，存在 **Vessel Bay / 舰载机库** 中。与战斗型 SLF 不同：它可着陆、有内部空间、带 Mk II Biological Scanner 用于地表生物采样；单座、仅船主可驾驶、无 FSD。**完整规格、可部署母船列表、机制与来源见 [[ships#Nomad（舰载探索小艇 / SLV）]]**；采样用法见 [[exobiology]]。
 
 ### 实战建议
 
@@ -603,7 +603,7 @@ type: entity
 | FA Toggle                            | `Z`              | FA-OFF 漂移/规避                                                                |
 | Chaff / Heat Sink / Shield Cell Bank | 各自独立顺手键          | Chaff 干扰**万向/炮塔武器锁定**（对导弹无效）；Heat Sink 降温，且在导弹**发射前**投放可打断热锁定（发射后无效）；SCB 回盾 |
 | ECM                                  | 可选               | 玩家 PvP 中很少用；AX 对抗 Scythe 的 FSD 重启导弹时才常见（见 [[anti-xeno]]）                    |
-| Silent Running                       | 单独键              | 降低热信号，但注意热量管理（约架中常被禁用，见 [[pvp]]）                                            |
+| 静默飞行                       | 单独键              | 降低热信号，但注意热量管理（约架中常被禁用，见 [[pvp]]）                                            |
 
 > 完整逃生流程见 [[pvp]] 的“PvP 逃生基础”节；约架规则也见 [[pvp]]。
 
@@ -625,7 +625,7 @@ type: entity
 | **Small Calibre Munitions** | 伤害 +30% (Multi-Cannon) | 持久战斗            |
 | **Explosives Munitions**    | 伤害 +30% (Missile/Mine) | —               |
 | **Plasma Munitions**        | 伤害 +30% (PA)           | —               |
-| **Life Support**            | 补充紧急氧气                 | **救命**——氧气耗尽前合成 |
+| **生命维持系统**            | 补充紧急氧气                 | **救命**——氧气耗尽前合成 |
 
 > ⚠️ FSD Injection 不能与中子星超充叠加。单次跳跃有效。游戏无法规划连续注入路线。
 
@@ -662,22 +662,22 @@ type: entity
 
 > SRV 燃料可合成。燃料耗尽=~4分钟氧气→SRV自毁→回到母舰（轨道上）。回到母舰自动修复所有 SRV 损伤。
 
-## Mass Lock 与 PvP 生存
+## 质量锁定 与 PvP 生存
 
-### Low Wake vs High Wake
+### 低跳 vs 高跳
 
-|                              | Low Wake (超巡航)  | High Wake (超空间跳跃)                 |
+|                              | 低跳 (超巡航)  | 高跳 (超空间跳跃)                 |
 | ---------------------------- | --------------- | --------------------------------- |
 | 充能时间（未干扰）                    | 5秒              | 15秒                               |
-| **受船舰 Mass Lock Factor 影响？** | **是**           | **否——High Wake 免疫任何舰船的Mass Lock** |
+| **受船舰 质量锁定系数（Mass Lock Factor） 影响？** | **是**           | **否——高跳 免疫任何舰船的质量锁定** |
 | 强制脱离(Interdiction)后          | 可能（如有较大 MLF 优势） | **永远有效**                          |
 
-### PvP 逃生：永远 High Wake
+### PvP 逃生：永远 高跳
 
 1. **Submit（接受拦截）** — 油门归零。冷却仅**5秒**（失败则45秒）
 2. **立刻 BOOST** — 全油门+Boost远离攻击者。4 PIPS SYS / 2 ENG
-3. **不要 Low Wake！** 除非你开 Cutter/T-10 (MLF 26) 而攻击者是 FDL (MLF 12)，否则 Mass Lock 会拉长充能至致死程度
-4. **High Wake 至任意其他星系** — 15秒充能，不受攻击者 MLF 影响
+3. **不要 低跳！** 除非你开 Cutter/T-10 (MLF 26) 而攻击者是 FDL (MLF 12)，否则 质量锁定 会拉长充能至致死程度
+4. **高跳 至任意其他星系** — 15秒充能，不受攻击者 MLF 影响
 5. 边充能边**Chaff + Heat Sink** + 不规则飞行
 
 ## 星系图与路线规划
@@ -701,7 +701,7 @@ type: entity
 3. **跟随箭头**寻找信号→放大→微调频率锁定→自动分析
 4. 全部识别完毕收到音频提示——卖出时获得全星系奖励
 
-**高价值天体频率**: Earth-like World > Water World > Ammonia World > HMC > Metal-Rich。可跳过冰天体（快速赚钱策略）。
+**高价值天体频率**: Earth-like World > 水世界（Water World） > Ammonia World > HMC > Metal-Rich。可跳过冰天体（快速赚钱策略）。
 
 ### DSS 探针测绘
 
@@ -734,10 +734,10 @@ Thargoid Interceptor 在超空间跳跃中强行将你的飞船拉出。拉出�
 1. **立即 Boost** 远离Thargoids。释放散热片，保持温度<20%
 2. **FA OFF**——如果被停机脉冲命中，FA OFF 状态下你会继续漂移远离
 3. **按住 ECM** 检测到导弹/无人机时
-4. **High Wake 至另一个星系**——不受 Mass Lock。不要 Low Wake
+4. **高跳至另一个星系**——不受质量锁定。不要低跳
 5. 如需携带Thargoid物品——**立即丢弃**，否则Interceptor转为敌对
 
-> 不战斗也能生存。核心=速度+2 ECM+2 Heatsink+FA OFF 漂移+High Wake。完整反异形战斗指南参见 [[anti-xeno]]。
+> 不战斗也能生存。核心=速度+2 ECM+2 Heatsink+FA OFF 漂移+高跳。完整反异形战斗指南参见 [[anti-xeno]]。
 
 - [[ships]] — 飞船型号与配置推荐
 - [[galaxy-map]] — 星系图标签页、书签与路线规划
