@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] rename-final-terms | 冷环 / 强化AX多管炮 / 救援巨舰
+
+**操作类型**: 译名修正（用户："低温轨道是冷环"、"Enhanced AX 多管炮译作强化AX多管炮吧"、"救援巨型飞船=救援巨舰"）
+
+**修改文件**:
+- `wiki/anti-xeno.md` — 冷环绕 ×11 → 冷环（含首次标注）；增强型 AX 多管炮 / Enhanced AX 多管炮 ×3 → 强化AX多管炮；救援巨型飞船 ×4 → 救援巨舰
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md` — Cold Orbiting 词条中文改为冷环；Enhanced AX Multi-Cannon 词条由「改良版AX多管炮」改为强化AX多管炮；Rescue Megaship 词条由「救援巨型飞船」改为救援巨舰（两处）
+- `wiki/index.md`、`wiki/ship-operations.md` — Cold Orbiting / Cold Orbit 散文中文化为冷环并首次标注英文
+
+**备注**: `modules-weapons.md` 数据表内的 `Enhanced AX Multi-Cannon` 为游戏原名，保留英文。本条之前的日志为历史记录，不改写。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] translate-batch-5 | 第五批：外星站点与反异形页
 
 **操作类型**: 术语翻译（沿用"首次标注中英、后续中文"；专名与数据表英文保留）

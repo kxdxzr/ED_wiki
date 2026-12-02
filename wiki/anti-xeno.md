@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称“八角”）的专属高难度玩法。需要专门的飞船配置、守护者武器、和对**冷环绕（Cold Orbiting，低温轨道）**等核心技术的掌握。
+Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称“八角”）的专属高难度玩法。需要专门的飞船配置、守护者武器、和对**冷环（Cold Orbiting，低温轨道）**等核心技术的掌握。
 
 > 关键社区资源: **Anti-Xeno Initiative (AXI)** — wiki.antixenoinitiative.com / Discord — 全银河 AX 飞行员的核心组织。
 
@@ -53,9 +53,9 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | 飞船 | 说明 |
 |------|------|
 | **Imperial Cutter** (有盾) | **唯一**可超越 Basilisks 以下的大型船。大型 AX 首选 |
-| **Federal Corvette** (无盾) | 最高装甲。速度慢——冷环绕 难度远高于中型 |
+| **Federal Corvette** (无盾) | 最高装甲。速度慢——冷环 难度远高于中型 |
 
-> ⚠️ **新手绝对不要用大型船**——太慢、太笨重、冷环绕 几乎不可能学会。
+> ⚠️ **新手绝对不要用大型船**——太慢、太笨重、冷环 几乎不可能学会。
 
 ---
 
@@ -69,7 +69,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | **Module Reinforcement ×2-3** | 保护内部模块。最大 MRP 放在**非军用槽** | — |
 | **停机力场中和器（Shutdown Field Neutraliser，SFN）** | 对抗拦截者 EMP 停机脉冲。倒数第二个心被摧毁后触发 | Ammo Capacity |
 | **腐蚀吸收器（Caustic Sink）×2** | Maelstrom/Titan 战中吸收腐蚀伤害。AXCZ 非必需但强烈推荐 | Ammo Capacity |
-| **Heatsink ×2-3** | 冷环绕 必需——保持 <20% 热信号 | Ammo Capacity (Sirius预改造=额外+2发) |
+| **Heatsink ×2-3** | 冷环 必需——保持 <20% 热信号 | Ammo Capacity (Sirius预改造=额外+2发) |
 | **Enhanced Xeno Scanner (2km)** | 扫描后允许子目标锁定心跳。Gimballed AXMC 必需 | — |
 
 ### 武器推荐
@@ -79,8 +79,8 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | **守护者高斯炮（Guardian Gauss Cannon）**(Size 2固定) | ⭐⭐⭐ Meta | 最高穿甲——全变体高效心跳狙击。高发热需持续散热片 |
 | **Modified Guardian Shard Cannon** | ⭐⭐⭐ 极好 | 预改造(需Mbooni许可)。低配电消耗——可同时装6门。Cyclops杀手 |
 | **Modified Guardian Plasma Charger** | ⭐⭐ 很好 | 预改造。巨大伤害。心跳狙击难度更高 |
-| **增强型 AX 多管炮（Enhanced AX Multi-Cannon，Gimballed）** | ⭐⭐ 入门 | 从**救援巨型飞船（Rescue Megaship）**用 Cr 购买。无需守护者解锁。Cyclops+侦察者足够 |
-| **Azimuth Enhanced AX 多管炮** | ⭐⭐ 进阶 | 预改造升级版。Basilisk+ 心跳狙击可用 |
+| **强化AX多管炮（Enhanced AX Multi-Cannon，Gimballed）** | ⭐⭐ 入门 | 从**救援巨舰（Rescue Megaship）**用 Cr 购买。无需守护者解锁。Cyclops+侦察者足够 |
+| **Azimuth 强化AX多管炮** | ⭐⭐ 进阶 | 预改造升级版。Basilisk+ 心跳狙击可用 |
 | **Remote Release Flak Launcher** | ⭐⭐⭐ 必备 | **唯一有效**对抗 Thargon Swarm 的武器 |
 | **热排放光束激光（Thermal Vent Beam Laser）** | ⭐⭐ 推荐 | Long Range + Thermal Vent。管理热量 + 削弱 拦截者 护盾 |
 
@@ -96,9 +96,9 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 ---
 
-## 冷环绕（Cold Orbiting）— 核心生存技术
+## 冷环（Cold Orbiting）— 核心生存技术
 
-**冷环绕** 是 AX 战斗的基本功：保持 <20% 热信号 + FA-OFF 侧向绕飞，使拦截者的主炮无法有效追踪。
+**冷环** 是 AX 战斗的基本功：保持 <20% 热信号 + FA-OFF 侧向绕飞，使拦截者的主炮无法有效追踪。
 
 ### 操作
 
@@ -111,7 +111,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 ### 原理
 
-<20% 热信号时，Thargoid 主炮 **无法有效追踪**——它射击的是你*刚才*的位置，而非当前位置。没有 冷环绕，solo Cyclops 以上几乎不可能。
+<20% 热信号时，Thargoid 主炮 **无法有效追踪**——它射击的是你*刚才*的位置，而非当前位置。没有 冷环，solo Cyclops 以上几乎不可能。
 
 ---
 
@@ -119,7 +119,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 ### Phase 1 — 开场
 1. 进入**非人类信号源（Non-Human Signal Source，NHSS）**
-2. 拦截者靠近至 ~1.5km → 发射 Heatsink → 开始冷环绕
+2. 拦截者靠近至 ~1.5km → 发射 Heatsink → 开始冷环
 3. Gauss 开火直至**第一枚心跳 exert**（花瓣发光变红/Hydra冒烟）→ 射击发光花瓣 = 心跳
 4. 心跳摧毁阈值: Cyclops 3发 Gauss / Basilisk 4发 / Medusa 5发 / Hydra 12.5发
 
@@ -136,7 +136,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 4. **~7分钟总时限**——超时 = 拦截者 **暴怒(Enrage)** → 虫群秒变神风导弹 → 几乎必死
 
 ### Phase 4 — 后续心跳
-护盾衰减后→重新接近→重建 冷环绕→重复 exert→摧毁循环
+护盾衰减后→重新接近→重建 冷环→重复 exert→摧毁循环
 
 ### Phase 5 — 击杀
 最后一枚心跳被摧毁后→ Gauss 直接射击船体→ 拦截者 在**腐蚀性云**中爆炸（Odyssey 中尤其致命）。**Boost 远离！**
@@ -177,7 +177,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 | 装备 | 说明 |
 |------|------|
-| **八角脉冲中和器** | 对抗 Titan 巨型脉冲波（非 SFN——Titan 脉冲与拦截者脉冲不同）。救援巨型飞船 Cr 购买 |
+| **八角脉冲中和器** | 对抗 Titan 巨型脉冲波（非 SFN——Titan 脉冲与拦截者脉冲不同）。救援巨舰 Cr 购买 |
 | **腐蚀吸收器 ×2** | Maelstrom 云持续腐蚀伤害。Ammo Capacity 工程=7发/个 |
 | **Guardian Nanite Torpedo Pylon** | **仅**用于轰炸排气口——对任何其他目标无效 |
 | **Enhanced AX 导弹挂架** | Titan 核心的主要伤害来源 |
@@ -192,7 +192,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 | 场景 | PIPS (SYS-ENG-WEP) |
 |------|---------------------|
-| 进攻 / 冷环绕 | 0-2-4 或 3-0-3 |
+| 进攻 / 冷环 | 0-2-4 或 3-0-3 |
 | 逃脱闪电 | 2-4-0 |
 | 恢复护盾 | 4-2-0 |
 | 停机脉冲来袭 | 4-0-2 (按住 SFN!) |
@@ -203,8 +203,8 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 ## 新手入门路径
 
 1. **从 Chieftain 或 Krait Mk II 开始**——无盾、重甲
-2. **先用增强型 AX 多管炮**（救援巨型飞船 Cr 购买、无需守护者解锁）入门
-3. **在地面站练 Cyclops**——无虫群，专心练 冷环绕 和心跳循环
+2. **先用强化AX多管炮**（救援巨舰 Cr 购买、无需守护者解锁）入门
+3. **在地面站练 Cyclops**——无虫群，专心练 冷环 和心跳循环
 4. **解锁 守护者高斯炮**——仍然是全变体最高效武器
 5. **工程改造不是可选的**——Dirty Drag Drives / Armored 发电厂 / Heavy Duty Hull 是最低要求
 6. **加入 AXI Discord**——组队作战让你快10倍上手
@@ -228,4 +228,4 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 - AXI Wiki — https://wiki.antixenoinitiative.com
 - AXI Discord — 全银河 AX 社区
-- 救援巨型飞船 — 所有 AX 模块现可用 Cr 购买
+- 救援巨舰 — 所有 AX 模块现可用 Cr 购买

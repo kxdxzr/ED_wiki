@@ -73,7 +73,7 @@ date: 2026-11-22
 | [[rare-commodities]] | 稀有商品目录——143 种稀有商品，含中文译名、已知销售点、GAP 与英文背景描述；附 Soontill Relics 刷功勋货源说明 |
 | [[materials]] | 飞船材料目录——146 种工程材料，按 Raw/Manufactured/Encoded 分组，含等级分布与 G1–G5 存储上限、工程/合成/SRV 用途、来源与描述；Guardian/Thargoid 材料专节与 3312 年 Titan/Maelstrom 绝版说明；与 Odyssey 步战材料明确区分 |
 | [[odyssey-materials]] | Odyssey 材料（步战/腿子材料）全表——200 种可存储材料（33 Assets + 44 Goods + 123 Data）+ 6 消耗品；套装/武器 G1→G5 升级数量与信用点、14 种套装 + 11 种武器改装的材料/信用点/可安装工程师、酒保 barter 值、来源容器/数据端口、按经济类型找数据、Impact Site 三档、消耗品价格、Bubble 9 + Colonia 4 工程师解锁与推荐、获取路线与刷取优先级 |
-| [[anti-xeno]] | 反异形战斗 (AX)——Thargoid Interceptor 全变体、Cold Orbiting 技术、Titan 轰炸、飞船配置、武器与装备完整指南 |
+| [[anti-xeno]] | 反异形战斗 (AX)——Thargoid Interceptor 全变体、冷环（Cold Orbiting）技术、Titan 轰炸、飞船配置、武器与装备完整指南 |
 | [[fleet-carriers]] | 舰队航母 (Drake-Class)——购买/服务/燃料/运营/退役完整指南。16停机坪、500ly跳跃、25,000t货舱的移动空间站 |
 | [[fsd-technology]] | 超光速引擎技术——FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）、双模式（高跳/低跳）、跳跃距离加成、SCO过充、V1 预改造 SCO FSD（PESCO）的获取材料与 Titan Drive Component |
 | [[unlockables]] | 解锁装备总表——人类科技经纪商解锁装备（Sirius AX 导弹架、Azimuth 强化 AX 多管炮、Bobblehead、耐腐蚀货架、预改 DSS、Enzyme/Modified Mining/Engineered Seeker、Sirius 散热片、Meta Alloy HRP、PESCO FSD、Shock Cannon 等）及材料；守护者/Powerplay/军衔/CG/红币等其它解锁渠道索引 |
