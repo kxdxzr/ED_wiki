@@ -10,7 +10,7 @@ date: 2026-11-20
 
 本页是精英：危险中 **Thargoid 与守护者（Guardian）站点**的导航目录：有哪些站点类型、在什么位置、能拿到什么、当前是否还有危险。站点背后的生物分类见 [[alien-species]]；Guardian 科技与材料解锁见 [[guardian-technology]]；Thargoid 战斗见 [[anti-xeno]]；远古史与两次战争见 [[lore]]。
 
-> **时间口径（3312 年）**：第二次 Thargoid 战争已于 3310-12-18 随 Cocijo 在 Sol 被毁而结束；8 艘 Titan 全部被摧毁，45 处 Spire 全部停摆，原 Maelstrom 的腐蚀云已散去，只剩 Titan 残骸。3311-01-16，AXI 与 XSF 的联合行动清除了 HIP 22460 的最后一批 Thargoid，系统内的 Anti-Guardian Field 也随之消失。Guardian 遗迹则不受战争影响，Sentinel 仍在巡逻。
+> **时间口径（3312 年）**：第二次 Thargoid 战争已于 3310-12-18 随 Cocijo 在 Sol 被毁而结束；8 艘 Titan 全部被摧毁，45 处 Spire 全部停摆，原 Maelstrom 的腐蚀云已散去，只剩 Titan 残骸。3311-01-16，AXI 与 XSF 的联合行动清除了 HIP 22460 的最后一批 Thargoid，系统内的 Anti-Guardian Field 也随之消失。守护者遗迹则不受战争影响，防卫无人机（Sentinel）仍在巡逻。
 
 ## 站点速查
 
@@ -20,14 +20,14 @@ date: 2026-11-20
 | **Thargoid Barnacle** | Thargoid | 行星地表，Pleiades/Witch Head/California/Coalsack | 多数已枯竭 | Meta-Alloys、材料 | 无（部分有 Skimmer/海盗） |
 | **Thargoid Spire** | Thargoid | 薄氨大气行星，45 处 | **全部休眠** | Thargoid 生物样本、材料 | 无（战后） |
 | **Titan Graveyard** | Thargoid | 8 个前 Maelstrom 星系 | 腐蚀云已散 | 组织样本、G5 材料、Meta-Alloys | 无（战后） |
-| **Ancient Ruins** | Guardian | 行星地表，Synuefe/IC 2391 等 | 仍可探索 | 柱碑数据、6 类 Ancient 文物 | **无 Sentinel** |
-| **Small Guardian Structure** | Guardian | 行星地表，600–1,100 ly | 仍可探索 | Module / Weapon Blueprint Segment、Ram Tah 日志 | 最多 6 架 Sentinel |
-| **Large Guardian Structure** | Guardian | 行星地表，由 Beacon 指路 | 仍可探索 | Vessel Blueprint Segment | 最多 12 架 Sentinel |
-| **Guardian Beacon** | Guardian | 太空轨道 | 仍可激活 | Ancient Key + 大型结构坐标 | 无 |
+| **远古遗迹（Ancient Ruins）** | 守护者（Guardian） | 行星地表，Synuefe/IC 2391 等 | 仍可探索 | 柱碑数据、6 类远古文物 | **无防卫无人机** |
+| **小型守护者建筑（Small Guardian Structure）** | 守护者 | 行星地表，600–1,100 ly | 仍可探索 | 模块/武器蓝图片段、Ram Tah 日志 | 最多 6 架防卫无人机 |
+| **大型守护者建筑（Large Guardian Structure）** | 守护者 | 行星地表，由航标指路 | 仍可探索 | 舰载机蓝图片段 | 最多 12 架防卫无人机 |
+| **守护者航标（Guardian Beacon）** | 守护者 | 太空轨道 | 仍可激活 | 远古钥匙（Ancient Key）+ 大型结构坐标 | 无 |
 
 ## 如何找点
 
-- **导航面板**：Guardian Structure / Beacon 通常在 1,000 ls 内出现在导航面板；Thargoid Surface Site 在行星扫描后以 **“Unknown Structure Scan”** 标记出现。
+- **导航面板**：守护者建筑 / 航标通常在 1,000 ls 内出现在导航面板；Thargoid Surface Site 在行星扫描后以 **“Unknown Structure Scan”** 标记出现。
 - **DSS**：对可着陆行星使用详细表面扫描仪，可发现地表信号与采矿点；Thargoid/Guardian 遗迹也会以地表 POI 形式显示。
 - **坐标**：地表站点用纬度/经度定位。先沿目标经度飞，再调整纬度，或在轨道上用飞船朝向对齐后俯冲；大型站点从高空可见。
 - **数据库**：完整坐标表用 Canonn Research、EDSM、Spansh 或 Inara 查；本页只列代表性与常用站点。
@@ -132,17 +132,17 @@ HIP 22460 是 Pleiades 附近的无人星系，有 **两处 Thargoid Surface Sit
 
 ## Guardian 站点
 
-Guardian 站点分两大类：**Ancient Ruins**（古代遗迹/通信网络）与 **Guardian Structure**（守护者建筑，含数据终端与 Sentinel）。另有太空中的 **Guardian Beacon**，用于指向大型 Guardian Structure。
+守护者站点分两大类：**远古遗迹（Ancient Ruins）**（古代遗迹/通信网络）与 **守护者建筑（Guardian Structure）**（含数据终端与防卫无人机）。另有太空中的 **守护者航标（Guardian Beacon）**，用于指向大型守护者建筑。
 
-### Ancient Ruins（古代遗迹）
+### 远古遗迹（Ancient Ruins）
 
-Ancient Ruins 是 Guardian 的星际通信网络遗迹，3302-10-27 在 **Synuefe XR-H d11-102 1 B** 首次发现。按地形分 **Alpha / Beta / Gamma** 三种布局：Alpha 含前 1/3 数据，Beta 含中间 1/3，Gamma 含最后 1/3。
+远古遗迹是守护者的星际通信网络遗迹，3302-10-27 在 **Synuefe XR-H d11-102 1 B** 首次发现。按地形分 **Alpha / Beta / Gamma** 三种布局：Alpha 含前 1/3 数据，Beta 含中间 1/3，Gamma 含最后 1/3。
 
 - **Obelisk（柱碑）**：靠近时发光，扫描获得 Alpha–Epsilon 五种 Pattern 数据；同一柱碑扫描后失效，重新登录可刷新。
-- **Ram Tah 任务**：到 **Meene** 任意站自动接收 “Decoding the Ancient Ruins”，安装解密程序后可解读 101 条 Guardian 数据；每条 100 万 Cr，全部完成额外 1,000 万，总计 **1.11 亿 Cr**，限时 28 天。
+- **Ram Tah 任务**：到 **Meene** 任意站自动接收 “Decoding the Ancient Ruins”（解读远古遗迹），安装解密程序后可解读 101 条 Guardian 数据；每条 100 万 Cr，全部完成额外 1,000 万，总计 **1.11 亿 Cr**，限时 28 天。
 - **文物**：Cairn 中可拾取 6 类——Ancient Casket、Orb、Tablet、Totem、Urn、Guardian Relic；不同文物组合解码不同类别的数据（Biology/Urn、Culture/Totem、History/Casket、Language/Tablet、Technology/Orb）。
 - **Relic Tower**：靠近时从地下升起，顶部有 Guardian Relic；打掉三根支柱即可拾取。
-- **没有 Sentinel**：Ancient Ruins 只有柱碑、文物与地形，不需要战斗（可能有海盗/ Skimmer）。
+- **没有防卫无人机**：远古遗迹只有柱碑、文物与地形，不需要战斗（可能有海盗/ Skimmer）。
 
 | 系统 | 行星 | 备注 |
 |------|------|------|
@@ -152,12 +152,12 @@ Ancient Ruins 是 Guardian 的星际通信网络遗迹，3302-10-27 在 **Synuef
 | IC 2391 Sector ZE-A d101 | — | 同上 |
 | IC 2391 Sector GW-V b2-4 | — | 同上 |
 | Synuefe LY-I b42-2 | — | Melville 探险队发现的三个系统之一 |
-| Synuefe NL-N c23-4 | — | 同上；也有小型 Guardian Structure |
-| Synuefe TP-F b44-0 | — | 同上；也有小型 Guardian Structure |
+| Synuefe NL-N c23-4 | — | 同上；也有小型守护者建筑 |
+| Synuefe TP-F b44-0 | — | 同上；也有小型守护者建筑 |
 
-### Small Guardian Structure（小型守护者建筑）
+### 小型守护者建筑（Small Guardian Structure）
 
-小型结构有数种布局，最多 **6 架 Guardian Sentinel** 同时巡逻。**Ancient Data Terminal** 需要 **Ancient Relic** 激活，扫描核心获得：
+小型结构有数种布局，最多 **6 架守护者防卫无人机（Guardian Sentinel）** 同时巡逻。**远古数据终端（Ancient Data Terminal）** 需要 **远古遗物（Ancient Relic）** 激活，扫描核心获得：
 
 - **Guardian Module Blueprint Segment**（模块）
 - **Guardian Weapon Blueprint Segment**（武器）
@@ -199,17 +199,17 @@ Ancient Ruins 是 Guardian 的星际通信网络遗迹，3302-10-27 在 **Synuef
 
 > 小型结构的 terminal 只给 **Module 或 Weapon** 中的一种，取决于站点；不确定时先扫一次看获得哪种 Segment。武器解锁共需 18 个 Weapon Blueprint Fragment，模块共需 6 个 Module Blueprint Fragment。
 
-### Large Guardian Structure 与 Guardian Beacon
+### 大型守护者建筑（Large Guardian Structure）与守护者航标（Guardian Beacon）
 
-**Guardian Beacon** 是太空中的巨型轨道结构，休眠了数百万年但仍有电。激活流程：
+**守护者航标**是太空中的巨型轨道结构，休眠了数百万年但仍有电。激活流程：
 
 1. 攻击三个 **Guardian Energy Pylon** 的特定点位为其充能。
 2. 第一个 Pylon 充能后，必须在 **3 分钟**内点亮另外两个。
 3. 充能完成后数据核心暴露，用 **Data Link Scanner** 扫描。
-4. 获得一枚 **Ancient Key**，同时收到一座 **Large Guardian Structure** 的坐标。
+4. 获得一枚**远古钥匙**，同时收到一座**大型守护者建筑**的坐标。
 5. 可重复激活同一 Beacon 获取多枚 Key。
 
-**Large Guardian Structure** 最多 **12 架 Sentinel**，Ancient Data Terminal 需要 **Ancient Key**，扫描获得 **Guardian Vessel Blueprint Segment**（XG7 Trident / XG8 Javelin / XG9 Lance，共需 3 个）。
+**大型守护者建筑**最多 **12 架防卫无人机**，远古数据终端需要远古钥匙，扫描获得**守护者舰载机蓝图片段（Guardian Vessel Blueprint Segment）**（XG7 Trident / XG8 Javelin / XG9 Lance，共需 3 个）。
 
 | Beacon 系统 | 行星 | → Structure 系统 | 行星 | 备注 |
 |-------------|------|------------------|------|------|
@@ -224,14 +224,14 @@ Ancient Ruins 是 Guardian 的星际通信网络遗迹，3302-10-27 在 **Synuef
 | HIP 36823 | 1 | HIP 36781 | A 6 b | |
 | Synuefe IL-N c23-15 | A 2 | Synuefe IL-N c23-19 | B 2 | |
 
-> Fandom 的 Guardian Beacon 表共 30 组；上表取常用的 10 组。Beacon 与 Structure 都是持久对象，但同一玩家重复扫描同一 terminal 需要重新登录。
+> Fandom 的守护者航标表共 30 组；上表取常用的 10 组。航标与建筑都是持久对象，但同一玩家重复扫描同一数据终端需要重新登录。
 
-### Guardian Sentinel 战斗要点
+### 守护者防卫无人机（Guardian Sentinel）战斗要点
 
-- 小型结构最多 6 架、大型最多 12 架；Sentinel 无护盾，双联能量炮 + 垂直发射追踪导弹。
-- **Point Defence** 可拦截导弹；把飞船停在遗迹旁并开启 PD，能大幅降低 SRV 压力。
-- SRV 的 Plasma Repeater 可打 Sentinel；也可用舰载武器支援，但注意不要打到遗迹终端。
-- Sentinel 掉落 **Sentinel Weapon Parts、Wreckage Components**；附近可扫到 Power Cell、Technology Component 等。
+- 小型结构最多 6 架、大型最多 12 架；防卫无人机无护盾，双联能量炮 + 垂直发射追踪导弹。
+- **点防御炮塔（Point Defence）**可拦截导弹；把飞船停在遗迹旁并开启 PD，能大幅降低 SRV 压力。
+- SRV 的 Plasma Repeater 可打防卫无人机；也可用舰载武器支援，但注意不要打到遗迹终端。
+- 防卫无人机掉落 **Sentinel Weapon Parts、Wreckage Components**；附近可扫到 Power Cell、Technology Component 等。
 - 详细材料与解锁见 [[guardian-technology]]。
 
 ## 推荐路线
@@ -239,10 +239,10 @@ Ancient Ruins 是 Guardian 的星际通信网络遗迹，3302-10-27 在 **Synuef
 **Guardian 一条龙（约 100 ly 范围）**：
 
 1. **Synuefe KU-F b44-4 4** 激活 Beacon → 获得 Key 与 **Synuefe EU-Q c21-15 A 1** 坐标。
-2. 到 **Synuefe EU-Q c21-15 A 1** 扫 Vessel 蓝图（12 架 Sentinel，带 PD）。
+2. 到 **Synuefe EU-Q c21-15 A 1** 扫舰载机蓝图（12 架防卫无人机，带点防御炮塔）。
 3. 到 **Synuefe EU-Q c21-10 A 3** 刷 Weapon 蓝图。
 4. 到 **HD 63154 B 3 A** 刷 Module 蓝图。
-5. 需要 Ram Tah 数据时，去 **Synuefe XR-H d11-102 1 B** 或表中其他 Ancient Ruins。
+5. 需要 Ram Tah 数据时，去 **Synuefe XR-H d11-102 1 B** 或表中其他远古遗迹。
 
 **Thargoid 遗址环线**：
 
@@ -255,7 +255,7 @@ Ancient Ruins 是 Guardian 的星际通信网络遗迹，3302-10-27 在 **Synuef
 ## 相关页面
 
 - [[alien-species]] — Thargoid 阶层/舰船、Guardian Constructs、Spire/Barnacle/Surface Site 的生物分类
-- [[guardian-technology]] — Guardian 模块/武器/战斗机解锁、材料与 Tech Broker
+- [[guardian-technology]] — 守护者模块/武器/战斗机解锁、材料与科技经纪商（Tech Broker）
 - [[anti-xeno]] — Thargoid 变体、AX 武器、Titan 战法（历史）
 - [[lore]] — 守护者/Thargoid 远古史、两次 Thargoid 战争、HIP 22460
 - [[exploration]] — DSS、表面扫描与远程探索

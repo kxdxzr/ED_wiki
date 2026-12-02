@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] translate-batch-5 | 第五批：外星站点与反异形页
+
+**操作类型**: 术语翻译（沿用"首次标注中英、后续中文"；专名与数据表英文保留）
+
+**修改文件**:
+- `wiki/alien-sites.md`（28 处）— 远古遗迹（Ancient Ruins）、守护者建筑（Small/Large Guardian Structure）、守护者航标（Guardian Beacon）、守护者防卫无人机（Guardian Sentinel）、防卫无人机（Sentinel）、远古遗物/远古数据终端/远古钥匙、守护者舰载机蓝图片段、点防御炮塔（Point Defence）、科技经纪商（Tech Broker）；章节标题同步中文化（无外链锚点）
+- `wiki/anti-xeno.md`（14 组全局替换 + 14 处首次标注 + 6 处空格/措辞清理）— 冷环绕（Cold Orbiting）、救援巨型飞船（Rescue Megaship）、AX 多管炮、拦截者（Interceptor）、侦察者（Scout）、停机力场中和器（Shutdown Field Neutraliser）、八角脉冲中和器、非人类信号源（NHSS）、AX 导弹挂架、守护者高斯炮、热排放光束激光、发电厂（Power Plant）
+
+**备注**: 两页的章节标题均无外部锚点引用，故可中文化；Fandom 来源页名列表、飞船名与蓝图专名保留英文。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] dss-efficiency-expand | 扩充 DSS 效率扫描内容
 
 **操作类型**: 内容补全（用户："DSS的效率扫描相关内容过于简略"）
