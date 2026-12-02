@@ -63,7 +63,7 @@ type: entity
 |------|----------|----------|
 | **Combat** | 击毁飞船和 Skimmer 获得经验；目标战斗等级相对你越高，收益越大 | Mostly Harmless = 25 个 Harmless 击杀；Elite 总经验未公开 |
 | **Trade** | 卖商品、走私、货运任务、批量客运的利润 | Elite 10 亿 Cr；Elite V 约 58 亿 Cr |
-| **Explorer** | 向 Universal Cartographics 出售星图数据；SRV、材料、VIP 客运也有帮助 | Elite 3.2 亿 Cr；Elite V 约 18.84 亿 Cr |
+| **Explorer** | 向宇宙测绘学（Universal Cartographics）出售星图数据；SRV、材料、VIP 客运也有帮助 | Elite 3.2 亿 Cr；Elite V 约 18.84 亿 Cr |
 | **CQC** | 在 CQC 比赛中获得经验 | Elite 368.5 万经验；Elite V 2,211 万 |
 | **Mercenary** | 地面战斗/潜入任务、击杀定居点人员、Frontline Solutions 战斗债券 | Elite 15.5 亿 Cr；Elite V 81.18 亿 Cr |
 | **Exobiologist** | 向维斯塔基因组学出售完整生物样本 | Elite 84.25 亿 Cr；Elite V 约 305.5 亿 Cr |
@@ -217,7 +217,7 @@ Fandom 列出的常见方式：
 - [[permits]] — 军衔、声望与许可星系的完整清单
 - [[engineering]] — 工程师邀请与解锁条件
 - [[odyssey]] — Mercenary/Exobiologist 的地面活动
-- [[operations]] — Merc Coins 与佣兵等级是两套独立进度
+- [[operations]] — 红币与佣兵等级是两套独立进度
 - [[powerplay]] — 势力等级（独立于飞行员等级和海军军衔）
 - [[security]] — 犯罪与恶名度对进度的影响
 

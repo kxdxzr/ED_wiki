@@ -106,7 +106,7 @@ type: entity
 | 无人机控制器 (Limpet Controllers) | Lightweight（仅基础四类） | 只有 Collector / Prospector / Fuel Transfer / Hatch Breaker 有工程改造，可选、不完全必要；**Repair / Decontamination / Recon / Research / Multi（含 Universal、Mk II Mining）不能魔改**。 |
 | FSD 拦截器 / AFMU / 精炼厂 / MRP | 不必魔改 | AFMU、精炼厂只有 Shielded（只加完整性、功耗翻倍，无意义）；详见 [[modules-optional]] 对应模块段 |
 
-> 燃料勺的 Scoop Rate Enhanced（`ifs_sre`）可直接用于普通燃料勺，消耗 Merc Coins；不存在需要另购的 Merc 燃料勺模块（用户更正）。本地 EDSY 数据中，MRP 的 Heavy Duty（`imrp_hd`）标注为仅 Merc 模块；DSS 的 Long Range（`iss_lrd`）标注为仅预改造变体，且只适用于 MercGear 的 Long Range DSS。人类科技商的 V1 是另一条固定双 G5 预改，不在 `iss_lrd` 蓝图内。
+> 燃料勺的 Scoop Rate Enhanced（`ifs_sre`）可直接用于普通燃料勺，消耗红币；不存在需要另购的 Merc 燃料勺模块（用户更正）。本地 EDSY 数据中，MRP 的 Heavy Duty（`imrp_hd`）标注为仅 Merc 模块；DSS 的 Long Range（`iss_lrd`）标注为仅预改造变体，且只适用于 MercGear 的 Long Range DSS。人类科技商的 V1 是另一条固定双 G5 预改，不在 `iss_lrd` 蓝图内。
 
 ### 功能模块 (Utility)（用户口径，2026-11-10）
 
@@ -160,7 +160,7 @@ type: entity
 
 #### Multi-Cannon（多管炮）— G5: Tod "The Blaster" McQuinn
 
-Tod McQuinn（Wolf 397 / Trophy Camp）是 Multi-Cannon 与 Rail Gun 的 G5 专精工程师。EDSY（2026-10-21）中 MC 共有 8 条常规蓝图；另有 **Merc Coins 预改造变体 Rapid Phase（`wpn_rp`）**。Merc 蓝图 Plasma Conversion 仅适用于光束/爆裂/脉冲激光的 Merc 模块，不适用于 MC：
+Tod McQuinn（Wolf 397 / Trophy Camp）是 Multi-Cannon 与 Rail Gun 的 G5 专精工程师。EDSY（2026-10-21）中 MC 共有 8 条常规蓝图；另有 **红币（Merc Coins）预改造变体 Rapid Phase（`wpn_rp`）**。Merc 蓝图 Plasma Conversion 仅适用于光束/爆裂/脉冲激光的 Merc 模块，不适用于 MC：
 
 | 蓝图 | 效果方向 |
 |------|----------|
@@ -173,9 +173,9 @@ Tod McQuinn（Wolf 397 / Trophy Camp）是 Multi-Cannon 与 Rail Gun 的 G5 专�
 | Short Range（短距离） | 大幅提高近距离伤害，射程锐减 |
 | Sturdy（坚固） | 提高完整度与穿透力，代价是质量 |
 
-**Merc Coins 预改造：Rapid Phase（快速相位）**
+**红币预改造：Rapid Phase（快速相位）**
 
-Rapid Phase 是 Operations 4.4 的预改造 Multi-Cannon 变体，不能用普通工程师蓝图改造；其 G1-G5 升级消耗 **Merc Coins** 与工程材料。
+Rapid Phase 是 Operations 4.4 的预改造 Multi-Cannon 变体，不能用普通工程师蓝图改造；其 G1-G5 升级消耗 **红币** 与工程材料。
 
 | 项目 | 内容 |
 |------|------|
@@ -245,13 +245,13 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 ### 飞船材料最佳获取点 (Material Farming)
 
-社区把飞船材料刷取总结成三条循环：**原始 → Brain Trees 脑树点位**、**编码 → Jameson 坠机点**、**制造 → HGE 信号源**。思路都是先刷最丰产的一种 G4/G5，再找材料交易商向下或跨类兑换。
+社区把飞船材料刷取总结成三条循环：**原始 → 脑树（Brain Trees）点位**、**编码 → Jameson 坠机点**、**制造 → HGE 信号源**。思路都是先刷最丰产的一种 G4/G5，再找材料交易商向下或跨类兑换。
 
-> **现行版本**：**Brain Trees / 水晶碎片等原始材料点按坐标直飞**——**Biological Signals 是旧版本机制**，DSS 生物信号已不再用于定位这些点。**Jameson 坠机点与坠毁 Anaconda 不受影响，仍可按旧步骤用 DSS 扫描定位**；HGE 等超巡信号源也照旧按信号找。
+> **现行版本**：**脑树 / 水晶碎片等原始材料点按坐标直飞**——**Biological Signals 是旧版本机制**，DSS 生物信号已不再用于定位这些点。**Jameson 坠机点与坠毁 Anaconda 不受影响，仍可按旧步骤用 DSS 扫描定位**；HGE 等超巡信号源也照旧按信号找。
 
 | 类型 | 社区点位 | 核心产出 |
 |------|----------|----------|
-| 原始 Raw | **Brain Trees 新点位**：Synuefe、HR 3230、35 G. Carinae | G4 Polonium、Tellurium、Selenium、Technetium、Antimony、Ruthenium、Yttrium；有的点可同时刷两种 |
+| 原始 Raw | **脑树新点位**：Synuefe、HR 3230、35 G. Carinae | G4 Polonium、Tellurium、Selenium、Technetium、Antimony、Ruthenium、Yttrium；有的点可同时刷两种 |
 | 编码 Encoded | **Jameson 坠机点**（HIP 12099 1 B） | G5 Adaptive Encryptors Capture、G4 Atypical Encryption Archives |
 | 制造 Manufactured | HGE 高等级信号源 | G5 Imperial Shielding、Core Dynamics Composites 等 |
 
@@ -287,8 +287,8 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 5. 在材料交易商处向下兑换 (如 Patterson Enterprise, Sirius 星系)
 
 **高效全材料循环路线**:
-- Brain Trees 新点位 (Raw) → Jameson Crash Site (Encoded) → EZ Aquarii HGE (Manufactured) → Magnus/EZ Aquarii (数据交易商) → Patterson Enterprise/Sirius (制造交易商) → Solo Orbiter/Altair (原始交易商)
-- 旧果子园 HIP 36601 / Outotz LS-K D8-3 距离较远；离 Bubble 近的替代点位见下方 Brain Trees 表。
+- 脑树新点位 (Raw) → Jameson Crash Site (Encoded) → EZ Aquarii HGE (Manufactured) → Magnus/EZ Aquarii (数据交易商) → Patterson Enterprise/Sirius (制造交易商) → Solo Orbiter/Altair (原始交易商)
+- 旧果子园 HIP 36601 / Outotz LS-K D8-3 距离较远；离 Bubble 近的替代点位见下方脑树表。
 
 > **Dav's Hope** (Hyades Sector DR-V c2-23, A 5, 44.8/-31.3): 已被大幅削弱——主要掉落 G1-G4。仅推荐用于 SRV 练习或补足低级材料。HGE 效率远超 Dav's Hope。
 
@@ -319,11 +319,11 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 **被动获取**: 装配广角传感器在超巡航中自动扫描 NPC——每3-5个NPC掉落编码数据。
 
-#### 原始材料 (Raw) → Brain Trees 新点位（社区坐标图）
+#### 原始材料 (Raw) → 脑树新点位（社区坐标图）
 
 > 这张社区整理的点位图给出的是 **Brain Tree 脑树农场**，不是“新果子园”或水晶碎片点。**Biological Signals 是旧版本机制**，现行版本不再通过 DSS 生物信号定位树群；按坐标直接飞到树群，再按方位角在 patch 之间移动。图中 8 个点位距 Sol 约 **418–461 ly**，可作为 HIP 36601 水晶碎片路线的近距离替代。
 >
-> **同一实体**：这里的 Brain Trees 与 [[exobiology]] / [[alien-species]] 中可采样的 **Brain Tree 属**（Aureum、Roseum 等 8 种）是同一类地表生物；同一批树既能打出材料，也能用 Artemis 套装的 Genetic Sampler 采样（采样流程见 [[exobiology]]，物种条件见 [[alien-species]]）。区别只在目标：刷 G4 材料不用做生物学采样，做外生物学职业则按采样流程走。
+> **同一实体**：这里的脑树与 [[exobiology]] / [[alien-species]] 中可采样的 **Brain Tree 属**（Aureum、Roseum 等 8 种）是同一类地表生物；同一批树既能打出材料，也能用月神套装的基因采样器采样（采样流程见 [[exobiology]]，物种条件见 [[alien-species]]）。区别只在目标：刷 G4 材料不用做生物学采样，做外生物学职业则按采样流程走。
 
 | 材料 | 点位 | 星系 / 行星 | 起点坐标 | Patch 顺序（纬度, 经度） | 方位角 | 整片产量（约） |
 |------|------|--------------|----------|--------------------------|--------|----------------|
@@ -348,7 +348,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 **装备**: Flak Launcher（破片发射器）、Collector Limpet Controller（建议 4–8 架）、货舱与足量 limpets；SRV 可选。**不需要 DSS**；旧版的生物信号定位已失效，按坐标直飞即可。
 
 **流程**:
-1. 直接按起点坐标飞到树群上方/旁边；Brain Trees 是地表实体，靠近就能看到。**Biological Signals 只存在于旧版本，现行版本只能顺着坐标找。**
+1. 直接按起点坐标飞到树群上方/旁边；脑树是地表实体，靠近就能看到。**Biological Signals 只存在于旧版本，现行版本只能顺着坐标找。**
 2. 用 Flak 打树冠释放 Phloem Excretion；拉高到 **500 m 以上**再放 Collector 无人机，避免无人机撞树或地形。
 3. 按表中的方位角飞向下一个 patch（船或 SRV 对准角度，按坐标修正）；每个点位 3–5 个 patch。
 4. 拾完退出到主菜单重进刷新；G4 每种上限 **150**，表中“整片产量”是 patch 总量，不是必刷值。
@@ -356,7 +356,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 #### 旧果子园（HIP 36601 / Outotz LS-K D8-3，水晶碎片历史路线）
 
-> 这是 2020–2024 年流行的水晶碎片路线，距 Sol 约 1,500–1,800 ly。旧版靠 DSS 生物信号编号定位，**现行版本已不显示这些信号，只能按坐标**；部分版本有点位缺失报告。本页另列的 Brain Trees 坐标图是不同类型的材料点，不能把两者混为一谈。
+> 这是 2020–2024 年流行的水晶碎片路线，距 Sol 约 1,500–1,800 ly。旧版靠 DSS 生物信号编号定位，**现行版本已不显示这些信号，只能按坐标**；部分版本有点位缺失报告。本页另列的脑树坐标图是不同类型的材料点，不能把两者混为一谈。
 
 | 材料 | 星系 | 行星 | 参考坐标 | 备注 |
 |------|------|------|----------|------|
@@ -487,7 +487,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 ### 套装改装（14 种）
 
-所有套装（Maverick/Artemis/Dominator）共用这 14 种改装。每件装备最多 **4 个改装槽**，随 G2→G5 解锁。逐项材料、信用点与可安装工程师见 [[odyssey-materials]]。
+所有套装（Maverick/月神套装（Artemis）/Dominator）共用这 14 种改装。每件装备最多 **4 个改装槽**，随 G2→G5 解锁。逐项材料、信用点与可安装工程师见 [[odyssey-materials]]。
 
 | 改装 | 效果 | 理念 |
 |------|------|------|
@@ -551,7 +551,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 ## 守护者模块解锁 (Guardian Technology)
 
-守护者模块是一次性解锁——解锁后可在任意 Guardian Technology Broker 处用 Cr 购买任意等级和数量。
+守护者模块是一次性解锁——解锁后可在任意守护者科技经纪人（Guardian Technology Broker）处用 Cr 购买任意等级和数量。
 
 ### 守护者FSD增强器 (Guardian FSD Booster) ⭐ 最重要
 
@@ -589,7 +589,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 **9. 购买 HN Shock Mounts**: 用 Inara 搜索附近出售此商品的空间站。注意：它们占用货舱空间，飞船被毁会丢失。
 
-**10. 解锁**: 前往 Guardian Technology Broker——推荐 **LHS 28, Flade Enterprise**（Li Yong-Rui 势力范围，享 15% 折扣）。在 Contacts → Technology Broker 中解锁。解锁后所有 Class 1-5 均可在任何 Guardian Tech Broker 处以 Cr 购买。
+**10. 解锁**: 前往守护者科技经纪人——推荐 **LHS 28, Flade Enterprise**（Li Yong-Rui 势力范围，享 15% 折扣）。在 Contacts → Technology Broker 中解锁。解锁后所有 Class 1-5 均可在任何守护者科技经纪人处以 Cr 购买。
 
 > 每个飞船只能装**一个** Guardian FSD Booster。解锁是一次性的——不需要为每个尺寸或飞船单独解锁。
 
@@ -608,7 +608,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 ## MercGear — Merc Coins 改造项目
 
-> Operations 系统 (Patch 4.4.0.0, 2026-06-30) 引入。Merc Coins（红币）为 Operations 专属货币——通过完成 Operations 获取，在 **Outfitting** 和 **Engineers** 处消费。初始版本为 8 种武器、2 种核心模块、3 种可选内部模块和 2 条蓝图；当前游戏内另可购买 High-Yield Enzyme Missile Rack、Overloaded Beam Laser、Regenerative Burst Laser、Force Impact Cannon、Exposing Missiles。行动机制与 Merc Coins 上限见 [[operations]]。
+> Operations 系统 (Patch 4.4.0.0, 2026-06-30) 引入。红币（Merc Coins）为 Operations 专属货币——通过完成 Operations 获取，在 **Outfitting** 和 **Engineers** 处消费。初始版本为 8 种武器、2 种核心模块、3 种可选内部模块和 2 条蓝图；当前游戏内另可购买 High-Yield Enzyme Missile Rack、Overloaded Beam Laser、Regenerative Burst Laser、Force Impact Cannon、Exposing Missiles。行动机制与 Merc Coins 上限见 [[operations]]。
 >
 > **价格口径**：`模组价格` 为 Outfitting 购买 MercGear 变体的红币价；`魔改总消耗` 为 G1 → G5 的红币总额（G2–G5，每级需要 g 次 roll，每次按该级单价计：Σ g × 单价）。`合计` = 模组价格 + 魔改总消耗。MercGear 买入即为 G1，因此不计 G1；工程师关系不足时可能需要更多 roll。按此口径，一件顶端武器通常要 **1,000–1,400 红币** 才能买齐并升满。
 
@@ -651,7 +651,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 **喷子（Fragment Cannon）：Double Screaming（双啸 / 尖叫喷，红币预改造）**
 
-> 用户口径（2026-11-10）：Fragment Cannon 除 OC + Screening Shell 外，另一个推荐是 Merc Coins（红币）预改造 **Double Screaming**，社区也称 **“尖叫喷”**，**爆发输出非常高**，适合近距离一轮爆发。G5 数据：连发速率 18 发/秒、连发弹数 2、弹匣 +166.6%、总弹量 +67.8%；代价是最大射程 −7.5%、质量 +60%。完整逐级数值见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]]。
+> 用户口径（2026-11-10）：Fragment Cannon 除 OC + Screening Shell 外，另一个推荐是红币预改造 **Double Screaming**，社区也称 **“尖叫喷”**，**爆发输出非常高**，适合近距离一轮爆发。G5 数据：连发速率 18 发/秒、连发弹数 2、弹匣 +166.6%、总弹量 +67.8%；代价是最大射程 −7.5%、质量 +60%。完整逐级数值见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]]。
 
 ### 预改造核心模块 (Pre-Engineered Core Modules)
 
@@ -666,15 +666,15 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 ### 预改造可选内部模块 (Pre-Engineered Optional Modules)
 
-> 下表为 **MercGear（Merc Coins）** 的预改造模块；人类科技商的 DSS V1 不是 Merc 模块，见上文「其他 Optional 内部模块」。
+> 下表为 **MercGear（红币模块）** 的预改造模块；人类科技商的 DSS V1 不是 Merc 模块，见上文「其他 Optional 内部模块」。
 
 | 模块 | 规格 | 模组价格 | 魔改总消耗 | 合计 | 效果 |
 |------|------|---------:|-----------:|-----:|------|
 | **Extended Cargo Rack** | 5E / 6E | 550 | 250 (G2–G4) | **800** | +货舱容量。当前游戏内上限 **G4**（+34.4%，等同旧 G5）；Inara 2026-11 逐级 15/20/40；**EDSY 2026-11-21 则为 G4 +37.5%**，两源冲突，以游戏内为准 |
-| **Long Range Detailed Surface Scanner**（MercGear） | 1I | 350 | 165 | **515** | Merc Coins 购买，基础级；`iss_lrd` 升满 G5 为 **+100% → 探针半径 40**，与人类科技商 V1 持平，但更贵且需 Merc Coins 逐级升级——**不推荐** |
+| **Long Range Detailed Surface Scanner**（MercGear） | 1I | 350 | 165 | **515** | 红币购买，基础级；`iss_lrd` 升满 G5 为 **+100% → 探针半径 40**，与人类科技商 V1 持平，但更贵且需红币逐级升级——**不推荐** |
 | **Heavy Duty Module Reinforcement Package** | 5D | 450 | 190 | **640** | +模块保护/−质量惩罚。保护关键内部模块 |
 
-> ⚠️ 所有 MercGear 装备为**基础级（G1）**——需拜访对应工程师进行进一步升级。表中 `魔改总消耗` 按每级 g 次 roll 的基准计算（G2 2 次、G3 3 次、G4 4 次、G5 5 次）；工程师关系不足时可能需要更多 roll。Merc Coins 不可交易——仅通过完成 Operations 获取，每周软上限 1,000。Hard 难度奖励远高于 Easy。另见 [[operations]]。
+> ⚠️ 所有 MercGear 装备为**基础级（G1）**——需拜访对应工程师进行进一步升级。表中 `魔改总消耗` 按每级 g 次 roll 的基准计算（G2 2 次、G3 3 次、G4 4 次、G5 5 次）；工程师关系不足时可能需要更多 roll。红币不可交易——仅通过完成 Operations 获取，每周软上限 1,000。Hard 难度奖励远高于 Easy。另见 [[operations]]。
 
 ## 工程改造对BGS的影响
 

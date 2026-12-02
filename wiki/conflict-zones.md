@@ -133,7 +133,7 @@ AX 相关单位详见 [[anti-xeno]]。
 
 ### 指挥官装备建议（Fandom 口径）
 
-- 套装选 **Dominator**（耐久与携带量）；CZ 内**无可搜刮 Assets/Goods**，Maverick 价值低；Artemis/Flight 套装太脆，避免使用
+- 套装选 **Dominator**（耐久与携带量）；CZ 内**无可搜刮 Assets/Goods**，Maverick 价值低；月神套装（Artemis）/Flight 套装太脆，避免使用
 - 至少带**一把动能 + 一把激光**；Arc Cutter 可用于进入断电建筑
 - 对舰最佳手持武器是 Karma L-6；舰船对地面目标普遍乏力，但 Missile Rack / Pack-Hound 的爆炸溅射适合打步兵
 

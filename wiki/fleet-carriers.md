@@ -69,11 +69,11 @@ type: entity
 
 **Secure Warehouse**：通过 Fence 买卖**被盗/非法商品**。25% 手续费。
 
-**Universal Cartographics**：出售**探索/星系扫描数据**。25% 手续费。UC 和 Vista Genomics **不使用关税系统**（Odyssey Update 11 起可单独设置）。
+**宇宙测绘学（Universal Cartographics）**：出售**探索/星系扫描数据**。25% 手续费。UC 和维斯塔基因组学**不使用关税系统**（Odyssey Update 11 起可单独设置）。
 
 **Concourse Bar (Bartender)**：买卖 **Odyssey 材料**（套装/武器工程材料）。
 
-**Vista Genomics (Exobiologist)**：登记和兑现用 Genetic Sampler 收集的**外星生物学基因样本**。
+**维斯塔基因组学（Vista Genomics，Exobiologist）**：登记和兑现用基因采样器收集的**外星生物学基因样本**。
 
 **Pioneer Supplies**：购买/出售/升级**手持武器、套装和消耗品**。
 
@@ -86,7 +86,7 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 - 主大厅和机库走廊
 - **指挥甲板(Command Deck)**——舰主/Wing 专属区域
 - **座位区**——跳跃期间安全停留
-- 可选供应商柜台：Bar、Vista Genomics、Pioneer Supplies、Inter Astra (随Shipyard)
+- 可选供应商柜台：Bar、维斯塔基因组学、Pioneer Supplies、Inter Astra (随Shipyard)
 - 可通过 Fleet Carrier Livery 自定义**大厅主题**
 
 ---
@@ -106,7 +106,7 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 - 规划工具：**Spansh Fleet Carrier Router**、**CMDRs Toolbox FCC**
 
 ### 关税设置
-- 船主可**按服务单独设置关税**（UC 和 Vista Genomics 除外——固定 25%）
+- 船主可**按服务单独设置关税**（UC 和维斯塔基因组学除外——固定 25%）
 - 停靠权限：全体/中队/好友/禁止 + 恶名度玩家访问控制
 
 ---

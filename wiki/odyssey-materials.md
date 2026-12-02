@@ -45,10 +45,10 @@ Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池，�
 | 套装 | Assets | Goods | Data | 合计 |
 |------|---------|-------|------|------|
 | **Maverick** | 60 | 40 | 20 | 120 |
-| **Artemis** | 40 | 20 | 10 | 70 |
+| **月神套装（Artemis）** | 40 | 20 | 10 | 70 |
 | **Dominator** | 20 | 10 | 10 | 40 |
 
-> `Extra Backpack Capacity` 改装在上述基础上叠加增量（Maverick +60/+40/+20，Artemis +40/+20/+10，Dominator +20/+10/+10），但**不增加消耗品携带量**——尽管游戏内描述写成“consumable capacity”。
+> `Extra Backpack Capacity` 改装在上述基础上叠加增量（Maverick +60/+40/+20，月神套装 +40/+20/+10，Dominator +20/+10/+10），但**不增加消耗品携带量**——尽管游戏内描述写成“consumable capacity”。
 >
 > 建筑代码：AGRI 农业、HAB 居住、LAB 实验室、SEC 安保、RES 研究、PROC 加工、STO 仓储、EXT 提取、PWR 能源、CMD 指挥、DORM 宿舍、OPR 运营、IND 工业。
 
@@ -73,7 +73,7 @@ Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池，�
 | 套装 | 专用 Asset | 类型 |
 |------|------------|------|
 | **Maverick**（马弗里克） | Carbon Fibre Plating | Tech |
-| **Artemis**（阿耳忒弥斯） | Aerogel | Chemical |
+| **月神套装（Artemis）** | Aerogel | Chemical |
 | **Dominator**（主宰） | Titanium Plating | Tech |
 
 > 三套套装全部升到 G5：Suit Schematic ×36、Health Monitor ×36、Manufacturing Instructions ×36、Graphene ×84、三种专用 Asset 各 ×28、信用点约 44.55M。
@@ -159,7 +159,7 @@ Assets（组件）是 Odyssey 的微材料，分为 Chemical / Circuit / Tech �
 
 | 材料 | 酒保值 | 售价 (Cr) | 常见容器 | 用途（升级/改装） |
 |------|--------|-----------|----------|-------------------|
-| Aerogel | 9 | 500 | 工业储物柜、研究储物柜 | Artemis 套装升级 |
+| Aerogel | 9 | 500 | 工业储物柜、研究储物柜 | 月神套装升级 |
 | Chemical Catalyst | 7 | 400 | 定居点储物柜 | 爆头伤害、腰射精度、冲刺时间 |
 | Chemical Superbase | 9 | 500 | 定居点储物柜 | Manticore 武器升级 |
 | Epinephrine | 5 | 300 | 定居点储物柜 | 近战伤害、战斗移动 |
@@ -578,7 +578,7 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 
 | 目标 | 瓶颈材料 | 建议 |
 |------|----------|------|
-| 单套套装 G5 | Manufacturing Instructions ×12、Graphene ×28、Suit Schematic ×12、Health Monitor ×12、专用 Asset ×28 | 先定 1 套（Maverick 通用 / Artemis 生物 / Dominator 战斗），只升这一套 |
+| 单套套装 G5 | Manufacturing Instructions ×12、Graphene ×28、Suit Schematic ×12、Health Monitor ×12、专用 Asset ×28 | 先定 1 套（Maverick 通用 / 月神套装 生物 / Dominator 战斗），只升这一套 |
 | 单把武器 G5 | Manufacturing Instructions ×12、Weapon Schematic ×12、专用 Gas ×12、两种专用 Asset 各 ×28 | 只升常用 1–2 把；Karma/TK 较便宜，Manticore 最贵 |
 | 三套套装全 G5 | Graphene ×84、Manufacturing Instructions ×36、Suit Schematic ×36、Health Monitor ×36 | 长期目标；先靠酒保把多余 Assets 换成 Graphene |
 | 全武器 G5 | 各制造商专用 Asset 大量重复 | 不推荐；按制造商选择 1–2 把即可 |
@@ -600,8 +600,8 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 - [[materials]] — 飞船材料目录（Raw/Manufactured/Encoded）
 - [[materials-trading]] — 材料交易商与兑换率
 - [[missions]] — 地面任务类型与奖励
-- [[exobiology]] — Artemis 套装与基因采样
-- [[operations]] — 小队行动与 Merc Coins
+- [[exobiology]] — 月神套装与基因采样
+- [[operations]] — 小队行动与红币
 
 ## 来源
 
