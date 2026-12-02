@@ -74,7 +74,7 @@ url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3478531941"
 
 ### 五、飞船维护与生存（第32-39章）
 
-- **燃料管理**: 油勺(Fuel Scoop)、KGBFOAM恒星分类、燃料转运、燃料鼠(Fuel Rats)
+- **燃料管理**: 油勺(Fuel Scoop)、KGBFOAM恒星分类、燃料转运、燃油鼠(Fuel Rats)
 - **犯罪惩罚**: 罚款、赏金、恶名度、星际代理人、太空监狱
 - **重傷爆船**: 保险费(Rebuy)机制、贷款机制——永远不要飞你付不起rebuy的船
 - **等级与声望**: 战斗/贸易/探索/CQC/佣兵/外星生物学等级、超级势力声望

@@ -3,7 +3,7 @@ tags: [entity, fleet-carrier, ships, transport]
 type: entity
 ---
 
-# 舰队航母 (Fleet Carrier)
+# 舰队航母（Fleet Carrier） (Fleet Carrier)
 
 ## 概述
 
@@ -22,7 +22,7 @@ type: entity
 | 全配维护费 | ~3335万 Cr/周（11项可选服务全部激活） |
 | 退役条件 | 欠费 >2.5亿 Cr → 自动退役（退还50亿 - 费用。低于1.5亿欠费=全额退还） |
 | 推荐存款 | **60-70亿 Cr**（50亿购买 + 服务安装 + Tritium + 维护缓冲。部分指挥官推荐7-10亿） |
-| 购买地点 | Fleet Carrier Vendor 站点（Kepler Gateway/Kruger 60、Macdonald Settlement/Alcor、Jaques Station/Colonia等） |
+| 购买地点 | 舰队航母 Vendor 站点（Kepler Gateway/Kruger 60、Macdonald Settlement/Alcor、Jaques Station/Colonia等） |
 
 ---
 
@@ -45,11 +45,11 @@ type: entity
 | **Refuel Station** | Fuel Supervisor | 4,000万 | 150万 | 75万 | 500 t |
 | **Repair Crews** | Head Mechanic | 5,000万 | 150万 | 75万 | 180 t |
 | **Armoury** | Chief Armourer | 9,500万 | 150万 | 75万 | 250 t |
-| **Redemption Office** | Office Liaison | 1.5亿 | 185万 | 85万 | 100 t |
+| **兑换办公室（Redemption Office）** | Office Liaison | 1.5亿 | 185万 | 85万 | 100 t |
 | **Shipyard** | Shipyard Manager | 2.5亿 | 650万 | 180万 | 3,000 t |
 | **Outfitting** | Outfitting Manager | 2.5亿 | 500万 | 150万 | 1,750 t |
-| **Secure Warehouse** | Fence | 1.65亿 | 200万 | 125万 | 250 t |
-| **Universal Cartographics** | Stellar Cartographer | 1.5亿 | 185万 | 70万 | 120 t |
+| **安全仓库（Secure Warehouse）** | Fence | 1.65亿 | 200万 | 125万 | 250 t |
+| **宇宙测绘学（Universal Cartographics）** | Stellar Cartographer | 1.5亿 | 185万 | 70万 | 120 t |
 | **Concourse Bar** | Bartender | 2亿 | 175万 | 125万 | 250 t |
 | **Vista Genomics** | Exobiologist | 1.5亿 | 150万 | 70万 | 120 t |
 | **Pioneer Supplies** | Equipment Trader | 2.5亿 | 500万 | 150万 | 200 t |
@@ -61,13 +61,13 @@ type: entity
 - **Repair Crews**：维修停靠飞船的船体
 - **Armoury**：补充弹药 + 购买 Limpets
 
-**Redemption Office**：兑现**战斗债券、赏金券、贸易红利、势力玩法薪资和 Codex 凭证**。25% 手续费（Office Liaison 与航母银行各分）。
+**兑换办公室**：兑现**战斗债券、赏金券、贸易红利、势力玩法薪资和 Codex 凭证**。25% 手续费（Office Liaison 与航母银行各分）。
 
 **Shipyard**：访客可**买卖/存储/转移飞船**。船主本人**无需此服务**即可存储/转移自己的船。通过主题**飞船包**(Ship Packs) 备货——已备飞船占用等于其质量的货舱空间。安装 Shipyard 同时在大厅添加 **Inter Astra** 柜台。
 
 **Outfitting**：访客可买卖/存储/转移模块。船主本人**无需此服务**即可管理自己的模块。通过**模块包**(Module Packs) 备货。
 
-**Secure Warehouse**：通过 Fence 买卖**被盗/非法商品**。25% 手续费。
+**安全仓库**：通过 Fence 买卖**被盗/非法商品**。25% 手续费。
 
 **宇宙测绘学（Universal Cartographics）**：出售**探索/星系扫描数据**。25% 手续费。UC 和维斯塔基因组学**不使用关税系统**（Odyssey Update 11 起可单独设置）。
 
@@ -87,14 +87,14 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 - **指挥甲板(Command Deck)**——舰主/Wing 专属区域
 - **座位区**——跳跃期间安全停留
 - 可选供应商柜台：Bar、维斯塔基因组学、Pioneer Supplies、Inter Astra (随Shipyard)
-- 可通过 Fleet Carrier Livery 自定义**大厅主题**
+- 可通过 舰队航母 Livery 自定义**大厅主题**
 
 ---
 
 ## 运营管理
 
 ### 服务管理
-- 安装/卸载/暂停服务须在 **Fleet Carrier Administration** 星系进行（Inara 搜索）
+- 安装/卸载/暂停服务须在 **舰队航母 Administration** 星系进行（Inara 搜索）
 - **暂停**减少维护但船员仍留舰（保留费降低）；彻底取消维护只能**卸载**
 - 服务占用航母的 25,000 吨货舱容量
 
@@ -103,7 +103,7 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 - 可在空间站购买（~45,000-50,000 Cr/吨）、从冰环开采、或存储在货舱中自行转移至油箱
 - Tritium **仅可在停靠航母时**转移入油箱
 - 跳跃消耗：~0.25 吨/ly。满载全配~66-133 吨/500ly
-- 规划工具：**Spansh Fleet Carrier Router**、**CMDRs Toolbox FCC**
+- 规划工具：**Spansh 舰队航母 Router**、**CMDRs Toolbox FCC**
 
 ### 关税设置
 - 船主可**按服务单独设置关税**（UC 和维斯塔基因组学除外——固定 25%）
@@ -132,11 +132,11 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 - [[trade-optimization]] — 航母运输技巧与承包商系统
 - [[colonization]] — 航母在殖民物流中的角色
 - [[engineering]] — 工程材料获取
-- [[powerplay]] — Stronghold Carrier (势力航母) 与玩家航母的区别
+- [[powerplay]] — 要塞航母（Stronghold Carrier） (势力航母) 与玩家航母的区别
 - [[new-player-guide]] — 新手入门
 
 ## 来源
 
 - `raw/engineering-manifest-2-optional-internal.md` — 工程改造数据
-- Inara.cz Fleet Carrier 数据
-- PTN Fleet Carrier Owner's Guide — https://pilotstradenetwork.com/
+- Inara.cz 舰队航母 数据
+- PTN 舰队航母 Owner's Guide — https://pilotstradenetwork.com/

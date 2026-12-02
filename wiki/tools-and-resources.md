@@ -38,7 +38,7 @@ type: entity
 
 ### Spansh
 - **网址**: [spansh.co.uk](https://spansh.co.uk/)
-- **常用直达**: [贸易路线](https://spansh.co.uk/trade) · [殖民规划](https://spansh.co.uk/colonisation) · [Road to Riches](https://spansh.co.uk/riches) · [舰队航母路线](https://spansh.co.uk/fleet-carrier)（可选 **Player Carrier / Squadron Carrier**，后者按 mass 15,000 t / capacity 60,000 t 计算氚消耗） · [星系搜索](https://spansh.co.uk/search)
+- **常用直达**: [贸易路线](https://spansh.co.uk/trade) · [殖民规划](https://spansh.co.uk/colonisation) · [财富之路（Road to Riches）](https://spansh.co.uk/riches) · [舰队航母路线](https://spansh.co.uk/fleet-carrier)（可选 **Player Carrier / Squadron Carrier**，后者按 mass 15,000 t / capacity 60,000 t 计算氚消耗） · [星系搜索](https://spansh.co.uk/search)
 - **核心工具**:
   - **贸易路线规划**: 寻找当前最优贸易路线
   - **殖民搭桥规划 (Colonization Plotter)**: 设计向远方星系的搭桥链
@@ -56,7 +56,7 @@ type: entity
 | 功能 | 说明 |
 |------|------|
 | 自由组合条件筛选 | 以多个参考星系的距离、交集与外部范围，叠加站点设施、经济、派系与数据新鲜度；**同行内多项为 OR、不同行为 AND**；模块按已确认的 class/rating 组合筛选；行星与独立环带分组、站点/派系数量、最近有人星系距离等条件可组合 |
-| 满配站点查询 | 按已知目录核对**同一站点**是否同时有全部所需模块（含折扣、AX、Universal 控制器、Merc、舰船/装甲、Guardian 经纪人要求）；**排除航母与 Stronghold Carrier** |
+| 满配站点查询 | 按已知目录核对**同一站点**是否同时有全部所需模块（含折扣、AX、Universal 控制器、Merc、舰船/装甲、Guardian 经纪人要求）；**排除航母与 要塞航母（Stronghold Carrier）** |
 | 工程师沿途采购 | 为每件物品单独指定规格，找一座能一次买齐、**且在你前往 25 位飞船工程师的路上**的站点；可比较停机坪、到达距离、数据新鲜度与折扣 |
 | 殖民候选 | 按区域、邻近有人空间、价值、行星与环带筛选零人口、明确无许可、无站点的星系。**注意**：当前"无站点"检查仍包含普通航母（只排除纯航母星系），不支持建造槽位计数；候选不等于一定可宣称 |
 | 海盗猎场（测试中） | 结合 EDTools 任务配对与站点记录、Spansh 派系/控制势力、源站可达性与目标环带；最小任务派系数设为 0 可查任务目录外的 RES 星系。**不是实时任务板** |
@@ -140,7 +140,7 @@ type: entity
 
 > 来源：[EDCoPilot 功能页](https://www.razzafrag.com/featurelist)、[COVAS:NEXT 文档](https://ratherrude.github.io/Elite-Dangerous-AI-Integration/)、[VoiceAttack](https://voiceattack.com/)、[HCS Voice Packs](https://www.hcsvoicepacks.com/)、[EDDI README](https://github.com/EDCD/EDDI)。
 
-- **EDCoPilot**（免费，Windows）：40+ 面板（天体/站点、飞船/模块/套装/武器库存、**蓝图需求 vs 现有材料**、会话与生涯统计、采矿价格、任务、事件史、生物）；无限书签 + 自动设航线（含中子路线 Auto Jump）；地点查询（买/卖商品、船、模块、材料商、科技经纪人、维斯塔基因组学、救援巨船、热点）并自动规划；Spansh 支持的 Road to Riches / 中子高速 / 航母 / 1–10 跳贸易路线；可舀星警告、海盗扫描/拦截提醒、停机坪指引、limpet 提醒、生物 CCR 提示。**注意**：收集遥测（指挥官名、版本、会话时长/交互计数、语音日志警告、崩溃报告，14 天后清除），需接受 EULA。
+- **EDCoPilot**（免费，Windows）：40+ 面板（天体/站点、飞船/模块/套装/武器库存、**蓝图需求 vs 现有材料**、会话与生涯统计、采矿价格、任务、事件史、生物）；无限书签 + 自动设航线（含中子路线 Auto Jump）；地点查询（买/卖商品、船、模块、材料商、科技经纪人、维斯塔基因组学、救援巨船、热点）并自动规划；Spansh 支持的 财富之路 / 中子高速 / 航母 / 1–10 跳贸易路线；可舀星警告、海盗扫描/拦截提醒、停机坪指引、limpet 提醒、生物 CCR 提示。**注意**：收集遥测（指挥官名、版本、会话时长/交互计数、语音日志警告、崩溃报告，14 天后清除），需接受 EULA。
 - **COVAS:NEXT**（自然语言 AI）：无固定口令，接 OpenAI / OpenRouter / 本地 OpenAI 兼容端点；通过 function calling **实际操控游戏**（开火、推力、PIP、散热片、chaff、ECM、FSD、停靠、补给、SRV 与步行动作），可逐类开关；Whisper PTT 语音转文字 + TTS + 可选截图视觉；可查 EDSM / Spansh / Galnet 与工程师/蓝图/材料，交叉现有库存与解锁进度；对所有 Journal 事件做可开关的反应；HUD overlay、长期记忆、插件系统，支持 Linux。**注意**：推荐 OpenAI 约 **$0.10/小时**；杀软常误报；语音激活模式会自打断，建议 PTT。
 - **VoiceAttack**（Windows，付费）：把语音变成额外控制器，可自建命令控制游戏与桌面应用；宏引擎支持循环/条件/变量/插件、动态 TTS 回复、播放音效音乐、鼠标/摇杆/热键触发、VR 友好。**免费试用限 1 个配置档 / 20 条命令**，注册后解锁；EDDI 需 VoiceAttack 2。
 - **HCS Voice Packs**（Frontier **官方授权**、付费）：科幻演员配音的角色语音包（William Shatner、Brent Spiner、Marina Sirtis 等）+ VoiceAttack 命令脚本；HCS Hub 管理安装与更新；**Singularity Plus**（$21/年）让 Astra 基于实时银河数据播报事件并带座舱全息投影；Commander Pass（$161/年，45 个 ED 语音包）与 Officers' Club（$241/年，123 个跨游戏语音包）。单买语音包永久保留，订阅权益随订阅失效；配音以英语为主。
@@ -175,7 +175,7 @@ type: entity
 > 来源：[OD Elite Tracker README](https://github.com/WarmedxMints/ODEliteTracker)、[EDTools](https://edtools.cc/)（CMDR VicTic，v0.06 / 2026-02-04）、[INTRA 帮助页](https://iniv.space/intra/help/)。
 
 - **OD Elite Tracker**（Windows WPF，需 **.NET 9 桌面运行时**，GitHub Releases 更新频繁）：追踪 Pirate Massacre / 贸易任务 / 殖民仓库进度 / BGS / Powerplay 功勋 / 采矿会话 / 舰队航母（可区分个人与中队航母）；殖民路线规划可导入游戏航线、保存路线、应用内导出或 Spansh JSON，并标记已建星系与枢纽；另有 Spansh 贸易规划支持、关注市场 overlay、实时船况（当前/总跳跃距离）overlay。
-- **EDTools PvE**（纯网页）：找出"海盗 Massacre 任务全部指向同一个目标星系"的源星系，用于叠任务；输入参考星系、半径（ly）、"仅大停机坪"与"每个目标至少几个源"阈值。属 EDTools 工具集（另有 Rare、Distances、Sphere、Road to Riches、Miner's Tool、Hotspots 等）。**注意**：数据为社区收集，随 BGS 变化可能过时。
+- **EDTools PvE**（纯网页）：找出"海盗 Massacre 任务全部指向同一个目标星系"的源星系，用于叠任务；输入参考星系、半径（ly）、"仅大停机坪"与"每个目标至少几个源"阈值。属 EDTools 工具集（另有 Rare、Distances、Sphere、财富之路、Miner's Tool、Hotspots 等）。**注意**：数据为社区收集，随 BGS 变化可能过时。
 - **I.N.T.R.A.**（网页 + EDMC Agent 插件）：按参考星系、派系归属（帝国/联盟/联邦）、星港/前哨、人口、危险度、CNB 与 Powerplay 归属/存在筛选；**Shop** 分析负责找"任务多"的接单星系，**Arena** 分析负责找"好打"的海盗猎场；EDDN 为主要数据来源，覆盖取决于玩家上报，"最佳"星系每日变化，报告是快照。
 ## 视觉、HUD 与 VR
 
@@ -261,19 +261,19 @@ type: entity
 
 | 组织 | 服务 | 网址 |
 |:---|:---|:---|
-| **Fuel Rats** | 全银河免费燃料救援——耗尽燃料时按官网流程呼叫 | [fuelrats.com](https://fuelrats.com/) |
-| **Hull Seals** | 船体/座舱/SRV 维修救援，与 Fuel Rats 互补 | [hullseals.space](https://hullseals.space/) |
+| **燃油鼠（Fuel Rats）** | 全银河免费燃料救援——耗尽燃料时按官网流程呼叫 | [fuelrats.com](https://fuelrats.com/) |
+| **船体海豹（Hull Seals）** | 船体/座舱/SRV 维修救援，与 燃油鼠 互补 | [hullseals.space](https://hullseals.space/) |
 | **AXI** (Anti-Xeno Initiative) | 反 Thargoid 战术、配装与社区枢纽 | [antixenoinitiative.com](https://antixenoinitiative.com/) · [AXI Wiki](https://wiki.antixenoinitiative.com/) |
 | **EDCD** (Elite Dangerous Community Developers) | EDMC、EDDI、EDDiscovery、EDDLite 等开源工具的 GitHub 组织 | [github.com/EDCD](https://github.com/EDCD) |
 
 ### 承包商与救援组织详解
 
-> 来源：[SCCN](https://sccn.space/) / [Operation Ida](https://www.operationida.com/) / [Fuel Rats](https://fuelrats.com/) / [Hull Seals](https://hullseals.space/) / [AXI](https://antixenoinitiative.com/)。
+> 来源：[SCCN](https://sccn.space/) / [Operation Ida](https://www.operationida.com/) / [燃油鼠](https://fuelrats.com/) / [船体海豹](https://hullseals.space/) / [AXI](https://antixenoinitiative.com/)。
 
 - **SCCN**：殖民承包商社区，网站 + Discord 机器人"command network"；Hauling Platform / Hauling Jobs 有实时订单与筛选；**Hub Finder** 输入当前星系与材料即可找最近货源并配星图；另列急需运输的在建项目、Jumpstart Program 与 Galactic Development Fronts，支持航母。**注意**：实际职位数据由 JS 加载，完整协作需加入 Discord。
 - **Operation Ida**：历史上组织受损空间站修复运输（Pleiades、Bubble、女巫头、煤袋；Thargoid 与 NMLA 战役），有历史修复与第二次 Thargoid 战争排行榜；现提供 SysCol Help Request Form 支援殖民，另有 3D 地图与共享表格。**注意**：修复战役是历史内容（最后一波约 3307），站点多为档案。
-- **Fuel Rats**：全银河免费**燃料**救援。官网 "Get Fuel" 走 IRC（`qms.fuelrats.com`）提交求救；另有闲聊 IRC、志愿者注册（Become a Rat）与 Rat 登录、Grafana 公开统计与排行榜、博客与周边。**注意**：出现"氧气耗尽"倒计时时按其指引立即退出到主菜单；救援靠 IRC 协调。
-- **Hull Seals**：全银河**船体/座舱/SRV 维修**救援组（成立于 3311-01），官网 Request a Repair；知识库含 SOP、术语、IRC 设置、加入指引、活动与翻译；HalpyBOT IRC 助手可查询命令。**注意**：部分 SOP 页面自标"未完全更新"，与 Fuel Rats 分工（燃料找 Fuel Rats）。
+- **燃油鼠**：全银河免费**燃料**救援。官网 "Get Fuel" 走 IRC（`qms.fuelrats.com`）提交求救；另有闲聊 IRC、志愿者注册（Become a Rat）与 Rat 登录、Grafana 公开统计与排行榜、博客与周边。**注意**：出现"氧气耗尽"倒计时时按其指引立即退出到主菜单；救援靠 IRC 协调。
+- **船体海豹**：全银河**船体/座舱/SRV 维修**救援组（成立于 3311-01），官网 Request a Repair；知识库含 SOP、术语、IRC 设置、加入指引、活动与翻译；HalpyBOT IRC 助手可查询命令。**注意**：部分 SOP 页面自标"未完全更新"，与 燃油鼠 分工（燃料找 燃油鼠）。
 - **AXI (Anti-Xeno Initiative)**：反 Thargoid 社区枢纽——新闻与 AX 活动（如 Finance Friday）、防御/警戒与排行榜；Wiki 有配船与配装理论、配装库、基础/进阶/速通战斗指南、敌人与特殊攻击资料；AX Academy 视频、Discord 导师制、可选中队 AXIN 与私团，与 Canonn 合作。**注意**：非官方，Wiki 编辑需 Discord 身份组。
 
 ## BGS外交平台

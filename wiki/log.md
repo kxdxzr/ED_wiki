@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] translate-batch-7 | 第七批：社区组织与服务（含燃油鼠译名）
+
+**操作类型**: 术语翻译（用户："燃料鼠->燃油鼠"；继续本地提交不推送）
+
+**修改文件**（8 页 + raw 对照表）:
+- `wiki/squadrons.md`、`wiki/fleet-carriers.md`、`wiki/galaxy.md`、`wiki/tools-and-resources.md`、`wiki/player-groups.md` — 舰队航母（Fleet Carrier）、兑换办公室、安全仓库、要塞航母、财富之路（Road to Riches）、燃油鼠（Fuel Rats）、船体海豹（Hull Seals）、宇宙测绘学、维修型无人机控制器
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`、`wiki/source-ed-steam-beginner-guide.md` — 燃料鼠全库改为燃油鼠
+- 修正 `wiki/player-groups.md` 首次标注产生的重复括号（The 燃油鼠（Fuel Rats）（燃油鼠）→ 燃油鼠（Fuel Rats）；船体海豹同理）
+
+**备注**: 正则替换跳过已存在的中英标注，避免重复；Fandom 来源页名列表保留英文。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] translate-batch-6 | 第六批：BGS/犯罪与行动任务术语
 
 **操作类型**: 术语翻译（用户关闭 VPN，本批本地提交不推送；沿用"首次标注中英、后续中文"）
