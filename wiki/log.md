@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] dss-efficiency-expand | 扩充 DSS 效率扫描内容
+
+**操作类型**: 内容补全（用户："DSS的效率扫描相关内容过于简略"）
+
+**数据来源**: Fandom ED Wiki `Detailed Surface Scanner`（2026-07-29 抓取）与 Remlok Industries 探索指南、INARA 日志（2022-11-14）、Deep Space Network 探索入门交叉核对。
+
+**修改文件**:
+- `wiki/exploration.md` — 扫描工具链第 3 点修正"效率目标随天体半径变化"为"按天体质量确定（约 2–22 枚）"；新增「DSS 效率扫描（Efficiency Target）」小节，含效率目标范围（2–22，小卫星 2、气巨 21–22、高价值世界 6–7）、奖励机制（测绘档 FSS 4× → 5×，即 +25%）、与首发现/首绘叠加、探针弹匣/自动补充、弧线瞄准、90% 自动补全、环带分段规则、探针半径（stock 20 / G5 30 / 预改 V1 40）
+- `wiki/ship-operations.md` — DSS 探针测绘节同步效率奖励数值与环带分段规则
+- `raw/glossary-zh-en.md`、`wiki/abbreviations.md` — 「Efficiency Target」词条补齐目标范围与 +25% 奖励
+
+**备注**: Fandom 只写"获得 credit bonus"，具体 4×→5× 由 Remlok 与 Deep Space Network 两处独立来源确认（+25%）。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] rename-three-utility-terms | 三处功能挂载译名修正
 
 **操作类型**: 译名统一（用户："异种扫描仪 -> 异形扫描仪，干扰弹发射器是chaff么，箔条发射器吧，点防御 -> 点防御炮塔"）
