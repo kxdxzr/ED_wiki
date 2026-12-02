@@ -20,8 +20,8 @@ type: entity
 
 ## 进入与匹配
 
-1. 停靠任意 Starport、Outpost、Fleet Carrier 或地面港
-2. 打开飞船**右面板（Right Hand Panel）→ 主页 → Operations**；中文维基另记有中央大厅 **Frontline Solutions** 柜台入口
+1. 停靠任意 Starport、Outpost、舰队航母（Fleet Carrier） 或地面港
+2. 打开飞船**右面板（Right Hand Panel）→ 主页 → Operations**；中文维基另记有中央大厅 **前线解决方案（Frontline Solutions）** 柜台入口
 3. 选择 **Join a squad**、**Mercenary Operations** 或 **Powerplay Operations**
 4. 挑选 1 个行动与难度：**Easy** 或 **Hard**
 5. 匹配系统会用路人补满空位；队伍为 **1 名队长 + 最多 3 名队员**，也可手动邀请朋友或佣兵
@@ -31,7 +31,7 @@ type: entity
 
 ## Operation Runner（行动母舰）
 
-**Operation Runner**（中文维基译“行动奔袭者”，社区也称 Runner / Frontline Runner）是 Frontline Solutions 从 3312 年起建造的小型资本舰（Capital Ship）。
+**Operation Runner**（中文维基译“行动奔袭者”，社区也称 Runner / Frontline Runner）是 前线解决方案 从 3312 年起建造的小型资本舰（Capital Ship）。
 
 - **不可购买、不可驾驶**；只有 **4 个停机坪**，可停 Small / Medium / Large 飞船
 - 小队的**部署点、重生点、补给点与撤离点**；每局行动都从它开始、在它结束
@@ -87,7 +87,7 @@ type: entity
 | **Easy** | 步战 G1–2 套装；A 级、未工程改造飞船 |
 | **Hard** | 步战 G4–5 套装；飞船 G4–5 工程改造；奖励显著更高 |
 
-> 上表是通用基准。部分行动对救援船、客舱或特定套装另有硬性要求，见下一节。
+> 上表是通用基准。部分行动对救援船、客舱（Passenger Cabin）或特定套装另有硬性要求，见下一节。
 
 ## 各行动流程与装备
 
@@ -111,7 +111,7 @@ type: entity
 - 场景：仅太空
 - 流程（按队员实战顺序）：
   1. 从母舰飞往起火的空间站；站外有海盗，先清掉或绕开
-  2. **开门**：防爆门被 **clamp** 锁死。用**导弹**（工程改造的 Missile Rack 更快）直接轰掉 clamp，实战基本都走这条；Recon Limpet 也能黑开，但慢，一般只当备用
+  2. **开门**：防爆门被 **clamp** 锁死。用**导弹**（工程改造的 导弹挂架（Missile Rack） 更快）直接轰掉 clamp，实战基本都走这条；Recon Limpet 也能黑开，但慢，一般只当备用
   3. **进站**：穿过门洞靠站。站内温度极高，飞船自身也会被烤热
   4. **降温**：站内内圈有 **incinerator（焚化炉）**，用 **Recon Limpet** 骇入——必须先在 Contacts 面板里选中 incinerator 的**子目标**再发射，直接对着本体打是无效的。每次进出站都把 4 个 incinerator 全骇一遍
   5. **拉人**：用 **Economy 客舱**（Lynx 可装 **Mk II Economy**，同尺寸容量 ×1.5）接收人质，运到附近的救援巨舰
@@ -119,11 +119,11 @@ type: entity
   7. 站体外侧的 **environmental jammer** 打掉也能临时降温，可与骇焚化炉交替使用；全程清掉骚扰的海盗
 - 装备：
   - 必需：
-    - 至少 1 艘救援船，装 **Economy 级 Passenger Cabin**（单趟最好能装 200+ 人）
+    - 至少 1 艘救援船，装 **Economy 级 客舱**（单趟最好能装 200+ 人）
     - 至少 1 艘带**导弹**的船（轰 clamp）
-    - 至少 1 艘带 **Recon Limpet Controller + limpets** 的船（骇焚化炉）
+    - 至少 1 艘带 **侦察型无人机控制器（Recon Limpet Controller） + limpets** 的船（骇焚化炉）
   - 推荐：**Lynx** 是社区公认最优救援船（比 Beluga 更快、更小、载客更多）；成熟队伍常用 4 艘 Lynx，每艘同时带客舱、导弹和 Recon Limpet
-  - 技巧：给 Lynx 装 **Thermal Vent** 实验效果的 Beam Laser，进站后对着站体持续开火，靠它压住飞船自身热量（玩家实测技巧，非官方说明）
+  - 技巧：给 Lynx 装 **热排放（Thermal Vent）** 实验效果的 Beam Laser，进站后对着站体持续开火，靠它压住飞船自身热量（玩家实测技巧，非官方说明）
 
 ### 漂泊寻获（Found Adrift / FA）
 

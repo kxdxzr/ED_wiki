@@ -32,7 +32,7 @@ type: entity
 
 1. 停靠后进入 **Starport Services → Mission Board**
 2. 选择派系代表，浏览任务；注意任务详情底部的 **SPECIAL** 行，它会标记非法任务
-3. 检查货舱/客舱、声望、现金、跳跃能力与剩余时间
+3. 检查货舱/客舱（Passenger Cabin）、声望、现金、跳跃能力与剩余时间
 4. 选择奖励并接受，在左侧 **Transactions** 面板追踪
 5. 按任务要求完成目标，返回指定站点或联系人交付
 
@@ -166,11 +166,11 @@ type: entity
 - 任务完成时，所有仍在队伍中的成员都有资格领取奖励，且每人看到相同的三选一奖励
 - 最初接取任务的玩家需要先交付，其他成员才能继续交付
 
-> Odyssey 后 Wing 已改称 Team；这里的“队伍任务”就是过去的 Wing Mission。
+> Odyssey 后 Wing 已改称 Team；这里的“队伍任务”就是过去的 联合作战任务（Wing Mission）。
 
 ## 客运合同 (Passenger Contracts)
 
-配备 **Passenger Cabin（客舱）** 的飞船可以在空间站、前哨站和地面港的 **Passenger Lounge（客运大厅）** 接受客运合同。合同由本地小派系发布，分为 **VIP** 和 **Bulk** 两类。
+配备 **客舱（Passenger Cabin）** 的飞船可以在空间站、前哨站和地面港的 **Passenger Lounge（客运大厅）** 接受客运合同。合同由本地小派系发布，分为 **VIP** 和 **Bulk** 两类。
 
 | 项目 | VIP 合同 | Bulk 合同 |
 |------|----------|-----------|
@@ -202,7 +202,7 @@ type: entity
 
 - **专用客运船**：Beluga Liner、Orca、Dolphin、Lynx Highliner；多用途船 Python、Anaconda 也适合
 - Lynx Highliner 在 3312 年以最高 **225 名乘客** 树立了高运量标杆，Mk II Business/Economy 客舱提供 1.5 倍乘客容量
-- 关键模块：**Passenger Cabin**（Economy/Business/First/Luxury）、FSD、Fuel Scoop；建议留一个小货舱，部分任务奖励会给商品
+- 关键模块：**客舱**（Economy/Business/First/Luxury）、FSD、燃料采集器（Fuel Scoop）；建议留一个小货舱，部分任务奖励会给商品
 - 客舱容量与价格见 [[modules-optional]]，飞船数值见 [[ships]]
 
 > 4.3.3.0（Lynx Highliner 更新）增加了批量客运疏散任务、中型停机坪客运任务变体，并提高了殖民星系客运任务生成率。
@@ -226,7 +226,7 @@ type: entity
 ### 信号源
 
 - **Degraded Emissions** 和 **Distress Call** 有时会出现救援活动，也可能有正在执行救援的船只
-- **High Grade Emissions** 和 **Encoded Emissions** 也可能带救援活动
+- **High Grade Emissions** 和 **编码排放（Encoded Emissions）** 也可能带救援活动
 
 ### 受损空间站疏散要点
 
@@ -256,7 +256,7 @@ Odyssey 的多数步行任务不在飞船任务板上，而是在站点/地面�
 
 - 本地任务发布者可以谈判报酬；影响力方面，终端上常见 3 点任务，面对面最高可拿到 4 点
 - 所有地面任务都计入 **Mercenary** 等级
-- 可通过 **Frontline Solutions** 接受定居点争夺战任务，战斗债券也计入 Mercenary 进度
+- 可通过 **前线解决方案（Frontline Solutions）** 接受定居点争夺战任务，战斗债券也计入 Mercenary 进度
 - 部分任务有 **Team** 变体，可在队伍内分享（最多 4 人）
 - 任务板上的分类只是筛选，具体玩法以合同目标为准；同一目标可能因派系状态被包装成不同标题
 
@@ -278,7 +278,7 @@ Odyssey 的多数步行任务不在飞船任务板上，而是在站点/地面�
 | **Raid/Massacre（突袭/清剿）** | 清除指定派系在定居点的若干人员，有时要求清空整个定居点 | 练定居点布局、刷 Mercenary 与材料的主力；可叠多个 Faction/Settlement Raid；完成后可能被飞船追击 |
 | **Sabotage（破坏）** | 破坏供电、生产、通讯等指定设施，或上传病毒 | 非法；需先处理警报和权限 |
 | **Defence（防守）** | 守住货物或据点，抵御数波来袭敌人 | 可预先布置站位；失败条件通常是目标被摧毁 |
-| **Settlement Conflict（定居点争夺战）** | 通过 Frontline Solutions 加入地面 CZ | 按战斗债券结算，不属于普通任务奖励 |
+| **Settlement Conflict（定居点争夺战）** | 通过 前线解决方案 加入地面 CZ | 按战斗债券结算，不属于普通任务奖励 |
 
 > 「Smuggling」是非法递送/运输的**标记**，不是独立类别；非法任务通常在详情底部以 **SPECIAL** 行标注，但不是所有任务都会写。
 

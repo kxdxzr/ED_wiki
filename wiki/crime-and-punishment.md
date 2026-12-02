@@ -9,7 +9,7 @@ type: entity
 
 犯罪与惩罚是 Elite Dangerous 对“违法行为”的整套法律反馈：轻罪记**罚款（Fine）**，重罪记**赏金（Bounty）**，同时累积**恶名度（Notoriety）**。被通缉的飞船会变成**热船（Hot Ship）**，服务受限、转卖贬值；被安保、ATR 或其他玩家击毁后会被送进**拘留中心（Detention Centre）**，强制结清罚款/赏金并支付 rebuy。恶名归零后，才可以用**星际代理人（Interstellar Factors）**远程洗白。
 
-> **版本提示**：Frontier 已宣布 **Law & Disorder** 更新（2026-12）将重构犯罪系统：恶名度从玩家身上移除并改为与舰船关联，Interstellar Factors 将被移除，有人居住的无政府星系改称 **Criminal**，**Anarchy** 标签保留给无权威响应的无人星系。以下为当前版本（2026-11）机制，更新后以游戏内为准；完整前瞻见 [[upcoming]]。
+> **版本提示**：Frontier 已宣布 **执法与秩序（Law & Disorder）** 更新（2026-12）将重构犯罪系统：恶名度从玩家身上移除并改为与舰船关联，Interstellar Factors 将被移除，有人居住的无政府星系改称 **Criminal**，**Anarchy** 标签保留给无权威响应的无人星系。以下为当前版本（2026-11）机制，更新后以游戏内为准；完整前瞻见 [[upcoming]]。
 
 本页与 [[security]]（星系治安、ATR、BGS 治安滑块）互补：[[security]] 讲“星系怎么执法”，本页讲“玩家犯法后会发生什么”。
 
@@ -115,10 +115,10 @@ type: entity
 ### 降低恶名度
 
 - 唯一方式：**等待**。每 **2 小时在线游戏时间** 降 1 点，停靠空间站也计时；退出游戏暂停，重新登录继续。
-- 中队特权 **Notoriety decay** 可把速度翻倍到 **2 点/小时**，并缓慢削减罚款/赏金。
+- 中队特权 **恶名度衰减（Notoriety decay）** 可把速度翻倍到 **2 点/小时**，并缓慢削减罚款/赏金。
 - 恶名归零后，有玩家反馈需要**重登游戏**刷新状态，IF 才会重新接受业务；这是社区经验，不是官方保证。
 
-## 惩罚：拘留中心 (Detention Centre)
+## 惩罚：拘留中心 (拘留中心)
 
 以下情况会被送进拘留中心：
 
@@ -141,13 +141,13 @@ type: entity
 
 IF 是可以远程处理**任意派系**罚款/赏金的服务：
 
-- 手续费 **25%**（支付罚款/赏金加价 25%，兑现赏金券/战斗债券扣 25%）。
+- 手续费 **25%**（支付罚款/赏金加价 25%，兑现赏金券/战斗债券（Combat Bond）扣 25%）。
 - 要求**恶名度 = 0**。
 - 只清当前驾驶飞船的罚款/赏金；其他船要逐艘开过去。
 - **Odyssey 限制**：如果签发罚款/赏金的派系在 IF 所在星系有存在（哪怕不在同一站点），IF 也不能处理；必须先离开该派系的影响范围。超级势力赏金更严格：该星系所有派系都不能隶属该超级势力。
 - IF 一般出现在**低治安星系**；可用星系图 Services 筛选，或用 Inara/EDSM 查最近站点。
 
-IF 同时也是兑现**赏金券（Bounty Voucher）**和**战斗债券（Combat Bond）**的备选渠道，但会扣 25%。
+IF 同时也是兑现**赏金券（Bounty Voucher）**和**战斗债券**的备选渠道，但会扣 25%。
 
 ## 无政府空间 (Anarchy)
 
@@ -187,5 +187,5 @@ IF 同时也是兑现**赏金券（Bounty Voucher）**和**战斗债券（Combat
 ## 来源
 
 - Fandom ED Wiki：Crime & Punishment、Notoriety、Bounty、Interstellar Factor、Detention Centre、Advanced Tactical Response（2026-11-11 抓取）。
-- Fandom ED Wiki：Law & Disorder 相关 Dev Log 引用（2026-09/10），用于版本提示。
+- Fandom ED Wiki：执法与秩序 相关 Dev Log 引用（2026-09/10），用于版本提示。
 - 本地 [[security]]、[[bgs-manipulation]]、[[influence-management]]、[[source-ed-bgs-guide]] 的既有口径。
