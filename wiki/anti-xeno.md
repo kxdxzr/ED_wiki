@@ -68,7 +68,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | **Hull Reinforcement ×N** | 尽可能多装。Thargoid 武器**忽略抗性** | Heavy Duty + Deep Plating |
 | **Module Reinforcement ×2-3** | 保护内部模块。最大 MRP 放在**非军用槽** | — |
 | **Shutdown Field Neutraliser (SFN)** | 对抗 Interceptor EMP 停机脉冲。倒数第二个心被摧毁后触发 | Ammo Capacity |
-| **Caustic Sink ×2** | Maelstrom/Titan 战中吸收腐蚀伤害。AXCZ 非必需但强烈推荐 | Ammo Capacity |
+| **腐蚀吸收器（Caustic Sink）×2** | Maelstrom/Titan 战中吸收腐蚀伤害。AXCZ 非必需但强烈推荐 | Ammo Capacity |
 | **Heatsink ×2-3** | Cold Orbit 必需——保持 <20% 热信号 | Ammo Capacity (Sirius预改造=额外+2发) |
 | **Enhanced Xeno Scanner (2km)** | 扫描后允许子目标锁定心跳。Gimballed AXMC 必需 | — |
 
@@ -168,7 +168,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 ### 核心循环
 
-1. **穿越 Maelstrom**——全程 Boost + Caustic Sink 吸收腐蚀 + Thargoid Pulse Neutraliser 对抗脉冲波
+1. **穿越 Maelstrom**——全程 Boost + 腐蚀吸收器吸收腐蚀 + Thargoid Pulse Neutraliser 对抗脉冲波
 2. **轰炸热排放口**——Guardian Nanite Torpedo 锁定 Titan 背面的 8 个排气口。2-3枚即可，全部8枚 = 核心暴露最久
 3. **攻击热能核心**——降至 Titan 腹面中央，核心升起发光（形似"凤梨/太空香蕉"）。用 AX Missile Rack + AX Multi-Cannon 全力输出
 4. **撤退**——Boost 直线远离→返回小行星带→Xeno Limpet 维修+去污→重复
@@ -178,7 +178,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | 装备 | 说明 |
 |------|------|
 | **Thargoid Pulse Neutraliser** | 对抗 Titan 巨型脉冲波（非 SFN——Titan 脉冲与 Interceptor 脉冲不同）。Rescue Megaship Cr 购买 |
-| **Caustic Sink ×2** | Maelstrom 云持续腐蚀伤害。Ammo Capacity 工程=7发/个 |
+| **腐蚀吸收器 ×2** | Maelstrom 云持续腐蚀伤害。Ammo Capacity 工程=7发/个 |
 | **Guardian Nanite Torpedo Pylon** | **仅**用于轰炸排气口——对任何其他目标无效 |
 | **Enhanced AX Missile Rack** | Titan 核心的主要伤害来源 |
 | **Experimental Weapon Stabiliser** (Size 5) | 允许同时安装**6门 AX 武器** |

@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] caustic-sink-rename | Caustic Sink → 腐蚀吸收器（社区俗称腐蚀片）
+
+**操作类型**: 译名修正（用户先指出"腐蚀性水槽发射器不对，是对应 heat sink 但清除腐蚀用"，后定名"腐蚀吸收器发射器吧"，并要求"提一下社区也叫他腐蚀片"）
+
+**修改文件**（8 页）:
+- `wiki/modules-utility.md` — 腐蚀吸收器发射器（Caustic Sink Launcher），机制段补注"社区俗称腐蚀片发射器"
+- `raw/glossary-zh-en.md`、`wiki/abbreviations.md` — 词条「腐蚀吸收器 | Caustic Sink」释义补"社区俗称腐蚀片"；Maelstrom 风暴条目同步
+- `wiki/anti-xeno.md`（3）、`wiki/materials.md`（4）、`wiki/fsd-technology.md`、`wiki/ship-operations.md`、`wiki/lore.md` — 裸英文 Caustic Sink(s) 与旧译"腐蚀性水槽"统一为腐蚀吸收器（首次标注中英）
+
+**备注**: 上一批日志中的"腐蚀性水槽发射器"为历史记录，按不改写原则保留。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] translate-batch-4 | 第四批通用术语中文化
 
 **操作类型**: 术语翻译（沿用"首次标注中英、后续中文"；属种名与数据表内游戏原名保留英文）

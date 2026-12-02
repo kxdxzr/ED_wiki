@@ -279,7 +279,7 @@ type: entity
 | **ECM**                              | 防御    | **按住**充能干扰来袭导弹和无人机。                                     |
 | **Shutdown Field Neutraliser (SFN)** | 防御/AX | 对抗Interceptor EMP停机脉冲。**按住**直到脉冲波过。有效范围Odyssey~3km      |
 | **Thargoid Pulse Neutraliser**       | 防御/AX | 对抗Titan巨型脉冲波（非Interceptor SFN——两者不同）                    |
-| **Caustic Sink**                     | 防御/AX | 吸收Thargoid腐蚀伤害。Maelstrom/Titan战必需。Ammo Capacity=7发/个    |
+| **腐蚀吸收器（Caustic Sink）**          | 防御/AX | 吸收Thargoid腐蚀伤害。Maelstrom/Titan战必需。Ammo Capacity=7发/个    |
 | **Kill Warrant Scanner (KWS)**       | 扫描    | 揭露目标跨星系赏金——让赏金翻倍。G5 Fast Scan=~2.5秒扫描。需Combat Mode+硬点展开 |
 | **Frame Shift Wake Scanner**         | 扫描    | 扫描高/低能量尾流获取Datamined Wake Exceptions(编码数据)。Famine星系产出更高 |
 | **Manifest Scanner**                 | 扫描    | 扫描目标货舱内容物——PvP/海盗活动用                                    |
