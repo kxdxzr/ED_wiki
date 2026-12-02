@@ -52,7 +52,7 @@ type: entity
 - 编队战不要直线逃离（don't straight-line away）
 - 不用 Seeker / Pack-Hound 导弹
 - 尽量不用基础合成弹药（Basic Synth），练瞄准与弹药管理
-- 不开启 Silent Running（当前热量机制下过于强势）
+- 不开启静默飞行（Silent Running，当前热量机制下过于强势）
 - **Fight to the death**（打到一方击毁，不中途脱离）
 - 按时到场、尽量公平配对
 
@@ -102,7 +102,7 @@ type: entity
 
 - [[new-player-guide]] — 游戏模式（Open / PG / Solo）与社区规范
 - [[ship-operations]] — 战斗操作、热管理、低/超空间跃迁逃生
-- [[engineering-experimental]] — Drag Drives、Drag Munitions、Regeneration Sequence 等实验效果
+- [[engineering-experimental]] — 拉力驱动（Drag Drives）、Drag Munitions、Regeneration Sequence 等实验效果
 - [[bounty-hunting]] — 赏金狩猎与 PvE 战斗
 - [[conflict-zones]] — CZ 与战斗债券
 

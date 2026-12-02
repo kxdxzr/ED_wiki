@@ -166,7 +166,7 @@ type: entity
 - [[engineering]] — 材料用途、刷取路线、工程师解锁
 - [[engineering-blueprints]] — 每条蓝图的具体材料需求
 - [[materials]] — 146 种材料目录与来源
-- [[signal-sources]] — HGE/Encoded Emissions/Combat Aftermath
+- [[signal-sources]] — HGE/编码排放（Encoded Emissions）/战斗余波（Combat Aftermath）
 - [[exploration]] — 探索数据与材料任务
 - [[mining]] — 原始材料与采矿
 - [[anarchy-factions]] — 为什么无政府星系通常没有材料交易商
