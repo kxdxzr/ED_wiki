@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] translate-batch-6 | 第六批：BGS/犯罪与行动任务术语
+
+**操作类型**: 术语翻译（用户关闭 VPN，本批本地提交不推送；沿用"首次标注中英、后续中文"）
+
+**修改文件**（7 页）:
+- `wiki/upcoming.md`、`wiki/version-history.md` — 执法与秩序（Law & Disorder）、记录清理（Record Cleaner）
+- `wiki/anarchy-factions.md` — 执法与秩序、材料交易商、安居乐业（Civil Liberty）、内乱（Civil Unrest）、戒严（Lockdown）、黑市（Black Market）、监狱殖民地
+- `wiki/crime-and-punishment.md` — 执法与秩序、拘留中心（Detention Centre）、战斗债券（Combat Bond）、恶名度衰减（Notoriety decay）
+- `wiki/factions.md` — 内乱（Civil Unrest）
+- `wiki/operations.md`、`wiki/missions.md` — 舰队航母、前线解决方案、导弹挂架、侦察型无人机控制器、客舱、热排放、联合作战任务、燃料采集器、编码排放
+
+**备注**: 修正了首轮脚本产生的重复标注（如"拘留中心（Detention Centre）（拘留中心）""客舱（客舱）"）；Fandom 来源页名列表保留英文。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] mrp-heat-note | MRP 不阻抗过热模块伤害
 
 **操作类型**: 机制澄清补充（用户："加上注释，不能阻抗过热模组伤害"）

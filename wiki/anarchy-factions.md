@@ -11,7 +11,7 @@ type: entity
 
 无人星系同样被归类为 Anarchy——没有文明、没有执法机构，自然也没有法律。
 
-> **版本提示**：**Law & Disorder** 更新（2026-12）将改动这一体系：有人居住的无政府星系会改称 **Criminal**，**Anarchy** 标签保留给无人星系——那里永远不会有权机构响应来确认赏金，因此“什么都行”。更新后本文的“有人无政府星系”部分需按 Criminal 理解；完整前瞻见 [[upcoming]]。
+> **版本提示**：**执法与秩序（Law & Disorder）** 更新（2026-12）将改动这一体系：有人居住的无政府星系会改称 **Criminal**，**Anarchy** 标签保留给无人星系——那里永远不会有权机构响应来确认赏金，因此“什么都行”。更新后本文的“有人无政府星系”部分需按 Criminal 理解；完整前瞻见 [[upcoming]]。
 
 ## 识别与政府属性
 
@@ -19,11 +19,11 @@ type: entity
 |------|------|
 | 政府类型 | Anarchy（无政府主义） |
 | 道德分类 | 犯罪类（Criminals） |
-| 黑市 | 开放 |
+| 黑市（Black Market） | 开放 |
 | 治安滑块 | 永久锁定在中心点 |
-| 可出现的状态 | 不会出现 Civil Liberty、Civil Unrest、Lockdown |
+| 可出现的状态 | 不会出现 安居乐业（Civil Liberty）、内乱（Civil Unrest）、戒严（Lockdown） |
 | 造船厂 | Anarchy 政府控制的港口可实现完整造船厂可用性 |
-| 材料交易商 | 无政府派系控制的星系/站点通常没有 Material Trader |
+| 材料交易商（Material Trader） | 无政府派系控制的星系/站点通常没有 材料交易商 |
 
 识别方法：
 
@@ -49,11 +49,11 @@ type: entity
 
 ## 黑市与走私
 
-无政府星系是赃物和非法货物的天然市场。黑市（Black Market）通过 Contacts 菜单进入：
+无政府星系是赃物和非法货物的天然市场。黑市通过 Contacts 菜单进入：
 
 - 价格通常比正常商品市场低 **25%**。
-- 黑市的存在主要由控制派系的道德分类决定：Anarchy、Communism、Confederacy、Cooperative、Democracy 容忍；Corporate、Dictatorship、Feudal、Patronage、Prison Colony、Theocracy 压制。
-- Lockdown 期间黑市关闭；Civil Unrest 期间会临时开放。
+- 黑市的存在主要由控制派系的道德分类决定：Anarchy、Communism、Confederacy、Cooperative、Democracy 容忍；Corporate、Dictatorship、Feudal、Patronage、监狱殖民地（Prison Colony）、Theocracy 压制。
+- 戒严 期间黑市关闭；内乱 期间会临时开放。
 - 使用黑市通常会**降低**控制派系影响力；但如果控制派系本身就是 **Anarchy**，黑市交易反而**提升**其影响力（见 [[influence-management]]）。
 - 战争/内战/经济衰退/戒严期间，黑市对影响力的效果无效；Boom 期间效果翻倍。
 
@@ -68,14 +68,14 @@ type: entity
 - 犯罪不会掉声望，路过玩家杀人放火不会直接伤害派系声望。
 - 黑市天然开放，赃物有稳定出口。
 - 港口造船厂完整，适合作为 shipyard 基地。
-- 没有 Lockdown，不会被“戒严”锁死服务（但也失去了用 Lockdown 当盾牌的手段）。
+- 没有 戒严，不会被“戒严”锁死服务（但也失去了用 戒严 当盾牌的手段）。
 
 ### 劣势
 
 - **任何人都可以无惩罚击毁你的船**。谋杀是压制影响力的高效手段，而无政府派系没有安保/ATR 保护，等于把所有资产暴露给路人。
-- 治安滑块锁在中心，永远拿不到 Civil Liberty 的任务奖励加成，也不会进入 Civil Unrest 带来的黑市临时开放等状态。
-- 没有 Material Trader，工程材料要跑别处。
-- 不能利用 Lockdown 阻止敌对指挥官行动。
+- 治安滑块锁在中心，永远拿不到 安居乐业 的任务奖励加成，也不会进入 内乱 带来的黑市临时开放等状态。
+- 没有 材料交易商，工程材料要跑别处。
+- 不能利用 戒严 阻止敌对指挥官行动。
 
 ### 维护策略
 
@@ -83,7 +83,7 @@ type: entity
 2. **保持影响力缓冲**：控制利润率（第一名减第二名）尽量维持在 10% 以上，避免一次随机屠杀就触发冲突。
 3. **黑市推影响力**：定期用赃物交易补充影响力；注意战争/内战/衰退/戒严期间黑市无效。
 4. **监控路人流量**：热门工程/贸易/任务星系的无政府派系最容易被路人“顺手”打崩；偏远星系更稳。
-5. **不要依赖 Lockdown**：无政府派系不会进入 Lockdown，别把 BGS 计划建立在“锁星系”上。
+5. **不要依赖 戒严**：无政府派系不会进入 戒严，别把 BGS 计划建立在“锁星系”上。
 
 ## Odyssey 地面玩法
 
@@ -117,5 +117,5 @@ type: entity
 ## 来源
 
 - Fandom ED Wiki：Anarchy、Black Market、Crime & Punishment、Notoriety、Material Trader（2026-11-11 抓取）。
-- Fandom ED Wiki：Law & Disorder Dev Log 引用（2026-10），用于版本提示。
+- Fandom ED Wiki：执法与秩序 Dev Log 引用（2026-10），用于版本提示。
 - 本地 [[security]]、[[bgs]]、[[influence-management]]、[[facilities]]、[[source-ed-bgs-guide]] 的既有口径。

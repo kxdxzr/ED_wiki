@@ -7,7 +7,7 @@ type: entity
 
 > 本页整理 Frontier 官方 Dev Log 中**尚未实装或刚公布**的内容。**日期与细节可能变动**，以更新当天游戏内与官方公告为准；当前版本机制见 [[version-history]] 与各实体页。
 
-## Law & Disorder（免费更新，2026-12-09）
+## 执法与秩序（Law & Disorder）（免费更新，2026-12-09）
 
 下一次主要免费更新，重做犯罪、惩罚、海盗、走私、赏金与权威响应。现有体系见 [[crime-and-punishment]]、[[anarchy-factions]]。
 
@@ -32,18 +32,18 @@ type: entity
 - 罚款不再因超时自动变赏金；累积到一定程度才会推入高档，最终变成赏金，最高档权威直接攻击。
 - 停机坪滞留时 ATC 会先提出接管并帮你移出，而不是直接升级到致命武力。
 - 禁火区展开武器或意外走火（未命中）只警告；继续开火才罚款。
-- 可在任意有效地点缴纳；顶级两档需找 **Record Cleaner**，不能在 Administrative Contact 随便结清。11 月开发日志另提到 **Syndicate Administrators** 与**向当地 authorities 投案**也可作为处理途径。
+- 可在任意有效地点缴纳；顶级两档需找 **记录清理（Record Cleaner）**，不能在 Administrative Contact 随便结清。11 月开发日志另提到 **Syndicate Administrators** 与**向当地 authorities 投案**也可作为处理途径。
 
 ### PvP 犯罪
 
 - 玩家对玩家的犯罪由 **Pilots Federation** 单独分档处理，响应来自 **ATR**，赏金清偿昂贵。
 - 想纯 PvP 可关闭犯罪举报（turn off crime reporting）。
 
-### 恶名度与 Record Cleaner
+### 恶名度与 记录清理
 
 - 现有 **Notoriety（恶名度）从玩家身上移除**，不再需要等待冷却。
 - 恶名度改为**与飞船关联**：被通缉的飞船更容易被扫描，但海盗活动成功率更高；干净飞船可作伪装。
-- **Record Cleaner**：位于 Criminal 控制港口的新联系人，付费删除犯罪记录与船体恶名度。
+- **记录清理**：位于 Criminal 控制港口的新联系人，付费删除犯罪记录与船体恶名度。
 - **Interstellar Factors 移除**；清偿地点明确可见，不必去犯罪对象派系控制的星系。
 
 ### 海盗与走私
@@ -71,7 +71,7 @@ type: entity
 |------|------|
 | **Scanner Scrambler** | 被扫描时争取额外反应时间的新模块 |
 | **FSD Destabiliser** | 单发武器：发射小物体在目标附近制造质量锁，阻止快速逃逸；目标可击毁弹体解除效果（PvP 拦截/海盗用） |
-| **Copperhead** | Faulcon DeLacy 走私船，随 Law & Disorder 于 **2026-12-09** 上线；隐蔽引擎/散热口、大型 Ship Kit 改变轮廓；另有**两个专属货物保护模块**（细节待官方公布） |
+| **Copperhead** | Faulcon DeLacy 走私船，随 执法与秩序 于 **2026-12-09** 上线；隐蔽引擎/散热口、大型 Ship Kit 改变轮廓；另有**两个专属货物保护模块**（细节待官方公布） |
 
 ### 视觉与商店
 
@@ -93,4 +93,4 @@ type: entity
 
 ## 来源
 
-- Frontier Dev Log：2026-09-24（Law & Disorder 首次细节）、2026-10-14（犯罪系统、Anaconda Mk II 规格、旧船再平衡、Found Adrift）、2026-11-26（Copperhead、Law & Disorder 视觉、新模块、ARX 商店），抓取于 2026-11-27。
+- Frontier Dev Log：2026-09-24（执法与秩序 首次细节）、2026-10-14（犯罪系统、Anaconda Mk II 规格、旧船再平衡、Found Adrift）、2026-11-26（Copperhead、执法与秩序 视觉、新模块、ARX 商店），抓取于 2026-11-27。
