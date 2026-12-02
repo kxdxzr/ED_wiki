@@ -166,16 +166,16 @@ type: entity
 | 债务上限 | 与个人航母相同：欠款超过约 **2.5 亿 Cr** 会被强制退役 |
 | 推荐额外预算 | 约 **20 亿 Cr** 安装可选服务 |
 | 默认服务 | **Shipyard 始终安装**（并占用质量） |
-| 不可安装 | **Redemption Office、Secure Warehouse** |
+| 不可安装 | **兑换办公室（Redemption Office）、安全仓库（Secure Warehouse）** |
 | 停靠权限 | **仅中队** 或 **全部玩家** |
 
 - 有 **Navigation** 权限的成员可规划航母跳跃
 - 其他服务与 Drake-Class 航母基本一致，可单独购买安装
 - 内部空间比个人航母更宽，设有中队银行、Cosmoverf、维斯塔基因组学（Vista Genomics）、Pioneer Supplies 与酒吧/简报室
-- 可用现有舰队航母涂装、推进器、停机坪全息与飞行控制外观
-- **购买流程**：先把资金存入中队银行，再到有 **Squadron Carrier Vendor**（中队航母商）联系人的星系空间站购买；通常有个人 Fleet Carrier Vendor 的星系也会有中队航母商，可用 Inara 搜索。仅队长可购买。
-- 整体使用方式与个人 Fleet Carrier 相同，操作流程见 [[fleet-carriers]]。
-- **氚只能由停靠在航母上的飞船转入油箱**（Tritium Depot），成员可捐赠；每周账单在游戏内 Codex → Commander → Stats → Fleet Carriers 查看（个人航母口径，中队航母以游戏内显示为准）。
+- 可用现有舰队航母（Fleet Carrier）涂装、推进器、停机坪全息与飞行控制外观
+- **购买流程**：先把资金存入中队银行，再到有 **Squadron Carrier Vendor**（中队航母商）联系人的星系空间站购买；通常有个人 舰队航母 Vendor 的星系也会有中队航母商，可用 Inara 搜索。仅队长可购买。
+- 整体使用方式与个人 舰队航母 相同，操作流程见 [[fleet-carriers]]。
+- **氚只能由停靠在航母上的飞船转入油箱**（Tritium Depot），成员可捐赠；每周账单在游戏内 Codex → Commander → Stats → 舰队航母s 查看（个人航母口径，中队航母以游戏内显示为准）。
 
 > 详细服务费用与航母运营机制参见 [[fleet-carriers]]（个人 Drake-Class）；Javelin 的服务维护费与个人航母相近，但基础维护与跳跃维护更高。
 
@@ -214,7 +214,7 @@ Vanguards 后，中队可选择被动特长加成全队。下表列出全部特�
 - **先明确玩法**：PvE/PvP、BGS/殖民、反异形、探索、贸易采矿，或纯社交
 - **看标签与活跃时段**：中队浏览器可按语言、时区、在线时段筛选
 - **看规模与氛围**：大型中队资源多、活动多；小型中队更容易获得指导
-- **服务型中队**：如 Fuel Rats（燃料救援）、Hull Seals（船体救援）、New Pilots Initiative（新手指导）、Anti-Xeno Initiative（反异形）、Canonn（科研探索）
+- **服务型中队**：如 燃油鼠（Fuel Rats）（燃料救援）、船体海豹（Hull Seals）（船体救援）、New Pilots Initiative（新手指导）、Anti-Xeno Initiative（反异形）、Canonn（科研探索）
 - **加入后先看公告板与 Feed**，了解舰队航母、银行权限与活动安排
 - 中队书签（绿色图标）可快速前往中队常用站点与航母
 

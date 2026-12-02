@@ -10,7 +10,7 @@ type: entity
 Elite Dangerous 的银河系是**1:1 比例的银河系模型**，包含约 **4000 亿个恒星系**。玩家不需要走遍全部——人类文明、任务、贸易与冲突几乎都集中在几个明确的区域里。
 
 - 坐标系以 **Sol 为原点 (0, 0, 0)**，单位是光年（ly）。
-- 3304 年 12 月，Universal Cartographics 把银河划分为 **42 个 Galactic Regions**，用于导航、探索与 Codex 归档。
+- 3304 年 12 月，宇宙测绘学（Universal Cartographics） 把银河划分为 **42 个 Galactic Regions**，用于导航、探索与 Codex 归档。
 - 对人类最重要的两个区域是 **Inner Orion Spur**（Sol 与 Bubble 所在）和 **Inner Scutum-Centaurus Arm**（Colonia 所在）。
 
 > 本页讲“银河里有什么、哪些星系值得知道”；星系图操作与路线规划见 [[galaxy-map]]。
@@ -275,7 +275,7 @@ Bubble 内**确实存在**间距小于 **1 ly** 的星系对。用 EDSM 以 Sol 
 
 ## 探索基础
 
-- **发现与测绘**：扫描天体后回站卖给 Universal Cartographics；首次发现（First Discovered）与首次测绘（First Mapped）有额外署名与奖励。
+- **发现与测绘**：扫描天体后回站卖给 宇宙测绘学；首次发现（First Discovered）与首次测绘（First Mapped）有额外署名与奖励。
 - **Codex**：记录发现、星区、生物与工程条目，也是查看银河区域划分的入口。
 - **跳跃范围**：远航前优先解决 FSD 工程与 守护者FSD增强器（Guardian FSD Booster），见 [[fsd-technology]]、[[engineering]]。
 - **补给**：Bubble 外站点稀少，燃料管理与自救见 [[ship-operations]]；长距离移动可用 [[fleet-carriers]]。

@@ -17,20 +17,20 @@ Elite Dangerous 的玩家组织通常以 **Squadron（中队）** 的形式存�
 
 ## 救援组织
 
-### [The Fuel Rats（燃料鼠）](https://fuelrats.com/)
+### [燃油鼠（Fuel Rats）](https://fuelrats.com/)
 
 全银河最著名的**免费燃料救援**组织，专门营救耗尽燃料、无法自行加油的飞船。
 
 - 主要使用 **Fuel Transfer Limpet（燃料传输无人机）**，后来也配备维修无人机
 - 无首领、无固定职位的**去中心化集体**，靠成员自愿与共识运作
-- 两个代表派系：**The Fuel Rats Mischief**（Fuelum，核心区）与 **The Fuel Rat Colony**（Rodentia，Colonia 区）
-- 呼叫方式：通过 Fuel Rats 官网或其 Discord/IRC 发出救援请求，报出星系与位置
+- 两个代表派系：**The 燃油鼠 Mischief**（Fuelum，核心区）与 **The Fuel Rat Colony**（Rodentia，Colonia 区）
+- 呼叫方式：通过 燃油鼠 官网或其 Discord/IRC 发出救援请求，报出星系与位置
 
-### [Hull Seals（船体海豹）](https://hullseals.space/)
+### [船体海豹（Hull Seals）](https://hullseals.space/)
 
-3305 年（2019 年）成立的**船体维修与救援**组织，与 Fuel Rats 互补。
+3305 年（2019 年）成立的**船体维修与救援**组织，与 燃油鼠 互补。
 
-- 用 **Repair Limpet Controller** 修复严重受损的船体
+- 用 **维修型无人机控制器（Repair Limpet Controller）** 修复严重受损的船体
 - 也处理**座舱破裂**（canopy rescue）与**SRV/载具受困**（SRV extraction）
 - 免费、全银河出勤，目标是让求助者避免失去探索数据或走进 Rebuy 画面
 - 事实上的移动基地是舰队航母 **HSRC Limpet's Call**；PMF 母星系为 **Jenu**
@@ -99,9 +99,9 @@ ED 历史上第一个大型社区远征，常被称为 **Distant Worlds 3302**�
 
 | 组织/派系 | 母星系 |
 |------|------|
-| The Fuel Rats Mischief | Fuelum |
+| The 燃油鼠 Mischief | Fuelum |
 | The Fuel Rat Colony | Rodentia（Colonia） |
-| The Hull Seals | Jenu |
+| The 船体海豹 | Jenu |
 | Canonn | Varati |
 | Anti Xeno Initiative | HR 1185 |
 | East India Company | Kappa Fornacis |
@@ -135,5 +135,5 @@ ED 历史上第一个大型社区远征，常被称为 **Distant Worlds 3302**�
 
 ## 来源
 
-- Fandom ED Wiki：Fuel Rats、Hull Seals、Canonn Interstellar Research Group、Anti-Xeno Initiative、East India Company、Cosmic State、EG Pilots、Distant Worlds、Player Minor Faction、Dangerous Games（抓取于 2026-11-10）
+- Fandom ED Wiki：燃油鼠、船体海豹、Canonn Interstellar Research Group、Anti-Xeno Initiative、East India Company、Cosmic State、EG Pilots、Distant Worlds、Player Minor Faction、Dangerous Games（抓取于 2026-11-10）
 - 组织人数、母星系与控制范围会随版本与 BGS 变化，以游戏内/官网信息为准
