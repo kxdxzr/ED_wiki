@@ -114,9 +114,9 @@ type: entity
 
 | 模块 | 常用改造 |
 |------|----------|
-| 干扰箔发射器 (Chaff) | Ammo Capacity（弹药容量） |
+| 箔条发射器 (Chaff) | Ammo Capacity（弹药容量） |
 | 散热片发射器 (Heat Sink) | Ammo Capacity（弹药容量）；也可用预改版本 |
-| 点防御 (Point Defence) | Ammo Capacity（弹药容量） |
+| 点防御炮塔 (Point Defence) | Ammo Capacity（弹药容量） |
 | 其他 Utility（ECM、KWS、Manifest、Wake Scanner） | 暂无推荐口径 |
 
 > **散热片预改版本（用户口径，2026-11-10）**：Heat Sink 也有预改版本可选（天狼星科技商 Sirius Tech Broker），弹药量比自行改造多一发。
@@ -569,7 +569,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 #### 解锁流程
 
-**1. 前往 Module Blueprint 站点**: **Synuefe NL-N c23-4, Planet B 3**。用 DSS 扫描行星定位 Guardian Structure（守护者建筑）。降落贴近建筑边缘（确保船顶点防御覆盖 SRV 范围）。
+**1. 前往 Module Blueprint 站点**: **Synuefe NL-N c23-4, Planet B 3**。用 DSS 扫描行星定位 Guardian Structure（守护者建筑）。降落贴近建筑边缘（确保船顶点防御炮塔覆盖 SRV 范围）。
 
 **2. 收集 Ancient Relic**: 射击建筑中升起的塔顶蓝色发光棱柱，用 SRV 收集。
 

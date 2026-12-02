@@ -9,13 +9,13 @@ type: entity
 
 ## 概述
 
-功能挂载安装在飞船独立的 Utility 槽位，提供护盾增强、扫描、干扰、点防御、散热与异形对抗等辅助能力，不占用内部槽位。
+功能挂载安装在飞船独立的 Utility 槽位，提供护盾增强、扫描、干扰、点防御炮塔、散热与异形对抗等辅助能力，不占用内部槽位。
 
 本页共收录 **35 个变体 / 10 个类型**。数值为 EDSY stock 数据，工程改造后数值请用 EDSY 配船器计算。
 
-> **使用场景**：脉冲波分析仪（Pulse Wave Analyser）只能**在常规空间、分析模式**下使用；赏金券扫描仪（Kill Warrant Scanner）、货舱扫描仪（Manifest Scanner）与异种扫描仪（Xeno Scanner）系列也只能**在常规空间**对目标使用。尾流扫描仪（Frame Shift Wake Scanner）在**常规空间与超巡**都能用，刷 Encoded 材料通常在超巡中扫描 wake。
+> **使用场景**：脉冲波分析仪（Pulse Wave Analyser）只能**在常规空间、分析模式**下使用；赏金券扫描仪（Kill Warrant Scanner）、货舱扫描仪（Manifest Scanner）与异形扫描仪（Xeno Scanner）系列也只能**在常规空间**对目标使用。尾流扫描仪（Frame Shift Wake Scanner）在**常规空间与超巡**都能用，刷 Encoded 材料通常在超巡中扫描 wake。
 
-> **PD 消耗**：本页只有干扰弹发射器（Chaff Launcher）、散热片发射器（Heat Sink Launcher）与腐蚀吸收器发射器（Caustic Sink Launcher）在 EDSY 中有 `distdraw`（MW，按每次使用计），列在下表；其他 Utility 在 EDSY 中没有该字段，故不列 PD 列。它与发电厂 Power Draw 是不同属性，不能混称。
+> **PD 消耗**：本页只有箔条发射器（Chaff Launcher）、散热片发射器（Heat Sink Launcher）与腐蚀吸收器发射器（Caustic Sink Launcher）在 EDSY 中有 `distdraw`（MW，按每次使用计），列在下表；其他 Utility 在 EDSY 中没有该字段，故不列 PD 列。它与发电厂 Power Draw 是不同属性，不能混称。
 
 ## Shield Booster（usb）— 5 个变体
 
@@ -111,15 +111,15 @@ type: entity
 - **尾流扫描仪**：可在**常规空间或超巡**中使用；扫描高能/低能 wake，获得目的地信息与 Encoded 材料。
 - **货舱扫描仪**：只能在**常规空间**对目标船使用；扫描货舱与客舱，目标会被惊动；若发现赃物会给目标带来赏金。
 - **脉冲波分析仪**：只能在**常规空间、分析模式**下使用；在环带中发射脉冲，高亮有矿小行星；对 motherlode 小行星反应最强。
-- **干扰弹发射器**：干扰万向/炮塔的锁定，对固定武器无效；多台会轮流发射以延长覆盖；目标可在干扰结束后重新锁定。
+- **箔条发射器**：干扰万向/炮塔的锁定，对固定武器无效；多台会轮流发射以延长覆盖；目标可在干扰结束后重新锁定。
 - **ECM**：按住蓄力可把作用范围扩大到 3 km；能打断 Seeker、Torpedo 与 Hatch Breaker limpet。Seeker 直接失效，Torpedo 短暂失控后重新锁定；10 s 冷却；Thargoid caustic missile 不受影响。
-- **点防御（Point Defence）**：2.5 km 内自动拦截导弹、鱼雷、地雷与 Hatch Breaker limpet，只有视线内有效；每夹 4 组三连发，散布较大，远距离精度低。
+- **点防御炮塔（Point Defence）**：2.5 km 内自动拦截导弹、鱼雷、地雷与 Hatch Breaker limpet，只有视线内有效；每夹 4 组三连发，散布较大，远距离精度低。
 - **散热片发射器**：每台 3 发，瞬间排热；部署中的 heatsink 还会给 WEP 电容 +2.0 MJ/s（可叠加），常用于 SCB 或持续激光输出。**对热追踪导弹**：在对方完成锁定并发射前及时投放，可降低自身热信号/用抛出的散热片诱骗，打断锁定；**导弹一旦发射，再投放散热片无效**。
-- **异种扫描仪**：只能在**常规空间**对八角（Thargoid）目标使用；500 m / 10 s；Enhanced 版 2,000 m；扫描后高亮 Interceptor 的心脏，便于瞄准。
-- **脉冲波异种扫描仪（Pulse Wave Xeno Scanner）**：结合脉冲波分析仪与异种扫描仪，用于定位 Titan 的 limpet 采样点、sub-surface storage chamber 与人类生命信号；不装备也能锁定 Titan 的热排气口。
+- **异形扫描仪**：只能在**常规空间**对八角（Thargoid）目标使用；500 m / 10 s；Enhanced 版 2,000 m；扫描后高亮 Interceptor 的心脏，便于瞄准。
+- **脉冲波异形扫描仪（Pulse Wave Xeno Scanner）**：结合脉冲波分析仪与异形扫描仪，用于定位 Titan 的 limpet 采样点、sub-surface storage chamber 与人类生命信号；不装备也能锁定 Titan 的热排气口。
 - **停机力场中和器（Shutdown Field Neutraliser）**：提前充能，在 Thargoid Interceptor 的 shutdown field 命中时保护飞船；没有工程改造选项。
 - **八角脉冲中和器（Thargoid Pulse Neutraliser）**：专用于 Maelstrom 冲击波；充能时间比停机力场中和器更长、活动 PD 消耗更高，必须在冲击波到达前充满，否则不提供保护。
-- **异种扫描仪 / 中和器系列**：异种扫描仪、增强型异种扫描仪（Enhanced Xeno Scanner）、脉冲波异种扫描仪、停机力场中和器、八角脉冲中和器均没有常规工程改造选项。
+- **异形扫描仪 / 中和器系列**：异形扫描仪、增强型异形扫描仪（Enhanced Xeno Scanner）、脉冲波异形扫描仪、停机力场中和器、八角脉冲中和器均没有常规工程改造选项。
 - **腐蚀吸收器发射器**（社区俗称**腐蚀片发射器**）：自动吸收 caustic 伤害，装满后需手动弹出更换；可在空间站补充或合成。
 
 ## 数据说明
