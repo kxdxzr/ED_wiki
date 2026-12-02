@@ -56,49 +56,49 @@ type: entity
 
 | 物种 | 基础值 (Cr) | 首录收益 (Cr) | CCR (m) | 环境 |
 |------|------------|---------------|---------|------|
-| **Fonticulua Fluctus** | **20,000,000** | **100,000,000** | 500 | 见 [[alien-species]] |
-| Stratum Tectonicas | 19,010,800 | 95,054,000 | 500 | 见 [[alien-species]] |
-| Fonticulua Segmentatus | 19,010,800 | 95,054,000 | 500 | 见 [[alien-species]] |
-| Tussock Stigmasis | 19,010,800 | 95,054,000 | 200 | 见 [[alien-species]] |
-| **Concha Biconcavis** | **19,010,800** | **95,054,000** | 150 | 见 [[alien-species]] |
-| Cactoida Vermis | 16,202,800 | 81,014,000 | 300 | 见 [[alien-species]] |
-| Clypeus Speculumi | 16,202,800 | 81,014,000 | 150 | 见 [[alien-species]] |
-| Recepta Deltahedronix | 16,202,800 | 81,014,000 | 150 | 见 [[alien-species]] |
-| Fumerola Extremus | 16,202,800 | 81,014,000 | 100 | 见 [[alien-species]] |
-| Stratum Cucumisis | 16,202,800 | 81,014,000 | 500 | 见 [[alien-species]] |
-| Recepta Conditivus | 14,313,700 | 71,568,500 | 150 | 见 [[alien-species]] |
-| Tussock Virgam | 14,313,700 | 71,568,500 | 200 | 见 [[alien-species]] |
+| **Fonticulua Fluctus** | **20,000,000** | **100,000,000** | 500 | Ice 天体、Oxygen 大气；143–199 K、0.012–0.08 atm、0.24–0.27 G |
+| Stratum Tectonicas | 19,010,800 | 95,054,000 | 500 | HMC；Ammonia/CO₂/SO₂/Water 大气；61–450 K、0.001–0.099 atm、0.05–0.61 G |
+| Fonticulua Segmentatus | 19,010,800 | 95,054,000 | 500 | Ice 天体、Neon 大气；50–75 K、0.001–0.062 atm、0.25–0.28 G |
+| Tussock Stigmasis | 19,010,800 | 95,054,000 | 200 | HMC 10% / Rocky 90%、SO₂ 大气；132–207 K、0.001–0.025 atm、0.04–0.28 G |
+| **Concha Biconcavis** | **19,010,800** | **95,054,000** | 150 | Rocky / 丘陵（材料决定型，不按星型刷花色） |
+| Cactoida Vermis | 16,202,800 | 81,014,000 | 300 | HMC / Rocky 丘陵；Ammonia/CO₂/Water 大气，<0.29 G |
+| Clypeus Speculumi | 16,202,800 | 81,014,000 | 150 | HMC / Rocky；CO₂/Water 大气，<0.28 G |
+| Recepta Deltahedronix | 16,202,800 | 81,014,000 | 150 | SO₂ 大气、<0.29 G（材料决定型） |
+| Fumerola Extremus | 16,202,800 | 81,014,000 | 100 | 火山 / 地热区，偏好颗粒型火山活动（材料决定型） |
+| Stratum Cucumisis | 16,202,800 | 81,014,000 | 500 | 平坦区域（属级条件） |
+| Recepta Conditivus | 14,313,700 | 71,568,500 | 150 | SO₂ 大气、<0.27 G（属级条件） |
+| Tussock Virgam | 14,313,700 | 71,568,500 | 200 | HMC 39% / Rocky 61%、Water 大气；390–450 K、0.051–0.099 atm、0.04–0.06 G |
 
-> 环境需求已统一到 [[alien-species]] 的“属总览”与“高价值物种的具体环境”，本表只做价值速查。
+> 环境列列出该物种的关键生成条件；完整记录（含物种级专属条件、花色决定方式）见 [[alien-species]] 的“属总览”“高价值物种的具体环境”“物种级专属条件”。
 >
 > **数值口径（2026-11-28 全表复核）**：物种基础价以 **Canonn Vista Genomics 价目表**为准，[EDEXO](https://bahuckel.com/projects/edexo-compare/species)（玩家日志成交价）独立交叉核对，Fandom 仅作补充；均为玩家上传汇总，非 Frontier 官方公告。高价值种（Fluctus 20M、Biconcavis/Segmentatus/Tectonicas/Stigmasis 19.01M 等）与 Canonn、EDEXO 逐项一致；另修正 Brain Tree、Bacterium、Crystalline Shard、Amphora、Sinuous Tuber、Anemone 等 9 处 Fandom 过时值，详见 [[alien-species]]。来源：[Canonn 价目表](https://canonn.science/codex/vista-genomics-price-list)、[Fonticulua](https://canonn.science/codex/fonticulua)、[Concha](https://canonn.science/codex/concha/)。
 ### 各属价值范围（选取常见/代表性属）
 
-| 属 | 物种基础值范围 (Cr) | CCR (m) |
-|----|--------------------|---------|
-| Aleoida | 3.39M–12.93M | 150 |
-| Anemone | 1.50M | 100 |
-| Bacterium | 1.00M–8.42M | 500 |
-| Bark Mound | 1.47M | 100 |
-| Brain Tree | 1.59M | 100 |
-| Cactoida | 2.48M–16.20M | 300 |
-| Clypeus | 8.42M–16.20M | 150 |
-| Concha | 2.35M–19.01M | 150 |
-| Crystalline Shard | 1.63M | 100 |
-| Electricae | 6.28M | 1000 |
-| Fonticulua | 1.00M–20.00M | 500 |
-| Frutexa | 1.63M–10.33M | 150 |
-| Fumerola | 6.28M–16.20M | 100 |
-| Fungoida | 1.67M–3.70M | 300 |
-| Osseus | 1.48M–12.93M | 800 |
-| Recepta | 12.93M–16.20M | 150 |
-| Sinuous Tuber | 1.51M | 100 |
-| Stratum | 1.36M–19.01M | 500 |
-| Tubus | 2.42M–11.87M | 800 |
-| Tussock | 1.00M–19.01M | 200 |
-| 八角（Spires / Mega Barnacles / Coral Tree / Coral Root） | 1.90M–2.31M | 100 |
+| 属 | 物种基础值范围 (Cr) | CCR (m) | 典型环境（属级摘要） |
+|----|--------------------|---------|----------------------|
+| Aleoida | 3.39M–12.93M | 150 | Rocky/HMC，≤0.27g，CO₂/氨大气 |
+| Anemone | 1.50M | 100 | 无大气或薄大气，以 B/O 类恒星为主（部分种见于 A 型巨星） |
+| Bacterium | 1.00M–8.42M | 500 | 任何行星类型；暗色水洼状 |
+| Bark Mound | 1.47M | 100 | 星云附近；生长物可采材料 |
+| Brain Tree | 1.59M | 100 | 无大气且有火山活动；多见守护者遗迹喷出坑；除 Roseum 外需系统有 ELW 或水基气巨 |
+| Cactoida | 2.48M–16.20M | 300 | HMC/Rocky 丘陵 |
+| Clypeus | 8.42M–16.20M | 150 | Rocky/HMC，>190 K，水/CO₂ 大气，≤0.27g |
+| Concha | 2.35M–19.01M | 150 | Rocky/丘陵 |
+| Crystalline Shard | 1.63M | 100 | 无大气；可采高等级原材料 |
+| Electricae | 6.28M | 1000 | Icy，He/Ne/Ar 大气，≤0.27g，平原；Pluma 需 A V/中子星/白矮星，Radialem 需近星云 |
+| Fonticulua | 1.00M–20.00M | 500 | 平坦地面/陨石坑附近 |
+| Frutexa | 1.63M–10.33M | 150 | 山地/平原；夜间视觉易漏 |
+| Fumerola | 6.28M–16.20M | 100 | 需火山/地热 |
+| Fungoida | 1.67M–3.70M | 300 | 山地平坦处；常与 Frutexa 同域 |
+| Osseus | 1.48M–12.93M | 800 | 岩石地形 |
+| Recepta | 12.93M–16.20M | 150 | SO₂ 大气，<0.27g |
+| Sinuous Tuber | 1.51M | 100 | 无大气 + 火山；银河核心更常见 |
+| Stratum | 1.36M–19.01M | 500 | 平坦区域 |
+| Tubus | 2.42M–11.87M | 800 | 平原 |
+| Tussock | 1.00M–19.01M | 200 | Rocky，平原/山地 |
+| 八角（Spires / Mega Barnacles / Coral Tree / Coral Root） | 1.90M–2.31M | 100 | 八角尖塔（Thargoid Spire）附近 |
 
-> **环境/重力/温度/恒星类需求以 [[alien-species]] 的“行星可采样生物”属总览、“恒星型与花色变体”、“物种级专属条件”与“高价值物种的具体环境”为准**（例：Fonticulua Fluctus 的 Oxygen 冰世界、Anemone 的 B/O 类恒星、Electricae Pluma 的 A V/中子星、Aleoida 的 CO2/氨大气与 ≤0.27g）。**恒星型主要决定花色而非能否生成**，且 Concha Biconcavis、Fumerola Extremus 等高价值种是材料决定型——详见 [[alien-species]] 的 Canonn 恒星型节。本表只做价值速查，避免两页各维护一份环境数据。
+> 上表「典型环境」为**属级摘要**，具体物种还需看物种级条件；完整环境/重力/温度/恒星类需求以 [[alien-species]] 的“行星可采样生物”属总览、“恒星型与花色变体”、“物种级专属条件”与“高价值物种的具体环境”为准**（例：Fonticulua Fluctus 的 Oxygen 冰世界、Anemone 的 B/O 类恒星、Electricae Pluma 的 A V/中子星、Aleoida 的 CO2/氨大气与 ≤0.27g）。**恒星型主要决定花色而非能否生成**，且 Concha Biconcavis、Fumerola Extremus 等高价值种是材料决定型——详见 [[alien-species]] 的 Canonn 恒星型节。本表只做价值速查，避免两页各维护一份环境数据。
 （完整逐物种表见 [[alien-species]]；基础价以 Canonn 价目表为准、EDEXO 交叉核对，Fandom "Exobiology Sample Values and Details" 仅作补充。）
 
 ## 外星生物学等级（Exobiologist 等级）

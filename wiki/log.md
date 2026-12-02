@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] exo-conditions-fill | 补齐外生物学表格的出现条件
+
+**操作类型**: 内容补全（用户："看起来有部分生物没有具体的出现条件？"）
+
+**修改文件**:
+- `wiki/exobiology.md` — 高价值物种表 12 行的「环境」由"见 [[alien-species]]"改为具体条件（Ice/Oxygen 143–199 K、HMC/Ammonia 等 61–450 K、SO₂ 大气、火山/地热区、材料决定型标注等）；「各属价值范围」表新增第 4 列「典型环境（属级摘要）」，21 属条件取自 [[alien-species]] 属总览；两处说明同步
+- `wiki/alien-species.md` — 「全物种明细」表上方补指引：本表为价值速查，完整条件见属总览/高价值物种具体环境/物种级专属条件/脑树各物种环境
+
+**备注**: 条件均来自 wiki 已有记录（Canonn 物种页、DSN、Fandom Brain Tree/Electricae，已在 [[alien-species]] 标注来源），未引入新外部数据。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] rename-interceptor | 拦截者 → 拦截机
 
 **操作类型**: 译名修正（用户："拦截者->拦截机"）
