@@ -69,9 +69,9 @@ type: entity
 | `ufsws` | Frame Shift Wake Scanner（FSD 尾流扫描仪） | 功能挂载 | 5 |
 | `ucs` | Manifest Scanner（货单扫描仪） | 功能挂载 | 5 |
 | `upwa` | Pulse Wave Analyser（脉冲波分析仪） | 功能挂载 | 5 |
-| `ucl` | Chaff Launcher（干扰箔发射器） | 功能挂载 | 1 |
+| `ucl` | Chaff Launcher（箔条发射器） | 功能挂载 | 1 |
 | `uec` | Electronic Countermeasure（电子对抗） | 功能挂载 | 1 |
-| `upd` | Point Defence（点防御） | 功能挂载 | 1 |
+| `upd` | Point Defence（点防御炮塔） | 功能挂载 | 1 |
 | `uhsl` | Heat Sink Launcher（散热片发射器） | 功能挂载 | 2 |
 | `uex` | Xeno Scanner / Neutraliser（异形扫描仪 / 中和器） | 功能挂载 | 5 |
 | `hpl` | Pulse Laser（脉冲激光） | 武器挂载 | 12 |

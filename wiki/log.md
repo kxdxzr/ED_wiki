@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] rename-three-utility-terms | 三处功能挂载译名修正
+
+**操作类型**: 译名统一（用户："异种扫描仪 -> 异形扫描仪，干扰弹发射器是chaff么，箔条发射器吧，点防御 -> 点防御炮塔"）
+
+**修改文件**（6 个）:
+- `wiki/modules-utility.md`（异形扫描仪 ×8、箔条发射器 ×2、点防御炮塔 ×2）
+- `wiki/engineering-blueprints.md`（箔条发射器 ×4、「干扰箔发射器」旧译一并统一；点防御炮塔 ×5）
+- `wiki/engineering.md`、`wiki/modules.md`、`wiki/abbreviations.md`、`raw/glossary-zh-en.md` 同步
+
+**备注**: 「反异种」「异种研究」等无关用法保留；数据表内的英文原名（Chaff Launcher、Point Defence、Xeno Scanner）保留。`log.md` 历史记录不改写。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-02] caustic-in-abbrev | 缩写表采用社区俗称腐蚀片
 
 **操作类型**: 对照表调整（用户："缩写表是不是应该用社区俗称"）
