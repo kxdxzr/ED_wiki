@@ -259,7 +259,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 - **星系图 → Powerplay 模式**：按势力与星系状态过滤
 - **Powerplay activity filter**：按势力 → 活动类型 → 最低活动等级筛选
 - 选中星系后可开启 **Strategic view**：显示控制范围、受支援星系、非势力星系与前线星系
-- **Power Contact**（几乎每个空间站/地面港都有）：
+- **势力联系人（Power Contact）**（几乎每个空间站/地面港都有）：
   - 领取/交付势力商品（数量取决于等级）
   - 上交打捞物、逃生舱、个人物品
   - 领取已获得的 **care package（等级奖励包）**（2025-11-11 起有 **30 天有效期**，过期自动开启，材料转为信用币）
@@ -407,7 +407,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 - [[operations]] — Powerplay 模式行动（削弱指定势力，未宣誓者无 Merits）
 - [[diplomacy]] — 势力外交与联盟
 
-## Stronghold 系统与 Stronghold Carrier
+## Stronghold 系统与 要塞航母（Stronghold Carrier）
 
 ### 控制等级体系
 
@@ -425,11 +425,11 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 
 - 每周期最多**提升一级**（Uncontrolled→Exploited→Fortified→Stronghold）
 - 每周期最多**降低一级**（如被充分削弱）
-- Stronghold 被降级时→降为 Fortified；若有 Stronghold Carrier→**航母离开**；可能引发**多米诺效应**——依赖它的 Exploited 系统连锁崩溃至 Uncontrolled
+- Stronghold 被降级时→降为 Fortified；若有 要塞航母→**航母离开**；可能引发**多米诺效应**——依赖它的 Exploited 系统连锁崩溃至 Uncontrolled
 
-### Stronghold Carrier（势力航母）
+### 要塞航母（势力航母）
 
-> ⚠️ 与玩家拥有的 Drake-Class [[fleet-carriers|舰队航母]] 完全不同。Stronghold Carrier 是势力专属 NPC 母舰。
+> ⚠️ 与玩家拥有的 Drake-Class [[fleet-carriers|舰队航母]] 完全不同。要塞航母 是势力专属 NPC 母舰。
 
 | 特性 | 详情 |
 |------|------|
