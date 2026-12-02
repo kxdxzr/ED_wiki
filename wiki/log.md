@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] translate-batch-11 | 第十一批：信号源/材料交易/治安/PvP/赏金页
+
+**操作类型**: 术语翻译（继续本地提交不推送）
+
+**修改文件**: `wiki/signal-sources.md`（高能排放、内乱、瘟疫爆发、安居乐业、脑树、资源提取点）、`wiki/materials-trading.md`（编码排放、战斗余波）、`wiki/security.md`（高跳/低跳，修正"大跳/低跳"写法）、`wiki/pvp.md`（静默飞行、拉力驱动）、`wiki/bounty-hunting.md`（资源提取点、赏金券）。
+
+**备注**: 修正重复标注与双括号标题。校验 `python audit/check_wiki.py` 为 0 errors。
+
 ## [2026-12-03] translate-batch-10 | 第十批：采矿/战区/势力/武器页
 
 **操作类型**: 术语翻译（继续本地提交不推送）

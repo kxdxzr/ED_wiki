@@ -29,7 +29,7 @@ type: entity
 
 ## 猎场
 
-### Resource Extraction Site（RES）
+### 资源提取点（Resource Extraction Site，RES）
 
 行星环内的持久信号点，是赏金狩猎的主场。RES 会刷新矿工、海盗和安保飞船；强度越高，刷出的船越大、越多、赏金越高。
 
@@ -77,14 +77,14 @@ type: entity
 
 ## 赏金券与兑现
 
-- 击毁 Wanted 飞船后获得 **Bounty Voucher**，可在**签发派系的站点** Security Contact 兑现。
+- 击毁 Wanted 飞船后获得 **赏金券**，可在**签发派系的站点** Security Contact 兑现。
 - 也可在 **Interstellar Factors** 兑现，但扣 **25%** 手续费。
 - 凭证在飞船被击毁时**永久丢失**；打完一波先回站兑现，不要带着一大叠券去冒险。
 - 兑现会提升与签发派系的声望，并影响该星系 BGS（治安滑块上升）。
 
 ### 典型赏金区间
 
-> 以下为 Fandom Bounty Voucher 页的参考值（2020-11-30 平衡后整体提高 4–10 倍）。实际值随船型、战斗等级、KWS 额外辖区赏金浮动，页面本身也标注可能过时。
+> 以下为 Fandom 赏金券 页的参考值（2020-11-30 平衡后整体提高 4–10 倍）。实际值随船型、战斗等级、KWS 额外辖区赏金浮动，页面本身也标注可能过时。
 
 | 目标船型 | 参考赏金 (Cr) |
 |----------|---------------|
@@ -143,5 +143,5 @@ KWS 可以显著提高总额：Anaconda/Fer-de-Lance 有时能到 40–50 万 Cr
 
 ## 来源
 
-- Fandom ED Wiki：Bounty Hunter、Bounty Voucher、Resource Extraction Site、Bounty、Notoriety、Crime & Punishment（2026-11-11 抓取）。
+- Fandom ED Wiki：Bounty Hunter、赏金券、资源提取点、Bounty、Notoriety、Crime & Punishment（2026-11-11 抓取）。
 - 本地 [[conflict-zones]]、[[missions]]、[[security]]、[[abbreviations]] 的既有口径。
