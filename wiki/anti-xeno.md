@@ -15,7 +15,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 ## Thargoid 威胁等级
 
-### 拦截者（Interceptor）变体（从易到难）
+### 拦截机（Interceptor）变体（从易到难）
 
 | 变体 | 威胁 | 心数 | 虫群规模 | 护盾衰减 | 最高速度 | 难度 |
 |------|------|------|---------|---------|---------|------|
@@ -46,7 +46,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | **Alliance Chieftain** ⭐首选 | 极高 | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | 最佳 AX 入门——灵活、极佳武器集中度、易上手 |
 | **Krait Mk II** | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | 更高火力(3L+2M)。最佳心跳狙击船 |
 | **Python Mk II** | ⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | 紧凑火力平台。优质预改造船（需自改模块） |
-| **Krait Phantom** | ⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐ | 最快中型——可超越任何 拦截者(6A Dirty Drag) |
+| **Krait Phantom** | ⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐ | 最快中型——可超越任何 拦截机(6A Dirty Drag) |
 
 ### 大型船（进阶——不推荐新手）
 
@@ -67,7 +67,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 |------|------|---------|
 | **Hull Reinforcement ×N** | 尽可能多装。Thargoid 武器**忽略抗性** | Heavy Duty + Deep Plating |
 | **Module Reinforcement ×2-3** | 保护内部模块。最大 MRP 放在**非军用槽** | — |
-| **停机力场中和器（Shutdown Field Neutraliser，SFN）** | 对抗拦截者 EMP 停机脉冲。倒数第二个心被摧毁后触发 | Ammo Capacity |
+| **停机力场中和器（Shutdown Field Neutraliser，SFN）** | 对抗拦截机 EMP 停机脉冲。倒数第二个心被摧毁后触发 | Ammo Capacity |
 | **腐蚀吸收器（Caustic Sink）×2** | Maelstrom/Titan 战中吸收腐蚀伤害。AXCZ 非必需但强烈推荐 | Ammo Capacity |
 | **Heatsink ×2-3** | 冷环 必需——保持 <20% 热信号 | Ammo Capacity (Sirius预改造=额外+2发) |
 | **Enhanced Xeno Scanner (2km)** | 扫描后允许子目标锁定心跳。Gimballed AXMC 必需 | — |
@@ -82,7 +82,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | **强化AX多管炮（Enhanced AX Multi-Cannon，Gimballed）** | ⭐⭐ 入门 | 从**救援巨舰（Rescue Megaship）**用 Cr 购买。无需守护者解锁。Cyclops+侦察者足够 |
 | **Azimuth 强化AX多管炮** | ⭐⭐ 进阶 | 预改造升级版。Basilisk+ 心跳狙击可用 |
 | **Remote Release Flak Launcher** | ⭐⭐⭐ 必备 | **唯一有效**对抗 Thargon Swarm 的武器 |
-| **热排放光束激光（Thermal Vent Beam Laser）** | ⭐⭐ 推荐 | Long Range + Thermal Vent。管理热量 + 削弱 拦截者 护盾 |
+| **热排放光束激光（Thermal Vent Beam Laser）** | ⭐⭐ 推荐 | Long Range + Thermal Vent。管理热量 + 削弱 拦截机 护盾 |
 
 ### 工程最低要求
 
@@ -98,13 +98,13 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 ## 冷环（Cold Orbiting）— 核心生存技术
 
-**冷环** 是 AX 战斗的基本功：保持 <20% 热信号 + FA-OFF 侧向绕飞，使拦截者的主炮无法有效追踪。
+**冷环** 是 AX 战斗的基本功：保持 <20% 热信号 + FA-OFF 侧向绕飞，使拦截机的主炮无法有效追踪。
 
 ### 操作
 
 1. **进入 FA-OFF**（交战前）
 2. **发射 Heatsink** 降温至 <20%
-3. 用**垂直/横向推进器**绕飞——与 拦截者 保持 1-1.5km 距离
+3. 用**垂直/横向推进器**绕飞——与 拦截机 保持 1-1.5km 距离
 4. 听到 Heatsink 弹出音 → 发射新一枚（连续保持低温）
 5. **高角动量**——侧向移动，不要直线前后飞
 6. **分离 Guardian 武器至主/副火力组**交替射击——防止同时开火导致热量飙升超过20%
@@ -119,7 +119,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 ### Phase 1 — 开场
 1. 进入**非人类信号源（Non-Human Signal Source，NHSS）**
-2. 拦截者靠近至 ~1.5km → 发射 Heatsink → 开始冷环
+2. 拦截机靠近至 ~1.5km → 发射 Heatsink → 开始冷环
 3. Gauss 开火直至**第一枚心跳 exert**（花瓣发光变红/Hydra冒烟）→ 射击发光花瓣 = 心跳
 4. 心跳摧毁阈值: Cyclops 3发 Gauss / Basilisk 4发 / Medusa 5发 / Hydra 12.5发
 
@@ -130,22 +130,22 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 4. 同样袭来: **腐蚀导弹**（除第一枚心跳外每枚心跳后）——350+m/s Boost甩开或击落
 
 ### Phase 3 — 护盾衰减期
-1. 拦截者 展开保护盾（最后一枚心跳除外）
+1. 拦截机 展开保护盾（最后一枚心跳除外）
 2. **等待护盾自然衰减**——不要浪费弹药射击它。衰减时间因变体而异
 3. 此期间三件事：**消灭虫群**(Remote Flak 4-6km风筝)、**补充弹药**、**维修**(AFMU/Repair Limpet——控制器级别越高单架维修量越大：1/3/5/7 级 = 60/180/310/450)
-4. **~7分钟总时限**——超时 = 拦截者 **暴怒(Enrage)** → 虫群秒变神风导弹 → 几乎必死
+4. **~7分钟总时限**——超时 = 拦截机 **暴怒(Enrage)** → 虫群秒变神风导弹 → 几乎必死
 
 ### Phase 4 — 后续心跳
 护盾衰减后→重新接近→重建 冷环→重复 exert→摧毁循环
 
 ### Phase 5 — 击杀
-最后一枚心跳被摧毁后→ Gauss 直接射击船体→ 拦截者 在**腐蚀性云**中爆炸（Odyssey 中尤其致命）。**Boost 远离！**
+最后一枚心跳被摧毁后→ Gauss 直接射击船体→ 拦截机 在**腐蚀性云**中爆炸（Odyssey 中尤其致命）。**Boost 远离！**
 
 ---
 
 ## 停机力场中和器（Shutdown Field Neutraliser）
 
-- 拦截者 在**倒数第二枚心跳**被摧毁后释放停机脉冲
+- 拦截机 在**倒数第二枚心跳**被摧毁后释放停机脉冲
 - 范围: ~10km (Horizons/Legacy), ~3km (Odyssey)
 - **"Energy Surge Detected"** 出现时：立即 **4 PIPS SYS** → **按住 SFN 扳机** → 保持直到脉冲波过
 - 错过时机：**切换 FA-OFF**——停机的瞬间你会继续漂移而非成为静止靶
@@ -154,7 +154,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 ## 虫群管理
 
-- 每艘 拦截者 首次交战和每次心跳摧毁后释放虫群
+- 每艘 拦截机 首次交战和每次心跳摧毁后释放虫群
 - 存活的虫群 = 新虫群被"暂存"(最多暂存1批)
 - **风筝技术**：FA-OFF 倒飞，面对虫群 4-6km，Remote Flak 在准星变红时发射
 - 虫群每 25 秒进攻一轮，然后后退 5 秒（后退期间别浪费 Flak）
@@ -177,7 +177,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 | 装备 | 说明 |
 |------|------|
-| **八角脉冲中和器** | 对抗 Titan 巨型脉冲波（非 SFN——Titan 脉冲与拦截者脉冲不同）。救援巨舰 Cr 购买 |
+| **八角脉冲中和器** | 对抗 Titan 巨型脉冲波（非 SFN——Titan 脉冲与拦截机脉冲不同）。救援巨舰 Cr 购买 |
 | **腐蚀吸收器 ×2** | Maelstrom 云持续腐蚀伤害。Ammo Capacity 工程=7发/个 |
 | **Guardian Nanite Torpedo Pylon** | **仅**用于轰炸排气口——对任何其他目标无效 |
 | **Enhanced AX 导弹挂架** | Titan 核心的主要伤害来源 |

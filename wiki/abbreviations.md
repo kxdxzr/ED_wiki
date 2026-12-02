@@ -130,7 +130,7 @@ date: 2026-11-11
 | 名称 | 中文 | 说明 |
 |------|------|------|
 | Thargoid | 八角 / 异形 | 非人类外星种族，见 [[anti-xeno]]。 |
-| Interceptor | 拦截者 | 大型 Thargoid 战舰；变体按强度为 Cyclops → Basilisk → Medusa → Hydra。 |
+| Interceptor | 拦截机 | 大型 Thargoid 战舰；变体按强度为 Cyclops → Basilisk → Medusa → Hydra。 |
 | Scout | 侦察者 | 小型 Thargoid 单位，通常成群出现。 |
 | Cyclops | 独眼巨人 | 最低级 Interceptor 变体。 |
 | Basilisk | 蛇怪 | 第二级 Interceptor 变体。 |
@@ -1094,7 +1094,7 @@ date: 2026-11-11
 | 镰刀             | Scythe                     | Thargoid 猎手（Hunter）变体                                                                           | Thargoid Hunter variant                                                                                                                                                                                                                                                              |
 | 报丧女妖           | Banshee                    | 泰坦/地面区域单位                                                                                       | Titan / surface-area Thargoid unit                                                                                                                                                                                                                                                   |
 | 亡魂             | Revenant                   | 地面单位                                                                                            | On-foot Thargoid unit                                                                                                                                                                                                                                                                |
-| 拦截者            | Interceptor                | 大型 Thargoid 战舰；变体按强度 Cyclops → Basilisk → Medusa → Hydra                                        | Large Thargoid warship; variants by strength Cyclops → Basilisk → Medusa → Hydra                                                                                                                                                                                                     |
+| 拦截机            | Interceptor                | 大型 Thargoid 战舰；变体按强度 Cyclops → Basilisk → Medusa → Hydra                                        | Large Thargoid warship; variants by strength Cyclops → Basilisk → Medusa → Hydra                                                                                                                                                                                                     |
 | 侦察者            | Scout                      | 小型 Thargoid 单位，通常成群出现                                                                           | Small Thargoid unit, usually seen in swarms                                                                                                                                                                                                                                          |
 
 ### 22. 超光速引擎技术演进 (FTL Technology Evolution)
