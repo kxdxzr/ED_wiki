@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-02] restore-hidden-exceptions | 恢复 7 个隐藏模块的例外
+
+**操作类型**: 数据库清理后续调整（用户："Mk II Ablative 装甲 加回去吧，32/64的耐腐蚀货舱应该是活动奖励我记得"；经选项确认加回装甲 + Cap 32/64）
+
+**修改文件**: `raw/module/cbh.json`（10，恢复 5 个 Mk II Ablative 装甲）、`raw/module/icr.json`（16，恢复 Anti-Corrosion Cargo Rack Cap: 32/64）、`_index.json`/`_by_type.json`（各 951）。恢复时**去掉 `hidden` 标记**，按原排序插回。`raw/module/README.md` 总数 944→951、cbh 5→10、icr 14→16，并注明例外清单。
+
+**备注**: 保留移除的 14 个为 Cap: 4 防腐货舱、Vessel/PVH 机库船专属副本（12）、Limpet Control。Cap 32/64 防腐货舱经查证确为社区目标（CG）等奖励途径获得（论坛 CG 奖励记录），属可获得的真实模块，故恢复。全库 `raw/module/` 仍无 `"hidden"` 字段。
+
 ## [2026-12-02] wolf-rayet-translation | Wolf-Rayet → 沃尔夫-拉叶
 
 **操作类型**: 译名统一（用户："Wolf-Rayet = 沃尔夫-拉叶"）

@@ -6668,6 +6668,27 @@
       "eddbid": null
     },
     {
+      "id": 40136,
+      "mtype": "cbh",
+      "cost": null,
+      "name": "Mk II Ablative Lightweight Alloy",
+      "class": 1,
+      "rating": "C",
+      "mass": null,
+      "hullbst": 80,
+      "kinres": -20,
+      "thmres": 0,
+      "expres": -40,
+      "axeres": 90,
+      "reserved": {
+        "18": 1,
+        "47": 1
+      },
+      "fdid": null,
+      "fdname": null,
+      "eddbid": null
+    },
+    {
       "id": 40122,
       "mtype": "cbh",
       "cost": null,
@@ -6680,6 +6701,48 @@
       "thmres": 0,
       "expres": -40,
       "axeres": 90,
+      "fdid": null,
+      "fdname": null,
+      "eddbid": null
+    },
+    {
+      "id": 40127,
+      "mtype": "cbh",
+      "cost": null,
+      "name": "Mk II Ablative Reinforced Alloy",
+      "class": 1,
+      "rating": "B",
+      "mass": null,
+      "hullbst": 152,
+      "kinres": -20,
+      "thmres": 0,
+      "expres": -40,
+      "axeres": 90,
+      "reserved": {
+        "18": 1,
+        "47": 1
+      },
+      "fdid": null,
+      "fdname": null,
+      "eddbid": null
+    },
+    {
+      "id": 40110,
+      "mtype": "cbh",
+      "cost": null,
+      "name": "Mk II Ablative Reactive Surface Composite",
+      "class": 1,
+      "rating": "A",
+      "mass": null,
+      "hullbst": 250,
+      "kinres": 25,
+      "thmres": -40,
+      "expres": 20,
+      "axeres": 90,
+      "reserved": {
+        "18": 1,
+        "47": 1
+      },
       "fdid": null,
       "fdname": null,
       "eddbid": null
@@ -6731,6 +6794,48 @@
       "thmres": -40,
       "expres": 20,
       "axeres": 90,
+      "fdid": null,
+      "fdname": null,
+      "eddbid": null
+    },
+    {
+      "id": 40118,
+      "mtype": "cbh",
+      "cost": null,
+      "name": "Mk II Ablative Military Grade Composite",
+      "class": 1,
+      "rating": "A",
+      "mass": null,
+      "hullbst": 250,
+      "kinres": -20,
+      "thmres": 0,
+      "expres": -40,
+      "axeres": 90,
+      "reserved": {
+        "18": 1,
+        "47": 1
+      },
+      "fdid": null,
+      "fdname": null,
+      "eddbid": null
+    },
+    {
+      "id": 40119,
+      "mtype": "cbh",
+      "cost": null,
+      "name": "Mk II Ablative Mirrored Surface Composite",
+      "class": 1,
+      "rating": "A",
+      "mass": null,
+      "hullbst": 250,
+      "kinres": -75,
+      "thmres": 50,
+      "expres": -50,
+      "axeres": 90,
+      "reserved": {
+        "18": 1,
+        "47": 1
+      },
       "fdid": null,
       "fdname": null,
       "eddbid": null
@@ -13726,6 +13831,18 @@
       "eddbid": 1699
     },
     {
+      "id": 551,
+      "mtype": "icr",
+      "cost": 0,
+      "name": "Anti-Corrosion Cargo Rack (Cap: 32)",
+      "class": 5,
+      "rating": "E",
+      "cargocap": 32,
+      "fdid": 128957069,
+      "fdname": "Int_CorrosionProofCargoRack_Size5_Class1",
+      "eddbid": null
+    },
+    {
       "id": 550,
       "mtype": "icr",
       "cost": 111570,
@@ -13736,6 +13853,18 @@
       "fdid": 128064342,
       "fdname": "Int_CargoRack_Size5_Class1",
       "eddbid": 1195
+    },
+    {
+      "id": 651,
+      "mtype": "icr",
+      "cost": 0,
+      "name": "Anti-Corrosion Cargo Rack (Cap: 64)",
+      "class": 6,
+      "rating": "E",
+      "cargocap": 64,
+      "fdid": null,
+      "fdname": "Int_CorrosionProofCargoRack_Size6_Class1",
+      "eddbid": null
     },
     {
       "id": 650,
