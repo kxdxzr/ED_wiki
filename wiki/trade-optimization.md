@@ -154,7 +154,7 @@ Lynx Highliner（0 Cr Standard 预构舰，142T）→ Type-6 Transporter（首�
 
 ### 赏金兑现
 
-去 Space Station → Contacts → **Authority Contact** 上交赏金券。KWS 扫出的**其他星系**赏金可以飞到那个派系的站点兑现，或在 **Interstellar Factors**（低治安星系站点）以 25% 手续费异地兑现。
+去 Space Station → Contacts → **Authority Contact** 上交赏金券。KWS 扫出的**其他星系**赏金可以飞到那个派系的站点兑现，或在 **星际代理人（Interstellar Factors）**（低治安星系站点）以 25% 手续费异地兑现。
 
 > ⚠️ 赏金券在飞船被毁时**全部丢失**。频繁回站兑现。永远不要飞支付不起 Rebuy 的船。
 

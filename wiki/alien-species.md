@@ -463,7 +463,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 
 - [[exobiology]] — 采样流程、价值、等级与装备
 - [[anti-xeno]] — Thargoid 变体、AX 武器与 Titan 战法
-- [[guardian-technology]] — 守护者遗迹、Sentinel、材料与 Tech Broker
+- [[guardian-technology]] — 守护者遗迹、Sentinel、材料与科技经纪商（Tech Broker）
 - [[alien-sites]] — 八角/守护者站点坐标、掉落与推荐路线
 - [[lore]] — 守护者/八角远古史与两次八角战争
 - [[odyssey]] — 地面玩法、套装与手持装备

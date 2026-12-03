@@ -217,7 +217,7 @@ date: 2026-11-22
 | Guardian Technology Component | Manufactured | Guardian Structures：Destructible Panel | 科技代理商（Guardian FSD Booster） |
 | Guardian Sentinel Weapon Parts / Wreckage Components | Manufactured | 击毁 Guardian Sentinel | 科技代理商；部分 `*Munitions` 弹药合成 |
 
-> **Tech Broker ≠ 合成**：Guardian 模块/武器本体、Enzyme Missile Rack 等是在 **Technology Broker** 用材料解锁，不是飞船合成。原表“合成”标签沿自 Fandom，实际只有 `Guardian * Munitions`、`AX * Munitions` 等属于弹药合成。Thargoid Pulse Neutraliser 自 2024-02-29 起已取消解锁材料，`Propulsion Elements` 的该用途仅具历史意义。
+> **Tech Broker ≠ 合成**：Guardian 模块/武器本体、Enzyme Missile Rack 等是在 **技术经纪人（Technology Broker）** 用材料解锁，不是飞船合成。原表“合成”标签沿自 Fandom，实际只有 `Guardian * Munitions`、`AX * Munitions` 等属于弹药合成。Thargoid Pulse Neutraliser 自 2024-02-29 起已取消解锁材料，`Propulsion Elements` 的该用途仅具历史意义。
 
 ### Thargoid（AX 战斗 / 地面站点）
 
@@ -245,7 +245,7 @@ date: 2026-11-22
 
 ## 数据说明
 
-- `用途` 合并了工程改造（工程）、飞船合成（合成）和 SRV 用途（SRV）；完整数组见 `raw/materials/_index.json`。Guardian 模块/武器与部分 AX 模块的“合成”实为 Technology Broker 解锁，见上方专节。
+- `用途` 合并了工程改造（工程）、飞船合成（合成）和 SRV 用途（SRV）；完整数组见 `raw/materials/_index.json`。Guardian 模块/武器与部分 AX 模块的“合成”实为技术经纪人解锁，见上方专节。
 - `来源` 以 Fandom 的“Known Sources”为主；标 **†** 的条目为 Fandom 物品页未列、按游戏内描述与物品页正文补全。没有可靠来源的保留“—”。
 - 部分 Thargoid/Guardian 材料没有已知工程用途，属正常情况；Titan/Maelstrom 专属材料的当前可得性见上方“3312 年后已绝版或极难获取”。
 - 与本地工程资料冲突时，以本地当前资料为准。

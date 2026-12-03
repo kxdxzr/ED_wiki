@@ -5,6 +5,25 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] translate-batch-12 | 补齐正文裸英文术语与 PP 旧译名残留
+
+**操作类型**: 中文化批次 12（承接前 11 批；用户："继续中文化"）
+
+**修正 PP 旧译名残留**（上一批 align-remaining-terms 遗漏）:
+- `guide-links.md`、`powerplay.md`、`rare-commodities.md`：**Acquisition（获取）→ 争取**、**Reinforcement（强化）→ 巩固**
+- `new-player-guide.md`：裸 Acquisition 星系 → 争取（Acquisition）星系
+- `colonization.md`：Expansion（扩展中）→（开拓）、Contested（多方争夺）→（争夺）、"逐级强化至 Fortified"→巩固
+- `index.md`：势力玩法摘要"强化与削弱"→巩固与削弱
+
+**正文裸英文术语翻译**（首次出现 中文（English），后续用中文）:
+- 核心模块/服务：`ship-operations.md` Sensors→传感器、Thrusters→推进器、Distributor→能量分配器、Bulkheads→船体装甲；`crime-and-punishment.md` Sensors/Fuel Scoop→油勺；`engineering.md` Life Support→生命维持系统、Fuel Scoop、Refinery→精炼；`mining.md` Fuel Scoop；`fleet-carriers.md` Bartender→酒保
+- NPC 服务：`Tech Broker`→科技经纪商（`guardian-technology.md`、`alien-species.md`、`lore.md`）；`Technology Broker`→技术经纪人（`materials.md`，按术语表）；`Interstellar Factors`→星际代理人（`bounty-hunting.md`、`crime-and-punishment.md`、`trade-optimization.md`、`upcoming.md`）
+- 机制：`Lockdown`→戒严（`materials-trading.md`）、`Control Score`→控制分数（`colonization.md`、`powerplay.md`）、`Strategic view`→战略视图（`powerplay.md`）、`capital ship`→资本舰（`operations.md`）
+
+**重复注记清理**: `fleet-carriers.md`、`ship-operations.md` 三处重复英文括注（Fleet Carrier / mass lock / Silent Running）删除。
+
+**备注**: 仅改正文，数据表与 Fandom 来源页名列表保留英文；属种名、缩写不动。术语均为 `raw/glossary-zh-en.md` 已有条目，无需新增。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] align-remaining-terms | 对齐站点其余用语（PP 状态与模块）
 
 **操作类型**: 术语口径补漏（承接 ingest-winfxk-lexicon；用户："然后更新一下wiki里的用语"）

@@ -63,14 +63,14 @@ date: 2026-11-22
 - **原文**：[Elite Dangerous (精英危险) 稀有商品获取功勋](https://www.bilibili.com/opus/1095775431451213833)
 - **作者**：看戏的戏中人
 - **发布 / 最后编辑**：2025-07-31 / 2026-01-28
-- **核心思路**：把 Ngurii 的本地稀有商品 **Soontill Relics** 长途运到 200 ly 外、属于自己势力的 **Acquisition（获取）** 星系出售，换取 Powerplay 功勋（Merits）。
+- **核心思路**：把 Ngurii 的本地稀有商品 **Soontill Relics** 长途运到 200 ly 外、属于自己势力的 **Acquisition（争取）** 星系出售，换取 Powerplay 功勋（Merits）。
 
 **操作步骤**
 
 1. **买货**：到 **Ngurii** 的 **Cheranovsky City** 空间站购买 Soontill Relics。当地控制派系处于 Boom 等状态时，单次供应量可达 **400–600 t**。
 2. **找卖点**：在 [Inara 最近站点搜索](https://inara.cz/elite/nearest-stations/?formbrief=1&ps1=Ngurii&pi13=&pi14=0&pi16=&pi1=0&pi18=3&pi19=100&pi17=1&pi2=1&ps2=&pi25=0&pi8=&pi9=0&pi26=0&pi3=&pi4=0&pi5=0&pi7=4&pi23=0&pi6=0&pi20=0&pa4%5B%5D=0&pa4%5B%5D=1&pa4%5B%5D=2&ps3=&pi24=0) 中设置参考星系 Ngurii、距离 ≥ 200 ly，并把势力状态限制为 **Unoccupied / Expansion / Contest**（三者都属于可获取状态）。模板链接需要改成你自己的势力。
 3. **出售**：在目标星系的空间站卖出。稀有商品**不能存放在舰队航母上**，否则会失去功勋资格。
-4. **为什么选 Acquisition**：**Reinforcement（强化）** 有 **−35% 基础减益**，2025-07-03 起另加按过去 24h 削弱情况浮动的 **−20%～+30%** 修正；卖到 **Undermining（削弱/敌方区域）** 不加功勋。因此选择 Acquisition 星系。
+4. **为什么选 Acquisition**：**Reinforcement（巩固）** 有 **−35% 基础减益**，2025-07-03 起另加按过去 24h 削弱情况浮动的 **−20%～+30%** 修正；卖到 **Undermining（削弱/敌方区域）** 不加功勋。因此选择 Acquisition 星系。
 
 **收益参考**
 

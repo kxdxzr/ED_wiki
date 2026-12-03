@@ -3,7 +3,7 @@ tags: [entity, fleet-carrier, ships, transport]
 type: entity
 ---
 
-# 舰队航母（Fleet Carrier） (Fleet Carrier)
+# 舰队航母（Fleet Carrier）
 
 ## 概述
 
@@ -122,7 +122,7 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 | 材料交易 | Bartender (Odyssey材料) | Material Trader (飞船材料) |
 | 恶名度 | 船主可选择是否允许 | 无政府主义站点唯一可选 |
 
-> ⚠️ **关键限制**：玩家殖民地**无飞船材料商人**（Raw/Manufactured/Encoded），航母也无。Odyssey 材料可通过 Bartender 交换。
+> ⚠️ **关键限制**：玩家殖民地**无飞船材料商人**（Raw/Manufactured/Encoded），航母也无。Odyssey 材料可通过酒保（Bartender）交换。
 
 ---
 
