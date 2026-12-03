@@ -279,7 +279,7 @@ Journal 文档还列有 `Exotic`、`Nebula`、`Rogue Planet`、`Stellar Remnant 
 - **GGG（Green Gas Giant，绿色气巨）**——绿色着色气巨的社区叫法；**视觉变体，不是独立类别**，收益按对应 Class I–V/生命/富氦气巨计算（见 [[exploration]]）。
 - **Helium gas giant（氦气巨）**——极稀有，发现后常上报 Canonn/探索组织。
 - **Water giant（水巨）**——稀有，外观像厚水汽大气的气巨。
-- **Class IV/V gas giant**——在非 A 类恒星系统中出现时相对少见，颜色最鲜艳。
+- **Class IV/V 气态巨行星（gas giant）**——在非 A 类恒星系统中出现时相对少见，颜色最鲜艳。
 - **Ringed star（带环恒星）**——恒星带行星环，极稀有；Collection of Wonders 同时有带环红矮星、白矮星与中子星（见 [[galaxy]]）。
 - **双黑洞/多黑洞系统**——Great Annihilator、Collection of Wonders 等打卡点。
 - **Supermassive Black Hole**——只有 Sgr A\*，探索“成年礼”。
@@ -298,7 +298,7 @@ Journal 文档还列有 `Exotic`、`Nebula`、`Rogue Planet`、`Stellar Remnant 
 | 植物（Plants） | Aster Tree、Gyre Tree、Peduncle Tree、Stolon Tree、Void Heart |
 | 种子荚（Seed Pods） | Aster / Chalice / Collared / Gyre / Octahedral / Peduncle / Quadripartite / Rhizome / Stolon Pod |
 
-- 用 **Composition Scanner（成分扫描仪）** 扫描可获得 Codex 条目；较大的有机体可用 **Research Limpet** 取样。
+- 用 **Composition Scanner（成分扫描仪）** 扫描可获得 Codex 条目；较大的有机体可用 **研究型无人机（Research Limpet）** 取样。
 - NSP 只在银河中半径 **10–1,000 ly** 的球形区域内生成，常以星云或著名星系为中心；少数物种覆盖整个 Galactic Region。
 - **Experimental Habitat** 是人造 NSP 变体，内部实体不能扫 Codex（见 [[signal-sources]]）。
 - NSP 于 Beyond 3.3（2018-12）加入。

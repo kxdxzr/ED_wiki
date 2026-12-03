@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-星系图是银河系导航的核心界面。图中的星系资料由 **Universal Cartographics (UC)** 提供——玩家在空间站向 UC 出售探索数据后，对应星系的信息才会出现在星系图上。
+星系图是银河系导航的核心界面。图中的星系资料由 **寰宇制图（Universal Cartographics，UC）** 提供——玩家在空间站向 UC 出售探索数据后，对应星系的信息才会出现在星系图上。
 
 将鼠标悬停在恒星上会弹出快捷菜单，可执行以下操作：
 
@@ -134,7 +134,7 @@ type: entity
 
 - 在 **Route Settings → FSD Boost** 滑块选择合成等级：**Basic +25% / Standard +50% / Premium +100%**，只作用于一次跳跃。
 - 路线规划器会按该等级计算跃迁；适合跳距边缘、跨越难达星系或探索应急。
-- FSD Injection 需要先在 Synthesis 中合成，且**不能与中子星/白矮星超充叠加**，规划时不要重复计算。
+- FSD注入（FSD Injection）需要先在 Synthesis 中合成，且**不能与中子星/白矮星超充叠加**，规划时不要重复计算。
 
 ---
 
@@ -152,7 +152,7 @@ type: entity
 - 书签会显示在星系图上；若书签指向星系内的具体地点，System Map 中该地点上方也会出现书签旗标
 - **从书签规划路线**：直接选中书签 → Plot Route，可规划到空间站、天体、舰队航母甚至定居点
 - 排序技巧：用数字前缀命名（`00 Macdonald Station`、`01 ...`）可把重要书签排在列表顶部；可收藏 (favorite) 让常用书签更醒目
-- 使用 Supercruise Assist 时，只能在到达星系后通过 Navigation 面板激活——可在调整菜单时先手动朝向目标
+- 使用超巡航辅助（Supercruise Assist）时，只能在到达星系后通过 Navigation 面板激活——可在调整菜单时先手动朝向目标
 
 ### 任务路线
 
