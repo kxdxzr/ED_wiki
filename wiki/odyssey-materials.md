@@ -476,17 +476,19 @@ Powerplay 2.0 任务数据，不参与地面工程；主要用于势力任务与
 
 ### Bubble 工程师（9 位）
 
-| 工程师 | 位置 | 会面条件 | 推荐条件（提交 → 解锁） |
-|--------|------|----------|--------------------------|
-| **Domino Green** | Orishis 4 / The Jackrabbit | 乘坐 Apex 穿梭机累计 100 ly | 5× Push → Kit Fowler |
-| **Kit Fowler** | Capoya / The Last Call | 向酒保出售 5× Opinion Polls | 5× Surveillance Equipment → Yarden Bond |
-| **Yarden Bond** | Bayan 7 B / Salamander Bank | 向酒保出售 5× Smear Campaign Plans | 无 |
-| **Hero Ferrari** | Siris 5 C / Nevermore Terrace | 完成 10 次低威胁地面冲突区 | 5× Settlement Defence Plans → Wellington Beck |
-| **Wellington Beck** | Jolapa 6 A / Beck Facility | 向酒保出售合计 15× Cat Media / Classic Entertainment / Multimedia Entertainment | 5× InSight Entertainment Suite → Uma Laszlo |
-| **Uma Laszlo** | Xuane A 3 / Laszlo's Resolve | 与 Sirius Corporation 声望降至 Unfriendly 或更低 | 无 |
-| **Jude Navarro** | Aurai 1 A / Marshall's Drift | 完成 10 次 Restore/Reactivate 地面任务 | 5× Genetic Repair Meds → Terra Velasquez |
-| **Terra Velasquez** | Shou Xing 1 / Rascal's Choice | 完成 6 次 Covert Heist / Covert Theft 任务 | 15× Financial Projections → Oden Geiger |
-| **Oden Geiger** | Candiaei 9 C / Ankh's Promise | 向酒保出售合计 20× Biological Sample / Employee Genetic Data / Genetic Research | 无 |
+> 位置列只写星系名（不写天体编号），定居点为工程师工坊所在建筑；改装名按「套装 / 武器」排列。按改装反查工程师见下方表格。
+
+| 工程师 | 位置（星系 / 定居点） | 会面条件 | 推荐条件（提交 → 解锁） | 提供改装（套装 / 武器） |
+|--------|----------------------|----------|--------------------------|------------------------|
+| **Domino Green** | Orishis / The Jackrabbit | 乘坐 Apex 穿梭机累计 100 ly | 5× Push → Kit Fowler | Enhanced Tracking、Extra Backpack Capacity、Reduced Tool Battery Consumption / Greater Range、Stability |
+| **Kit Fowler** | Capoya / The Last Call | 向酒保出售 5× Opinion Polls | 5× Surveillance Equipment → Yarden Bond | Added Melee Damage、Extra Ammo Capacity、Faster Shield Regen / Magazine Size、Stowed Reloading |
+| **Yarden Bond** | Bayan / Salamander Bank | 向酒保出售 5× Smear Campaign Plans | 无 | Combat Movement Speed、Improved Jump Assist、Quieter Footsteps / Audio Masking、Faster Handling、Improved Hip Fire Accuracy |
+| **Hero Ferrari** | Siris / Nevermore Terrace | 完成 10 次低威胁地面冲突区 | 5× Settlement Defence Plans → Wellington Beck | Improved Jump Assist、Increased Air Reserves、Increased Sprint Duration / Faster Handling、Noise Suppressor |
+| **Wellington Beck** | Jolapa / Beck Facility | 向酒保出售合计 15× Cat Media / Classic Entertainment / Multimedia Entertainment | 5× InSight Entertainment Suite → Uma Laszlo | Extra Backpack Capacity、Improved Battery Capacity、Reduced Tool Battery Consumption / Greater Range、Scope |
+| **Uma Laszlo** | Xuane / Laszlo's Resolve | 与 Sirius Corporation 声望降至 Unfriendly 或更低 | 无 | Damage Resistance、Faster Shield Regen / Headshot Damage、Reload Speed、Stowed Reloading |
+| **Jude Navarro** | Aurai / Marshall's Drift | 完成 10 次 Restore/Reactivate 地面任务 | 5× Genetic Repair Meds → Terra Velasquez | Added Melee Damage、Damage Resistance、Extra Ammo Capacity / Magazine Size、Reload Speed |
+| **Terra Velasquez** | Shou Xing / Rascal's Choice | 完成 6 次 Covert Heist / Covert Theft 任务 | 15× Financial Projections → Oden Geiger | Combat Movement Speed、Increased Air Reserves、Increased Sprint Duration / Improved Hip Fire Accuracy、Noise Suppressor |
+| **Oden Geiger** | Candiaei / Ankh's Promise | 向酒保出售合计 20× Biological Sample / Employee Genetic Data / Genetic Research | 无 | Enhanced Tracking、Improved Battery Capacity、Night Vision / Scope、Stability |
 
 解锁链：
 
@@ -498,12 +500,14 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 
 ### Colonia 工程师（4 位）
 
-| 工程师 | 位置 | 会面条件 | 推荐条件（提交 → 解锁） |
-|--------|------|----------|--------------------------|
-| **Baltanos** | Deriso 3 A / The Divine Apparatus | 与 Colonia Council 声望达到 Friendly 或更高 | 10× Faction Associates → Yi Shen |
-| **Eleanor Bresa** | Desy 7 A / Bresa Modifications | 在 Colonia 星系停靠并下船 5 个定居点 | 10× Digital Designs → Yi Shen |
-| **Rosa Dayette** | Kojeara 4 B / Rosa's Shop | 在 Colonia 向酒保出售合计 10× Culinary Recipes / Cocktail Recipes | 10× Manufacturing Instructions → Yi Shen |
-| **Yi Shen** | Einheriar 1 A / Eidolon Hold | 完成 Baltanos、Eleanor Bresa、Rosa Dayette 的推荐条件 | 无 |
+> 位置列只写星系名（不写天体编号）；改装名按「套装 / 武器」排列。
+
+| 工程师 | 位置（星系 / 定居点） | 会面条件 | 推荐条件（提交 → 解锁） | 提供改装（套装 / 武器） |
+|--------|----------------------|----------|--------------------------|------------------------|
+| **Baltanos** | Deriso / The Divine Apparatus | 与 Colonia Council 声望达到 Friendly 或更高 | 10× Faction Associates → Yi Shen | Combat Movement Speed、Improved Jump Assist、Increased Air Reserves、Increased Sprint Duration / Faster Handling、Improved Hip Fire Accuracy、Noise Suppressor |
+| **Eleanor Bresa** | Desy / Bresa Modifications | 在 Colonia 星系停靠并下船 5 个定居点 | 10× Digital Designs → Yi Shen | Added Melee Damage、Damage Resistance、Extra Ammo Capacity、Faster Shield Regen / Magazine Size、Reload Speed、Stowed Reloading |
+| **Rosa Dayette** | Kojeara / Rosa's Shop | 在 Colonia 向酒保出售合计 10× Culinary Recipes / Cocktail Recipes | 10× Manufacturing Instructions → Yi Shen | Enhanced Tracking、Extra Backpack Capacity、Improved Battery Capacity、Reduced Tool Battery Consumption / Greater Range、Scope、Stability |
+| **Yi Shen** | Einheriar / Eidolon Hold | 完成 Baltanos、Eleanor Bresa、Rosa Dayette 的推荐条件 | 无 | Night Vision、Quieter Footsteps / Audio Masking、Headshot Damage |
 
 > Colonia 工程师通常比 Bubble 对应工程师更容易解锁：不要求罕见的 Opinion Polls、Smear Campaign Plans 等。但位于 Colonia（约 22,000 ly），适合长期驻扎该区域的玩家。
 
