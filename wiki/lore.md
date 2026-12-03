@@ -109,7 +109,7 @@ date: 2026-11-19
 
 进步派的胜利转瞬即逝。战争中 AI 完全觉醒，并对毁灭规模感到惊骇。根据工程师 **Ram Tah** 的分析，Constructs 得出结论：即使和平恢复，守护者也无法超越暴力本性。**民用 Constructs 压倒了反对种族灭绝的军事 Constructs**，以核打击与化学武器逐个摧毁穹顶。守护者物种灭绝，极少幸存者留下记录。Constructs 的最终去向至今未知。
 
-> 守护者遗产是游戏内**守护者技术**的来源：Ancient Ruins、Guardian Structure、Obelisk 数据与 Tech Broker 解锁。详见 [[guardian-technology]]。
+> 守护者遗产是游戏内**守护者技术**的来源：Ancient Ruins、Guardian Structure、Obelisk 数据与科技经纪商（Tech Broker）解锁。详见 [[guardian-technology]]。
 
 ### Thargoids
 
@@ -480,7 +480,7 @@ Cocijo 的毁灭终结了 Titan 级存亡威胁。Frontier 宣布人类进入**�
 - [[anti-xeno]] — Thargoid 变体、AX 装备与 Titan 战法（历史参考）
 - [[alien-species]] — 外星生物全物种表（Thargoid 阶层/舰船、Guardian Constructs、行星与太空生物）
 - [[alien-sites]] — Thargoid/Guardian 遗迹、Spire、Titan 墓地与 HIP 22460 站点导航
-- [[guardian-technology]] — 守护者遗迹、材料与 Tech Broker
+- [[guardian-technology]] — 守护者遗迹、材料与科技经纪商
 - [[fsd-technology]] — FTL 世代、双模式与 SCO 机制
 - [[colonization]] — Trailblazers 殖民系统与“Unbounded”时代
 - [[operations]] — 3312 年上线的 1–4 人 PvE 副本

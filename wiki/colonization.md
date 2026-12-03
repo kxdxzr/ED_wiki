@@ -232,15 +232,15 @@ $$每周信用点 = 星系得分 \times \approx 10,000 \text{ Cr} \times (1 + �
 殖民地的 PP 获取遵循标准 PP 2.0 管线：
 
 ```
-Uncontrolled → Expansion（扩展中）→ Contested（多方争夺）→ Exploited → Fortified → Stronghold
+Uncontrolled → Expansion（开拓）→ Contested（争夺）→ Exploited → Fortified → Stronghold
 ```
 
 **前提条件**: 殖民地必须在某个势力的 **Fortified（20 ly）** 或 **Stronghold（30 ly）** 星系范围内。如果距离太远，需先"搭桥"——殖民中间星系作为跳板。
 
 **获取操作**:
 - Pledged 指挥官在目标殖民地星系执行 PP 活动（运输势力商品、上交 Power Data A、贸易/探索数据等）
-- **Control Score** 达到阈值即可获取。多方竞争时→最高分获胜，或多方同时达到阈值→进入 Contested 争夺
-- 获取成功后系统变为 **Exploited**（最低控制级），然后可逐级强化至 Fortified→Stronghold
+- **控制分数（Control Score）** 达到阈值即可获取。多方竞争时→最高分获胜，或多方同时达到阈值→进入 Contested 争夺
+- 获取成功后系统变为 **Exploited**（最低控制级），然后可逐级巩固至 Fortified→Stronghold
 
 ### 关键限制
 
@@ -258,7 +258,7 @@ Uncontrolled → Expansion（扩展中）→ Contested（多方争夺）→ Expl
 
 ### 战略考量
 
-- **将殖民地搭桥为跳板**: 在 Fortified 30ly 边界处殖民→获取为 Exploited→强化至 Fortified→以此为新起点再跳 20-30ly——**用殖民系统主动延伸你的势力范围**
+- **将殖民地搭桥为跳板**: 在 Fortified 30ly 边界处殖民→获取为 Exploited→巩固至 Fortified→以此为新起点再跳 20-30ly——**用殖民系统主动延伸你的势力范围**
 - **打造经济引擎**: `economy-types.md` 中描述的经济强链弱链系统影响空间站市场产出——一个建造得当的殖民地可为 PP 盟友提供稳定的势力商品和补给
 - **高人口=更难撼动**: `population.md` 的公式同样影响 PP——人口越高的殖民地越难被敌方削弱
 

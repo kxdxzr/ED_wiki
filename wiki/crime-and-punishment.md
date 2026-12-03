@@ -9,7 +9,7 @@ type: entity
 
 犯罪与惩罚是 Elite Dangerous 对“违法行为”的整套法律反馈：轻罪记**罚款（Fine）**，重罪记**赏金（Bounty）**，同时累积**恶名度（Notoriety）**。被通缉的飞船会变成**热船（Hot Ship）**，服务受限、转卖贬值；被安保、ATR 或其他玩家击毁后会被送进**拘留中心（Detention Centre）**，强制结清罚款/赏金并支付 rebuy。恶名归零后，才可以用**星际代理人（Interstellar Factors）**远程洗白。
 
-> **版本提示**：Frontier 已宣布 **执法与秩序（Law & Disorder）** 更新（2026-12）将重构犯罪系统：恶名度从玩家身上移除并改为与舰船关联，Interstellar Factors 将被移除，有人居住的无政府星系改称 **Criminal**，**Anarchy** 标签保留给无权威响应的无人星系。以下为当前版本（2026-11）机制，更新后以游戏内为准；完整前瞻见 [[upcoming]]。
+> **版本提示**：Frontier 已宣布 **执法与秩序（Law & Disorder）** 更新（2026-12）将重构犯罪系统：恶名度从玩家身上移除并改为与舰船关联，星际代理人将被移除，有人居住的无政府星系改称 **Criminal**，**Anarchy** 标签保留给无权威响应的无人星系。以下为当前版本（2026-11）机制，更新后以游戏内为准；完整前瞻见 [[upcoming]]。
 
 本页与 [[security]]（星系治安、ATR、BGS 治安滑块）互补：[[security]] 讲“星系怎么执法”，本页讲“玩家犯法后会发生什么”。
 
@@ -51,7 +51,7 @@ type: entity
 
 ## 扫描与执法
 
-- **基础扫描**：锁定目标后用 Sensors 扫描，显示 `Clean` 或 `Wanted`。只反映当前辖区。
+- **基础扫描**：锁定目标后用传感器（Sensors）扫描，显示 `Clean` 或 `Wanted`。只反映当前辖区。
 - **KWS**：绑定到开火组，对准目标“开火”直到扫描完成；可发现其他辖区的赏金，显著提高赏金猎人的收益。
 - **步行扫描**：NPC 用 **Profile Analyser** 扫描步行玩家，可发现其犯罪记录与违禁品；该工具不能扫飞船。
 - **KWS 也能扫出步行赏金**： Crime & Punishment 页明确 KWS 可显示“挂在玩家名下、涉及飞船或步行”的罚款/赏金。
@@ -63,7 +63,7 @@ type: entity
 - 飞船/模块的转卖价值大幅降低。
 - 热模块不能安装到干净飞船。
 - 在签发赏金的派系管辖港口，服务被限制；进站强制 **Anonymous Access**。
-- Anonymous Access 下仍可用：Interstellar Factors、Security Contact、黑市、进行中的任务；**Refuel 永远可用**。
+- Anonymous Access 下仍可用：星际代理人、Security Contact、黑市、进行中的任务；**Refuel 永远可用**。
 
 步行犯罪只记在玩家名下，飞船保持干净——除非飞船直接参与了步行犯罪（例如用舰载武器攻击定居点），此时飞船与模块也会变热。
 
@@ -108,7 +108,7 @@ type: entity
 
 ### 恶名度的后果
 
-- 恶名度 > 0 时，**不能**在 Security Contact 自首结案，**不能**使用 Interstellar Factors 支付赏金。
+- 恶名度 > 0 时，**不能**在 Security Contact 自首结案，**不能**使用星际代理人支付赏金。
 - 恶名度越高，越容易招来 **ATR（Advanced Tactical Response）**。ATR 使用工程化 Burst Laser（Reverberating Cascade）和 Prismatic Shield，能瞬间打瘫护盾；见到 ATR 的正确反应是立即 **High Wake** 离开，不要 Low Wake。
 - ATR 在**无政府星系不会出现**；地面定居点实例中也不会出现（见 [[security]]）。
 
@@ -169,7 +169,7 @@ IF 同时也是兑现**赏金券（Bounty Voucher）**和**战斗债券**的备�
 3. **清模块**：Outfitting 里逐个清洗，费用为模块 rebuy 的 5%；先清模块再清船，避免装回去又变热。
 4. **清船**：恶名归零后去低治安星系找 IF；注意 Odyssey 的“签发派系在本地有存在”限制。
 5. **消恶名**：挂机 20 小时（10 点）或去深空做外星生物学；有中队特权可减半。见 [[exobiology]]。
-6. **出狱**：拘留中心通常在偏远星系，出狱前确认有 Fuel Scoop。
+6. **出狱**：拘留中心通常在偏远星系，出狱前确认有油勺（Fuel Scoop）。
 7. **自首 vs IF**：想省 25% 且不介意被遣送就自首；想保留位置、快速清案就 IF。
 
 ## 相关页面

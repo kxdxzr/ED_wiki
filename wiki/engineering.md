@@ -437,7 +437,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | **航母跳跃** | ~15小时 | 500ly/跳 × ~44跳。~1/4满油可完成全程。约需11,000吨 Tritium |
 | **常规飞行** | 数天-数周 | 不推荐——除非配合探索目标 |
 
-> Bubble G5 缺失的 Life Support、Fuel Scoop、Refinery、AFMU、FSD Interdictor 的 **G5 改造在 Colonia 独占**。
+> Bubble G5 缺失的生命维持系统（Life Support）、油勺（Fuel Scoop）、精炼（Refinery）、AFMU、FSD Interdictor 的 **G5 改造在 Colonia 独占**。
 
 | 工程师 | 位置 | 独占 G5 改造 | 推荐人 |
 |--------|------|------------|--------|
