@@ -8,9 +8,9 @@ date: 2026-11-22
 
 ## 概述
 
-Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池，社区常称**“步战材料”**或**“腿子材料”**。本页收录 **200 种可存储材料**：33 种 Assets（资产/组件）、44 种 Goods（物品）、123 种 Data（数据）；另有 6 种消耗品。材料用于套装/武器升级、14 种套装改装与 11 种武器改装的消耗、以及地面工程师解锁与推荐。
+Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池，社区常称**“步战材料”**或**“腿子材料”**。本页收录 **200 种可存储材料**：33 种资产（Assets，组件）、44 种物品（Goods）、123 种数据（Data）；另有 6 种消耗品。材料用于套装/武器升级、14 种套装改装与 11 种武器改装的消耗、以及地面工程师解锁与推荐。
 
-> **佐证情况**：33 种 Assets 及全部酒保值已由 Inara 逐项核对一致；**200 / 44 / 123 的精确分类数为 Fandom 快照**，EDCD FDevIDs 的 `microresources.csv` 仅 196 条记录，Inara 还列有本页 44 种 Goods 之外的条目，目录可能不完整。升级/改装数量与信用点成本未找到独立来源，以 Fandom 口径为准。
+> **佐证情况**：33 种资产及全部酒保值已由 Inara 逐项核对一致；**200 / 44 / 123 的精确分类数为 Fandom 快照**，EDCD FDevIDs 的 `microresources.csv` 仅 196 条记录，Inara 还列有本页 44 种物品之外的条目，目录可能不完整。升级/改装数量与信用点成本未找到独立来源，以 Fandom 口径为准。
 
 > **术语澄清**：社区说的**“腿子”指 Odyssey 步行战斗**（地面 CZ、定居点、Operations 步战段），不是飞船或 SRV；“奥德赛材料 / 步战材料 / 腿子材料”就是本页这套套装与手持武器材料，**不能用于飞船模块**。飞船材料见 [[materials]]。术语总表见 [[abbreviations]]。
 
@@ -34,8 +34,8 @@ Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池，�
 
 关键规则：
 
-- **背包与仓库分离**：套装背包按 Assets / Goods / Data 分别计容（见下表）；飞船材料仓库按 Assets / Goods / Data 各 1000 单位。
-- **Assets 可交换，Goods/Data 只能卖**：站点大厅的 Bartender（酒保）只在 Chemical / Circuit / Tech 各自类别内交换 Assets；Goods 与 Data 出售换信用点，不能互换。
+- **背包与仓库分离**：套装背包按资产 / 物品 / 数据分别计容（见下表）；飞船材料仓库按资产 / 物品 / 数据各 1000 单位。
+- **资产可交换，物品/数据只能卖**：站点大厅的 Bartender（酒保）只在 Chemical / Circuit / Tech 各自类别内交换资产；物品与数据出售换信用点，不能互换。
 - **酒保按 barter 值折算**：每种 Asset 有独立的兑换值（见下表），跨级交换有损耗，向下兑换（高 value → 低 value）通常更划算。具体比例以游戏内为准。
 - **数据下载可能违法**：定居点数据端口中部分数据属于非法下载，会触发警报与武装响应；下载前先看清标记，或在低风险时段操作。
 - **材料可 relog 重置**：定居点储物柜、数据端口、Impact Site 数据点在重新登录后刷新，是社区主要刷取手段。
@@ -102,7 +102,7 @@ Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池，�
 
 - **先升 1 套套装 + 1–2 把武器**，不要三套齐升；Graphene 与 Manufacturing Instructions 是共同瓶颈。
 - G3 预改造装备可直接从 G3 开始改装，**跳过 G2–G3 的材料**；每周四维护后检查高人口军事经济空间站的 Pioneer Supplies。
-- 多余 Assets 通过酒保同类别兑换，优先换成 Graphene、Weapon Component、Microelectrode 等通用高消耗项。
+- 多余资产通过酒保同类别兑换，优先换成 Graphene、Weapon Component、Microelectrode 等通用高消耗项。
 
 ## 改装材料 (Modifications)
 
@@ -153,7 +153,7 @@ Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池，�
 
 ## Assets 全表（33 种）
 
-Assets（组件）是 Odyssey 的微材料，分为 Chemical / Circuit / Tech 三类。表中“酒保值”为 Bartender 交换用的 barter 值；“售价”为直接出售给酒保的信用点。
+资产是 Odyssey 的微材料，分为 Chemical / Circuit / Tech 三类。表中“酒保值”为 Bartender 交换用的 barter 值；“售价”为直接出售给酒保的信用点。
 
 ### 化学品 Chemical（10）
 
@@ -203,11 +203,11 @@ Assets（组件）是 Odyssey 的微材料，分为 Chemical / Circuit / Tech �
 | Tungsten Carbide | 11 | 600 | Industrial 定居点；EXT/LAB/PROC/STO 建筑工业/研究储物柜 | Karma 武器升级、弹匣容量 |
 | Weapon Component | 18 | 1,000 | 定居点储物柜 | Karma 武器升级、额外弹药、更大射程、爆头伤害、弹匣容量、消音器 |
 
-> 用途列来自 Fandom 物品页，部分页面未列全；套装/武器升级必用项已在上方升级表单列。Assets 的“常见容器”只列已确认的容器类型，未列出的按“定居点储物柜”通用处理。
+> 用途列来自 Fandom 物品页，部分页面未列全；套装/武器升级必用项已在上方升级表单列。资产的“常见容器”只列已确认的容器类型，未列出的按“定居点储物柜”通用处理。
 
 ## Goods 全表（44 种）
 
-Goods 多为任务目标、工程师推荐材料或高价值战利品；只有 7 种直接参与套装/武器升级。
+物品多为任务目标、工程师推荐材料或高价值战利品；只有 7 种直接参与套装/武器升级。
 
 ### 升级用 Goods（7）
 
@@ -265,13 +265,13 @@ Goods 多为任务目标、工程师推荐材料或高价值战利品；只有 7
 | Nutritional Concentrate | 10,000 | 储物柜、任务奖励 |
 | Genetic Sample | — | 储物柜、任务奖励 |
 
-> 工程师推荐用 Goods：Push（Domino → Kit）、Surveillance Equipment（Kit → Yarden）、Genetic Repair Meds（Jude → Terra）、InSight Entertainment Suite（Wellington → Uma）。详见下方“工程师解锁与推荐”。
+> 工程师推荐用物品：Push（Domino → Kit）、Surveillance Equipment（Kit → Yarden）、Genetic Repair Meds（Jude → Terra）、InSight Entertainment Suite（Wellington → Uma）。详见下方“工程师解锁与推荐”。
 >
 > 来源列优先采用 Fandom 物品页的 settlement / building / container 字段；标为“储物柜、任务奖励”的条目在该页没有更细来源，按通用来源处理，不代表只能从这两处获得。
 
 ## Data 全表（123 种）
 
-Data 从定居点数据端口下载，或在任务中作为目标/奖励获得；**不能与酒保交换**，只能出售。下载是否违法取决于端口权限与任务标记：私有/受限端口、Virus 上传等会触发警报与武装响应；普通公开端口可安全下载。
+数据从定居点数据端口下载，或在任务中作为目标/奖励获得；**不能与酒保交换**，只能出售。下载是否违法取决于端口权限与任务标记：私有/受限端口、Virus 上传等会触发警报与武装响应；普通公开端口可安全下载。
 
 ### 升级/改装用 Data（43）
 
@@ -553,18 +553,18 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 | **3** | 坠毁卫星；5 名罪犯守卫 | 战斗 + Data / Assets |
 
 - 有多个数据点，可 relog 反复刷；是 **Manufacturing Instructions** 最稳定的来源之一。
-- 也会出其他 Data 与 Goods；Threat 3 需要先清掉守卫。
+- 也会出其他数据与物品；Threat 3 需要先清掉守卫。
 - 具体点位随实例变化，社区坐标只能作为“该行星有 Impact Site”的参考，不能保证每次同一位置。
 
 ### 4. 任务奖励
 
 - **Restore / Reactivate Power** 任务奖励 Power Regulator（定居点供电），也是 Jude Navarro 的会面任务类型。
-- 递送、采购、回收、Covert Heist/Theft 等任务奖励 Goods/Data；Covert 任务同时用于 Terra Velasquez 解锁。
-- 任务板是获取高价值 Goods（Biochemical Agent、Lazarus 等）的稳定途径。
+- 递送、采购、回收、Covert Heist/Theft 等任务奖励物品/数据；Covert 任务同时用于 Terra Velasquez 解锁。
+- 任务板是获取高价值物品（Biochemical Agent、Lazarus 等）的稳定途径。
 
 ### 5. 酒保（Bartender）
 
-- 站点大厅的 Bartender 提供 **Sell**（出售 Goods/Data）与 **Trade**（交换 Assets）。
+- 站点大厅的 Bartender 提供 **Sell**（出售物品/数据）与 **Trade**（交换资产）。
 - Trade 只在 Chemical / Circuit / Tech 各自类别内进行；用 barter 值折算，向下兑换更划算。
 - 工程师会面要求“出售”的数据，直接卖给任意站点酒保即可；不需要特定站点。
 
