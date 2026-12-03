@@ -1,0 +1,1426 @@
+[
+  {
+    "content": "副本化4人合作PvE任务模式，可以获取大量CR, 改造材料。也是佣兵币的唯一获取途径。\n难度较高，建议使用满改装备。\n奥德赛DLC独占内容",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-11-25T01:27:25Z",
+    "entry": "行动模式",
+    "id": 99,
+    "state": true
+  },
+  {
+    "content": "游戏的抗锯齿是坏的（狗FD！）\n使用群文件/画质补丁/edvr插件 可以修复抗锯齿，并加入 DLSS/FSR3.1 等升帧支持\n游戏内F8开启菜单；方向键，Tab操作\n使用此插件，请关闭游戏内原生抗锯齿",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-10-24T06:43:38Z",
+    "entry": "抗锯齿",
+    "id": 98,
+    "state": true
+  },
+  {
+    "content": "Arx的实时价格受到汇率影响\n以下为按照 人民币 6.75 : 1 美元 换算：\n\n  5000 Arx  ￥ 27.00  185Arx/元\n  8820 Arx  ￥ 47.25  187Arx/元\n 17700 Arx  ￥ 87.75  202Arx/元\n 26800 Arx  ￥128.25  209Arx/元\n 54000 Arx  ￥256.50  211Arx/元\n100000 Arx  ￥405.00  247Arx/元",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-09-28T19:02:28Z",
+    "entry": "Arx价格",
+    "id": 97,
+    "state": true
+  },
+  {
+    "content": "核心矿物：\nAlexandrite\nBenitoite\nGrandidierite\nMonazite\nMusgravite\nRhodplumsite\nSerendibite\nVoid Opals\n\n地表矿：\nBastnasite\nDiamond\nHelium\nHelium-3\nIridium\nPericlase Dunite\nRuby\nSapphire\nThortveitite\n\n其他高价值：\nLow Temperature Diamonds\nPlatinum",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-09-26T08:36:01Z",
+    "entry": "高价值矿",
+    "id": 96,
+    "state": true
+  },
+  {
+    "content": "------帝国\n\n1.OUTSIDER 流民\n2.SERF 农奴\n3.MASTER 小雇主\n4.SQUIRE 侍从\n5.KNIGHT 骑士\n6.LORD 领主\n7.BARON 男爵\n8.VISCOUNT 子爵\n9.COUNT 鸢尾伯爵\n10.EARL 蔷薇伯爵\n11.MARQUIS 侯爵\n12.DUKE 公爵\n13.PRINCE 亲王\n14.KING 君主\n\n------联邦\n\n1.RECRUIT 新兵\n2.CADET 学员\n3.MIDSHIPMAN 士官候补\n4.PETTY OFFICER 士官\n5.CHIEF PETTY OFFICER 士官长\n6.WARRANT OFFICER 准尉\n7.ENSIGN 少尉\n8.LIEUTENANT 上尉\n9.LT COMMANDER 少校\n10.POST COMMANDER 中校\n11.POST CAPTAIN 上校\n12.REAR ADMIRAL 少将\n13.VICE ADMIRAL 中将\n14.ADMIRAL 上将",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-09-23T11:37:38Z",
+    "entry": "军阶",
+    "id": 95,
+    "state": true
+  },
+  {
+    "content": "如果是第一次进入游戏，那么可能是奥德赛地面教程正在加载。\n\n网络问题（常见）\n在主菜单：选项-网络设置-网络适配器 确保设置不是VPN\n切换加速器或代理的模式\n换加速器\n\n图形缓存问题（罕见）\n删除 C盘 Users\\用户名\\AppData\\Local\\Frontier Developments\\Elite Dangerous\\Options\\Graphics文件夹下：\nGraphicsConfiguration.xml\nGraphicsConfigurationOverride.xml\n删除 游戏目录/products/elite-dangerous-odyssey-64/gpuworktable.xml\n重进游戏加载着色器",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-09-20T07:37:21Z",
+    "entry": "黑屏",
+    "id": 94,
+    "state": true
+  },
+  {
+    "content": "高阶材料信号，可从中获取稀有的人造材料，不同派系状态和不同超级势力产出的人造材料略有不同。\n\nhttps://elite-dangerous.fandom.com/wiki/High_Grade_Emissions",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-09-19T07:17:43Z",
+    "entry": "hge",
+    "id": 93,
+    "state": true
+  },
+  {
+    "content": "https://img.remit.ee/i/CTXWWvyyfLJZ",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-09-16T06:07:32Z",
+    "entry": "星球扫描价值",
+    "id": 92,
+    "state": true
+  },
+  {
+    "content": "注意：加成随功勋等级解锁，以下显示为满级加成\n\n所有势力：在自家领地坠机无保险费用，在敌对势力领地被敌对势力击毁无保险费用\n\n势力领地内加成：\n\n------联邦\n\nFelicia Winters: 双倍打捞收益；双倍声望获取；食品及药品贸易+60%利润\n\nJerome Archer: 双倍赏金兑换；飞船武器7折。\n\n------帝国\n\nArissa Lavigny-Duval: 双倍赏金兑换；飞船武器7折。\n\nAisling Duval: 3倍搜救收益；双倍声望获取\n\nDenton Patreus: 1.8倍赏金兑换；飞船武器6折；弹药装填1折\n\nZemina Torval: 采矿产物+45%利润；帝国奴隶贸易+50%利润；其他贸易+20%利润\n\n------星联\n\nEdmund Mahon: 稀有货物贸易+50%利润；其他贸易+25%利润；双倍声望获取\n\nNakato Kaine: 采矿产物+50%利润；2.2倍搜救收益；2.5倍声望获取\n\n------独立\n\nLi Yong-Rui: 双倍探索数据收益；贸易+25%利润；免费3R（油，修，弹）\n\nPranav Antal: 生物数据+30%收益；科技产品贸易+50%利润；2.5倍声望获取\n\nYuri Grom: 1.6倍赏金兑换；探索数据+15%收益；贸易+15%利润；飞船武器7折\n\nArchon Delaine: 黑市贸易+30%利润；犯罪无通缉悬赏",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-09-15T19:20:53Z",
+    "entry": "势力加成",
+    "id": 91,
+    "state": true
+  },
+  {
+    "content": "SB！！！",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-09-15T18:56:24Z",
+    "entry": "FD！",
+    "id": 90,
+    "state": true
+  },
+  {
+    "content": "https://elite-dangerous.fandom.com/wiki/Permits",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-08-01T15:32:12Z",
+    "entry": "许可证星系",
+    "id": 89,
+    "state": true
+  },
+  {
+    "content": "势力博弈星系状态：\n\n星系两状态：未受控（Uncontrolled），已受控（Controlled）\n玩家三行为：争取（Acquisition），巩固（Reinforcement），削弱（Undermining）\n\n以下3个星图状态是 未受控 状态，为 争取星系\n1. 治外（Unoccupied） – 目前不被任何势力控制的星系。\n2. 开拓（Expansion） – 处于势力稳固或要塞星系范围内的未受控星系，且扩张工作正在进行中。\n3. 争夺（Contested） – 两个或更多势力正在积极竞争控制权的星系。这里预计会出现势力冲突区。\n\n以下3个星图状态是 已受控 状态，\n被己方势力掌控时，为 巩固星系\n被敌方势力掌控时，为 削弱星系\n1. 附庸（Exploited） – 势力控制水平较低的星系。必须在周期结束前处于稳固或要塞星系范围内。\n2. 稳固（Fortified） – 势力控制水平较高的星系。维持范围内的附庸星系的控制力，可施加控制力给范围内的可争取星系。\n3. 要塞（Stronghold） – 势力控制水平极高的星系。维持范围内的附庸星系的控制力，可施加控制力给范围内的可争取星系。要塞航母舰队群驻扎侯选地。",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-07-27T00:47:45Z",
+    "entry": "势力博弈星系",
+    "id": 88,
+    "state": true
+  },
+  {
+    "content": "https://www.edsm.net/en/dashboard/engineers",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-07-24T08:57:16Z",
+    "entry": "工程师解锁推荐顺序",
+    "id": 87,
+    "state": true
+  },
+  {
+    "content": "Shinrarta Dezhra",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-07-21T03:31:17Z",
+    "entry": "创世",
+    "id": 86,
+    "state": true
+  },
+  {
+    "content": "UI改色软件\nhttps://bluemystical.github.io/edhm-api/\n\nThe Last Orange you will see.",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-07-20T03:15:20Z",
+    "entry": "edhm",
+    "id": 85,
+    "state": true
+  },
+  {
+    "content": "查找ED第三方辅助工具和网站的第三方辅助工具网站（禁止套娃）\nhttps://ed.tools/",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-07-19T15:55:54Z",
+    "entry": "工具",
+    "id": 84,
+    "state": true
+  },
+  {
+    "content": "Thermal Vent（TV）是一种Beam Laser的实验效果，在成功击中目标时降低船只自身的热量。",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-07-10T09:42:20Z",
+    "entry": "tv",
+    "id": 83,
+    "state": true
+  },
+  {
+    "content": "星系基础设施，通常在主恒星边上。导航信标存储了本星系的所有的人造设施信息和部分天体信息。要下载信息，需要前往导航信标处并找到信标实体（注意并非地点导航圈！！！），锁定信标并等待数据下载即可。",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-07-06T02:50:12Z",
+    "entry": "导航信标",
+    "id": 82,
+    "state": true
+  },
+  {
+    "content": "中队是游戏中的公会系统\n中队最大的价值在于玩家之间的合作与交流，把志同道合的玩家聚集起来，\n更像一个长期的社交圈子，会一起分享经验、组织各类活动，遇到问题也有人帮忙，\n有一个活跃的中队会让游戏体验丰富许多",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-07-05T17:22:54Z",
+    "entry": "中队",
+    "id": 81,
+    "state": true
+  },
+  {
+    "content": ">首先须在设置中“控制-飞船控制-飞行节流阀”给设置速度为100%和75%分别绑定按键以快速切换(注意不是-100%和-75%，别绑错了)\n>在距离目标10秒左右停止超巡boost(较远距离较高速度下可凭手感5秒，仅作大致参考)。\n>100%油门直到距离7秒时切75%油门，速度会一直维持在6秒（若受引力影响时间变长则切回100%油门并考虑绕过高引力区域，而后重复以上内容）。\n>直到速度低于1Mm/s(注意左下角蓝区)时，立刻对准目标切100%油门，在屏幕中下方提示退出超巡时(或距离目标低于1Mm蓝区)立刻弹出。",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "In4mat",
+      "cmdrVerify": "VERIFIED",
+      "name": "in4mat",
+      "qq": 1601900652,
+      "role": "ROLE_VIP",
+      "state": true
+    },
+    "createDate": "2026-07-04T14:40:20Z",
+    "entry": "快速超巡",
+    "id": 80,
+    "state": true
+  },
+  {
+    "content": "请使用以下链接提交工单（仅英语）：\nhttps://app.formcrafts.com/ed-mainmenu\n\nCommander FID 在游戏主菜单页面左下角显示",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-30T07:38:12Z",
+    "entry": "工单",
+    "id": 79,
+    "state": true
+  },
+  {
+    "content": "👇各种键位请看👇\nhttps://edsrp.com/t/topic/124/",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Doctor Reimu",
+      "cmdrVerify": "VERIFIED",
+      "name": "神官 ー 信観",
+      "qq": 763636202,
+      "role": "ROLE_USER",
+      "state": true
+    },
+    "createDate": "2026-06-26T12:51:03Z",
+    "entry": "键位",
+    "id": 77,
+    "state": true
+  },
+  {
+    "content": "武器试验性效果。适用于等离子加速器和电磁炮。武器不再有备弹，而是直接将反应堆中的反应物质作为弹药投射，射击时消耗飞船燃料。代价是减少10%伤害。该效果曾经能卡bug，实现无限次使用高级合成弹药的电磁炮，现已修复（了吗？）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-25T14:07:30Z",
+    "entry": "油弹",
+    "id": 76,
+    "state": true
+  },
+  {
+    "content": "游戏的服务器\n每周四的下午3点（北京时间）例行维护\n维护时间通常是90分钟\n\n如有更新会有额外的更新维护，具体时间另行通知（更新维护和例行维护不会互相替代）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-25T08:05:07Z",
+    "entry": "维护",
+    "id": 75,
+    "state": true
+  },
+  {
+    "content": "奥德赛DLC。可以购买游戏豪华版（Deluxe Edition）获得，也可以单独购买（不推荐）\n主要包括步战FPS内容，行动模式和稀薄大气星球登陆，\n奥德赛DLC独占大量新飞船（无需Arx购买）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-25T04:39:25Z",
+    "entry": "奥德赛",
+    "id": 74,
+    "state": true
+  },
+  {
+    "content": "【生物样本采集 | 精英 危险 奥德赛 | 事项教学】 https://www.bilibili.com/video/BV1MB4y1N7Q3/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-25T03:52:00Z",
+    "entry": "生物采集教程",
+    "id": 73,
+    "state": true
+  },
+  {
+    "content": "1.AOCE：ALLIANCE OF CHINESE ELITE\n主页：https://inara.cz/elite/squadron/938/\n2.1551：ELITE SEAL\n主页：https://inara.cz/elite/squadron/6401/\n3.TIGA：ETERNAL RADIANCE\n主页：https://inara.cz/elite/squadron/8100/\n4.SMTF：SKYLINE MONOPOLY TASK FORCE\n主页：https://inara.cz/elite/squadron/8827/\n5.RTMD：ROUND TABLE OF MIKO'S DIVINITY\n主页：https://inara.cz/elite/squadron/9001/\n6.PSLS：PIGEON SHIPPING LINES\n主页：https://inara.cz/elite/squadron/9225/\n7.AFKN：AWAY FROM KEYBOARD NOW\n主页：https://inara.cz/elite/squadron/17358/\n8.SUST：SUNS AND STARS\n主页：https://inara.cz/elite/squadron/18408/\n9.FDSB：FARPOINT DEEP SPACE BUREAU\n主页：https://inara.cz/elite/squadron/19046/\n10.2017：RED DRAGON\n主页：https://inara.cz/elite/squadron/19726/\n11.SKYL：SKY LINE\n主页：无\n12.CNMD：CHINESE NATION MISSILE DEFENCE\n主页：无\n\n如有加入中队的需求，可以优先从以上中队中进行选择。有中队主页的，可以预览主页了解各中队的基本情况与特色，并根据自己的兴趣和需求挑选合适的中队。确定意向中队后，可联系中队联系人或中队大使们申请加入；也可以直接在游戏内通过4号面板搜索中队全称或简称，提交加入申请。",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-24T03:36:56Z",
+    "entry": "国人中队",
+    "id": 72,
+    "state": true
+  },
+  {
+    "content": "空间站和航母配备的重型激光炮塔和巨型炮台，具有极高的伤害和Reverberating Cascade特效。所有的炮台均具有8km的射程，无任何伤害衰减，不受Chaff干扰",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-22T05:15:04Z",
+    "entry": "站炮",
+    "id": 71,
+    "state": true
+  },
+  {
+    "content": "https://inara.cz/elite/commodities/",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-21T14:23:25Z",
+    "entry": "商品搜索",
+    "id": 70,
+    "state": true
+  },
+  {
+    "content": "发电机（Power Plant），使用氢燃料通过聚变实现飞船供能，飞船的核心模组。有发电量和热效率两个重要参数。发电机故障时出力变为50%；随着耐久降低，故障时出力逐步降低到40%（非故障状态仍为100%，无论耐久），当耐久度降低到0后，继续受到攻击有可能直接殉爆，人称“园艺”（planted）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-21T00:09:49Z",
+    "entry": "pp",
+    "id": 69,
+    "state": true
+  },
+  {
+    "content": "能量分配器（Power Distributor），包含三个电容（系统、引擎、武器）和电容回充装置的飞船模组。其状态在飞船HUD的右下显示。PD直接决定你的能否回盾、护盾硬度、引擎出力、机动效率、武器能否开火、武器散热效率。电容回充速率由pips标定，pips是PD的能量分配指标，默认用方向键来修改。",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-21T00:04:23Z",
+    "entry": "pd",
+    "id": 68,
+    "state": true
+  },
+  {
+    "content": "Steam授权失败时，需要手动登陆FD账号，绑定Steam。登陆链接：\nhttps://user.frontierstore.net/user/info",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-20T23:54:48Z",
+    "entry": "绑定",
+    "id": 67,
+    "state": true
+  },
+  {
+    "content": "👇挂机清缴教学👇\nhttps://edsrp.com/t/topic/151",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Doctor Reimu",
+      "cmdrVerify": "VERIFIED",
+      "name": "神官 ー 信観",
+      "qq": 763636202,
+      "role": "ROLE_USER",
+      "state": true
+    },
+    "createDate": "2026-06-20T21:47:48Z",
+    "entry": "清缴",
+    "id": 66,
+    "state": true
+  },
+  {
+    "content": "一种在靠近恒星时可以加油的装备，同时也是超充（中子星、白矮星充能）的必要设备\n\n可以加油的恒星类型：OABFGKM\n可以用“Oh, a good killer brother fuck me.”来记忆",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Winf",
+      "cmdrVerify": "VERIFIED",
+      "name": "冰月",
+      "qq": 2508543202,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-20T13:10:00Z",
+    "entry": "油勺",
+    "id": 64,
+    "state": true
+  },
+  {
+    "content": "视频教程：包含了游戏绝大部分所需的常识和基础知识\n【旧地平线（奥德赛前）事项教学合集 | 精英 危险 地平线 | 事项教学】 https://www.bilibili.com/video/BV1mv411H79K/?p=20&share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【载具按键修改建议 | 精英 危险 奥德赛 | 教学】 https://www.bilibili.com/video/BV1TK4y1X73A/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【取得飞行驾照 | 精英 危险 奥德赛 | 流程翻译说明】 https://www.bilibili.com/video/BV19J411u7mj/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【官方开局教学流程 | 精英 危险 奥德赛 | 流程翻译说明】 https://www.bilibili.com/video/BV1QB4y1F7Nm/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【套装与工具 | 精英 危险 奥德赛 | 教学说明】 https://www.bilibili.com/video/BV15o4y127AN/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【装备配置 | 精英 危险 奥德赛 | 教学说明】 https://www.bilibili.com/video/BV16U4y1V7nR/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【APEX接驳服务 | 精英 危险 奥德赛 | 教学说明】 https://www.bilibili.com/video/BV1uK4y1X7JQ/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【自动起飞与停靠 | 精英 危险 地平线 | 事项教学】 https://www.bilibili.com/video/BV1aV41147EF/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【超级巡航与辅助功能 | 精英 危险 地平线 | 事项教学】 https://www.bilibili.com/video/BV1v44y1679V/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【超空间跃迁与路线规划 | 精英 危险 地平线 | 事项教学】 https://www.bilibili.com/video/BV1FU4y157kR/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【地表降落与辅助功能 | 精英 危险 地平线 | 事项教学】 https://www.bilibili.com/video/BV1564y1d74Y/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【星体重力逃离 | 精英 危险 地平线 | 事项教学】 https://www.bilibili.com/video/BV1z64y1R77M/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【倒地与爆船后部署 | 精英 危险 奥德赛 | 教学说明】 https://www.bilibili.com/video/BV17f4y1a7iy/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【SRV地面车部署与使用 | 精英 危险 奥德赛 | 事项教学】 https://www.bilibili.com/video/BV1zo4y1y7eW/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【生物样本采集 | 精英 危险 奥德赛 | 事项教学】 https://www.bilibili.com/video/BV1MB4y1N7Q3/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【外貌涂装与ARX | 精英 危险 奥德赛 | 事项教学】 https://www.bilibili.com/video/BV1Fy4y1u7aj/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n【精英危险 - 10分钟学会单刷Guardian设施以及解锁无敌的FSD增强模块】 https://www.bilibili.com/video/BV1mt411K7jL/?share_source=copy_web&vd_source=4de3aad44d7851199e746a56fde597a6\n\n文字教程：需加速steam社区\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3478531941",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-19T14:14:01Z",
+    "entry": "新手教程",
+    "id": 63,
+    "state": true
+  },
+  {
+    "content": "航母购买花费：50亿 CR\n——————————————\n核心服务维护：500万 CR / 周\n跳跃维护：10万 CR / 跳\n——————————————\n可选服务：购买花费 / 暂停周花费 / 在线周花费 / 占用货仓\nRefuel（加油）：4000万 CR / 75万 CR / 150万 CR / 500 T\nRepair（维修）：5000万 CR / 75万 CR / 150万 CR / 180 T\nArmoury（军械库）：9500万 CR / 75万 CR / 150万 CR / 250 T\nRedemption Office（兑换服务）：1.5亿 CR / 85万 CR / 185万 CR / 100 T\nShipyard（船坞）：2.5亿 CR / 180万 CR / 650万 CR / 3000 T\nOutfitting（舾装）：2.5亿 CR / 150万 CR / 500万 CR / 1750 T\nSecure Warehouse（安全仓库）：1.65亿 CR / 125万 CR / 200万 CR / 250 T\nUniversal Cartographics（寰宇制图）：1.5亿 CR / 70万 CR / 185万 CR / 120 T\nConcourse Bar（酒吧）：2亿 CR / 125万 CR / 175万 CR / 150 T\nVista Genomics（Vista 基因学）：1.5亿 CR / 70万 CR / 150万 CR / 120 T\nPioneer Supplies（先锋补给）：2.5亿 CR / 150万 CR / 500万 CR / 200 T\n——————————————\n全部服务购买花费：17.5亿 CR\n全部服务占用货仓：6620 T（剩余可用：18380 T）\n全部服务离线周花费：500万 CR / 周\n全部服务暂停周花费：1680万 CR / 周\n全部服务在线周花费：3495万 CR / 周",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-09T11:21:53Z",
+    "entry": "个人航母",
+    "id": 60,
+    "state": true
+  },
+  {
+    "content": "航母购买花费：250亿 CR\n——————————————\n核心服务维护：1000万 CR / 周\n跳跃维护：20万 CR / 跳\n——————————————\n可选服务：购买花费 / 暂停周花费 / 在线周花费 / 占用货仓\nRefuel（加油）：4000万 CR / 75万 CR / 150万 CR / 500 T\nRepair（维修）：5000万 CR / 75万 CR / 150万 CR / 180 T\nArmoury（军械库）：9500万 CR / 75万 CR / 150万 CR / 250 T\nOutfitting（舾装）：2.5亿 CR / 150万 CR / 500万 CR / 1750 T\nUniversal Cartographics（寰宇制图）：1.5亿 CR / 70万 CR / 185万 CR / 120 T\nConcourse Bar（酒吧）：2亿 CR / 125万 CR / 175万 CR / 150 T\nVista Genomics（Vista 基因学）：1.5亿 CR / 70万 CR / 150万 CR / 120 T\nPioneer Supplies（先锋补给）：2.5亿 CR / 150万 CR / 500万 CR / 200 T\n——————————————\n全部服务购买花费：11.85亿 CR\n全部服务占用货仓：6270 T（可用：53730 T）\n全部服务离线周花费：1000万 CR / 周\n全部服务暂停周花费：1790万 CR / 周\n全部服务在线周花费：2960万 CR / 周",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-09T11:21:25Z",
+    "entry": "中队航母",
+    "id": 61,
+    "state": true
+  },
+  {
+    "content": "汉化补丁在汉化群 群文件：EDToolBox_App，解压后一键安装，注意检查游戏版本",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-06-04T07:43:46Z",
+    "entry": "汉化",
+    "id": 57,
+    "state": true
+  },
+  {
+    "content": "FSD是Frame Shift Drive的缩写，是ED宇宙里一种用于切换时空系的装置，可以使飞船在常规空间，超巡，超空间之间切换。现在基本都会使用带sco尾缀的（超巡超频版）。",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Lucats",
+      "cmdrVerify": "VERIFIED",
+      "name": "luna",
+      "qq": 852094765,
+      "role": "ROLE_VIP",
+      "state": true
+    },
+    "createDate": "2026-06-03T12:27:43Z",
+    "entry": "fsd",
+    "id": 59,
+    "state": true
+  },
+  {
+    "content": "适度消费，Buy ARX！https://www.elitedangerous.com/store/",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-05-14T04:51:37Z",
+    "entry": "游戏商店",
+    "id": 58,
+    "state": true
+  },
+  {
+    "content": "Discord语音组队中文社区：ED超级萌新总部 https://discord.gg/n66XxbTS8d",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "Samar!tan",
+      "cmdrVerify": "VERIFIED",
+      "name": "Ember ์",
+      "qq": 1635785436,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-05-14T04:33:20Z",
+    "entry": "超级萌新",
+    "id": 56,
+    "state": true
+  },
+  {
+    "content": "这是百宝箱，里面有很多好康的（材料收集、功能图鉴、信息获取）\nhttps://docs.qq.com/sheet/DVm9sa1FuaWt5b0VE?tab=BB08J2\n同时开放了大众点评，点击链接即可参与锐评(大众点评权限开放，欢迎各位cmdr编辑创立新条目锐评）\nhttps://docs.qq.com/sheet/DVm9sa1FuaWt5b0VE?tab=o84z3j\n现已更新Operation相关点评内容",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "WELLLS",
+      "cmdrVerify": "VERIFIED",
+      "name": "wellls",
+      "qq": 1625506464,
+      "role": "ROLE_VIP",
+      "state": true
+    },
+    "createDate": "2026-05-07T12:22:51Z",
+    "entry": "百宝箱",
+    "id": 3,
+    "state": true
+  },
+  {
+    "content": "Helpless（无助）\nMostly Helpless（几近无助）\nAmateur（业余）\nSemi-Professional（准职业）\nProfessional（职业）\nChampion（斗士）\nHero（英雄）\nLegend（传奇）\nElite（精英）\nElite I-V（精英 I-V）",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-05-01T04:31:17Z",
+    "entry": "cqc等级",
+    "id": 55,
+    "state": true
+  },
+  {
+    "content": "Directionless（迷茫）\nMostly Directionless（几近迷茫）\nCompiler（汇编者）\nCollector（收集者）\nCataloguer（编目员）\nTaxonomist（分类学家）\nEcologist（生态学家）\nGeneticist（遗传学家）\nElite（精英）\nElite I-V（精英 I-V）",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-05-01T04:29:37Z",
+    "entry": "生物学等级",
+    "id": 54,
+    "state": true
+  },
+  {
+    "content": "Defenceless（无助）\nMostly Defenceless（几近无助）\nRookie（菜鸟）\nSoldier（士兵）\nGunslinger（枪手）\nWarrior（勇士）\nGladiator（角斗士）\nDeadeye（神枪手）\nElite（精英）\nElite I-V（精英 I-V）",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-05-01T04:26:29Z",
+    "entry": "佣兵等级",
+    "id": 53,
+    "state": true
+  },
+  {
+    "content": "Aimless（盲目）\nMostly Aimless（几近盲目）\nScout（侦查员）\nSurveyor（勘测员）\nTrailblazer（拓荒者）\nPathfinder（开拓者）\nRanger（漫游者）\nPioneer（先驱）\nElite（精英）\nElite I-V（精英 I-V）",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-05-01T04:23:58Z",
+    "entry": "探索等级",
+    "id": 52,
+    "state": true
+  },
+  {
+    "content": "Penniless（贫困）\nMostly Penniless（几近贫困）\nPeddler（小贩）\nDealer（经销商）\nMerchant（批发商）\nBroker（代理商）\nEntrepreneur（企业家）\nTycoon（大亨）\nElite（精英）\nElite I-V（精英 I-V）",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-05-01T04:21:50Z",
+    "entry": "贸易等级",
+    "id": 51,
+    "state": true
+  },
+  {
+    "content": "Harmless（无害）\nMostly Harmless（几近无害）\nNovice（初学者）\nCompetent（适格者）\nExpert（专家）\nMaster（大师）\nDangerous（危险）\nDeadly（致命）\nElite（精英）\nElite I-V（精英 I-V）",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-05-01T04:20:06Z",
+    "entry": "战斗等级",
+    "id": 50,
+    "state": true
+  },
+  {
+    "content": "Inara网址：https://inara.cz/",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Winf",
+      "cmdrVerify": "VERIFIED",
+      "name": "冰月",
+      "qq": 2508543202,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-03-13T02:19:28Z",
+    "entry": "inara",
+    "id": 49,
+    "state": true
+  },
+  {
+    "content": "Titan Drive Component（泰坦驱动组件）的缩写，设定上为Thargoid泰坦进行空间航行的部件，极低概率在泰坦残骸附近出现，是兑换双改FSD(SCO) v1的重要核心货物",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "chrookee",
+      "cmdrVerify": "VERIFIED",
+      "name": "chrookeeqrq",
+      "qq": 1806520986,
+      "role": "ROLE_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-03-06T03:29:33Z",
+    "entry": "TDC",
+    "id": 48,
+    "state": true
+  },
+  {
+    "content": "元素材料（raw）是以现实元素单质名称命名的材料(如Sulfur），和其他两种材料一样，元素材料可以刷取G4材料并在材料商处兑换你需要的；虽然老东西一般习惯去果子园刷，但是新手还是推荐去Orrere 2 b的坠毁Ana，使用SRV射击地面上散落的货箱来获取，参考阅读：https://canonn.science/codex/orrere-crashed-ship",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "chrookee",
+      "cmdrVerify": "VERIFIED",
+      "name": "chrookeeqrq",
+      "qq": 1806520986,
+      "role": "ROLE_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-03-02T12:11:13Z",
+    "entry": "元素起步",
+    "id": 45,
+    "state": true
+  },
+  {
+    "content": "编码材料（Encoded)是三种材料中唯一一种非实体的，但和其他两种材料类似，编码材料依然可以通过刷取G5并兑换你需要的来获取，目前唯一可靠的方式是去位于HIP 12099 1 b的Jameson crash site，使用SRV扫描地面上发红光的信标（共9个，可小退刷）来获得，一般只要刷满Adaptive Encryptors Capture就可以去兑换了",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "chrookee",
+      "cmdrVerify": "VERIFIED",
+      "name": "chrookeeqrq",
+      "qq": 1806520986,
+      "role": "ROLE_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-03-02T12:10:09Z",
+    "entry": "编码起步",
+    "id": 47,
+    "state": true
+  },
+  {
+    "content": "人造材料（Manufactured）是一系列经过加工的实体材料（区别于元素材料），和其他两种材料类似，人造材料可以刷取G5并进行兑换，G5的材料可以在太空中的High Grade Emission信号(以下简称HGE）中进行打捞（需要装备收集无人机控制器，货箱，和作为消耗品的无人机），可以通过扫描导航信标来将快速未知信号揭示为HGE，HGE并非一定出现，请选择人口较多的星系或参考https://edgalaxy.net/hge (该网站十分不稳定）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "chrookee",
+      "cmdrVerify": "VERIFIED",
+      "name": "chrookeeqrq",
+      "qq": 1806520986,
+      "role": "ROLE_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-03-02T12:00:39Z",
+    "entry": "人造起步",
+    "id": 46,
+    "state": true
+  },
+  {
+    "content": "PA的Targeting Lock Breaker特效，一般建议PvP带一个",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:30:47Z",
+    "entry": "tlb",
+    "id": 43,
+    "state": true
+  },
+  {
+    "content": "指喷子和导弹的Drag特效。被这玩意儿打了会导致你的推子出力锁定在0ENG的状态一段时间，且完全无视Pips。",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:30:09Z",
+    "entry": "drag",
+    "id": 42,
+    "state": true
+  },
+  {
+    "content": "指约架PvP",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:29:19Z",
+    "entry": "抱抱",
+    "id": 41,
+    "state": true
+  },
+  {
+    "content": "护盾电池库（Shield Cell Bank）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:28:47Z",
+    "entry": "电池",
+    "id": 40,
+    "state": true
+  },
+  {
+    "content": "High Capacity的特效，收益成两极分化，喷子、导弹和空雷改这个均有极高收益，而其他武器则纯粹鸡肋魔改",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:28:20Z",
+    "entry": "hc",
+    "id": 39,
+    "state": true
+  },
+  {
+    "content": "你就理解为2077里的MaxTac，萌新不建议招惹",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:26:44Z",
+    "entry": "atr",
+    "id": 38,
+    "state": true
+  },
+  {
+    "content": "倒车。不建议在PvP里使用，容易被骂死",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:26:16Z",
+    "entry": "reverski",
+    "id": 37,
+    "state": true
+  },
+  {
+    "content": "反馈级联（Feedback Cascade）试验效果。仅限电磁炮。在护盾电池激活前命中护盾将显著降低电池回盾效果（电池到回充阶段命中就无效了）。使用非常考验时机把握。PvP打电池用的，不带就等着被对面电池仙人恶心死。",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:25:12Z",
+    "entry": "反馈",
+    "id": 36,
+    "state": true
+  },
+  {
+    "content": "回响级联（Reverberating Cascade）实验效果，用于鱼雷和地雷，可以直接对目标护盾生成器造成伤害，且完全无视MRP的保护效果。鱼雷一发可以给目标护盾生成器造成32hp的伤害，地雷忘了",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:24:38Z",
+    "entry": "revb",
+    "id": 35,
+    "state": true
+  },
+  {
+    "content": "双编盾的缩写",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:23:27Z",
+    "entry": "biw",
+    "id": 34,
+    "state": true
+  },
+  {
+    "content": "指盾扩（Shield Booster）和HRP（Hull Reinforcement Package）的Heavy Duty魔改效果",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:23:03Z",
+    "entry": "hd",
+    "id": 33,
+    "state": true
+  },
+  {
+    "content": "Multi-Cannon的实验效果（Incendiary Rounds），将90%的伤害转化为热量，打盾嘎嘎好使",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:21:41Z",
+    "entry": "燃烧弹",
+    "id": 32,
+    "state": true
+  },
+  {
+    "content": "Overcharged魔改的缩写，是综合DPS增加第三高的魔改，代价是废热增加，PD消耗增加35%，MC和喷子适合，其他武器均不建议使用",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:20:38Z",
+    "entry": "oc",
+    "id": 31,
+    "state": true
+  },
+  {
+    "content": "Rapid Fire魔改的缩写，是所有魔改中，持续DPS最高的魔改，代价是射速太快以及单发伤害降低导致续航不持久，以及0.5度的散布。除此之外，由于单发废热不变而射速增高，使用该魔改的武器持续废热会显著增加",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:20:28Z",
+    "entry": "rf",
+    "id": 30,
+    "state": true
+  },
+  {
+    "content": "Short-Range Blaster魔改的缩写。请勿和航天飞机固体推进器（Space Shuttle Solid Rocket Booster）混淆。SRB是所有魔改中，对武器单发伤害和单弹匣DPS增加最高的魔改，是持续DPS增加第二高的魔改，也是废热和耗电增加最高的魔改，不增加PD耗能，高收益高风险。适合MC（因为基础废热不多）、RG（上限极高下限极低）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:20:01Z",
+    "entry": "srb",
+    "id": 28,
+    "state": true
+  },
+  {
+    "content": "指Yuri Grom的势力武器",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:18:14Z",
+    "entry": "grom",
+    "id": 27,
+    "state": true
+  },
+  {
+    "content": "加农炮（Cannon）的外号",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:17:46Z",
+    "entry": "土炮",
+    "id": 26,
+    "state": true
+  },
+  {
+    "content": "土炮的Force Shell特效，组队可以把大船打出去1000m/s的速度，让对面毫无游戏体验。",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:17:16Z",
+    "entry": "原力",
+    "id": 25,
+    "state": true
+  },
+  {
+    "content": "老李的势力武器（Pack-Hound）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:16:15Z",
+    "entry": "狗蛋",
+    "id": 24,
+    "state": true
+  },
+  {
+    "content": "在PvP战斗中，大多数情况下，SYS的pips不足4点受到攻击，均为Pip Check。这是失误的表现，如果空SYS被砸属于Skill Issue。但是有些情况下，可以使用204来牺牲体量换取输出（如Yeeter或浪人配置），或者大船为了机动240被check几下无伤大雅（死不了那么快）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:15:46Z",
+    "entry": "pipcheck",
+    "id": 22,
+    "state": true
+  },
+  {
+    "content": "热能管道（Thermal Conduit）实验效果，可以给BeamLaser和PA使用。在飞船热量超过90%时开始增伤，到达150%时，可以为武器增加最高60%的伤害。以我残躯化烈火（划掉",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:14:34Z",
+    "entry": "tc",
+    "id": 23,
+    "state": true
+  },
+  {
+    "content": "能量分配器（PD）电容的能量管理。控制电容充能速率分配，全部点数给SYS可以将护盾体量x2.5。直接食用散热片还可以直接向WEP电容中充能（禁忌知识）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:11:19Z",
+    "entry": "pips",
+    "id": 21,
+    "state": true
+  },
+  {
+    "content": "脉冲激光（Pulse Laser），新人之友",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:07:30Z",
+    "entry": "pl",
+    "id": 18,
+    "state": true
+  },
+  {
+    "content": "爆发激光（Burst Laser）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:07:13Z",
+    "entry": "burst",
+    "id": 17,
+    "state": true
+  },
+  {
+    "content": "光束激光（Beam Laser），非必要不建议用",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:06:56Z",
+    "entry": "beam/bl",
+    "id": 16,
+    "state": true
+  },
+  {
+    "content": "电磁炮（Railgun）的缩写，PvP两大天王之一",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:06:26Z",
+    "entry": "rg",
+    "id": 14,
+    "state": true
+  },
+  {
+    "content": "等离子加速器（Plasma Accelerator），PvP武器之请输入文本，PvE不建议使用（除非打刺杀）",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:06:08Z",
+    "entry": "pa",
+    "id": 15,
+    "state": true
+  },
+  {
+    "content": "Multi-Cannon（多管机炮）的缩写，万金油武器，PvP/PvE均可使用",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "LBV 2012-26",
+      "cmdrVerify": "VERIFIED",
+      "name": "LBV 2012-26",
+      "qq": 2848978772,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-13T15:04:11Z",
+    "entry": "mc",
+    "id": 13,
+    "state": true
+  },
+  {
+    "content": "https://coriolis.io/\nhttps://edsy.org/",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Winf",
+      "cmdrVerify": "VERIFIED",
+      "name": "冰月",
+      "qq": 2508543202,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-05T00:22:22Z",
+    "entry": "配船网",
+    "id": 12,
+    "state": true
+  },
+  {
+    "content": "链接中总结了游戏内飞船魔改材料（元素材料、数据材料、人造材料）的快速获取途径\nB站文字/视频教程：https://www.bilibili.com/opus/361055377766992693\n贴吧教程：https://tieba.baidu.com/p/9577853898",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-04T05:53:09Z",
+    "entry": "魔改材料",
+    "id": 11,
+    "state": true
+  },
+  {
+    "content": "创世是一个星系名，原名：Shinrarta Dezhra，里面的空间站Jameson Memorial出售全游戏几乎所有的装备、飞船，且还有打折，进去的先决条件是任意等级达到精英（Elite）",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Winf",
+      "cmdrVerify": "VERIFIED",
+      "name": "冰月",
+      "qq": 2508543202,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-02-03T10:45:11Z",
+    "entry": "创世",
+    "id": 10,
+    "state": true
+  },
+  {
+    "content": "群货运公告\nhttps://docs.qq.com/smartsheet/DVk9zYUJhTWhPV3dn?tab=ss_32imws",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": "WELLLS",
+      "cmdrVerify": "VERIFIED",
+      "name": "wellls",
+      "qq": 1625506464,
+      "role": "ROLE_VIP",
+      "state": true
+    },
+    "createDate": "2026-02-01T16:13:11Z",
+    "entry": "货运公告",
+    "id": 9,
+    "state": true
+  },
+  {
+    "content": "即守护者（Guardian）科技装备解锁必须的流程，其中FSDBOOSTER 可以增程10.5光年。因为获取材料蓝图等物品都是在守护者遗迹获取，所以也被称为挖坟。同时因为Guardian的G开头发音也被戏称为瓜族科技",
+    "contributor": {
+      "auditNotifyEnabled": false,
+      "cmdr": null,
+      "cmdrVerify": "UNVERIFIED",
+      "name": "度",
+      "qq": 425752733,
+      "role": "ROLE_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-01-31T01:34:05Z",
+    "entry": "挖坟",
+    "id": 8,
+    "state": true
+  },
+  {
+    "content": "可以加油的恒星类型：OABFGKM\n可以用“Oh, a good killer brother fuck me.”来记忆",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Winf",
+      "cmdrVerify": "VERIFIED",
+      "name": "冰月",
+      "qq": 2508543202,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-01-12T06:40:03Z",
+    "entry": "油星",
+    "id": 4,
+    "state": true
+  },
+  {
+    "content": "O B A F G K M",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Leonora.",
+      "cmdrVerify": "VERIFIED",
+      "name": "放假到昏迷",
+      "qq": 1162953249,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-01-06T09:27:09Z",
+    "entry": "加油恒星",
+    "id": 2,
+    "state": true
+  },
+  {
+    "content": "打开浏览器，地址栏输入https://ed.winfxk.cn/，人人都可以分享自己的配置或者词条！",
+    "contributor": {
+      "auditNotifyEnabled": true,
+      "cmdr": "Winf",
+      "cmdrVerify": "VERIFIED",
+      "name": "冰月",
+      "qq": 2508543202,
+      "role": "ROLE_SUPER_ADMIN",
+      "state": true
+    },
+    "createDate": "2026-01-06T06:34:11Z",
+    "entry": "怎么分享",
+    "id": 1,
+    "state": true
+  }
+]

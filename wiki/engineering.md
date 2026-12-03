@@ -79,7 +79,7 @@ type: entity
 | 护盾增强器 (Shield Booster) | 全抗 | Resistance Augmented | Super Capacitors | — |
 | 护盾增强器 (Shield Booster) | 热抗 | Thermal Resistant | Thermo Block | — |
 
-### 动力分配器 (Power Distributor)
+### 能量分配器 (Power Distributor)
 - **充能增强 (Charge Enhanced)**: 全面提升SYS/ENG/WEP充能速度
 - 实验效果: "超充能"(Super Conduits)
 
@@ -89,7 +89,7 @@ type: entity
 
 | 模块 | 常用选择 | 特殊场景 | 实验效果 |
 |------|----------|----------|----------|
-| 发电厂 (Power Plant) | Overcharged | 需要压热：Armoured；低温船：Low Emissions | 一般 Thermal Spread（散热）或 Stripped Down（降重）；缺电：Monstered |
+| 发电机 (Power Plant) | Overcharged | 需要压热：Armoured；低温船：Low Emissions | 一般 Thermal Spread（散热）或 Stripped Down（降重）；缺电：Monstered |
 | 传感器 (Sensors) | 战斗船：D 级 + Long Range | 探索船：D 级 + Lightweight | — |
 | 生命维持 (Life Support) | Lightweight（或干脆不改） | 大级别 D 级压质量收益更明显；Reinforced / Shielded 无意义。详见 [[modules-core]] 的 Life Support 段 | — |
 | 装甲 (Armour) | Heavy Duty | — | Deep Plating |
@@ -125,7 +125,7 @@ type: entity
 
 武器改造按武器类型有不同蓝图；所有武器共享一组通用蓝图名称，但具体数值和可用蓝图因武器而异。各武器 stock 数值见 [[modules-weapons]]，完整逐级清单见 [[engineering-blueprints]]（EDSY 2026-10-21）。
 
-> **PP 与 PD 消耗不可混称**：**Power Draw（MW）** 是武器对发电厂（PP）的持续功率负载；**Distributor Draw** 是武器从配电器（PD）WEP 电容取用的能量，EDSY 按“每发”记录（光束武器按“每秒”）。两者不是同一项属性：前者影响 PP 供电，后者影响 WEP 电容续航。[[modules-weapons]] 的“功耗 (MW)”与“PD 消耗 (MW)”两列分别给出这两项；PD 改造通常改变电容容量/恢复，武器蓝图则可单独改变 Distributor Draw。
+> **PP 与 PD 消耗不可混称**：**Power Draw（MW）** 是武器对发电机（PP）的持续功率负载；**Distributor Draw** 是武器从配电器（PD）WEP 电容取用的能量，EDSY 按“每发”记录（光束武器按“每秒”）。两者不是同一项属性：前者影响 PP 供电，后者影响 WEP 电容续航。[[modules-weapons]] 的“功耗 (MW)”与“PD 消耗 (MW)”两列分别给出这两项；PD 改造通常改变电容容量/恢复，武器蓝图则可单独改变 Distributor Draw。
 
 | 通用蓝图 | 效果方向 | 适用场景 |
 |----------|----------|----------|
@@ -148,7 +148,7 @@ type: entity
 | Pulse Laser | Long Range / Efficient | Oversized；PvE 可 Thermal Shock（CZ 迫使 NPC 停机） | 同上 |
 | Cannon | Short Range（SRB） | Oversized / Auto Loader | — |
 | Fragment Cannon | Overcharged（OC）；或 Merc 预改造 **Double Screaming**（双啸，社区称“尖叫喷”，红币） | 装填（Screening Shell） | 用户口径：OC 配装填；Double Screaming 爆发输出非常高，适合近距离一轮爆发，代价是射程与持续射速 |
-| Multi-Cannon | Overcharged 或 Short Range（SRB），按缠斗距离二选一 | H 级：Auto Loader；其他：Incendiary Rounds；小型：一个 Corrosive Shell + 一个 Emissive Munitions | 两者相对原装都加伤，但不能笼统说谁更高：同等级 MC 蓝图 G1-G5 的 OC 伤害加成为 +30/+40/+50/+60/+70%，SRB 为 +27/+39/+51/+63/+75%（OC 仅 G1-G2 略高，SRB 在 G3-G5 略高）。SRB 射程更短（中队口径有效射程约 1.5 km、伤害衰减起点比 OC 近约 500 m）；实际输出还取决于交战距离。MC 是实弹（动能）武器，对发电厂（PP）和配电（PD，WEP 电容）的需求本来就低——即使 OC/SRB 抬高了功耗与电容消耗，绝对值仍远低于激光，因此适合功率/配电紧张的配装或长时间持续开火（用户口径 2026-11-11）。 |
+| Multi-Cannon | Overcharged 或 Short Range（SRB），按缠斗距离二选一 | H 级：Auto Loader；其他：Incendiary Rounds；小型：一个 Corrosive Shell + 一个 Emissive Munitions | 两者相对原装都加伤，但不能笼统说谁更高：同等级 MC 蓝图 G1-G5 的 OC 伤害加成为 +30/+40/+50/+60/+70%，SRB 为 +27/+39/+51/+63/+75%（OC 仅 G1-G2 略高，SRB 在 G3-G5 略高）。SRB 射程更短（中队口径有效射程约 1.5 km、伤害衰减起点比 OC 近约 500 m）；实际输出还取决于交战距离。MC 是实弹（动能）武器，对发电机（PP）和配电（PD，WEP 电容）的需求本来就低——即使 OC/SRB 抬高了功耗与电容消耗，绝对值仍远低于激光，因此适合功率/配电紧张的配装或长时间持续开火（用户口径 2026-11-11）。 |
 | Plasma Accelerator | Efficient | Thermal Conduit（TC）；可另带一个 Target Lock Breaker / Dazzle Shell / Dispersal Field；PvE 可用 Plasma Slug | 若热量不足以触发 TC，可带少量 SRB（Short Range）硬点补热 |
 | Rail Gun | Long Range 或 Short Range（SRB） | Feedback Cascade / Super Penetrator / Plasma Slug | — |
 | Missile Rack（Pack-Hound） | High Capacity | Drag Munitions；另可选 Overload Munitions（转热伤）、Thermal Cascade（提升热量）、Oversized（加伤害） | Pack-Hound 不能对地 |
@@ -156,9 +156,9 @@ type: entity
 | Torpedo Pylon | 无所谓（G5 可选 Sturdy 降产热 / Lightweight 减重） | 按用途：Reverberating Cascade（破盾）/ 反 FSD（Mass Lock Munition）/ Penetrator Payload（模组破坏） | 通常 G1 即可；点 G5 时选 Sturdy 或 Lightweight |
 | Mine Launcher | Rapid Fire（点满） | 按用途选破盾/反 FSD 等（同鱼雷） | — |
 
-> **Plasma Slug（油弹）**：Plasma Accelerator / Railgun 的燃料弹药实验效果，每发 **0.022 t**、约 **45 发/吨**，伤害 -10%（磁轨炮版另 -40% 热负荷）。油勺补油等于免费补弹，但它与跳跃、SCO 共用油箱；小油箱船慎用。完整油耗表见 [[engineering-experimental]]。
+> **Plasma Slug（油弹）**：Plasma Accelerator / Railgun 的燃料弹药实验效果，每发 **0.022 t**、约 **45 发/吨**，伤害 -10%（电磁炮版另 -40% 热负荷）。油勺补油等于免费补弹，但它与跳跃、SCO 共用油箱；小油箱船慎用。完整油耗表见 [[engineering-experimental]]。
 
-#### Multi-Cannon（多管炮）— G5: Tod "The Blaster" McQuinn
+#### Multi-Cannon（多管机炮）— G5: Tod "The Blaster" McQuinn
 
 Tod McQuinn（Wolf 397 / Trophy Camp）是 Multi-Cannon 与 Rail Gun 的 G5 专精工程师。EDSY（2026-10-21）中 MC 共有 8 条常规蓝图；另有 **红币（Merc Coins）预改造变体 Rapid Phase（`wpn_rp`）**。Merc 蓝图 Plasma Conversion 仅适用于光束/爆裂/脉冲激光的 Merc 模块，不适用于 MC：
 

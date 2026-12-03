@@ -13,7 +13,7 @@ type: entity
 
 本页共收录 **159 个变体 / 21 个类型**。数值为 EDSY stock 数据，工程改造后数值请用 EDSY 配船器计算。
 
-> **功耗口径**：表格“功耗 (MW)”是 **Power Draw（发电厂 PP 供电负载）**；“PD 消耗 (MW)”是 **Distributor Draw（配电器 WEP 电容消耗）**。两者都以 MW 计，但计量对象不同：前者是 PP 的持续负载，后者按 EDSY 定义为非光束武器“每发”消耗、光束武器“每秒”消耗。EDSY 另以 EPS = `distdraw × 射速` 表示每秒持续耗电（不含装填）；本表列的是 `distdraw` 原值，不是 EPS。
+> **功耗口径**：表格“功耗 (MW)”是 **Power Draw（发电机 PP 供电负载）**；“PD 消耗 (MW)”是 **Distributor Draw（配电器 WEP 电容消耗）**。两者都以 MW 计，但计量对象不同：前者是 PP 的持续负载，后者按 EDSY 定义为非光束武器“每发”消耗、光束武器“每秒”消耗。EDSY 另以 EPS = `distdraw × 射速` 表示每秒持续耗电（不含装填）；本表列的是 `distdraw` 原值，不是 EPS。
 
 ## Pulse Laser（hpl）— 12 个变体
 
@@ -137,7 +137,7 @@ type: entity
 | Mk II Plasma Shock Accelerator | 固定 | 3 | B | 4,612,670 | 8.0 | 1.51 | 0.92 | 109.30 | 13.90 | 60 | 3,000 | 18 | 0 | 5.0 |
 | Plasma Accelerator | 固定 | 4 | A | 13,793,600 | 16.0 | 2.63 | 21.04 | 31.31 | 125.25 | 100 | 3,500 | 5 | 100 | 6.0 |
 
-> **油弹（Plasma Slug）— PA 版**：每发 **0.022 t** 燃料、伤害 **−10%**、弹药上限 −100%（**没有**磁轨炮版的 −40% 热负荷）。停靠 **3R 只能维修，不能补弹药和油**，维持高级弹药（“金币弹”）必须靠油勺补油（CMDR Kaelzen 2026-11-29 实测）；**2026-11-29 实测：无星系跳跃限制**。完整机制与两把武器的差异见 [[engineering-experimental#Plasma Slug（油弹）油耗]]。
+> **油弹（Plasma Slug）— PA 版**：每发 **0.022 t** 燃料、伤害 **−10%**、弹药上限 −100%（**没有**电磁炮版的 −40% 热负荷）。停靠 **3R 只能维修，不能补弹药和油**，维持高级弹药（“金币弹”）必须靠油勺补油（CMDR Kaelzen 2026-11-29 实测）；**2026-11-29 实测：无星系跳跃限制**。完整机制与两把武器的差异见 [[engineering-experimental#Plasma Slug（油弹）油耗]]。
 
 ## 导弹挂架（Missile Rack，hmr）— 10 个变体
 
@@ -231,7 +231,7 @@ type: entity
 | Guardian Nanite Torpedo Pylon | 固定 | 2 | I | 843,170 | 3.0 | 0.40 | 0.00 | 0.00 | 0.00 | 1,000 | 1 | 64 | 3.0 |
 | Guardian Nanite Torpedo Pylon | 固定 | 3 | I | 1,627,420 | 5.0 | 0.70 | 0.00 | 0.00 | 0.00 | 1,000 | 1 | 128 | 3.0 |
 
-## AX 多管炮（AX Multi-cannon，hexxc）— 10 个变体
+## AX 多管机炮（AX Multi-cannon，hexxc）— 10 个变体
 
 | 名称 | 挂点 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | PD 消耗 (MW) | DPS | 单发伤害 | 穿透 | 射程 (m) | 弹匣 | 总弹药 | 装填 (s) |
 |------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
@@ -306,7 +306,7 @@ type: entity
 - **Railgun**：即时命中，伤害 66.7% 热能 + 33.3% 动能，穿甲 100；穿透极强，通常直接命中内部模块而不是船体。衰减 1,000 m、最大 3,000 m，蓄力与发热高、弹匣小。
 - **等离子加速器**：弹速 875 m/s，衰减 2,000 m、最大 3,500 m；伤害约 60% 绝对 + 20% 热能 + 20% 动能，受抗性影响小，但 PD 消耗与发热极高，连射容易过热。
 - **高级等离子加速器（Advanced Plasma Accelerator）** 弹匣 20 / 总弹 300，单发伤害较低但持续输出更灵活；**Mk II Plasma Shock Accelerator** 弹速 1,200 m/s、衰减 2,500 m，是较新的变体。
-- **Plasma Slug（油弹，实验效果）**：等离子加速器 与 Railgun 可用，把弹药换成飞船燃料；每发 **0.022 t**（约 **45 发/吨**），按装填弹数扣油，5 发 PA 弹匣装满约 0.11 t。伤害 -10%，磁轨炮版另有热负荷 -40%。两把武器在停靠 3R / 油勺补油上的差异见各自武器节与 [[engineering-experimental#Plasma Slug（油弹）油耗]]。
+- **Plasma Slug（油弹，实验效果）**：等离子加速器 与 Railgun 可用，把弹药换成飞船燃料；每发 **0.022 t**（约 **45 发/吨**），按装填弹数扣油，5 发 PA 弹匣装满约 0.11 t。伤害 -10%，电磁炮版另有热负荷 -40%。两把武器在停靠 3R / 油勺补油上的差异见各自武器节与 [[engineering-experimental#Plasma Slug（油弹）油耗]]。
 
 ### 爆炸与部署物
 
@@ -329,7 +329,7 @@ type: entity
 - **守护者等离子充能器**：弹速 1,200 m/s、衰减 1,000 m；比 等离子加速器 伤害低，但发热更低、弹药更多、弹速更高；不能做常规工程改造。
 - **守护者碎片炮**：类似 碎片炮，弹速 1,133 m/s、射程 1,700 m；Guardian 武器只能做 Anti-Guardian Zone Resistance 改造。
 - **Guardian Nanite Torpedo**：对普通目标伤害为 0，专用于 Titan 排气口轰炸。
-- **AX 多管炮 / AX 导弹挂架**：对 Thargoid 有效，对人类船伤害低于普通型号；AX 导弹用于暴露 Interceptor 的心脏，AX MC 负责打心脏。**Enhanced AX** 版本伤害略高、弹速显著提高，基本没有额外代价。AX 武器数量受实验武器上限限制，可用 Experimental Weapon Stabiliser 扩容（见 [[modules-optional]]）。
+- **AX 多管机炮 / AX 导弹挂架**：对 Thargoid 有效，对人类船伤害低于普通型号；AX 导弹用于暴露 Interceptor 的心脏，AX MC 负责打心脏。**Enhanced AX** 版本伤害略高、弹速显著提高，基本没有额外代价。AX 武器数量受实验武器上限限制，可用 Experimental Weapon Stabiliser 扩容（见 [[modules-optional]]）。
 - **Remote Release Flak**：专打 Thargon Swarm，对其他目标几乎无效；也可用于炸掉小行星表面 outcrop 来收集 raw 材料。**Remote Release Flechette** 是 科技经纪商 解锁的另一种 remote release 武器：弹体碰到护盾会弹开而不引爆，需在贴近护盾目标时松手，让金属碎片造成船体/模块伤害并附加 Hull Breach。
 - **Enzyme Missile**：命中仅 5 伤害，随后 60 s 内持续腐蚀伤害，前 11 s 约造成总伤害的 1/3，之后逐渐衰减。
 

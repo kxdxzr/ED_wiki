@@ -17,7 +17,7 @@ type: entity
 
 ## Shield Generator（isg）— 55 个变体
 
-> **PD 消耗口径**：本表“PD 消耗 (SYS, MW)”是护盾生成器从 **SYS 电容**取用的 Distributor Draw（EDSY `genpwr`，每恢复 1 护盾单位），全系 stock 均为 **0.60 MW**。它与武器消耗 WEP 电容的 Distributor Draw 不是同一路电容，也不是发电厂 Power Draw。
+> **PD 消耗口径**：本表“PD 消耗 (SYS, MW)”是护盾生成器从 **SYS 电容**取用的 Distributor Draw（EDSY `genpwr`，每恢复 1 护盾单位），全系 stock 均为 **0.60 MW**。它与武器消耗 WEP 电容的 Distributor Draw 不是同一路电容，也不是发电机 Power Draw。
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | PD 消耗 (SYS, MW) | 最优质量 (t) | 最优护盾 (%) | 动能抗性 | 热能抗性 | 爆炸抗性 |
 |------|------|------|------|------|------|------|------|------|------|------|------|
@@ -742,7 +742,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 - **Shield Generator**：每船只能装一个；class 决定最小/最优/最大船体质量区间，rating 决定护盾强度（每级约 +7.5%，Fandom 观察值）。受击后回充会暂停，护盾破碎后按更慢的 broken regen 重建；SYS 电容负责供能，PD 的 SYS 充能率影响恢复速度。
 - **Bi-Weave / Prismatic Shield Generator**：Bi-Weave 护盾容量较低但回充更快，适合持续战斗；Prismatic 容量更高但回充更慢、质量与功耗更大，适合护盾坦。两者都遵循同一 class/rating 质量区间规则。
 - **Shield Cell Bank**：瞬间回复护盾，但不能恢复已经破碎的护盾；多台同时只有一台会激活，可做成 cascade（用完一台再开下一台）。从关闭状态开机需 25 s 才能使用第一发；激活有 spin-up，期间可被 Feedback Cascade 打断；使用会产生大量热。
-- **AFMU**：只能修模块，不能修船体、发电厂或自身；被修模块必须先关闭，修完需手动重新开启；消耗专用维修弹药。装两台 AFMU 可以互相维修。
+- **AFMU**：只能修模块，不能修船体、发电机或自身；被修模块必须先关闭，修完需手动重新开启；消耗专用维修弹药。装两台 AFMU 可以互相维修。
 - **HRP / MRP**：HRP 增加船体耐久与三系抗性，不增加护盾；MRP 吸收打到模块的伤害，保护内部模块，但对武器等外部模块只有约一半效果，且没有常规工程改造选项。
 - **Guardian Shield Reinforcement**：提供固定护盾 MJ，可叠加，需 Technology Broker 解锁。
 - **Meta-Alloy HRP**：只提供 caustic 抗性，不提供动能/热能/爆炸抗性，用于 Thargoid 武器或 Enzyme Missile 环境。

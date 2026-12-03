@@ -171,7 +171,7 @@ type: entity
 
 - 有 **Navigation** 权限的成员可规划航母跳跃
 - 其他服务与 Drake-Class 航母基本一致，可单独购买安装
-- 内部空间比个人航母更宽，设有中队银行、Cosmoverf、维斯塔基因组学（Vista Genomics）、Pioneer Supplies 与酒吧/简报室
+- 内部空间比个人航母更宽，设有中队银行、Cosmoverf、Vista 基因学（Vista Genomics）、Pioneer Supplies 与酒吧/简报室
 - 可用现有舰队航母（Fleet Carrier）涂装、推进器、停机坪全息与飞行控制外观
 - **购买流程**：先把资金存入中队银行，再到有 **Squadron Carrier Vendor**（中队航母商）联系人的星系空间站购买；通常有个人 舰队航母 Vendor 的星系也会有中队航母商，可用 Inara 搜索。仅队长可购买。
 - 整体使用方式与个人 舰队航母 相同，操作流程见 [[fleet-carriers]]。

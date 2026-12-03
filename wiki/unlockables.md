@@ -23,7 +23,7 @@ type: entity
 | 装备 | 类型 | 解锁材料 | 备注 / 详情 |
 |------|------|----------|-------------|
 | **Sirius AX Missile Rack**（3C 固定大型 / 2E 固定中型） | 武器 | 3C：Mechanical Equipment 20、Heat Dispersion Plate 9、Vanadium 13、High Density Composites 10、Military Supercapacitors 10、Technetium 3；2E：Mechanical Equipment 12、Heat Dispersion Plate 6、Vanadium 8、High Density Composites 5、Military Supercapacitors 5 | AX 导弹架，对 Thargoid 有效；[[anti-xeno]] |
-| **Azimuth Enhanced AX Multi-cannon**（3C 万向大型 / 2E 万向中型） | 武器 | 3C：Iron 11、Zirconium 16、Bio-Mechanical Conduits 9、Wreckage Components 12、Weapon Parts 17、Ship Systems Data 6；2E：Iron 9、Zirconium 11、Bio-Mechanical Conduits 6、Wreckage Components 7、Weapon Parts 14 | 预改造强化 AX 多管炮；基础版 Enhanced AX MC 可在救援巨舰用 Cr 买；[[anti-xeno]] |
+| **Azimuth Enhanced AX Multi-cannon**（3C 万向大型 / 2E 万向中型） | 武器 | 3C：Iron 11、Zirconium 16、Bio-Mechanical Conduits 9、Wreckage Components 12、Weapon Parts 17、Ship Systems Data 6；2E：Iron 9、Zirconium 11、Bio-Mechanical Conduits 6、Wreckage Components 7、Weapon Parts 14 | 预改造强化 AX 多管机炮；基础版 Enhanced AX MC 可在救援巨舰用 Cr 买；[[anti-xeno]] |
 | **Bobblehead**（1I） | 装饰摆件 | Meta-Alloys 10、Thargoid Heart 1 | 座舱摆件，无性能收益 |
 | **Corrosion Resistant Cargo Rack**（4E） | 可选内部 | Meta-Alloys 16、Radiation Baffle 22、Neofabric Insulation 12、Iron 26、Chemical Manipulators 18 | 运 TDC / Thargoid 腐蚀性货物必装；[[modules-optional#耐腐蚀货舱--抗腐蚀货架]] |
 | **Engineered Detailed Surface Scanner V1**（1I） | 可选内部 | Mechanical Scrap 26、Germanium 22、Mechanical Components 28、Niobium 24 | 探针半径 40（普通 G5 仅 30）；[[modules-optional]] |

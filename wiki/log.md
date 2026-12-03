@@ -5,6 +5,31 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] ingest-winfxk-lexicon | 导入 ed.winfxk 社区词库并以站内用词为准
+
+**操作类型**: 新资料导入（Ingest，五阶段）+ 术语口径迁移（用户："以他们为准"，经确认范围为全部按站点用词）
+
+**数据来源**: `https://ed.winfxk.com/list` →「词库清单」；公开接口 `/api/lexicon/public?page=N&keyword=`（0 起、共 6 页、89 条）。贡献者 CMDR leonora、Samar!tan、Winf、LBV 2012-26、chrookee 等。社区内容非官方公告。
+
+**归档**: 新增 `raw/lexicon-winfxk.json`（完整 content/contributor/createDate）与 `raw/lexicon-winfxk.md`（词条索引）；新增摘要页 `wiki/source-lexicon-winfxk.md`；`wiki/index.md` 资料摘要表登记。
+
+**全库术语迁移**（覆盖用户此前定的译名）:
+- 发电厂 / 动力装置 → **发电机**（50+8 处）
+- 动力分配器 → **能量分配器**（12）
+- 多管炮 → **多管机炮**（62）
+- 磁轨炮 → **电磁炮**（21）
+- 脉冲串激光 → **爆发激光**（2）
+- 宇宙测绘学 → **寰宇制图**（16）
+- 维斯塔基因组学 → **Vista 基因学**（26）
+- 等离子弹头 → **油弹**（2）
+
+**其他更新**:
+- `wiki/abbreviations.md` 新增「社区黑话与工程缩写（ed.winfxk 词库）」25 行：oc/rf/srb/hd/hc/tc/drag/tlb/revb/反馈、抱抱、狗蛋、土炮、原力、站炮、电池、双编盾、油星、瓜族科技、挖坟、atr、reverski 等；MC 释义改为多管机炮
+- `wiki/bgs.md`、`wiki/new-player-guide.md` 维护时长由 30–60 分钟改为**约 90 分钟**（站点口径）
+- `wiki/source-community-posts.md` 原文摘要用词同步
+
+**备注**: `log.md` 历史记录与 `source-lexicon-winfxk.md` 的「旧用词对照表」保留旧词不改写。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] translate-batch-11 | 第十一批：信号源/材料交易/治安/PvP/赏金页
 
 **操作类型**: 术语翻译（继续本地提交不推送）

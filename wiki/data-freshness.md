@@ -59,7 +59,7 @@ type: meta
 
 ### 本次修正
 
-11 处外生物学过时价、Oya/Thor 摧毁日期、4.3.0.1 与 4.4.0.2 日期、CG 时长、联邦-帝国和约年份分歧、发电厂 0% + 故障 20% 案例、Prospector 倍率等；逐项见 [[log]] 的 `fandom-source-audit` 条目。其余 Fandom-only 数据已就地加注口径来源，不作为官方事实。
+11 处外生物学过时价、Oya/Thor 摧毁日期、4.3.0.1 与 4.4.0.2 日期、CG 时长、联邦-帝国和约年份分歧、发电机 0% + 故障 20% 案例、Prospector 倍率等；逐项见 [[log]] 的 `fandom-source-audit` 条目。其余 Fandom-only 数据已就地加注口径来源，不作为官方事实。
 
 ## 筛查方法
 

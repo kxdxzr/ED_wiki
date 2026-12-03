@@ -97,7 +97,7 @@ type: entity
 - **路线视图**：跟随游戏航线或导入 Spansh Exact Plotter 路线；显示恒星型、距离、可舀星、探索状态、EDSM 估值、高价值/可地球化/可着陆天体数、发现者；可导出/导入路线并自动复制下一星系。
 - **天体视图**：天体/非天体总数、生物与地质信号数、地球化状态、EDSM 估值、DSS 状态、可着陆天体的大气/温度/重力、首发现与发现者。
 - **生物预测**：按 Canonn 统计从大气/类型/重力/温度/火山活动/恒星型预测物种，DSS 后收窄；实时显示 CCR 扇形是否在采样范围内。
-- **收益与历史**：记录本次航行与总历史，估算含维斯塔基因组学（Vista Genomics）的总收益，出售后可重置。
+- **收益与历史**：记录本次航行与总历史，估算含Vista 基因学（Vista Genomics）的总收益，出售后可重置。
 - **语音**：可配置事件语音、占位符、语速音量；双屏 / 透明 HUD 覆盖层，颜色可定制。需 EDMC / EDDLite 等连接器补全 EDSM 数据。
 
 ### EDDiscovery / EDSM / EDISON 要点
@@ -140,7 +140,7 @@ type: entity
 
 > 来源：[EDCoPilot 功能页](https://www.razzafrag.com/featurelist)、[COVAS:NEXT 文档](https://ratherrude.github.io/Elite-Dangerous-AI-Integration/)、[VoiceAttack](https://voiceattack.com/)、[HCS Voice Packs](https://www.hcsvoicepacks.com/)、[EDDI README](https://github.com/EDCD/EDDI)。
 
-- **EDCoPilot**（免费，Windows）：40+ 面板（天体/站点、飞船/模块/套装/武器库存、**蓝图需求 vs 现有材料**、会话与生涯统计、采矿价格、任务、事件史、生物）；无限书签 + 自动设航线（含中子路线 Auto Jump）；地点查询（买/卖商品、船、模块、材料商、科技经纪人、维斯塔基因组学、救援巨船、热点）并自动规划；Spansh 支持的 财富之路 / 中子高速 / 航母 / 1–10 跳贸易路线；可舀星警告、海盗扫描/拦截提醒、停机坪指引、limpet 提醒、生物 CCR 提示。**注意**：收集遥测（指挥官名、版本、会话时长/交互计数、语音日志警告、崩溃报告，14 天后清除），需接受 EULA。
+- **EDCoPilot**（免费，Windows）：40+ 面板（天体/站点、飞船/模块/套装/武器库存、**蓝图需求 vs 现有材料**、会话与生涯统计、采矿价格、任务、事件史、生物）；无限书签 + 自动设航线（含中子路线 Auto Jump）；地点查询（买/卖商品、船、模块、材料商、科技经纪人、Vista 基因学、救援巨船、热点）并自动规划；Spansh 支持的 财富之路 / 中子高速 / 航母 / 1–10 跳贸易路线；可舀星警告、海盗扫描/拦截提醒、停机坪指引、limpet 提醒、生物 CCR 提示。**注意**：收集遥测（指挥官名、版本、会话时长/交互计数、语音日志警告、崩溃报告，14 天后清除），需接受 EULA。
 - **COVAS:NEXT**（自然语言 AI）：无固定口令，接 OpenAI / OpenRouter / 本地 OpenAI 兼容端点；通过 function calling **实际操控游戏**（开火、推力、PIP、散热片、chaff、ECM、FSD、停靠、补给、SRV 与步行动作），可逐类开关；Whisper PTT 语音转文字 + TTS + 可选截图视觉；可查 EDSM / Spansh / Galnet 与工程师/蓝图/材料，交叉现有库存与解锁进度；对所有 Journal 事件做可开关的反应；HUD overlay、长期记忆、插件系统，支持 Linux。**注意**：推荐 OpenAI 约 **$0.10/小时**；杀软常误报；语音激活模式会自打断，建议 PTT。
 - **VoiceAttack**（Windows，付费）：把语音变成额外控制器，可自建命令控制游戏与桌面应用；宏引擎支持循环/条件/变量/插件、动态 TTS 回复、播放音效音乐、鼠标/摇杆/热键触发、VR 友好。**免费试用限 1 个配置档 / 20 条命令**，注册后解锁；EDDI 需 VoiceAttack 2。
 - **HCS Voice Packs**（Frontier **官方授权**、付费）：科幻演员配音的角色语音包（William Shatner、Brent Spiner、Marina Sirtis 等）+ VoiceAttack 命令脚本；HCS Hub 管理安装与更新；**Singularity Plus**（$21/年）让 Astra 基于实时银河数据播报事件并带座舱全息投影；Commander Pass（$161/年，45 个 ED 语音包）与 Officers' Club（$241/年，123 个跨游戏语音包）。单买语音包永久保留，订阅权益随订阅失效；配音以英语为主。

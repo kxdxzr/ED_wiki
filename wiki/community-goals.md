@@ -23,7 +23,7 @@ Community Goal（CG，社区目标）是全体玩家合作的全服事件：**�
 | 贸易 | 购买/运输指定商品 | CG 站 Commodities Market |
 | 赏金狩猎 | 击杀通缉船，收集赏金券 | CG 站 Authority Contact |
 | 战争 | 在 Conflict Zone 战斗，收集战斗债券 | CG 站 Combat Bond Contact |
-| 探索 | 扫描星系、测绘行星 | CG 站宇宙测绘学（Universal Cartographics） |
+| 探索 | 扫描星系、测绘行星 | CG 站寰宇制图（Universal Cartographics） |
 | 数据 / 材料 | 提交 Encoded / Manufactured / Raw 材料 | CG 站 Research Contact |
 
 ## 贡献档位与奖励

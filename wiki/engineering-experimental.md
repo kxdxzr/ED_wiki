@@ -25,45 +25,45 @@ date: 2026-11-12
 
 | 实验效果 | 效果 | 属性修正 | 材料 | 适用武器 |
 |----------|------|----------|------|----------|
-| Auto Loader（自动装填） | 射击时持续自动补弹（约每 2 个射击间隔补 1 发），无需手动换弹 | — | 4× Mechanical Equipment、3× Mechanical Components、3× High Density Composites | 加农炮、多管炮；AX 多管炮为预改造变体 |
+| Auto Loader（自动装填） | 射击时持续自动补弹（约每 2 个射击间隔补 1 发），无需手动换弹 | — | 4× Mechanical Equipment、3× Mechanical Components、3× High Density Composites | 加农炮、多管机炮；AX 多管机炮为预改造变体 |
 | Concordant Sequence（协同序列） | 命中 Wing 友军护盾时，短时间内大幅提高其护盾恢复速率（约 5 秒）；只对已激活护盾有效；热负荷 +50% | Thermal Load（热负荷） +50% | 5× Focus Crystals、3× Modified Embedded Firmware、1× Zirconium | 光束激光、爆裂激光、脉冲激光 |
-| Corrosive Shell（腐蚀弹） | 命中船体后 5 秒内，目标船体硬度 -20、受到的所有船体伤害 +25%；不叠加；弹药上限 -20% | Ammo Maximum（最大弹药量） -20% | 5× Chemical Storage Units、4× Precipitated Alloys、3× Arsenic | 破片炮、多管炮 |
+| Corrosive Shell（腐蚀弹） | 命中船体后 5 秒内，目标船体硬度 -20、受到的所有船体伤害 +25%；不叠加；弹药上限 -20% | Ammo Maximum（最大弹药量） -20% | 5× Chemical Storage Units、4× Precipitated Alloys、3× Arsenic | 破片炮、多管机炮 |
 | Dazzle Shell（眩目弹） | 命中后暂时降低目标传感器灵敏度：雷达显示更难读、锁定分辨率下降，远距离时可能脱离对方传感器 | — | 5× Mechanical Scrap、4× Manganese、5× Hybrid Capacitors | 破片炮、等离子加速器 |
 | Dispersal Field（扩散场） | 命中后（效果与 Chaff 相近）干扰目标所有万向/炮塔武器的跟踪，无论目标是否锁定你；对固定武器无效 | — | 5× Conductive Components、5× Hybrid Capacitors、5× Irregular Emission Data、5× Worn Shield Emitters | 加农炮、等离子加速器 |
 | Double Braced（双重支撑） | 完整度 +15% | Integrity（完整度） +15% | 5× Mechanical Scrap、5× Compact Composites、3× Vanadium | 全部常规武器 |
 | Drag Munitions（拖拽弹药） | 命中后短时间内使目标 ENG 分配器无法为推进器提供额外推力（如 4 PIP 引擎不生效），不是直接扣速度 | — | 5× Carbon、5× Grid Resistors、2× Molybdenum | 破片炮、导弹 |
-| Emissive Munitions（发光弹药） | 命中后一段时间内大幅提高目标信号特征，使冷船/静默运行目标更易被传感器发现和跟踪；热负荷 +100% | Thermal Load（热负荷） +100% | 4× Mechanical Equipment、3× Unexpected Emission Data、3× Heat Exchangers、3× Manganese | 地雷、导弹、多管炮、脉冲激光 |
-| Feedback Cascade（反馈级联） | 命中正在启动（约 5 秒 spin-up）的护盾电池时，按伤害比例削减该次护盾恢复量，最多 -90%；伤害 -20%、热负荷 -40% | Damage（伤害） -20%；Thermal Load（热负荷） -40% | 5× Open Symmetric Keys、5× Shield Emitters、5× Filament Composites | 磁轨炮 |
+| Emissive Munitions（发光弹药） | 命中后一段时间内大幅提高目标信号特征，使冷船/静默运行目标更易被传感器发现和跟踪；热负荷 +100% | Thermal Load（热负荷） +100% | 4× Mechanical Equipment、3× Unexpected Emission Data、3× Heat Exchangers、3× Manganese | 地雷、导弹、多管机炮、脉冲激光 |
+| Feedback Cascade（反馈级联） | 命中正在启动（约 5 秒 spin-up）的护盾电池时，按伤害比例削减该次护盾恢复量，最多 -90%；伤害 -20%、热负荷 -40% | Damage（伤害） -20%；Thermal Load（热负荷） -40% | 5× Open Symmetric Keys、5× Shield Emitters、5× Filament Composites | 电磁炮 |
 | Flow Control（流量控制） | 功耗 -10% | Power Draw（功耗） -10% | 5× Mechanical Scrap、3× Hybrid Capacitors、1× Modified Embedded Firmware | 全部常规武器 |
 | Force Shell（力场弹） | 命中时对目标施加冲量，将其推离原航向；弹速 -16.7% | Shot Speed（弹速） -16.67% | 5× Mechanical Scrap、5× Zinc、3× Phase Alloys、3× Heat Conduction Wiring | 加农炮 |
 | FSD Interrupt（FSD 中断） | 命中后强制目标 FSD 重启，暂时无法超巡/跃迁；伤害 -30%、连发间隔 +50% | Damage（伤害） -30%；Burst Interval（连发间隔） +50% | 3× Strange Wake Solutions、5× Anomalous FSD Telemetry、5× Mechanical Equipment、3× Configurable Components | 导弹 |
 | High Yield Shell（高爆弹） | 命中船体时可同时损伤弹道上的多个内部模块；伤害 -35%、连发间隔 +11.1%、动能/爆炸伤害占比各 50% | Damage（伤害） -35%；Burst Interval（连发间隔） +11.11%；Kinetic Damage（动能伤害占比） 设为 50%；Explosive Damage（爆炸伤害占比） 设为 50% | 5× Mechanical Scrap、3× Proto Light Alloys、3× Chemical Manipulators、5× Nickel | 加农炮 |
-| Incendiary Rounds（燃烧弹） | 部分伤害转为热能；连发间隔 +5.3%、热负荷 +200%、动能占比 10%、热能占比 90% | Burst Interval（连发间隔） +5.26%；Thermal Load（热负荷） +200%；Kinetic Damage（动能伤害占比） 设为 10%；Thermal Damage（热能伤害占比） 设为 90% | 5× Heat Conduction Wiring、5× Phosphorus、5× Sulphur、3× Phase Alloys | 破片炮、多管炮；采矿/磨蚀工具为预改造变体 |
+| Incendiary Rounds（燃烧弹） | 部分伤害转为热能；连发间隔 +5.3%、热负荷 +200%、动能占比 10%、热能占比 90% | Burst Interval（连发间隔） +5.26%；Thermal Load（热负荷） +200%；Kinetic Damage（动能伤害占比） 设为 10%；Thermal Damage（热能伤害占比） 设为 90% | 5× Heat Conduction Wiring、5× Phosphorus、5× Sulphur、3× Phase Alloys | 破片炮、多管机炮；采矿/磨蚀工具为预改造变体 |
 | Inertial Impact（惯性冲击） | 伤害 +50%、动能/热能占比各 50%、散射 +3° | Damage（伤害） +50%；Kinetic Damage（动能伤害占比） 设为 50%；Thermal Damage（热能伤害占比） 设为 50%；Jitter（散射角） +3° | 5× Flawed Focus Crystals、5× Distorted Shield Cycle Recordings、5× Atypical Disrupted Wake Echoes | 爆裂激光 |
 | Ion Disruption（离子干扰） | 命中后目标推进器强制重启，期间无法加速/机动，也无法启动 FSD | — | 5× Sulphur、5× Phosphorus、3× Chemical Distillery、3× Electrochemical Arrays | 地雷 |
 | Mass Lock Munition（质量锁定弹药） | 鱼雷挂架实验效果，命中后一段时间内大幅降低目标 FSD 充能速度、延缓超巡逃逸；**不同于靠同级/更重船体产生的普通 Mass Lock** | — | 5× Mechanical Equipment、3× High Density Composites、3× Aberrant Shield Pattern Analysis | 鱼雷 |
-| Multi-Servos（多伺服） | 功耗 +5%、连发间隔 -2.9% | Power Draw（功耗） +5%；Burst Interval（连发间隔） -2.91% | 5× Mechanical Scrap、4× Focus Crystals、2× Conductive Polymers、2× Configurable Components | 爆裂激光、加农炮、破片炮、导弹、多管炮、等离子加速器、脉冲激光、磁轨炮 |
+| Multi-Servos（多伺服） | 功耗 +5%、连发间隔 -2.9% | Power Draw（功耗） +5%；Burst Interval（连发间隔） -2.91% | 5× Mechanical Scrap、4× Focus Crystals、2× Conductive Polymers、2× Configurable Components | 爆裂激光、加农炮、破片炮、导弹、多管机炮、等离子加速器、脉冲激光、电磁炮 |
 | Overload Munitions（过载弹药） | 热能/爆炸伤害占比各 50% | Thermal Damage（热能伤害占比） 设为 50%；Explosive Damage（爆炸伤害占比） 设为 50% | 5× Filament Composites、4× Tagged Encryption Codes、2× Aberrant Shield Pattern Analysis、3× Germanium | 地雷、导弹 |
 | Oversized（超大化） | 功耗 +5%、伤害 +3% | Power Draw（功耗） +5%；Damage（伤害） +3% | 5× Mechanical Scrap、3× Mechanical Components、1× Ruthenium | 全部常规武器 |
 | Penetrator Munitions（穿透弹药） | 导弹穿透船体，直接损伤内部模块 | — | 5× Galvanising Alloys、3× Electrochemical Arrays、3× Zirconium | 导弹 |
 | Penetrator Payload（穿透弹头） | 鱼雷必定穿透船体，并损伤弹道上的多个内部模块 | — | 3× Mechanical Components、3× Tungsten、5× Anomalous Bulk Scan Data、3× Selenium | 鱼雷 |
-| Phasing Sequence（相位序列） | 护盾存在时，约 9-10% 伤害以绝对伤害穿过护盾直接打船体（无视抗性与距离衰减）；伤害 -10% | Damage（伤害） -10% | 5× Focus Crystals、3× Aberrant Shield Pattern Analysis、3× Niobium、3× Configurable Components | 爆裂激光、多管炮、等离子加速器、脉冲激光 |
+| Phasing Sequence（相位序列） | 护盾存在时，约 9-10% 伤害以绝对伤害穿过护盾直接打船体（无视抗性与距离衰减）；伤害 -10% | Damage（伤害） -10% | 5× Focus Crystals、3× Aberrant Shield Pattern Analysis、3× Niobium、3× Configurable Components | 爆裂激光、多管机炮、等离子加速器、脉冲激光 |
 | Plasma Slug（等离子弹 / 油弹） | 用飞船燃料装填，弹药无限但每次射击消耗 **0.022 t 燃料（约 45 发/吨）**；伤害 -10%、弹药上限 -100% | Damage（伤害） -10%；Ammo Maximum（最大弹药量） -100% | 3× Heat Exchangers、2× Modified Embedded Firmware、2× Refined Focus Crystals、4× Mercury | 等离子加速器 |
-| Plasma Slug（等离子弹 / 油弹） | 用飞船燃料装填，弹药无限但每次射击消耗 **0.022 t 燃料（约 45 发/吨）**；伤害 -10%、热负荷 -40%、弹药上限 -100% | Damage（伤害） -10%；Thermal Load（热负荷） -40%；Ammo Maximum（最大弹药量） -100% | 3× Heat Exchangers、2× Modified Embedded Firmware、2× Refined Focus Crystals、4× Mercury | 磁轨炮 |
+| Plasma Slug（等离子弹 / 油弹） | 用飞船燃料装填，弹药无限但每次射击消耗 **0.022 t 燃料（约 45 发/吨）**；伤害 -10%、热负荷 -40%、弹药上限 -100% | Damage（伤害） -10%；Thermal Load（热负荷） -40%；Ammo Maximum（最大弹药量） -100% | 3× Heat Exchangers、2× Modified Embedded Firmware、2× Refined Focus Crystals、4× Mercury | 电磁炮 |
 | Radiant Canister（辐射罐） | 爆炸范围内所有目标被显著加热，并暂时受到传感器干扰 | — | 1× Polonium、3× Phase Alloys、4× Heat Dispersion Plate | 地雷 |
 | Regeneration Sequence（再生序列） | 光束命中 Wing 友军护盾时转为恢复其护盾（不能治疗自己）；伤害 -10% | Damage（伤害） -10% | 3× Refined Focus Crystals、4× Shielding Sensors、1× Peculiar Shield Frequency Data | 光束激光、爆裂激光 |
 | Reverberating Cascade（回响级联） | 每发将武器伤害的 35% 直接打向目标护盾生成器，无视模块加固与抗性，护盾开/关均生效 | — | 2× Configurable Components、3× Classified Scan Databanks、4× Filament Composites、4× Chromium | 地雷、鱼雷 |
 | Scramble Spectrum（扰乱光谱） | 命中船体时按概率使目标随机一个模块故障（约 10 秒）；触发后目标 10 秒内免疫再次触发；护盾命中不触发，不叠加；连发间隔 +11.1% | Burst Interval（连发间隔） +11.11% | 5× Crystal Shards、3× Untypical Shield Scans、5× Exceptional Scrambled Emission Data | 爆裂激光、脉冲激光 |
 | Screening Shell（掩护弹） | 装填时间 -50%；破片弹可有效拦截来袭导弹、鱼雷和 Hatch Breaker | Reload Time（装填时间） -50% | 5× Mechanical Scrap、5× Distorted Shield Cycle Recordings、5× Modified Consumer Firmware、3× Niobium | 破片炮 |
 | Shift-Lock Canister（移位锁定罐） | 爆炸范围内所有目标的 FSD 强制重启 | — | 5× Tempered Alloys、3× Strange Wake Solutions、5× Salvaged Alloys | 地雷 |
-| Smart Rounds（智能弹） | 弹药在命中未锁定目标前自毁，只伤害当前锁定目标，避免误伤 | — | 5× Mechanical Scrap、3× Security Firmware Patch、3× Decoded Emission Data、3× Classified Scan Databanks | 加农炮、多管炮 |
+| Smart Rounds（智能弹） | 弹药在命中未锁定目标前自毁，只伤害当前锁定目标，避免误伤 | — | 5× Mechanical Scrap、3× Security Firmware Patch、3× Decoded Emission Data、3× Classified Scan Databanks | 加农炮、多管机炮 |
 | Stripped Down（轻量化） | 质量 -10% | Mass（质量） -10% | 5× Salvaged Alloys、5× Carbon、1× Tin | 全部常规武器 |
-| Super Penetrator（超级穿透） | 磁轨弹沿弹道损伤所有经过的模块；热负荷 -40%、装填时间 +50% | Thermal Load（热负荷） -40%；Reload Time（装填时间） +50% | 3× Proto Light Alloys、3× Refined Focus Crystals、3× Zirconium、5× Untypical Shield Scans | 磁轨炮 |
-| Super Penetrator (Pre-Eng)（超级穿透） | 磁轨弹沿弹道损伤所有经过的模块；装填时间 +50% | Reload Time（装填时间） +50% | 3× Proto Light Alloys、3× Refined Focus Crystals、3× Zirconium、5× Untypical Shield Scans | 磁轨炮 |
+| Super Penetrator（超级穿透） | 磁轨弹沿弹道损伤所有经过的模块；热负荷 -40%、装填时间 +50% | Thermal Load（热负荷） -40%；Reload Time（装填时间） +50% | 3× Proto Light Alloys、3× Refined Focus Crystals、3× Zirconium、5× Untypical Shield Scans | 电磁炮 |
+| Super Penetrator (Pre-Eng)（超级穿透） | 磁轨弹沿弹道损伤所有经过的模块；装填时间 +50% | Reload Time（装填时间） +50% | 3× Proto Light Alloys、3× Refined Focus Crystals、3× Zirconium、5× Untypical Shield Scans | 电磁炮 |
 | Target Lock Breaker（锁定破坏者） | 命中后强制目标丢失当前锁定；同一目标 5 秒冷却，且不阻止其重新锁定 | — | 5× Selenium、3× Security Firmware Patch、1× Adaptive Encryptors Capture | 等离子加速器 |
 | Thermal Cascade（热级联） | 命中护盾时向目标注入大量热量 | — | 5× Heat Conduction Wiring、4× Hybrid Capacitors、3× High Density Composites、5× Phosphorus | 加农炮、导弹 |
 | Thermal Conduit（热导管） | 自身热量 90%-150% 时伤害随热量线性提高，150% 时最高 +60% | — | 5× Heat Dispersion Plate、5× Sulphur、5× Tempered Alloys | 光束激光、等离子加速器 |
-| Thermal Shock（热冲击） | 命中护盾或船体时向目标注入额外热量，可压制 NPC 的加速与高热武器；伤害 -10% | Damage（伤害） -10% | 5× Flawed Focus Crystals、3× Heat Resistant Ceramics、3× Conductive Components、3× Tungsten | 光束激光、爆裂激光、多管炮、脉冲激光 |
+| Thermal Shock（热冲击） | 命中护盾或船体时向目标注入额外热量，可压制 NPC 的加速与高热武器；伤害 -10% | Damage（伤害） -10% | 5× Flawed Focus Crystals、3× Heat Resistant Ceramics、3× Conductive Components、3× Tungsten | 光束激光、爆裂激光、多管机炮、脉冲激光 |
 | Thermal Vent（热排放） | 命中时持续排出自身热量，排热量随武器热负荷提高；未命中时按描述会增加热负荷（实际差异很小） | — | 5× Flawed Focus Crystals、3× Conductive Polymers、3× Precipitated Alloys | 光束激光 |
 
 ## 武器效果机制补充
@@ -72,14 +72,14 @@ EDSY 的文字说明通常只有一句，上表已把可确认的触发条件、
 
 ### 故障与模块伤害
 
-- **Scramble Spectrum（扰乱光谱）**：只有命中**船体**才会触发，命中护盾无效。每次命中按概率使目标**随机一个模块**故障，故障表现等同于该模块耐久低于 50%：武器可能停火或走火，推进器、FSD、发电厂等可能失效或输出下降。故障约持续 10 秒；一旦触发，目标在 10 秒内免疫再次触发，因此不能同时故障多个模块，也不能靠多门炮叠加。多门 Scramble Spectrum 只会提高免疫结束后的触发频率；连发间隔 +11.1% 是安装代价。
+- **Scramble Spectrum（扰乱光谱）**：只有命中**船体**才会触发，命中护盾无效。每次命中按概率使目标**随机一个模块**故障，故障表现等同于该模块耐久低于 50%：武器可能停火或走火，推进器、FSD、发电机等可能失效或输出下降。故障约持续 10 秒；一旦触发，目标在 10 秒内免疫再次触发，因此不能同时故障多个模块，也不能靠多门炮叠加。多门 Scramble Spectrum 只会提高免疫结束后的触发频率；连发间隔 +11.1% 是安装代价。
 - **High Yield Shell / Penetrator Munitions / Penetrator Payload / Super Penetrator**：这四者的共同点是打击内部模块，但方式不同。High Yield Shell 让加农炮弹在命中船体时同时损伤弹道上的多个模块；Penetrator Munitions 让导弹穿透船体；Penetrator Payload 让鱼雷必定穿透并损伤多个模块；Super Penetrator 让磁轨弹沿弹道损伤所有经过的模块。它们主要针对船体和内部模块，命中护盾时不会触发内部模块伤害。
 - **Corrosive Shell（腐蚀弹）**：只在命中船体时生效，每次命中刷新 5 秒持续时间；期间目标船体硬度约 -20、所有来源的船体伤害 +25%。效果不叠加，一艘船装一门即可；弹药上限 -20%。
 
 ### 护盾与护盾电池
 
 - **Phasing Sequence（相位序列）**：只有目标护盾存在时才有穿透意义。约 9-10% 的武器伤害以绝对伤害直接打船体，这部分不受目标抗性和距离衰减影响；武器总伤害 -10%。
-- **Feedback Cascade（反馈级联）**：只在这发磁轨弹命中正在启动（spin-up，通常约 5 秒）的护盾电池时生效；每发按伤害比例削减该次护盾恢复量，最多削减 90%，通常 2-3 发中型磁轨炮即可打满。电池进入恢复阶段后再命中无效。
+- **Feedback Cascade（反馈级联）**：只在这发磁轨弹命中正在启动（spin-up，通常约 5 秒）的护盾电池时生效；每发按伤害比例削减该次护盾恢复量，最多削减 90%，通常 2-3 发中型电磁炮即可打满。电池进入恢复阶段后再命中无效。
 - **Reverberating Cascade（回响级联）**：每发把武器伤害的 35% 直接打向目标护盾生成器，无视模块加固和抗性，且护盾开着或关闭都能生效。鱼雷约 42 点/发，地雷约 15.4 点/发。它的目标是护盾生成器，不是护盾本身。
 
 ### 热、信号与跟踪
@@ -105,7 +105,7 @@ EDSY 的文字说明通常只有一句，上表已把可确认的触发条件、
 
 #### Plasma Slug（油弹）油耗
 
-**Plasma Slug** 是唯一直接用飞船燃料当弹药的效果，社区俗称“**油弹**”。每发固定消耗 **0.022 t** 燃料，**1 t 燃料 ≈ 45 发**；扣油发生在**装填弹匣**时，按实际装入的弹数计算——5 发 PA 弹匣装满一次约 **0.11 t**，磁轨炮弹匣装 1 发约 **0.022 t**。所有适用武器的单发油耗相同，所以级别越大的武器，每吨燃料换来的伤害越高。
+**Plasma Slug** 是唯一直接用飞船燃料当弹药的效果，社区俗称“**油弹**”。每发固定消耗 **0.022 t** 燃料，**1 t 燃料 ≈ 45 发**；扣油发生在**装填弹匣**时，按实际装入的弹数计算——5 发 PA 弹匣装满一次约 **0.11 t**，电磁炮弹匣装 1 发约 **0.022 t**。所有适用武器的单发油耗相同，所以级别越大的武器，每吨燃料换来的伤害越高。
 
 | 武器 | 燃料/发 (t) | 发/吨 | 每吨燃料伤害（裸船体，已含 -10%） |
 |------|------------:|------:|----------------------------------:|
@@ -144,7 +144,7 @@ EDSY 的文字说明通常只有一句，上表已把可确认的触发条件、
 | Layered Plating（分层装甲） | 船体加成 -3%、爆炸抗性 +8% | Hull Boost（船体加成） -3%；Explosive Resistance（爆炸抗性） +8% | 5× Heat Conduction Wiring、3× High Density Composites、1× Niobium |
 | Reflective Plating（反射装甲） | 船体加成 -3%、热能抗性 +8% | Hull Boost（船体加成） -3%；Thermal Resistance（热能抗性） +8% | 5× Compact Composites、3× Heat Dispersion Plate、2× Thermic Alloys |
 
-## 发电厂（4 条）
+## 发电机（4 条）
 
 | 实验效果 | 效果 | 属性修正 | 材料 |
 |----------|------|----------|------|
@@ -217,8 +217,8 @@ EDSY 的文字说明通常只有一句，上表已把可确认的触发条件、
 
 ## 备注
 
-- `wpnx_supe` 是预改造 Rail Gun 自带的 Super Penetrator；`hrgx_supe` 是普通磁轨炮可安装的版本，两者材料与修正略有差异。
-- `wpnx_plsl` 与 `hrgx_plsl` 同名但分别用于等离子加速器和磁轨炮，热负荷修正不同。
+- `wpnx_supe` 是预改造 Rail Gun 自带的 Super Penetrator；`hrgx_supe` 是普通电磁炮可安装的版本，两者材料与修正略有差异。
+- `wpnx_plsl` 与 `hrgx_plsl` 同名但分别用于等离子加速器和电磁炮，热负荷修正不同。
 - 武器组中同名效果（如 Double Braced、Flow Control）在不同模块组重复出现时，分别属于该组的实验效果池。
 - EDSY 未给出部分效果的文字说明（`special` 为空），表中以属性修正为准。
 
