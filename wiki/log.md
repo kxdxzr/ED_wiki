@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] fix-ody-engineers-locations-mods | 13 位地面工程师位置统一星系名并补改装列
+
+**操作类型**: 数据核对与补全（用户："看看其他腿子工程师是不是也是这种情况，以及在合适的地方补充他们能魔改什么"）。承接 fix-kit-fowler-location。
+
+**核对来源**: ED Field Manual《Engineers》（2026-09-10 复审，Inara 工程师目录为主要依据），逐位确认 13 位 Odyssey 工程师的星系与定居点。
+
+**结论**: 其余 12 位全是同一种情况——位置列把**天体编号**当成了星系名（Orishis 4、Bayan 7 B、Siris 5 C、Jolapa 6 A、Xuane A 3、Aurai 1 A、Shou Xing 1、Candiaei 9 C、Deriso 3 A、Desy 7 A、Kojeara 4 B、Einheriar 1 A）。已全部改为星系名（Orishis / Bayan / Siris / Jolapa / Xuane / Aurai / Shou Xing / Candiaei / Deriso / Desy / Kojeara / Einheriar），定居点名保留在后。
+
+**补全改装**: `wiki/odyssey-materials.md` 的 Bubble（9 位）与 Colonia（4 位）工程师表新增「提供改装（套装 / 武器）」列，逐位列出该工程师可装的改装；与原有「工程师 → 提供改装」反查表一致并互相补充（正向查找 / 按改装反查）。两张表下各加口径说明。
+
+**备注**: 未改 `raw/` 原始存档；`log.md` 历史记录不改写。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] fix-kit-fowler-location | Kit Fowler 位置写星系名而非星球编号
 
 **操作类型**: 数据修正（用户指出："Capoya 2是星球，这里还是写星系吧"）。
