@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] refine-crew-term | Crew 按语境区分 NPC船员 / 共乘玩家
+
+**操作类型**: 用户口径修正（"Crew→NPC船员"；经确认仅用于 NPC 雇佣语境，多船员共乘语境改用"共乘玩家"以免与真人玩家混淆）。承接 translate-batch-13。
+
+**修改文件**:
+- `wiki/ship-operations.md`（15 处）：雇佣/席位语境→**NPC船员**（3 名 NPC船员、2 个 NPC船员座位、已雇 NPC船员、NPC船员救援与保险、NPC船员从 Harmless 雇起、角色面板/舰载机操控/标题等）；多船员共乘语境→**共乘玩家**（肉身共乘玩家、每名共乘玩家获得额外 PIP、共乘玩家自身飞船、有共乘玩家时最多 2 架、Multicrew 表行）；规范"NPC 船员"写法为 NPC船员
+- `wiki/ships.md`（1 处）：共乘 Crew 不能开 → 共乘玩家不能开
+
+**保留**: UI 按钮/服务名 `Invite to Crew`、`Find Telepresence Crew`、`Crew Lounge` 保持英文；`NPC Crew（NPC船员）` 标题保留英文术语；`raw/glossary-zh-en.md` 飞船属性表 `Crew:N` 为原文字段，保留。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] translate-batch-13 | Odyssey 材料分类/船员/箔条/任务类型
 
 **操作类型**: 中文化批次 13（用户："继续中文化"，在推送 10 个本地提交后继续）。
