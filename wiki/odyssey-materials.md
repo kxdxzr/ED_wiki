@@ -479,7 +479,7 @@ Powerplay 2.0 任务数据，不参与地面工程；主要用于势力任务与
 | 工程师 | 位置 | 会面条件 | 推荐条件（提交 → 解锁） |
 |--------|------|----------|--------------------------|
 | **Domino Green** | Orishis 4 / The Jackrabbit | 乘坐 Apex 穿梭机累计 100 ly | 5× Push → Kit Fowler |
-| **Kit Fowler** | Capoya 2 / The Last Call | 向酒保出售 5× Opinion Polls | 5× Surveillance Equipment → Yarden Bond |
+| **Kit Fowler** | Capoya / The Last Call | 向酒保出售 5× Opinion Polls | 5× Surveillance Equipment → Yarden Bond |
 | **Yarden Bond** | Bayan 7 B / Salamander Bank | 向酒保出售 5× Smear Campaign Plans | 无 |
 | **Hero Ferrari** | Siris 5 C / Nevermore Terrace | 完成 10 次低威胁地面冲突区 | 5× Settlement Defence Plans → Wellington Beck |
 | **Wellington Beck** | Jolapa 6 A / Beck Facility | 向酒保出售合计 15× Cat Media / Classic Entertainment / Multimedia Entertainment | 5× InSight Entertainment Suite → Uma Laszlo |

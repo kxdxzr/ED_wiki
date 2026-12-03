@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] fix-kit-fowler-location | Kit Fowler 位置写星系名而非星球编号
+
+**操作类型**: 数据修正（用户指出："Capoya 2是星球，这里还是写星系吧"）。
+
+**核对**: Inara / Fandom / EDSM / ED Field Manual 均确认 Kit Fowler 位于 Capoya 星系的 The Last Call；Fandom 表中 `Capoya` 为星系、`2` 为天体（星球）编号，解锁条件「向酒保出售 Opinion Polls」本身无误。
+
+**修改**: `wiki/odyssey-materials.md:482` 位置列 `Capoya 2 / The Last Call` → `Capoya / The Last Call`。
+
+**备注**: 表中其他工程师行仍带天体编号（如 Orishis 4、Bayan 7 B），本次只按用户指出的这一行修正；如需整列统一为星系名可再处理。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] translate-batch-15 | 收尾剩余未改页的少量裸英文/反向注记
 
 **操作类型**: 中文化批次 15（用户："继续修改"；扫描剩余 11 个未改内容页，仅 4 处为可译项）。
