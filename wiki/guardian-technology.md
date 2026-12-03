@@ -135,7 +135,7 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 | Guardian Shard Cannon | 1（D 评级） | 72.8 | 3.64 | 1.667 | 0.87 | 0.42 | 霰射弹道、近距高伤 |
 | Guardian Shard Cannon | 2（A 评级） | 135.4 | 6.77 | 1.667 | 1.21 | 0.65 | 同上 |
 
-> 表中“功耗 (MW)”是发电厂 PP 的 Power Draw；“PD 消耗 (MW)”是配电器 WEP 电容的 Distributor Draw（以上三种均为每发消耗）。两者不是同一属性。
+> 表中“功耗 (MW)”是发电机 PP 的 Power Draw；“PD 消耗 (MW)”是配电器 WEP 电容的 Distributor Draw（以上三种均为每发消耗）。两者不是同一属性。
 
 > Guardian 武器不能做常规工程改造，只能做 Anti-Guardian Zone Resistance（AGZR）。
 

@@ -49,7 +49,7 @@ type: entity
 | **Shipyard** | Shipyard Manager | 2.5亿 | 650万 | 180万 | 3,000 t |
 | **Outfitting** | Outfitting Manager | 2.5亿 | 500万 | 150万 | 1,750 t |
 | **安全仓库（Secure Warehouse）** | Fence | 1.65亿 | 200万 | 125万 | 250 t |
-| **宇宙测绘学（Universal Cartographics）** | Stellar Cartographer | 1.5亿 | 185万 | 70万 | 120 t |
+| **寰宇制图（Universal Cartographics）** | Stellar Cartographer | 1.5亿 | 185万 | 70万 | 120 t |
 | **Concourse Bar** | Bartender | 2亿 | 175万 | 125万 | 250 t |
 | **Vista Genomics** | Exobiologist | 1.5亿 | 150万 | 70万 | 120 t |
 | **Pioneer Supplies** | Equipment Trader | 2.5亿 | 500万 | 150万 | 200 t |
@@ -69,11 +69,11 @@ type: entity
 
 **安全仓库**：通过 Fence 买卖**被盗/非法商品**。25% 手续费。
 
-**宇宙测绘学（Universal Cartographics）**：出售**探索/星系扫描数据**。25% 手续费。UC 和维斯塔基因组学**不使用关税系统**（Odyssey Update 11 起可单独设置）。
+**寰宇制图（Universal Cartographics）**：出售**探索/星系扫描数据**。25% 手续费。UC 和Vista 基因学**不使用关税系统**（Odyssey Update 11 起可单独设置）。
 
 **Concourse Bar (Bartender)**：买卖 **Odyssey 材料**（套装/武器工程材料）。
 
-**维斯塔基因组学（Vista Genomics，Exobiologist）**：登记和兑现用基因采样器收集的**外星生物学基因样本**。
+**Vista 基因学（Vista Genomics，Exobiologist）**：登记和兑现用基因采样器收集的**外星生物学基因样本**。
 
 **Pioneer Supplies**：购买/出售/升级**手持武器、套装和消耗品**。
 
@@ -86,7 +86,7 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 - 主大厅和机库走廊
 - **指挥甲板(Command Deck)**——舰主/Wing 专属区域
 - **座位区**——跳跃期间安全停留
-- 可选供应商柜台：Bar、维斯塔基因组学、Pioneer Supplies、Inter Astra (随Shipyard)
+- 可选供应商柜台：Bar、Vista 基因学、Pioneer Supplies、Inter Astra (随Shipyard)
 - 可通过 舰队航母 Livery 自定义**大厅主题**
 
 ---
@@ -106,7 +106,7 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 - 规划工具：**Spansh 舰队航母 Router**、**CMDRs Toolbox FCC**
 
 ### 关税设置
-- 船主可**按服务单独设置关税**（UC 和维斯塔基因组学除外——固定 25%）
+- 船主可**按服务单独设置关税**（UC 和Vista 基因学除外——固定 25%）
 - 停靠权限：全体/中队/好友/禁止 + 恶名度玩家访问控制
 
 ---

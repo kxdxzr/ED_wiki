@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-探索是 Pilots Federation 认可的飞行员职业之一：驾驶舰船前往有人空间（Bubble）之外，扫描星系并出售星图数据赚取信用点与 Pilots Federation 探索等级。核心工具链是**发现扫描器（Discovery Scanner）→ 全光谱星系扫描器（FSS）→ 详细地表扫描器（DSS）**，出售对象是宇宙测绘学（Universal Cartographics，空间站服务）或特定**舰队航母**的 Cartographics 服务。
+探索是 Pilots Federation 认可的飞行员职业之一：驾驶舰船前往有人空间（Bubble）之外，扫描星系并出售星图数据赚取信用点与 Pilots Federation 探索等级。核心工具链是**发现扫描器（Discovery Scanner）→ 全光谱星系扫描器（FSS）→ 详细地表扫描器（DSS）**，出售对象是寰宇制图（Universal Cartographics，空间站服务）或特定**舰队航母**的 Cartographics 服务。
 
 探索收入同时推进探索等级、与地球化候选（[[colonization]]）、Codex 图鉴（[[galaxy]]）、外星生物学采样（[[exobiology]]，见该页）都有交叉。
 
@@ -68,7 +68,7 @@ DSS 测绘收益由「扫描深度」和「是否达到效率目标」共同决�
 
 ## 数据出售规则
 
-- 出售入口：空间站 Starport Services 的 **宇宙测绘学** 标签页；部分舰队航母若开放 Cartographics 服务也可出售（见 [[fleet-carriers]]）。
+- 出售入口：空间站 Starport Services 的 **寰宇制图** 标签页；部分舰队航母若开放 Cartographics 服务也可出售（见 [[fleet-carriers]]）。
 - **距离限制**：不能在距数据来源星系 20 ly 以内的空间站出售。
 - 标签归属按**出售**判定：最先出售数据的人获得 "First Discovered By"（FSS 首发现）/"First Mapped By"（DSS 首测绘）标签，而不是最先扫描的人。标签在星系图悬停/选中该天体时对全服玩家可见。
 - 首绘（First Mapped）另有 **+50% 出售加成**，同时天体打上 First Mapped 标签；未亲自扫描的玩家看到的仍是 "Unexplored"。
@@ -152,7 +152,7 @@ DSS 测绘收益由「扫描深度」和「是否达到效率目标」共同决�
 
 > 来源：[DSSA 公开航母表（Elite Dangerous Utilities，数据取自 DSSA Spreadsheet）](https://edutilities.redsupergiant.uk/customtable/display?id=dssa) / [DSSA 论坛帖](https://forums.frontier.co.uk/threads/the-deep-space-support-array-dssa-a-fleetcomm-initiative.540166/) / [FCOC STAR 倡议公告](https://forums.frontier.co.uk/threads/introducing-the-star-strategic-tritium-rescue-initiative.600140)。距 Sol 距离由 Spansh `/api/systems/search` 逐星系查询（2026-11-29）。
 
-**DSSA（Deep Space Support Array）** 是 FleetComm 发起的社区项目：在银河各区域部署常驻玩家航母，提供接近标准空间站的服务（维修、军械库、船坞、配船、宇宙测绘学、维斯塔基因组学（Vista Genomics）、酒吧、Pioneer Services 等），供深空探索者补给、修船、卖数据。**STAR（Strategic Tritium & Rescue）** 由 FCOC、DSSA、燃油鼠 与 Hull Seals 联合运营，维护约 30 个带氚的补给站与救援航母，并从 Bubble / Colonia Bridge 运送补贴氚。STAR 的氚补给站清单在 FCOC Discord 的 `#tritium-depots` 频道（见 [[tools-and-resources]] 的 FCOC 条目），官网无公开完整表。
+**DSSA（Deep Space Support Array）** 是 FleetComm 发起的社区项目：在银河各区域部署常驻玩家航母，提供接近标准空间站的服务（维修、军械库、船坞、配船、寰宇制图、Vista 基因学（Vista Genomics）、酒吧、Pioneer Services 等），供深空探索者补给、修船、卖数据。**STAR（Strategic Tritium & Rescue）** 由 FCOC、DSSA、燃油鼠 与 Hull Seals 联合运营，维护约 30 个带氚的补给站与救援航母，并从 Bubble / Colonia Bridge 运送补贴氚。STAR 的氚补给站清单在 FCOC Discord 的 `#tritium-depots` 频道（见 [[tools-and-resources]] 的 FCOC 条目），官网无公开完整表。
 
 下表是从 DSSA 公开表（97 条）中挑出的 **20 台代表性航母**；"捐赠"列是该航母请求的物品，不是已确认库存：
 
@@ -273,7 +273,7 @@ DSS 测绘收益由「扫描深度」和「是否达到效率目标」共同决�
 - **VIP 客运任务**：完成 VIP 观光任务计入探索等级进度（见 [[missions]]）。
 - **行星与大气**：行星档案字段、大气类型/成分与可着陆条件见 [[celestial-bodies#大气与可着陆条件]]。
 - **地球化候选**：探索发现的 Terraforming Candidate 星系是殖民扩张的目标池（见 [[colonization]]、[[colonization-planning]]）。
-- **外星生物学**：Odyssey 的太空生物采样出售给维斯塔基因组学，独立于宇宙测绘学（见 [[exobiology]]）。
+- **外星生物学**：Odyssey 的太空生物采样出售给Vista 基因学，独立于寰宇制图（见 [[exobiology]]）。
 - **探索船推荐**：见 [[ships]]（探索船分类与 SCO 优化船）。
 
 ## 版本历史

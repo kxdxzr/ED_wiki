@@ -15,7 +15,7 @@ type: entity
 
 > **使用场景**：脉冲波分析仪（Pulse Wave Analyser）只能**在常规空间、分析模式**下使用；赏金券扫描仪（Kill Warrant Scanner）、货舱扫描仪（Manifest Scanner）与异形扫描仪（Xeno Scanner）系列也只能**在常规空间**对目标使用。尾流扫描仪（Frame Shift Wake Scanner）在**常规空间与超巡**都能用，刷 Encoded 材料通常在超巡中扫描 wake。
 
-> **PD 消耗**：本页只有箔条发射器（Chaff Launcher）、散热片发射器（Heat Sink Launcher）与腐蚀吸收器发射器（Caustic Sink Launcher）在 EDSY 中有 `distdraw`（MW，按每次使用计），列在下表；其他 Utility 在 EDSY 中没有该字段，故不列 PD 列。它与发电厂 Power Draw 是不同属性，不能混称。
+> **PD 消耗**：本页只有箔条发射器（Chaff Launcher）、散热片发射器（Heat Sink Launcher）与腐蚀吸收器发射器（Caustic Sink Launcher）在 EDSY 中有 `distdraw`（MW，按每次使用计），列在下表；其他 Utility 在 EDSY 中没有该字段，故不列 PD 列。它与发电机 Power Draw 是不同属性，不能混称。
 
 ## Shield Booster（usb）— 5 个变体
 

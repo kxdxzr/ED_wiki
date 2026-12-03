@@ -79,8 +79,8 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | **守护者高斯炮（Guardian Gauss Cannon）**(Size 2固定) | ⭐⭐⭐ Meta | 最高穿甲——全变体高效心跳狙击。高发热需持续散热片 |
 | **Modified Guardian Shard Cannon** | ⭐⭐⭐ 极好 | 预改造(需Mbooni许可)。低配电消耗——可同时装6门。Cyclops杀手 |
 | **Modified Guardian Plasma Charger** | ⭐⭐ 很好 | 预改造。巨大伤害。心跳狙击难度更高 |
-| **强化AX多管炮（Enhanced AX Multi-Cannon，Gimballed）** | ⭐⭐ 入门 | 从**救援巨舰（Rescue Megaship）**用 Cr 购买。无需守护者解锁。Cyclops+侦察者足够 |
-| **Azimuth 强化AX多管炮** | ⭐⭐ 进阶 | 预改造升级版。Basilisk+ 心跳狙击可用 |
+| **强化AX多管机炮（Enhanced AX Multi-Cannon，Gimballed）** | ⭐⭐ 入门 | 从**救援巨舰（Rescue Megaship）**用 Cr 购买。无需守护者解锁。Cyclops+侦察者足够 |
+| **Azimuth 强化AX多管机炮** | ⭐⭐ 进阶 | 预改造升级版。Basilisk+ 心跳狙击可用 |
 | **Remote Release Flak Launcher** | ⭐⭐⭐ 必备 | **唯一有效**对抗 Thargon Swarm 的武器 |
 | **热排放光束激光（Thermal Vent Beam Laser）** | ⭐⭐ 推荐 | Long Range + Thermal Vent。管理热量 + 削弱 拦截机 护盾 |
 
@@ -91,7 +91,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | Thrusters | Dirty Tuning G5 | Drag Drives |
 | Power Distributor | Charge Enhanced G5 | Super Conduits |
 | Hull Reinforcement | Heavy Duty G5 | Deep Plating |
-| **发电厂（Power Plant）** | Armored G5 (或 Low Emissions) | Thermal Spread |
+| **发电机（Power Plant）** | Armored G5 (或 Low Emissions) | Thermal Spread |
 | Heatsink | Ammo Capacity | — |
 
 ---
@@ -170,7 +170,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 1. **穿越 Maelstrom**——全程 Boost + 腐蚀吸收器吸收腐蚀 + 八角脉冲中和器（Thargoid Pulse Neutraliser）对抗脉冲波
 2. **轰炸热排放口**——Guardian Nanite Torpedo 锁定 Titan 背面的 8 个排气口。2-3枚即可，全部8枚 = 核心暴露最久
-3. **攻击热能核心**——降至 Titan 腹面中央，核心升起发光（形似"凤梨/太空香蕉"）。用 AX 导弹挂架（AX Missile Rack）+ AX 多管炮（AX Multi-Cannon）全力输出
+3. **攻击热能核心**——降至 Titan 腹面中央，核心升起发光（形似"凤梨/太空香蕉"）。用 AX 导弹挂架（AX Missile Rack）+ AX 多管机炮（AX Multi-Cannon）全力输出
 4. **撤退**——Boost 直线远离→返回小行星带→Xeno Limpet 维修+去污→重复
 
 ### Titan 专有装备
@@ -182,7 +182,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | **Guardian Nanite Torpedo Pylon** | **仅**用于轰炸排气口——对任何其他目标无效 |
 | **Enhanced AX 导弹挂架** | Titan 核心的主要伤害来源 |
 | **Experimental Weapon Stabiliser** (Size 5) | 允许同时安装**6门 AX 武器** |
-| **Low Emissions G5 发电厂** | 非协商——<20% 热信号是 Titan 区生存的前提 |
+| **Low Emissions G5 发电机** | 非协商——<20% 热信号是 Titan 区生存的前提 |
 
 > ⚠️ Titan 的**反守护者场**会摧毁守护者模块（Nanite Torpedo Launcher 除外）——使用人类 AX 武器。8艘 Titan **已于 3310年12月全部被摧毁**——Titan 战法目前为历史参考。
 
@@ -203,10 +203,10 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 ## 新手入门路径
 
 1. **从 Chieftain 或 Krait Mk II 开始**——无盾、重甲
-2. **先用强化AX多管炮**（救援巨舰 Cr 购买、无需守护者解锁）入门
+2. **先用强化AX多管机炮**（救援巨舰 Cr 购买、无需守护者解锁）入门
 3. **在地面站练 Cyclops**——无虫群，专心练 冷环 和心跳循环
 4. **解锁 守护者高斯炮**——仍然是全变体最高效武器
-5. **工程改造不是可选的**——Dirty Drag Drives / Armored 发电厂 / Heavy Duty Hull 是最低要求
+5. **工程改造不是可选的**——Dirty Drag Drives / Armored 发电机 / Heavy Duty Hull 是最低要求
 6. **加入 AXI Discord**——组队作战让你快10倍上手
 7. **永远不要驾驶支付不起 Rebuy 的飞船出击**——学习过程中一定会死很多次
 

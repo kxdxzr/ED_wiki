@@ -113,7 +113,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 
 ## 行星可采样生物（22 属 121 种）
 
-这些是可用**基因采样器（Genetic Sampler）**采样、卖给**维斯塔基因组学（Vista Genomics）**的物种。**同一行星同一属只能找到一种**；同一物种需采 3 个样本，样本间距不得小于该属的克隆群落距离（CCR）。**首录（First Logged）**奖励为表内基础值的 **×5**。完整采样流程见 [[exobiology]]。
+这些是可用**基因采样器（Genetic Sampler）**采样、卖给**Vista 基因学（Vista Genomics）**的物种。**同一行星同一属只能找到一种**；同一物种需采 3 个样本，样本间距不得小于该属的克隆群落距离（CCR）。**首录（First Logged）**奖励为表内基础值的 **×5**。完整采样流程见 [[exobiology]]。
 
 ### 属总览
 
@@ -152,7 +152,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 
 花色缩写（Canonn）：Am 紫水晶、Aq 海蓝、Bl 蓝、Co 钴蓝、Cy 青、Em 翡翠、Go 金、Gr 绿、Gy 灰、In 靛、Li 青柠、Mg 品红、Mr 栗、Mu 桑葚、Mv 淡紫、Oc 赭、Or 橙、Pe 桃、Re 红、Sg 鼠尾草绿、Te 青绿、Tu 绿松石、Ye 黄。
 
-> **花色不影响收益**：维斯塔基因组学按**物种**定价（见 [[exobiology]] 与下方全物种明细表），同一物种的不同花色卖价完全相同；唯一的价格倍率是**首录（First Logged）×5**。Fandom 旧表里 Anemone Croceum 3,399,800 等数值是物种的过时定价，**不是花色溢价**，已按 Canonn 修正为 1,499,900。花色只影响 Codex 收集与辨识，不影响信用币收益。
+> **花色不影响收益**：Vista 基因学按**物种**定价（见 [[exobiology]] 与下方全物种明细表），同一物种的不同花色卖价完全相同；唯一的价格倍率是**首录（First Logged）×5**。Fandom 旧表里 Anemone Croceum 3,399,800 等数值是物种的过时定价，**不是花色溢价**，已按 Canonn 修正为 1,499,900。花色只影响 Codex 收集与辨识，不影响信用币收益。
 
 **属级变体决定方式**：
 
