@@ -317,7 +317,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 **Datamined Wake Exceptions** (SCO FSD 需要): 装配 Frame Shift Wake Scanner 在繁忙空间站外扫描高能量尾流。**Famine 状态**星系产出更高。或通过任务面板获取——任务奖励的编码材料数量已被大幅提升。
 
-**被动获取**: 装配广角传感器在超巡航中自动扫描 NPC——每3-5个NPC掉落编码数据。
+**被动获取**: 装配广角传感器在超巡中自动扫描 NPC——每3-5个NPC掉落编码数据。
 
 #### 原始材料 (Raw) → 脑树新点位（社区坐标图）
 

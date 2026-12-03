@@ -47,7 +47,7 @@ date: 2026-11-22
 | [取得飞行驾照](https://www.bilibili.com/video/BV19J411u7mj) | 开局飞行教程流程与翻译 | 56:15 | 2019-09-21 |
 | [载具按键修改建议](https://www.bilibili.com/video/BV1TK4y1X73A) | 飞船 / SRV 按键设置 | 3:39 | 2021-06-01 |
 | [自动起飞与停靠](https://www.bilibili.com/video/BV1aV41147EF) | 自动起飞、自动停靠 | 4:29 | 2021-06-10 |
-| [超级巡航与辅助功能](https://www.bilibili.com/video/BV1v44y1679V) | 超巡航、辅助飞行 | 8:40 | 2021-06-10 |
+| [超级巡航与辅助功能](https://www.bilibili.com/video/BV1v44y1679V) | 超巡、辅助飞行 | 8:40 | 2021-06-10 |
 | [超空间跃迁与路线规划](https://www.bilibili.com/video/BV1FU4y157kR) | 超空间、路线规划 | 11:06 | 2021-06-11 |
 | [星体重力逃离](https://www.bilibili.com/video/BV1z64y1R77M) | 摆脱天体引力 | 1:54 | 2021-06-11 |
 | [倒地与爆船后部署](https://www.bilibili.com/video/BV17f4y1a7iy) | 死亡与重生流程 | 5:41 | 2021-06-07 |

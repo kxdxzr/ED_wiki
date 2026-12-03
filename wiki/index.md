@@ -58,7 +58,7 @@ date: 2026-11-22
 | [[missions]] | 任务系统——任务板、8 类飞船/SRV 任务、威胁等级、非法/走私、队伍任务、VIP/散客客运、搜索救援、Odyssey 地面任务类别（递送/采购/回收/供电重启/盗窃/抢劫/入侵/刺杀/突袭/破坏/防守/定居点争夺战）与 BGS 关系 |
 | [[ranks]] | 飞行员等级与海军军衔——联邦/帝国海军各 14 级军衔及飞船/许可解锁；Pilots Federation 六类飞行员等级（Combat/Trade/Explorer/CQC/Mercenary/Exobiologist）、Elite I–V、Triple Elite 与 Elite 特权 |
 | [[operations]] | 小队行动（Operations）——Odyssey 1–4 人 PvE 多阶段副本；入口与匹配、Operation Runner 部署/重生/补给、8 种行动的缩写（BT/FR/FA/RR/RP/TT/TP/US）、逐阶段流程与装备要求、Mercenary/Powerplay 模式、Merc Coins 奖励与每周软上限 |
-| [[ship-operations]] | 飞船基本操作——起飞停靠、超巡航/超空间跃迁、SCO引擎、油勺、行星登陆、船体结构与完整度维修、热管理、空间站服务与规则、涂装与外观（Livery）、组队/共乘/NPC 船员/舰载机与 Nomad 小艇、模块评级、武器瞄准方式、合成系统、SRV 入门、Mass Lock 与 Low/High Wake 逃生、FSS/DSS 探索、Thargoid Hyperdiction、小队 Operations 摘要 |
+| [[ship-operations]] | 飞船基本操作——起飞停靠、超巡/超空间跃迁、SCO引擎、油勺、行星登陆、船体结构与完整度维修、热管理、空间站服务与规则、涂装与外观（Livery）、组队/共乘/NPC 船员/舰载机与 Nomad 小艇、模块评级、武器瞄准方式、合成系统、SRV 入门、Mass Lock 与 Low/High Wake 逃生、FSS/DSS 探索、Thargoid Hyperdiction、小队 Operations 摘要 |
 | [[galaxy-map]] | 星系图——Info/Navigation/Bookmarks/View/Options 五标签页、Display Options 图标开关、Economical/Fastest 路线规划与 FSD Boost、KGBFOAM 恒星过滤器、中子星 Jet Cone Boost、200 个人书签 + 100 中队书签、任务路线与数据购买 |
 | [[galaxy]] | 银河结构与著名星系——4000 亿恒星系、42 个 Galactic Regions、Bubble 与旧世界、Colonia/Pleiades/煤袋/女巫头星云；Sol、Achenar、Alioth、Shinrarta Dezhra、Lave、Maia、HIP 22460、Sgr A*、Beagle Point、Hutton Orbital 等；银河之巅（HIP 58832 / Rackham's Peak）与 **Booze Cruise 酒水巡游**（PTN 社区活动：公共假日酒价暴涨、梯子航线、运酒利润）、**官方年度节日**（万圣节解谜、年末 Holiday Event、世界观年度节日表）；Great Annihilator、Collection of Wonders、Mitterand Hollow 等自然地标 |
 | [[celestial-bodies]] | 天体类型与探索词汇——光谱标识读法（G2 V）、恒星分类与占比（主序/巨星/原恒星/碳星/沃尔夫-拉叶（Wolf-Rayet）/黑洞/中子星/白矮星/褐矮星）、KGBFOAM 可舀规则、类地行星与气巨全类型稀有度、行星档案字段（质量/半径/重力/温度/气压/轨道/成分/材料）、大气类型与成分（Thin/Thick/Hot、-rich 含义）、可着陆判定（≤0.1 atm、仅 Odyssey、限 Rocky/HMC/Icy/Rocky Ice）、行星特征（潮汐锁定/地球化候选/BEZ）、星带/行星环/拉格朗日点、稀有打卡（GGG/氦气巨/水巨/带环恒星/Sgr A*）与 NSP 分类 |
@@ -83,7 +83,7 @@ date: 2026-11-22
 | [[exobiology]] | 外星生物学 (Exobiology)——Odyssey 采样职业：Artemis 套装 + Genetic Sampler 三样本流程、Codex 扫描与出售、Vista Genomics 出售规则（首录 ×5）、高价值物种表（最高 19.01M/95.05M）、CCR 克隆群落距离、等级阈值（Directionless→Elite V ~30.9B）；完整 22 属 121 种见 [[alien-species]] |
 | [[alien-species]] | 外星生物全物种表——智慧物种（人类/Thargoid/守护者/Constructs/Mudlark）、Thargoid 阶层与 4 级 12 变体舰船、4 种无人机、Spire/Barnacle/Surface Site、Guardian Sentinel；行星可采样 22 属 121 种（价值/首录/CCR）；11 属 38 型太空软体动物、20 属 70 型荚/树/水晶、6 类 53 型能量异常；稀有/特有/已灭绝物种 |
 | [[alien-sites]] | 外星遗迹与站点导航——Thargoid Surface Site 10 处坐标与 Device 激活、Barnacle/Matrix、45 处休眠 Spire（10 处坐标）、8 艘 Titan 墓地与掉落、HIP 22460；Guardian Ancient Ruins 8 系统（Ram Tah 1.11 亿任务）、小型结构 17 处模块蓝图 + 武器站点、30 组 Beacon→大型结构（Vessel 蓝图）、Sentinel 战法与推荐路线 |
-| [[supercruise-hyperspace]] | 超巡航与超空间跳跃——Low/High Wake 机制差异、超巡航速度与锁定范围表（2/2.5/5 km）、全舰 Mass Lock Factor 表（Carrier 未知→主力舰 100→小船 6）、MLF 只拖慢超巡充能（5 秒→30–80+ 秒）、超空间燃料公式与评级/等级常数、喷射锥助推（中子星 ×4/白矮 ×1.5（+50%））、FSD Injection 合成、拦截判定（逃生向量/投降规则）、Hyperdiction |
+| [[supercruise-hyperspace]] | 超巡与超空间跳跃——Low/High Wake 机制差异、超巡速度与锁定范围表（2/2.5/5 km）、全舰 Mass Lock Factor 表（Carrier 未知→主力舰 100→小船 6）、MLF 只拖慢超巡充能（5 秒→30–80+ 秒）、超空间燃料公式与评级/等级常数、喷射锥助推（中子星 ×4/白矮 ×1.5（+50%））、FSD Injection 合成、拦截判定（逃生向量/投降规则）、Hyperdiction |
 | [[guardian-technology]] | 守护者技术 (Guardian)——Tech Broker 解锁机制、23 项解锁材料总表（Module/Weapon/Vessel 蓝图线）、FSD Booster C1–C5 +4/6/7.75/9.25/10.5 ly（EDSY 2026-10-21）、HRP/MRP/SRP 数值表（E/D 双评级 + 腐蚀抗）、Guardian 武器 DPS（Gauss 48.2/84.3）、Nanite Torpedo、材料获取流程与 Anti-Guardian Zone |
 
 ## 背景设定（世界观与历史）

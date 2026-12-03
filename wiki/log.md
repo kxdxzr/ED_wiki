@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] unify-supercruise-and-glossary | 全局统一「超巡」并补齐术语表
+
+**操作类型**: 术语口径全局统一（用户："supercruise→超巡"，经确认范围为全局：英文 Supercruise/supercruise 与中文 超巡航 全部改为 超巡，含复合词、标题、术语表）+ 术语表补漏（用户问："你新增的汉化内容有没有加入中英对照表"）。
+
+**全局统一**:
+- `wiki/` 22 个文件 + `raw/glossary-zh-en.md`：中文「超巡航」100 处 → **超巡**（含 超巡航辅助→超巡辅助、超巡航过充FSD→超巡过充FSD、标题与索引摘要）
+- 正文裸英文 `supercruise`/`Supercruise` → 超巡（ship-operations / fsd-technology / supercruise-hyperspace / pvp / modules-core / modules-optional 共 10 处）；修正合并后重复的「超巡 / 超巡」「Low Wake（超巡 / 超巡 Supercruise）」注记
+- 保留：英文模块名 `Supercruise Assist`、`Supercruise Overcharge`（表格与标题中的原文）、文件名与 wikilink `supercruise-hyperspace`、缩写 SCO/SCA
+
+**术语表补漏**: 审计 51 个本会话新增/启用译名，发现 12 个在 `raw/glossary-zh-en.md` 或 `wiki/abbreviations.md` 全量表中缺失。两表均追加「34. 本次新增译名与别名 (2026-12-03)」共 12 行：油勺、NPC船员、共乘玩家、箔条、散热片、物品、数据、FSD注入、超巡过充、研究型无人机、守护者充能柱、未受控。复审 51/51 全覆盖。
+
+**说明**: 其余新增译名此前已在两表（超空间/超巡、发电机、多管机炮、电磁炮、寰宇制图、Vista 基因学、拦截机、护盾电池库、热能管道、巩固/争取/稳固星系/附庸星系/治外星系/开拓中星系/争夺星系 等）；派生短语（非法回收、内战回收等）不单列。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] translate-batch-14 | 首次触及 3 个未改页（星系图/天体/站点）
 
 **操作类型**: 中文化批次 14（用户："继续吧"，承接"还有多少个文件没有修改"统计；从 14 个未改内容页中先处理裸英文较集中的 3 页）。

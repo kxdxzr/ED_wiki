@@ -9,7 +9,7 @@ type: entity
 
 Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五代超光速引擎——逆向工程自捕获的 Thargoid 船舰技术。本页面覆盖 FSD 的技术演进史、工作模式和游戏机制，工程改造详情参见 [[engineering]]。
 
-> FSD 是首个融合**星系内超光速航行（超巡航/Supercruise）**和**跨星系跳跃（超空间跳跃/Hyperspace Jump）**两种工作模式的引擎。"Frame Shift（时空系切换）"之名正是来源于它在星系参考系与超空间两套时空系之间切换的工作方式。
+> FSD 是首个融合**星系内超光速航行（超巡/Supercruise）**和**跨星系跳跃（超空间跳跃/Hyperspace Jump）**两种工作模式的引擎。"Frame Shift（时空系切换）"之名正是来源于它在星系参考系与超空间两套时空系之间切换的工作方式。
 
 ## 超光速引擎世代概览
 
@@ -19,8 +19,8 @@ Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五
 | 第二代：早期超空间引擎 | ~2150s–2800s | 未知         | 慢              | 无                    | 仅限政府/企业                 |
 | 第三代：Faraway（Quirium） | 2800s–3174   | Quirium      | **秒级**        | 无                    | 3174年 GalCop 解散→配方丢失   |
 | 第四代：Type 2b        | 3174–3297    | 氢气         | **数小时–数天** | 无                    | 3297年 FSD 上市→瞬间淘汰      |
-| **第五代：Frame Shift Drive** | 3297–至今    | 氢气/Tritium | **秒级**        | **有（超巡航）**      | 当前标准                      |
-| **第六代：SCO FSD**    | 3310–至今    | 氢气         | **秒级**        | **有（超巡航+过充）** | 逆向工程自 Titan Taranis 残骸 |
+| **第五代：Frame Shift Drive** | 3297–至今    | 氢气/Tritium | **秒级**        | **有（超巡）**      | 当前标准                      |
+| **第六代：SCO FSD**    | 3310–至今    | 氢气         | **秒级**        | **有（超巡+过充）** | 逆向工程自 Titan Taranis 残骸 |
 
 > 世代计数从亚光速世代飞船起算；FSD 为第五代，SCO FSD 为第六代。
 
@@ -28,7 +28,7 @@ Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五
 
 ## FSD 双模式
 
-### 超巡 / 超巡航（Low Wake / Supercruise）
+### 超巡（Low Wake / Supercruise）
 
 星系内超光速航行。压缩飞船前方的空间框架实现 FTL。
 
@@ -82,18 +82,18 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，社�
 - **建议打法（用户口径）**：用**高速小船**带 **RG（Rail Gun）**定点击毁残骸区里不需要的材料/货物——清掉非 TDC 掉落物后更容易刷新出新的掉落（包括 TDC）。同时装 **Point Defence（点防）**拦截海盗的**破舱无人机（Hatch Breaker Limpet）**，避免货舱被撬、TDC 被偷。相关模块见 [[modules-weapons]]、[[modules-utility]]。
 - **用途**：除 PESCO 外没有其他工程用途；商品条目见 [[commodities]]。
 
-## 超巡航过充（SCO）
+## 超巡过充（SCO）
 
 > SCO（Supercruise Overcharge）由 **Achilles Aerospace** 基于 Titan Taranis 残骸的驱动组件开发，3310年5月正式上市。
 
-- **激活**：超巡航中按 SCO 助推键
+- **激活**：超巡中按 SCO 助推键
 - **效果**：速度爆发式提升——系内航行缩短至数十秒
 - **代价**：⚠️ 非优化船极端油耗（1,800–3,700 t/h）、极端发热、船体失控晃动
 - **SCO 优化船**：共 **11 艘**（Anaconda Mk II、Caspian Explorer、Cobra Mk V、Corsair、Kestrel Mk II、Lynx Highliner、Mandalay、Panther Clipper Mk II、Python Mk II、Type-8 Transporter、Type-11 Prospector），完整列表见 [[ships#完整飞船属性参考]]；Nomad 无 FSD 不适用
 
 ### SCO 快捷进站法（"螺旋逼近"）
 
-1. 超巡航辅助（SCA）正常航行至目标
+1. 超巡辅助（SCA）正常航行至目标
 2. 接近时**解锁目标**——防止 SCA 自动减速
 3. 暂时解除 SCA → SCO 加速冲过目标
 4. 重新对准目标 → SCA 重新启动
@@ -106,21 +106,21 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，社�
 
 ### 恒星禁区逃生
 
-若在超巡航中不慎飞入恒星的 Exclusion Zone（禁区），被强制脱离至普通空间：
+若在超巡中不慎飞入恒星的 Exclusion Zone（禁区），被强制脱离至普通空间：
 
 1. 保持冷静，不要慌乱充能
 2. **立即发射散热片** — 在温度被压下的瞬间开始充能 FSD 至超巡（Supercruise）
 3. 恒星辐射会继续加热——散热片只能暂时压住温度，须在冷却窗口内完成充能
 4. 超巡充能时间短（5秒 vs 超空间15秒），禁区里每秒都关键——**不要尝试超空间**
-5. 成功逃入超巡航后立即飞离恒星
+5. 成功逃入超巡后立即飞离恒星
 
-> **预防胜于逃生**：超巡航中保持油门在蓝色区域（75%）。"IMPACT"警告闪烁时立即减速至零并转向远离恒星。
+> **预防胜于逃生**：超巡中保持油门在蓝色区域（75%）。"IMPACT"警告闪烁时立即减速至零并转向远离恒星。
 
 ## 相关页面
 
 - [[engineering]] — FSD工程改造详解
 - [[unlockables]] — 解锁装备总表（PESCO 与其他科技经纪商装备）
-- [[ship-operations]] — FSD操作、超巡航/超空间跳跃
+- [[ship-operations]] — FSD操作、超巡/超空间跳跃
 - [[ships]] — 各船型的FSD数据与SCO优化状态
 - [[security]] — High Wake/Low Wake 在PvP逃生中的应用
 - `raw/game_lore.md` — 完整超光速引擎技术演进史
@@ -128,5 +128,5 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，社�
 ## 来源
 
 - `raw/game_lore.md` — 第十三章：超光速引擎技术演进史
-- [[source-ed-steam-beginner-guide]] — 超巡航/超空间跳跃教程
+- [[source-ed-steam-beginner-guide]] — 超巡/超空间跳跃教程
 - GalNet 3310年5-6月 — SCO FSD 开发与发布

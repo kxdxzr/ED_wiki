@@ -63,7 +63,7 @@ type: entity
 | `ipc` | Passenger Cabin（客舱） | 可选内部模块 | 23 |
 | `ipvh` | Planetary Vehicle Hangar（行星车库） | 可选内部模块 | 18 |
 | `ifh` | Vessel Hangar（舰载机机库） | 可选内部模块 | 12 |
-| `ifa` | Docking Computer / Supercruise Assist（停靠电脑 / 超巡航辅助） | 可选内部模块 | 3 |
+| `ifa` | Docking Computer / Supercruise Assist（停靠电脑 / 超巡辅助） | 可选内部模块 | 3 |
 | `usb` | Shield Booster（护盾增强器） | 功能挂载 | 5 |
 | `ukws` | Kill Warrant Scanner（赏金扫描仪） | 功能挂载 | 5 |
 | `ufsws` | Frame Shift Wake Scanner（FSD 尾流扫描仪） | 功能挂载 | 5 |
