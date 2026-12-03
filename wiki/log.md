@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] align-remaining-terms | 对齐站点其余用语（PP 状态与模块）
+
+**操作类型**: 术语口径补漏（承接 ingest-winfxk-lexicon；用户："然后更新一下wiki里的用语"）
+
+**修改文件**:
+- `raw/glossary-zh-en.md`、`wiki/abbreviations.md` 全量对照表：Reinforcement 强化→**巩固**、Acquisition 争夺→**争取**、Contested 竞争星系→**争夺星系**、Exploited 开发星系→**附庸星系**、Fortified 巩固星系→**稳固星系**、Unoccupied 无主星系→**治外星系**、Expansion（PP）扩张中星系→**开拓中星系**、Shield Cell Bank 护盾能量电池→**护盾电池库**、Thermal Conduit 导热通道→**热能管道**；控制等级说明改为 未受控/附庸/稳固/要塞
+- `wiki/abbreviations.md` 速查表：Expansion 扩张→开拓（注明 BGS 状态仍作扩张）、Uncontrolled 未控制→未受控、Exploited 被开发→附庸、Fortified 被强化→稳固、Acquisition 获取→争取、Reinforcement 强化→巩固
+- `wiki/powerplay.md`（11 处）、`wiki/guide-links.md`、`wiki/ship-operations.md` 同步上述口径
+
+**备注**: BGS 的 Expansion 状态仍用"扩张"；"强化AX多管机炮"等非 PP 语境的"强化"未改。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] ingest-winfxk-lexicon | 导入 ed.winfxk 社区词库并以站内用词为准
 
 **操作类型**: 新资料导入（Ingest，五阶段）+ 术语口径迁移（用户："以他们为准"，经确认范围为全部按站点用词）
