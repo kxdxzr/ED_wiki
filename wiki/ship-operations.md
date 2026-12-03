@@ -329,14 +329,14 @@ type: entity
 ### 新手推荐
 
 1. **从 Gimballed 开始**——最宽容，容错率高。"打中目标的弱Gimballed武器比打不中的Fixed武器造成的伤害更多"
-2. **混搭一支 Fixed 武器**（如 Rail Gun）练习瞄准——同时应对敌方 Chaff
+2. **混搭一支 Fixed 武器**（如 Rail Gun）练习瞄准——同时应对敌方箔条（Chaff）
 3. **炮塔留给大型慢速船**（Type-9/Anaconda）或施加实验效果
 
 ### Chaff 应对
 
-- **Fixed**: 完全免疫——Chaff 无效果
+- **Fixed**: 完全免疫——箔条无效果
 - **Gimballed**: 准星混乱——**解除目标锁定**后可当 Fixed 使用手动瞄准
-- **Turret**: 设为 **Forward Fire** 模式绕过 Chaff
+- **Turret**: 设为 **Forward Fire** 模式绕过箔条
 
 ## 空间站规则与生存
 
@@ -469,7 +469,7 @@ type: entity
 
 ### Multicrew（共乘）与肉身登船
 
-- **座位决定人数**：只有带额外座位的船能共乘。Odyssey Update 8 后上限为 **船主 + 3 名 Crew（共 4 人）**；Krait Mk II 仍为 3 座（2 名 Crew）。
+- **座位决定人数**：只有带额外座位的船能共乘。Odyssey Update 8 后上限为 **船主 + 3 名船员（Crew，共 4 人）**；Krait Mk II 仍为 3 座（2 名船员）。
 
 | 额外座位 | 代表飞船                                                                                                                                                                                             |
 | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -481,7 +481,7 @@ type: entity
   - **远程投影（Telepresence，Multicrew）**：通讯面板 → 队友 → **Invite to Crew**；或通讯面板顶部 **TELEPRESENCE** → Find Telepresence Crew / Join Another Ship，可按活动类型匹配陌生人。瞬间上船，忽略距离。
   - **肉身登船（Odyssey，Team 功能）**：先组成 Team，在空间站电梯选择对方飞船，或在行星表面直接登船。肉身船员可下船、开 SRV；远程投影不能离船。
 - **互斥**：Team 与远程 Multicrew 不能同时开启；肉身登船本身就是 Team 功能，登船后不要再开远程共乘。
-- **额外 PIP（远程 Multicrew）**：每名 Crew 获得 **1 个额外蓝色 PIP**，可自行分配到 SYS/ENG/WEP 的空余槽位（例如凑出 4-2-4）。Crew 自身飞船完全安全，不承担母船爆船风险。
+- **额外 PIP（远程 Multicrew）**：每名船员获得 **1 个额外蓝色 PIP**，可自行分配到 SYS/ENG/WEP 的空余槽位（例如凑出 4-2-4）。船员自身飞船完全安全，不承担母船爆船风险。
 - **犯罪中断**：远程共乘中，船主进行非法活动会立即中断共乘。
 - **Helm 限制**：远程 Multicrew 期间 Helm 不能亲自换乘 SLF；肉身 Team 登船不受此限——Helm 和队友都可上 SLF，母船交给 NPC/自动驾驶。
 
@@ -524,7 +524,7 @@ type: entity
 
 - **补充**：战斗机被击毁后，机库用 **80 秒** 3D 打印一架；C6/C7 有 2 个机库位，可轮流部署。回站 **Restock** 按 **1,030 Cr/架** 补满次数（不是 Outfitting）。
 - **部署限制**：
-  - 通常只能放出 **1 架**；有共乘 Crew 时最多 **2 架**（第二架必须由玩家 Fighter Con 驾驶）。
+  - 通常只能放出 **1 架**；有共乘船员时最多 **2 架**（第二架必须由玩家 Fighter Con 驾驶）。
   - 活动范围母船 **30 km**；超出后 10 秒倒计时，未回库即自爆。
   - SLF **不能超巡航**；母船启动 FSD 时，未回库的 SLF 直接自毁。
   - 离行星表面过近、站内/禁火区、母船正在着陆/停靠时不能部署；SLF 在外时母船不能着陆或停靠。
@@ -561,7 +561,7 @@ type: entity
 
 ### 实战建议
 
-- 最便宜的 SLF 平台是 **Keelback**；中型首选 **Krait Mk II**（2 个 Crew 座位 + C6 机库）；大型/反异形常用 **Anaconda、Type-10、Federal Corvette、Imperial Cutter**。
+- 最便宜的 SLF 平台是 **Keelback**；中型首选 **Krait Mk II**（2 个船员座位 + C6 机库）；大型/反异形常用 **Anaconda、Type-10、Federal Corvette、Imperial Cutter**。
 - NPC 船员从 **Harmless** 雇起自己练，长期最省；不要同时养 3 个。
 - SLF 不要正面硬拼：利用速度和机动绕到目标盲区，母船负责拉仇恨。
 - 共乘最实用的组合是 **Helm + Gunner + Fighter Con**；Gunner 的 360° 炮塔视角能覆盖 Helm 看不到的角度。
@@ -678,7 +678,7 @@ type: entity
 2. **立刻 BOOST** — 全油门+Boost远离攻击者。4 PIPS SYS / 2 ENG
 3. **不要超巡！** 除非你开 Cutter/T-10 (MLF 26) 而攻击者是 FDL (MLF 12)，否则 质量锁定 会拉长充能至致死程度
 4. **超空间至任意其他星系** — 15秒充能，不受攻击者 MLF 影响
-5. 边充能边**Chaff + Heat Sink** + 不规则飞行
+5. 边充能边**箔条 + 散热片** + 不规则飞行
 
 ## 星系图与路线规划
 

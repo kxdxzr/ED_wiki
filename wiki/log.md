@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] translate-batch-13 | Odyssey 材料分类/船员/箔条/任务类型
+
+**操作类型**: 中文化批次 13（用户："继续中文化"，在推送 10 个本地提交后继续）。
+
+**修改文件**:
+- `wiki/odyssey-materials.md`（17 处）：`Assets`→资产（首次 `资产（Assets，组件）`）、`Goods`→物品、`Data`→数据；正文裸分类名改为中文，表格与小节标题的英文分类名保留
+- `wiki/ship-operations.md`（10 处）：`Crew`→船员（首次标注 `船员（Crew）`）、`Chaff`→箔条、`Heat Sink`→散热片；UI 按钮（Invite to Crew / Crew Lounge / Telepresence Crew）与表格单元格保留英文
+- `wiki/missions.md`（9 处）：`Massacre`→屠杀任务、`Recovery`→回收任务、`Illegal Recovery`→非法回收、`Civil War Recovery`→内战回收、`Data Recovery/Theft`→数据回收/盗窃；任务类型列表补中文对照
+
+**备注**: 所用译名均已有术语表依据（屠杀任务/回收任务/箔条发射器/资产/船员；Assets-Goods-Data 见"步战材料"条目）。未改数据表、Fandom 来源页名列表、属种名与缩写。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] rename-high-low-wake | 高跳/低跳改为超空间/超巡
 
 **操作类型**: 术语口径修正（用户："高跳/低跳 应该改为超空间和超巡"）。此前 `log.md` 已记录该口径但正文未落地，本次全库执行。
