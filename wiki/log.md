@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] fix-philosophy-label-2 | Strategic 改装方向「扫描」改为「追踪」
+
+**操作类型**: 措辞对齐（用户："扫描->追踪"）。承接 fix-philosophy-label。
+
+**修改**: `wiki/engineering.md:531` Strategic 行 `背包容量/扫描/稳定性/射程/消音` → `背包容量/追踪/稳定性/射程/消音`，与原始清单「背包容量、追踪、稳定性、射程、消音器」第二项一致（Enhanced Tracking）。
+
+**未改**: Force 行的「爆头」（原始清单为「换弹」/Reload Speed）未要求，本次不动。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] fix-philosophy-label | Strategic 改装方向「背包」改为「背包容量」
 
 **操作类型**: 措辞对齐（用户："背包->背包容量"）。承接上一条关于理念表缩写的核对。
