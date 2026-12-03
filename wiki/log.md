@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] rename-high-low-wake | 高跳/低跳改为超空间/超巡
+
+**操作类型**: 术语口径修正（用户："高跳/低跳 应该改为超空间和超巡"）。此前 `log.md` 已记录该口径但正文未落地，本次全库执行。
+
+**映射**: 高跳 → **超空间**（High Wake / Hyperspace Jump）；低跳 → **超巡**（Low Wake / Supercruise）。派生词同步：高跳尾流→超空间尾流、低跳尾流→超巡尾流、低Wake→超巡。
+
+**修改文件**:
+- `wiki/supercruise-hyperspace.md`（10+8）、`wiki/ship-operations.md`（8+5）、`wiki/fsd-technology.md`（4+3）、`wiki/security.md`、`wiki/pvp.md`、`wiki/index.md`、`wiki/new-player-guide.md`、`wiki/guide-links.md`、`wiki/source-community-posts.md`
+- `wiki/abbreviations.md`（4+5）与 `raw/glossary-zh-en.md`（3+4）术语表同步：词条改为 超空间 (High Wake) / 超巡 (Low Wake)，释义"超空间星系间跳跃"→"跨星系超空间跃迁"、"超巡航进入/退出"→"超巡（Supercruise）进入/退出"
+- `skill/wiki-manager.md` 示例 "High Wake / 高跳"→"High Wake / 超空间"
+
+**保留**: 历史日志（`log.md`）、`raw/` 原始资料存档、`audit/` 历史报告、`.stashed_ideas/` 旧提案中的旧词不改写；`security.md` 的社区俗称"大跳"保留。属种名、缩写与英文页名不动。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] translate-batch-12 | 补齐正文裸英文术语与 PP 旧译名残留
 
 **操作类型**: 中文化批次 12（承接前 11 批；用户："继续中文化"）

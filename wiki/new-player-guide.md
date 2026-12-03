@@ -24,7 +24,7 @@ type: entity
 | 资源 | 内容 | 入口 |
 |------|------|------|
 | **YN Steam 图文教程 2026** | 零基础图文教学，60+ 章、500+ 张截图，繁体中文；最后更新 2026-07-04 | [[source-ed-steam-beginner-guide]] |
-| **YN Bilibili 视频教程（旧）** | 14 集基础教学：飞行驾照、起降、超巡航、高跳、地表降落、SRV、Inara 等；多数为 Horizon 时代界面 | [[guide-links#YN-视频教程（旧）]] |
+| **YN Bilibili 视频教程（旧）** | 14 集基础教学：飞行驾照、起降、超巡航、超空间、地表降落、SRV、Inara 等；多数为 Horizon 时代界面 | [[guide-links#YN-视频教程（旧）]] |
 | **稀有商品刷功勋** | Powerplay 功勋路线：Ngurii 买 Soontill Relics，运到 200 ly 外的争取（Acquisition）星系出售 | [[guide-links#稀有商品刷功勋]] |
 | **模组简称速查** | 社区黑话与模组/武器缩写 | [[abbreviations]] |
 

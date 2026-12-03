@@ -62,7 +62,7 @@ type: entity
 
 ## PvP 逃生基础
 
-> **进入 Open 就要做好随时被人拦截的准备**：不要假设自己是安全的；把逃生键位、rebuy 和高跳目标提前准备好。
+> **进入 Open 就要做好随时被人拦截的准备**：不要假设自己是安全的；把逃生键位、rebuy 和超空间目标提前准备好。
 
 > 摘自 Cerberus Syndicate《NEW PIRATE INITIATIVE GUIDE TO PVP & PVE》：被拦截且处于劣势时的标准逃生流程。机制见 [[supercruise-hyperspace]]、[[ship-operations]]。
 
