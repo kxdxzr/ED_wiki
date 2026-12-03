@@ -746,13 +746,13 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 - **HRP / MRP**：HRP 增加船体耐久与三系抗性，不增加护盾；MRP 吸收打到模块的伤害，保护内部模块，但对武器等外部模块只有约一半效果，且没有常规工程改造选项。
 - **Guardian Shield Reinforcement**：提供固定护盾 MJ，可叠加，需 Technology Broker 解锁。
 - **Meta-Alloy HRP**：只提供 caustic 抗性，不提供动能/热能/爆炸抗性，用于 Thargoid 武器或 Enzyme Missile 环境。
-- **Fuel Scoop**：只在 supercruise 中靠近可 scoop 的恒星时工作；scoop 率随级别/评级提高，同时受飞船散热能力限制。
-- **FSD Interdictor**：只能在 supercruise 使用；tether 最大时长 3–16 s（随 class/rating），有效距离 = 时长 × 速度；默认有效角度 50°。目标逃脱或遇到天体遮挡会中断。
+- **Fuel Scoop**：只在超巡中靠近可 scoop 的恒星时工作；scoop 率随级别/评级提高，同时受飞船散热能力限制。
+- **FSD Interdictor**：只能在超巡使用；tether 最大时长 3–16 s（随 class/rating），有效距离 = 时长 × 速度；默认有效角度 50°。目标逃脱或遇到天体遮挡会中断。
 - **Limpet Controller**：class 决定同时控制的 limpet 数量，rating 影响控制距离与寿命；limpet 是占用货舱的消耗品，可在空间站补充或合成。工程改造只适用于 **Collector / Prospector / Fuel Transfer / Hatch Breaker** 四种基础控制器；Repair、Decontamination、Recon、Research 与所有 Multi（含 Universal、Mk II Mining）都没有改造选项。多用途控制器每次发射前选功能，所有功能共享同一个在飞上限。各类型功能见上文“无人机控制器功能总览”与“Multi Limpet Controller”一节。
 - **Passenger Cabin**：Economy / Business / First / Luxury 四档；VIP 占整间客舱，普通乘客按座位；Luxury 只能装在 Dolphin、Orca、Beluga Liner；客舱不能装 Military 槽。
 - **Planetary Vehicle Hangar**：只提供车库，不包含 SRV；需在行星表面或 Surface Port 部署。
 - **Vessel Hangar**：仅部分舰船可装，搭载 SLF/SLV；被击落的舰载机可在战斗中自动补充（80 秒/架，受总补充次数限制），回站 Restock 以 1,030 Cr/架补满次数。
-- **Docking Computer / Supercruise Assist**：Standard Docking Computer 只自动 docking，Advanced 还自动起飞；SCA 部分自动化 supercruise 航行。
+- **Docking Computer / Supercruise Assist**：Standard Docking Computer 只自动 docking，Advanced 还自动起飞；SCA 部分自动化超巡航行。
 - **Detailed Surface Scanner**：发射无限量探针，扫描行星/环带获取详细地图与成分。
 - **Refinery**：把采集的碎片精炼为商品；bin 数量决定可同时处理的矿物种类。
 - **Cargo Rack**：普通货舱；Corrosion Resistant 型才能安全运输 Thargoid Sensor 等腐蚀性货物。

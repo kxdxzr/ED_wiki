@@ -66,7 +66,7 @@ date: 2026-11-22
 | 2023-08-01 | 4.0.16 | Odyssey Update 16 | Thargoid Scythe、撤离客运任务 |
 | 2023-10-16 | 4.0.17 | Odyssey Update 17 | Thargoid Spire 站点出现、Titan 战预热 |
 | 2024-02-26 | 4.0.18 | Odyssey Update 18 | Titan 可被攻击、Nanite Torpedo、战争进入终局 |
-| 2024-04-10 | 4.0.18.02 | Update 18.02 | SCO 超巡航过载（Supercruise Overcharge）与 SCO FSD |
+| 2024-04-10 | 4.0.18.02 | Update 18.02 | SCO 超巡过载（Supercruise Overcharge）与 SCO FSD |
 | 2024-05-07 | 4.0.18.04 | Python Mk II | Python Mk II ARX 抢先（2024-08-07 开放信用币） |
 | 2024-08-07 | 4.0.18.08 | Type-8 | Type-8 Transporter ARX 抢先；工程材料需求下调 |
 

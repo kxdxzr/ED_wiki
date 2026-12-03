@@ -70,7 +70,7 @@ type: entity
 
 - **配置与船况**：一切逃脱的基础是**船还能扛住几轮火力**。进入 Open 前先看当前船的护盾、船体完整度（Ship Integrity）和模块损伤——残血、模块损坏就先停靠维修/补给，别硬出门；按要去的区域风险配盾/盾扩、装甲与维修手段（AFMU / 维修无人机），见 [[ship-operations]] 的“船体、完整度与维修”。
 - 进入高风险星系（Deciat、活跃 CG、Shinrarta Dezhra 等）后，**立刻在星系图规划下一个星系**。
-- 把 **Target / Plot Next System in Route** 绑到顺手键；Hyperspace 与 Supercruise 分开绑定。
+- 把 **Target / Plot Next System in Route** 绑到顺手键；Hyperspace 与超巡分开绑定。
 - **永不驾驶付不起 rebuy 的船**；练习期建议留至少 3 次 rebuy。
 
 **被拦截且要输了**：

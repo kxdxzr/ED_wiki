@@ -103,7 +103,7 @@ date: 2026-11-20
 | Hyades Sector KN-K b8-3 | A 5 | 1,293 | -21.333, 71.469 |
 | Col 285 Sector OS-T d3-143 | B 5 | 925 | 50.716, 84.781 |
 
-> 完整 45 处列表（含行星温度、重力、大气、生物数）见 Fandom `Thargoid Spire` 的 Known Locations 表。上表只取前 10 处，其中 Col 285 Sector PB-E b12-3 距主星仅 46 ls，最省超巡航时间。
+> 完整 45 处列表（含行星温度、重力、大气、生物数）见 Fandom `Thargoid Spire` 的 Known Locations 表。上表只取前 10 处，其中 Col 285 Sector PB-E b12-3 距主星仅 46 ls，最省超巡时间。
 
 ### Titan Graveyard（泰坦墓地）
 

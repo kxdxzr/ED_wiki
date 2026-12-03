@@ -193,7 +193,7 @@ Bubble 内**确实存在**间距小于 **1 ly** 的星系对。用 EDSM 以 Sol 
 | **Sagittarius A\*** | Galactic Centre，距 Sol 25,900 ly | 银河中心超大质量黑洞；探索里程碑 | 无 |
 | **Beagle Point** | The Abyss，距 Sol 65,279 ly | 最著名的远航终点之一；单跳至少 **34 ly** 才能抵达 | 无 |
 | **HIP 58832**（银河之巅） | Inner Orion Spur，距 Sol **5,436 ly**，银道面上方 **5,319 ly** | 玩家爱称“银河之巅”，银河盘面上方最高的人类据点；**Rackham's Peak** 旅游前哨站（3306 年 12 月建成）可停靠、补给、卖探索数据；站外可俯瞰银河盘面 | 无许可；但周边约 **390 ly** 内无其他恒星系，常规飞船单跳无法抵达，需搭乘航母（例如经 **HD 102000** 中转）；Outpost 仅有中小型停机坪 |
-| **Hutton Orbital** | Alpha Centauri | 距跃入点 **0.22 ly**（约 1.5 小时全速超巡航）；Centauri Mega Gin、The Hutton Mug | 无 |
+| **Hutton Orbital** | Alpha Centauri | 距跃入点 **0.22 ly**（约 1.5 小时全速超巡）；Centauri Mega Gin、The Hutton Mug | 无 |
 | **Deciat** | Bubble | 工程师 **Felicity Farseer** 的工坊所在地，最常被访问的工程星系 | 无 |
 | **Dav's Hope** | Hyades Sector DR-V c2-23 A 5 | 废弃矿业定居点，**制造材料**打捞圣地 | 无 |
 

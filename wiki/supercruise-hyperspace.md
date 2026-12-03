@@ -3,32 +3,32 @@ tags: [entity, exploration, combat, technology]
 type: entity
 ---
 
-# 超巡航与超空间跳跃 (Supercruise & Hyperspace)
+# 超巡与超空间跳跃 (Supercruise & Hyperspace)
 
 ## 概述
 
 Frame Shift Drive（FSD，见 [[fsd-technology]]）提供两种超光速航行模式，社区常用行话：
 
-- **Low Wake（超巡 / 超巡航 Supercruise）**：星系内超光速航行，进入与退出都留在本星系
+- **Low Wake（超巡 / Supercruise）**：星系内超光速航行，进入与退出都留在本星系
 - **High Wake（超空间 / 超空间跳跃 Hyperspace Jump）**：撕裂空间进入 Witchspace 维度，跨星系跳跃
 
 两者最关键的机制差异：**Mass Lock 只拖慢超巡充能，完全不影响超空间**——这是 PvP 逃生与货运逃命的核心规则。
 
 [[fsd-technology]] · [[ship-operations]] · [[galaxy-map]] · [[ships]] · [[modules-core]] · [[anti-xeno]] · [[security]] · [[exploration]]
 
-## 超巡航 (Supercruise)
+## 超巡 (Supercruise)
 
 ### 基本机制
 
 - 油门在 **蓝色区域（75%）** 时转向机动性最佳；目标对准时保持蓝区是标准进站/接近流程
 - 速度没有固定上限：与**最近的大质量天体/设施的距离**呈指数关系——贴近行星或空间站时只有数百 km/s，远离后可飙升至数百倍光速以上。这也是"超速逼近目标再猛拉油门"（over/undershoot）问题的根源，操作流程见 [[ship-operations]]
-- 充能约 5 秒（受 Mass Lock 影响，见下文）；在 Orbis/Ocellus 星港的**远端**也可以充能进入超巡航
-- 超巡航中**不能**使用普通空间武器；舀取燃料、扫描、传输等仍可进行
+- 充能约 5 秒（受 Mass Lock 影响，见下文）；在 Orbis/Ocellus 星港的**远端**也可以充能进入超巡
+- 超巡中**不能**使用普通空间武器；舀取燃料、扫描、传输等仍可进行
 - 掉线/紧急退出：撞入行星大气或恒星禁区（Exclusion Zone）会被**强制紧急脱离**，伴随热量损伤与 FSD 长冷却；恒星禁区生存流程见 [[ship-operations]]
 
 ### SCO 过充
 
-超巡航中按过充键可临时大幅加速，代价是高热量与额外燃料消耗；SCO FSD 的机制、代价与优化船型详见 [[fsd-technology]]。
+超巡中按过充键可临时大幅加速，代价是高热量与额外燃料消耗；SCO FSD 的机制、代价与优化船型详见 [[fsd-technology]]。
 
 ## Mass Lock（质量锁定）
 
@@ -42,7 +42,7 @@ Frame Shift Drive（FSD，见 [[fsd-technology]]）提供两种超光速航行�
 | 2.5 km | Outpost、地面港口（Surface Ports）、定居点（Settlements） |
 | 5 km | Starport、小行星基地、巨型舰（Megaships） |
 
-低于行星上空某一高度后，Mass Lock 只对超空间生效（超巡航 / Glide 中不受限）。
+低于行星上空某一高度后，Mass Lock 只对超空间生效（超巡 / Glide 中不受限）。
 
 ### Mass Lock Factor (MLF)
 
@@ -99,14 +99,14 @@ MLF 是**每款船型的固定数值**，与实际船重无关，只影响从普
 - **FSD Injection 合成**：单次跳跃 +25% / +50% / +100% 按合成品级（Premium 最好，见 [[materials]]）
 - **喷射锥助推（Jet Cone Boost）**：贴中子星极区喷流 +4×，白矮星 +1.5×（+50%）；每次都会损伤 FSD 少量完整度，白矮星因需贴近引力圈、射流有效距离短而风险与损伤更高，且**不能与 FSD Injection 叠加**。中子星航线（Neutron Highway）规划见 [[galaxy-map]] 与 [[exploration]]
 
-## 超巡航拦截 (Interdiction)
+## 超巡拦截 (Interdiction)
 
-使用 FSD Interdictor 模块在超巡航中拖拽目标进入普通空间；执法舰、赏金猎人、海盗与玩家都会拦截。拦截的完整应对操作见 [[ship-operations]]。
+使用 FSD Interdictor 模块在超巡中拖拽目标进入普通空间；执法舰、赏金猎人、海盗与玩家都会拦截。拦截的完整应对操作见 [[ship-operations]]。
 
 ### 判定机制
 
 - 拦截是一场**拔河**：双方 HUD 各出现蓝/红两条进度条。拦截方对准目标充能蓝条，被拦截方对准**逃生向量（Escape Vector）**充能蓝条；跟不上则红条涨
-- **逃过**：被拦截方蓝条先满 → 拦截方被强制弹出超巡航（吃热量损伤 + 长 FSD 冷却），被拦截方留在超巡航
+- **逃过**：被拦截方蓝条先满 → 拦截方被强制弹出超巡（吃热量损伤 + 长 FSD 冷却），被拦截方留在超巡
 - **被拖下来**：被拦截方被弹入普通空间，附带少量热量损伤 + 长 FSD 冷却
 - **主动投降（Submit）**：油门归零立刻脱离拔河——**双方都不吃热量损伤，且冷却短得多**；打不过时的标准动作是投降 → 立刻锁定另一星系充能超空间（免疫对方 MLF）
 - 拦截途中飞入恒星/行星禁区 → 双方一起紧急脱离
@@ -127,12 +127,12 @@ Thargoid 舰船在**超空间跳跃过程中**将人拖出 Witchspace 的拦截�
 ## 与其他系统的关系
 
 - 舰船 MLF 与跳跃范围数据汇总见 [[ships]]；FSD 模块本身的规格与改造见 [[fsd-technology]]、[[modules-core]]
-- 超巡航内的信号源、巡航操作与紧急脱离生存见 [[ship-operations]]
+- 超巡内的信号源、巡航操作与紧急脱离生存见 [[ship-operations]]
 - 长距离跳跃路线、中子星航线与星系图过滤见 [[galaxy-map]]
 - Fleet Carrier 跳跃是独立于玩家 FSD 的星系迁移动作（见 [[fleet-carriers]]）
 
 ## 版本历史
 
-- 2014（本体 Beta 3 起）：超巡航、超空间跳跃与 FSD Interdictor 拦截实装
+- 2014（本体 Beta 3 起）：超巡、超空间跳跃与 FSD Interdictor 拦截实装
 - Beyond 3.0 时代：Mass Lock 机制维持基础口径（MLF 只影响超巡）
-- 2024（SCO 时代）：SCO FSD 实装，超巡航获得过充能力（见 [[fsd-technology]]）；泰坦战争带来 Hyperdiction（见 [[anti-xeno]]）
+- 2024（SCO 时代）：SCO FSD 实装，超巡获得过充能力（见 [[fsd-technology]]）；泰坦战争带来 Hyperdiction（见 [[anti-xeno]]）

@@ -152,7 +152,7 @@ type: entity
 - 书签会显示在星系图上；若书签指向星系内的具体地点，System Map 中该地点上方也会出现书签旗标
 - **从书签规划路线**：直接选中书签 → Plot Route，可规划到空间站、天体、舰队航母甚至定居点
 - 排序技巧：用数字前缀命名（`00 Macdonald Station`、`01 ...`）可把重要书签排在列表顶部；可收藏 (favorite) 让常用书签更醒目
-- 使用超巡航辅助（Supercruise Assist）时，只能在到达星系后通过 Navigation 面板激活——可在调整菜单时先手动朝向目标
+- 使用超巡辅助（Supercruise Assist）时，只能在到达星系后通过 Navigation 面板激活——可在调整菜单时先手动朝向目标
 
 ### 任务路线
 

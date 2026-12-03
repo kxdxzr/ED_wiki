@@ -437,7 +437,7 @@ type: entity
 
 - **发电机**：评级决定散热效率（A 0.40 最好，E 1.00 最差），级别决定输出功率；发电机废热会计入飞船总热量。配船时可用模块优先级，在超载时自动关闭低优先级模块。**守护者混合发电机（Guardian Hybrid Power Plant）** 输出比同级人类 A 级高 32%、发热高 25%、质量高 17%，且不能做常规工程改造；需科技经纪人（Technology Broker）解锁，完整数值见 [[guardian-technology]]。
 - **Thrusters**：Optimal Mass 是发挥全部推力的质量上限；超过后速度与机动性下降。更高级别/评级提高 Optimal Mass，但质量、功耗与价格也更高。**Enhanced Performance Thrusters** 只在工程师工坊出售，显著提高小型船速度，代价是更高的功耗与价格。
-- **Frame Shift Drive**：class 决定单次跳跃的最大燃料消耗，rating 决定 Optimal Mass；两者共同决定跳跃距离。SCO 型可在 supercruise 中短时超速，但燃料消耗与发热显著增加。
+- **Frame Shift Drive**：class 决定单次跳跃的最大燃料消耗，rating 决定 Optimal Mass；两者共同决定跳跃距离。SCO 型可在超巡中短时超速，但燃料消耗与发热显著增加。
 - **生命维持系统**：评级决定座舱破损后的应急氧气时间；A 级最长、E 级最短。生命维持被击毁或座舱破裂后开始倒计时。
 - **能量分配器**：容量决定 SYS / ENG / WEP 电容上限，充能率决定回充速度；4 pips 时按标称充能率工作，2 pips 约为一半。WEP 充能率显著高于 SYS / ENG；SYS pips 提升护盾抗打击能力，ENG pips 提升推力与机动。**Guardian Hybrid 能量分配器** 电容更低但充能更快、发热更高，并让飞船总输出功率 +4%（104%）；不能做常规工程改造。
 - **Sensors**：决定接触显示的最优距离；D 级质量最低，常被战斗船选用。

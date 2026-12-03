@@ -54,7 +54,7 @@ url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3478531941"
 - **起飞与停靠**: 手动/自动对接、停机坪规则
 - **按键修改建议**: PvP/PvE常用键位配置
 - **飞船界面与面板**: HUD元素解读、左右面板功能
-- **超巡航(Supercruise)**: 星系内航行、超巡辅助、 SCO引擎超巡过充
+- **超巡(Supercruise)**: 星系内航行、超巡辅助、 SCO引擎超巡过充
 - **超巡拦截**: 被NPC/玩家拦截时的应对——逃脱小游戏
 - **超空间跃迁(Hyperspace Jump)**: 星系间跳跃、跳跃距离计算
 - **增加跃迁距离**: FSD改造、守护者FSD增强器、轻型化配置

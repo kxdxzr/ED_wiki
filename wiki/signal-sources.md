@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-**System Signal Source（星系信号源）** 是超巡航中可被选为目标、飞过去的遭遇点。它通常意味着普通空间里至少有一艘船或人造物体；信号名称本身就提示了那里有什么船、在做什么。**Unidentified Signal Source（USS，不明信号源）** 是其中一个子类：必须先锁定并扫描，才会显示具体类型。
+**System Signal Source（星系信号源）** 是超巡中可被选为目标、飞过去的遭遇点。它通常意味着普通空间里至少有一艘船或人造物体；信号名称本身就提示了那里有什么船、在做什么。**Unidentified Signal Source（USS，不明信号源）** 是其中一个子类：必须先锁定并扫描，才会显示具体类型。
 
 信号源有**威胁等级（Threat）0–9**：0 基本无害，9 极度危险。威胁等级是内容强度的粗略提示，不是绝对保证——同类型信号也可能刷出不同船型。
 
@@ -140,7 +140,7 @@ HGE 是刷 **G4/G5 制造材料**的核心信号源：威胁 0，现场只有漂
 - [[exploration]] — Codex、Tourist Beacon、NSP
 - [[celestial-bodies]] — NSP、拉格朗日云与稀有天体分类
 - [[powerplay]] — 势力冲突区
-- [[ship-operations]] — 超巡航与信号源操作
+- [[ship-operations]] — 超巡与信号源操作
 
 ## 来源
 
