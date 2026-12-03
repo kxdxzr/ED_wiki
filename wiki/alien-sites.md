@@ -38,7 +38,7 @@ date: 2026-11-20
 
 ### Thargoid Surface Site（地表遗迹）
 
-3303-06-26 在 **HIP 19026 B 1 C** 首次发现，此后确认 200+ 处。站点呈螺旋状，中央是类似 Interceptor 的有机结构，八条臂向外延伸；部分站点有坍塌区域（inactive），部分更完整（active）。
+3303-06-26 在 **HIP 19026 B 1 C** 首次发现，此后确认 200+ 处。站点呈螺旋状，中央是类似拦截机（Interceptor）的有机结构，八条臂向外延伸；部分站点有坍塌区域（inactive），部分更完整（active）。
 
 - **入口**：中央闸门可由 **Thargoid Sensor、Probe 或 Link** 任意一件打开；载具靠近中央结构会出现 HUD 干扰。
 - **数据**：扫描 **Thargoid Uplink Device** 可获得 Thargoid Material Composition Data、Thargoid Residue Data Analysis、Thargoid Structural Data。
@@ -103,7 +103,7 @@ date: 2026-11-20
 | Hyades Sector KN-K b8-3 | A 5 | 1,293 | -21.333, 71.469 |
 | Col 285 Sector OS-T d3-143 | B 5 | 925 | 50.716, 84.781 |
 
-> 完整 45 处列表（含行星温度、重力、大气、生物数）见 Fandom `Thargoid Spire` 的 Known Locations 表。上表只取前 10 处，其中 Col 285 Sector PB-E b12-3 距主星仅 46 ls，最省 supercruise 时间。
+> 完整 45 处列表（含行星温度、重力、大气、生物数）见 Fandom `Thargoid Spire` 的 Known Locations 表。上表只取前 10 处，其中 Col 285 Sector PB-E b12-3 距主星仅 46 ls，最省超巡航时间。
 
 ### Titan Graveyard（泰坦墓地）
 
@@ -203,8 +203,8 @@ HIP 22460 是 Pleiades 附近的无人星系，有 **两处 Thargoid Surface Sit
 
 **守护者航标**是太空中的巨型轨道结构，休眠了数百万年但仍有电。激活流程：
 
-1. 攻击三个 **Guardian Energy Pylon** 的特定点位为其充能。
-2. 第一个 Pylon 充能后，必须在 **3 分钟**内点亮另外两个。
+1. 攻击三个 **守护者充能柱（Guardian Energy Pylon）** 的特定点位为其充能。
+2. 第一个充能柱点亮后，必须在 **3 分钟**内点亮另外两个。
 3. 充能完成后数据核心暴露，用 **Data Link Scanner** 扫描。
 4. 获得一枚**远古钥匙**，同时收到一座**大型守护者建筑**的坐标。
 5. 可重复激活同一 Beacon 获取多枚 Key。

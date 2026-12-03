@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] translate-batch-14 | 首次触及 3 个未改页（星系图/天体/站点）
+
+**操作类型**: 中文化批次 14（用户："继续吧"，承接"还有多少个文件没有修改"统计；从 14 个未改内容页中先处理裸英文较集中的 3 页）。
+
+**修改文件**（9 处）:
+- `wiki/galaxy-map.md`：Universal Cartographics→寰宇制图、FSD Injection→FSD注入、Supercruise Assist→超巡航辅助
+- `wiki/celestial-bodies.md`：gas giant→气态巨行星、Research Limpet→研究型无人机
+- `wiki/alien-sites.md`：Interceptor→拦截机、supercruise→超巡航、Guardian Energy Pylon→守护者充能柱、Pylon→充能柱
+
+**保留**: UI 标签与下拉项（Map View Configuration、Overview/Expansion/Control、Route Settings、Basic/Standard/Premium）、路线/工具名（Road to Riches、Jet Cone Boost）、天体专名与数据表字段保持英文；`Supermassive Black Hole` 等专名未改（避免新增无表依据译名）。
+
+**备注**: 均为术语表已有条目（寰宇制图/FSD注入合成/超巡航辅助/气态巨行星/研究型无人机控制器/拦截机/充能柱/超巡航）。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] refine-crew-term | Crew 按语境区分 NPC船员 / 共乘玩家
 
 **操作类型**: 用户口径修正（"Crew→NPC船员"；经确认仅用于 NPC 雇佣语境，多船员共乘语境改用"共乘玩家"以免与真人玩家混淆）。承接 translate-batch-13。
