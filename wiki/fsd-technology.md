@@ -28,21 +28,21 @@ Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五
 
 ## FSD 双模式
 
-### 低跳 / 超巡航（Low Wake / Supercruise）
+### 超巡 / 超巡航（Low Wake / Supercruise）
 
 星系内超光速航行。压缩飞船前方的空间框架实现 FTL。
 
 - 进入/退出受 **Mass Lock Factor（质量锁定系数）** 影响——被高MLF舰船拖慢充能
-- 留下**低跳尾流（Low Wake Signature）**——可被尾流扫描仪读取
+- 留下**超巡尾流（Low Wake Signature）**——可被尾流扫描仪读取
 - 充能时间：~5秒
 
-### 高跳 / 超空间跳跃（High Wake / Hyperspace Jump）
+### 超空间 / 超空间跳跃（High Wake / Hyperspace Jump）
 
 撕裂空间进入 Witchspace（超空间）维度，跨星系跳跃。
 
 - **不受任何舰船的 Mass Lock 影响**——PvP 核心逃生机制
 - 锁定目标星系的主恒星
-- 留下**高跳尾流（High Wake Signature）**——可被尾流扫描仪追踪跳跃目的地
+- 留下**超空间尾流（High Wake Signature）**——可被尾流扫描仪追踪跳跃目的地
 - 充能时间：~15秒
 
 
@@ -109,9 +109,9 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，社�
 若在超巡航中不慎飞入恒星的 Exclusion Zone（禁区），被强制脱离至普通空间：
 
 1. 保持冷静，不要慌乱充能
-2. **立即发射散热片** — 在温度被压下的瞬间开始充能 FSD 至低跳（超巡航）
+2. **立即发射散热片** — 在温度被压下的瞬间开始充能 FSD 至超巡（Supercruise）
 3. 恒星辐射会继续加热——散热片只能暂时压住温度，须在冷却窗口内完成充能
-4. 低Wake充能时间短（5秒 vs 高跳15秒），禁区里每秒都关键——**不要尝试高跳**
+4. 超巡充能时间短（5秒 vs 超空间15秒），禁区里每秒都关键——**不要尝试超空间**
 5. 成功逃入超巡航后立即飞离恒星
 
 > **预防胜于逃生**：超巡航中保持油门在蓝色区域（75%）。"IMPACT"警告闪烁时立即减速至零并转向远离恒星。

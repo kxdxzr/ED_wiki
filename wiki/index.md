@@ -76,14 +76,14 @@ date: 2026-11-22
 | [[odyssey-materials]] | Odyssey 材料（步战/腿子材料）全表——200 种可存储材料（33 Assets + 44 Goods + 123 Data）+ 6 消耗品；套装/武器 G1→G5 升级数量与信用点、14 种套装 + 11 种武器改装的材料/信用点/可安装工程师、酒保 barter 值、来源容器/数据端口、按经济类型找数据、Impact Site 三档、消耗品价格、Bubble 9 + Colonia 4 工程师解锁与推荐、获取路线与刷取优先级 |
 | [[anti-xeno]] | 反异形战斗 (AX)——Thargoid Interceptor 全变体、冷环（Cold Orbiting）技术、Titan 轰炸、飞船配置、武器与装备完整指南 |
 | [[fleet-carriers]] | 舰队航母 (Drake-Class)——购买/服务/燃料/运营/退役完整指南。16停机坪、500ly跳跃、25,000t货舱的移动空间站 |
-| [[fsd-technology]] | 超光速引擎技术——FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）、双模式（高跳/低跳）、跳跃距离加成、SCO过充、V1 预改造 SCO FSD（PESCO）的获取材料与 Titan Drive Component |
+| [[fsd-technology]] | 超光速引擎技术——FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）、双模式（超空间/超巡）、跳跃距离加成、SCO过充、V1 预改造 SCO FSD（PESCO）的获取材料与 Titan Drive Component |
 | [[unlockables]] | 解锁装备总表——人类科技经纪商解锁装备（Sirius AX 导弹架、Azimuth 强化 AX 多管机炮、Bobblehead、耐腐蚀货架、预改 DSS、Enzyme/Modified Mining/Engineered Seeker、Sirius 散热片、Meta Alloy HRP、PESCO FSD、Shock Cannon 等）及材料；守护者/Powerplay/军衔/CG/红币等其它解锁渠道索引 |
 | [[tools-and-resources]] | 第三方工具与资源——Inara/EDMC/Spansh/EDSY、**本库维护者开发的 Elite Dangerous Filter**（星系/站点自由组合筛选、满配站点与工程师沿途采购、殖民候选/海盗猎场/稀有商品等）、探索/语音/工程/战斗/HUD/BGS/殖民工具详解、承包商社区、救援/反异形社区（Fuel Rats/Hull Seals/AXI/EDCD）、外交平台与参考站点（EDCodex/EDAstro/GEC 银河探索目录）；各条目附官网/GitHub 链接 |
 | [[exploration]] | 探索 (Exploration)——探索等级利润表（Aimless→Elite V）、Honk/FSS/DSS 工具链、数据出售规则（20 ly 限制、首发现/首绘按出售判定、首绘 +50%）、扫描价值表（22 行中位值，Beyond 3.3 起）、可地球化倍率（WW ~2x/HMC ~6x/Rocky ~3x）、KGBFOAM 燃料舀取、DSSA 深空补给点、First Footfall |
 | [[exobiology]] | 外星生物学 (Exobiology)——Odyssey 采样职业：Artemis 套装 + Genetic Sampler 三样本流程、Codex 扫描与出售、Vista Genomics 出售规则（首录 ×5）、高价值物种表（最高 19.01M/95.05M）、CCR 克隆群落距离、等级阈值（Directionless→Elite V ~30.9B）；完整 22 属 121 种见 [[alien-species]] |
 | [[alien-species]] | 外星生物全物种表——智慧物种（人类/Thargoid/守护者/Constructs/Mudlark）、Thargoid 阶层与 4 级 12 变体舰船、4 种无人机、Spire/Barnacle/Surface Site、Guardian Sentinel；行星可采样 22 属 121 种（价值/首录/CCR）；11 属 38 型太空软体动物、20 属 70 型荚/树/水晶、6 类 53 型能量异常；稀有/特有/已灭绝物种 |
 | [[alien-sites]] | 外星遗迹与站点导航——Thargoid Surface Site 10 处坐标与 Device 激活、Barnacle/Matrix、45 处休眠 Spire（10 处坐标）、8 艘 Titan 墓地与掉落、HIP 22460；Guardian Ancient Ruins 8 系统（Ram Tah 1.11 亿任务）、小型结构 17 处模块蓝图 + 武器站点、30 组 Beacon→大型结构（Vessel 蓝图）、Sentinel 战法与推荐路线 |
-| [[supercruise-hyperspace]] | 超巡航与超空间跳跃——Low/High Wake 机制差异、超巡航速度与锁定范围表（2/2.5/5 km）、全舰 Mass Lock Factor 表（Carrier 未知→主力舰 100→小船 6）、MLF 只拖慢低跳充能（5 秒→30–80+ 秒）、高跳燃料公式与评级/等级常数、喷射锥助推（中子星 ×4/白矮 ×1.5（+50%））、FSD Injection 合成、拦截判定（逃生向量/投降规则）、Hyperdiction |
+| [[supercruise-hyperspace]] | 超巡航与超空间跳跃——Low/High Wake 机制差异、超巡航速度与锁定范围表（2/2.5/5 km）、全舰 Mass Lock Factor 表（Carrier 未知→主力舰 100→小船 6）、MLF 只拖慢超巡充能（5 秒→30–80+ 秒）、超空间燃料公式与评级/等级常数、喷射锥助推（中子星 ×4/白矮 ×1.5（+50%））、FSD Injection 合成、拦截判定（逃生向量/投降规则）、Hyperdiction |
 | [[guardian-technology]] | 守护者技术 (Guardian)——Tech Broker 解锁机制、23 项解锁材料总表（Module/Weapon/Vessel 蓝图线）、FSD Booster C1–C5 +4/6/7.75/9.25/10.5 ly（EDSY 2026-10-21）、HRP/MRP/SRP 数值表（E/D 双评级 + 腐蚀抗）、Guardian 武器 DPS（Gauss 48.2/84.3）、Nanite Torpedo、材料获取流程与 Anti-Guardian Zone |
 
 ## 背景设定（世界观与历史）
