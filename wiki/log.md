@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-12-03] translate-batch-15 | 收尾剩余未改页的少量裸英文/反向注记
+
+**操作类型**: 中文化批次 15（用户："继续修改"；扫描剩余 11 个未改内容页，仅 4 处为可译项）。
+
+**修改文件**:
+- `wiki/permits.md`：`Permit（许可）`→许可（Permit）（修正反向注记）、`当前 presence`→当前活跃情况
+- `wiki/system-states.md`：BGS 状态名 Boom/Bust/Famine/Outbreak → 经济繁荣（Boom）/经济衰退（Bust）/饥荒（Famine）/瘟疫爆发（Outbreak）
+- `wiki/population.md`：`TBD（待定）`→待定（TBD）（修正反向注记）
+
+**保留**: 其余未改页的英文均为 Fandom/Inara/Discord 等来源与工具名、星系/船型/商品专名、数据表分类名、`Coup` 社区术语说明、`Bug` 通用借词、缩写与 LaTeX 公式，无需中文化。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] unify-supercruise-and-glossary | 全局统一「超巡」并补齐术语表
 
 **操作类型**: 术语口径全局统一（用户："supercruise→超巡"，经确认范围为全局：英文 Supercruise/supercruise 与中文 超巡航 全部改为 超巡，含复合词、标题、术语表）+ 术语表补漏（用户问："你新增的汉化内容有没有加入中英对照表"）。
