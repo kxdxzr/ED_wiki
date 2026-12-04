@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] remove-stale-10ly | 移除过时的 10 光年宣称范围
+
+**操作类型**: 事实更正（用户："完全移除10ly，这个已经是旧版本了"）。
+
+**出处核对**: `wiki/colonization.md` 的「从玩家殖民地进一步扩张（daisy-chain）范围 10 光年」注记自初始提交即存在，源头是 `raw/audit20260723/colonization-audit.md:31-32` 与 `trade-optimization-audit.md:331` 的断言——两份审计列出的来源（官方 System Colonisation Guide、Steam、贴吧、Bilibili）都只支持 15 光年，10 光年实为 2024 年发布前 Frontier Unlocked 直播的旧数字（beta 期讨论后已改为 15 ly）。
+
+**修改**: 删除 `wiki/colonization.md` 该条独立注记。首次宣称的「距殖民联系人 15 光年」保留于同页第 26 行，也是现行官方口径（Fandom/NEWP 均记新殖民地联系人同样 15 ly）。
+
+**保留**: `wiki/log.md` 历史条目、`raw/audit20260723/` 审计报告作为历史存档不改写；`fsd-technology.md` 的「多约 5–10 ly」是跃迁距离差，与此无关，未动。全库再无殖民相关的 10 ly 表述。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] rhino-credit-availability | Rhino 已开放信用币购买
 
 **操作类型**: 事实更正（用户："犀牛已经开放CR购买了"）。
