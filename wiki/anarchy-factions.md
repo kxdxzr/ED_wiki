@@ -55,7 +55,7 @@ type: entity
 - 黑市的存在主要由控制派系的道德分类决定：Anarchy、Communism、Confederacy、Cooperative、Democracy 容忍；Corporate、Dictatorship、Feudal、Patronage、监狱殖民地（Prison Colony）、Theocracy 压制。
 - 戒严 期间黑市关闭；内乱 期间会临时开放。
 - 使用黑市通常会**降低**控制派系影响力；但如果控制派系本身就是 **Anarchy**，黑市交易反而**提升**其影响力（见 [[influence-management]]）。
-- 战争/内战/经济衰退/戒严期间，黑市对影响力的效果无效；Boom 期间效果翻倍。
+- 战争/内战/经济衰退/戒严期间，黑市对影响力的效果无效；经济繁荣（Boom）期间效果翻倍。
 
 因此，无政府派系的 BGS 维护通常围绕**黑市赃物**展开：从多个星系收集赃物，一次性卖入目标站，既赚钱又推影响力。
 

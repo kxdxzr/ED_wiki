@@ -18,7 +18,7 @@ type: entity
 USS 可出现在有人空间任何位置，偶尔也出现在无人星系；人口和交通流量越高，刷新越频繁。具体类型由以下因素决定：
 
 - 星系归属（联邦/帝国/独立）
-- 星系状态（Boom、War、瘟疫爆发（Outbreak）、内乱（Civil Unrest） 等）
+- 星系状态（经济繁荣（Boom）、战争（War）、瘟疫爆发（Outbreak）、内乱（Civil Unrest）等）
 - 星系治安（Anarchy/Low/Medium/High）
 - 所在空间区域
 
