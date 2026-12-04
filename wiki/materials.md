@@ -228,7 +228,7 @@ date: 2026-11-22
 | Thargoid Organic Circuitry / Technological Components / Carapace / Energy Cell | Manufactured | Thargoid Surface Site 的 Scavenger；Scout 坠机点 | AX 弹药合成；Energy Cell 另用于 Enzyme Missile Rack（科技代理商） |
 | Ship Flight Data / Ship Systems Data / Thargoid Ship Signature | Encoded | 用 AX Xeno Scanner 扫描 Interceptor / Scout | Ship Flight Data 用于 AX 弹药合成；Ship Systems Data 与 Azimuth Modified Enhanced AX Multi-cannon 相关；Ship Signature 暂无用途 |
 | Thargoid Residue / Material Composition / Structural Data | Encoded | Thargoid Surface Site 的 Uplink Device | 目前无已知用途 |
-| Thargoid Wake Data | Encoded | Thargoid Interceptor 高尾迹扫描 | 目前无已知用途 |
+| Thargoid Wake Data | Encoded | Thargoid Interceptor 高能量尾流扫描 | 目前无已知用途 |
 
 ### 3312 年后已绝版或极难获取
 
