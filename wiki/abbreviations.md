@@ -1370,3 +1370,13 @@ date: 2026-11-11
 | 中文 | 英文 | 中文释义 | 英文释义 |
 | --- | --- | --- | --- |
 | 八角基地 | Thargoid Sites | 中文社区口语，泛指 Thargoid 地表遗迹（Surface Site）、藤壶（Barnacle）、尖塔（Spire）与 Titan 墓地等站点；不含与八角舰船的战斗（见 [[anti-xeno]]）。 | Colloquial Chinese term for Thargoid sites — Surface Sites, Barnacles, Spires and Titan graveyards; distinct from combat against Thargoid ships. |
+
+### 37. 2026-12-04 补充（舰载机武器）
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 等离子重复炮 | Plasma Repeater (SLF) | 舰载机固定等离子武器，F63 Condor / Gu-97 / Taipan 部分变体装备；与舰载守护者等离子充能器不同。 | Fixed plasma weapon on Ship-Launched Fighter variants of the F63 Condor, Gu-97 and Taipan. |
+| 碎片发射器（舰载机） | Shard Launcher (SLF) | Guardian 舰载机 XG8 Javelin 专属武器；SLF 中 DPS 最高（73）。 | Guardian SLF XG8 Javelin exclusive weapon; highest DPS among SLFs (73). |
+| 高斯投射器（舰载机） | Gauss Projector (SLF) | Guardian 舰载机 XG9 Lance 专属武器。 | Guardian SLF XG9 Lance exclusive weapon. |
+| 等离子充能器（舰载机） | Plasma Charger (SLF) | Guardian 舰载机 XG7 Trident 专属武器；与大型舰船的守护者等离子充能器同名但安装位置不同。 | Guardian SLF XG7 Trident exclusive weapon, distinct from the ship-mounted Guardian Plasma Charger. |
+| AX 多管机炮（舰载机） | AX Multi-cannon (SLF) | Taipan AX1 F 专属反异形武器；唯一带 AX 武器的 SLF。 | Anti-Xeno weapon exclusive to the Taipan AX1 F; the only SLF with AX weaponry. |
