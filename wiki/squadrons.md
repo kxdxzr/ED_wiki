@@ -118,7 +118,7 @@ type: entity
 - **中队格言 (Motto)** 与任务声明、申请要求
 - **重做的 Squadron Browser**：按活动、语言、时区、在线时段、PowerPlay、招募状态筛选
 - **扩展排行榜**与新奖励
-- **Squadron Bank**：共享 credits、飞船、商品与个人资产
+- **Squadron Bank**：共享信用点、飞船、商品与个人资产
 - **Squadron Carrier（Javelin-Class Carrier）**：中队专属移动基地
 - **Squadron Perks**：全中队共享的被动加成
 - **影响力报告 (Influence Reports)**：查看中队在银河中的势力变化
@@ -131,7 +131,7 @@ type: entity
 
 银行是中队成员的共享仓库，包含：
 
-- **Squadron Treasury**——共享 credits，可捐赠、提取，并用于购买中队航母
+- **Squadron Treasury**——共享信用点，可捐赠、提取，并用于购买中队航母
 - **Squadron Inventory**——共享飞船、商品 (commodities) 与个人资产 (personal assets)
 
 规则：
