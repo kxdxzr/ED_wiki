@@ -158,7 +158,7 @@ type: entity
 - Thargoid 战争剧情结束后全银河系不再有标记此类状态的星系
 
 ### 其他已废弃状态
-冷战 (Cold War)、殖民 (Colonization)、历史事件 (Historic Event)、入侵 (Incursion)、虫群寄生 (Infested)、大革命 (Revolution)、技术跃迁 (Technological Leap)、贸易战 (Trade War) — 从未正式实装或已被完全弃用。
+冷战、殖民 (Colonization)、历史事件 (Historic Event)、入侵 (Incursion)、虫群寄生 (Infested)、大革命 (Revolution)、技术跃迁 (Technological Leap)、贸易战 — 从未正式实装或已被完全弃用。
 
 ## 持续时间参考
 
