@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] guardian-slf-vs-humans | 澄清 Guardian 舰载机对人类的伤害口径
+
+**操作类型**: 事实澄清（用户提出「那三个守护者舰载机也是这个情况」，即 AX1 F 那种高 DPS 含 AX 伤害、对人类差）。核对 Fandom 后发现**情况不同**，用户在选项中确认按精确口径写。
+
+**核对结论（Fandom，2026-12-04）**:
+- Guardian 舰载机武器是 Guardian 科技武器，伤害类型为**绝对伤害**（Trident 等离子自动炮）或**热能伤害**（Javelin 碎片 / Lance 高斯），**不是 AX 伤害**，对人类没有「伤害减半」惩罚。
+- 《Guardian Gauss Cannon》原话："Unlike AX weaponry it is still highly effective against human ships."
+- 各型号差异：XG7 Trident 绝对伤害无视抗性，Fandom 称其为打强人类船最有效的 Guardian SLF（平均抗性 >35% 时优于人类 SLF）；XG8 Javelin 标称 73 DPS 全 SLF 最高但弹丸慢、难命中，适合大型/慢速目标；XG9 Lance 高斯过度穿甲，对人类低护甲硬度目标效率三型最低。三型均为护盾 30 / 装甲 10。
+
+**修改**: `wiki/ship-operations.md`
+- SLF「实战建议」新增 Guardian 三型口径条目（含型号差异与来源）。
+- 规格表下方注记补充：Guardian 三型高 DPS 围绕反 Thargoid 优化，但不是 AX 伤害、对人类并非都打折。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] slf-taipan-recommendation | Taipan 通用推荐与 AX1 F  caveat
 
 **操作类型**: 实战口径补充（用户："舰载机通常推荐taipan，AXMC版本的舰载机虽然DPS高但是有一半伤害是ax伤害对人类效果很差"）。
