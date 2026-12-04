@@ -528,10 +528,10 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 | 理念 | Bubble 工程师 | Colonia 替代 | 改装方向 |
 |------|-------------|-------------|---------|
-| **Strategic** | Domino Green → Kit Fowler → Yarden Bond | Rosa Dayette | 背包容量/追踪/稳定性/射程/消音 |
-| **Force** | Hero Ferrari → Wellington Beck → Uma Laszlo | Eleanor Bresa | 抗性/护盾/近战/弹药/弹匣/爆头 |
-| **Dynamic** | Jude Navarro → Terra Velasquez → Oden Geiger | Baltanos | 移动/跳跃/冲刺/氧气/操作 |
-| **Hybrid** | — | Yi Shen (需完成前三位) | 夜视/轻步/爆头/掩蔽型消音 |
+| **Strategic** | Domino Green → Kit Fowler → Yarden Bond | Rosa Dayette | 背包容量、追踪、稳定性、射程、消音器 |
+| **Force** | Hero Ferrari → Wellington Beck → Uma Laszlo | Eleanor Bresa | 伤害抗性、护盾、近战伤害、弹药、弹匣、换弹 |
+| **Dynamic** | Jude Navarro → Terra Velasquez → Oden Geiger | Baltanos | 移动速度、跳跃辅助、冲刺、氧气、操作速度 |
+| **Hybrid** | — | Yi Shen (需完成前三位) | 爆头伤害、夜视、更轻脚步、掩蔽型消音器 |
 
 > Odyssey 地面工程详情、逐级材料数据与工程师解锁链见 [[odyssey-materials]]。`raw/engineering-manifest-5-odyssey.md` 为旧版清单，升级数量与工程师分配已过时。
 

@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] full-philosophy-labels | 地面工程理念表改装方向改为完整名称
+
+**操作类型**: 措辞完整化（用户："目前的腿子魔改名字都改的太简了，往完整的改"）。承接 fix-philosophy-label / fix-philosophy-label-2。
+
+**修改**: `wiki/engineering.md:531-534` 四个理念的「改装方向」列按 `raw/engineering-manifest-5-odyssey.md:166-169` 原始措辞改为完整名称，分隔符由 `/` 改为 `、`：
+- Strategic：背包容量、追踪、稳定性、射程、消音器
+- Force：伤害抗性、护盾、近战伤害、弹药、弹匣、换弹（原「爆头」为误写，已在本次修正）
+- Dynamic：移动速度、跳跃辅助、冲刺、氧气、操作速度
+- Hybrid：爆头伤害、夜视、更轻脚步、掩蔽型消音器
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-03] fix-philosophy-label-2 | Strategic 改装方向「扫描」改为「追踪」
 
 **操作类型**: 措辞对齐（用户："扫描->追踪"）。承接 fix-philosophy-label。
