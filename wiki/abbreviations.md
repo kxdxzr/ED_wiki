@@ -1380,3 +1380,10 @@ date: 2026-11-11
 | 高斯投射器（舰载机） | Gauss Projector (SLF) | Guardian 舰载机 XG9 Lance 专属武器。 | Guardian SLF XG9 Lance exclusive weapon. |
 | 等离子充能器（舰载机） | Plasma Charger (SLF) | Guardian 舰载机 XG7 Trident 专属武器；与大型舰船的守护者等离子充能器同名但安装位置不同。 | Guardian SLF XG7 Trident exclusive weapon, distinct from the ship-mounted Guardian Plasma Charger. |
 | AX 多管机炮（舰载机） | AX Multi-cannon (SLF) | Taipan AX1 F 专属反异形武器；唯一带 AX 武器的 SLF。 | Anti-Xeno weapon exclusive to the Taipan AX1 F; the only SLF with AX weaponry. |
+
+### 38. 2026-12-04 补充（SRV 武器）
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 浪涌重复炮 | Surge Repeater (SRV) | Scorpion 战斗 SRV 的速射等离子炮，持续射击会提高射速与精度；与等离子重复炮不同。 | Scorpion combat SRV rapid-fire plasma repeater; accuracy and rate of fire increase the longer it is fired. |
+| Aculeus 发射器 | Aculeus Launcher | Scorpion 战斗 SRV 的导弹发射器，支持无制导与锁定两种模式；对单兵护盾充能偏慢。 | Scorpion SRV missile launcher with dumbfire and lock-on modes. |
