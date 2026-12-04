@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] defunct-states-zh | 冷战/贸易战去掉英文括注
+
+**操作类型**: 措辞调整（用户："Cold War -> 冷战，Trade War -> 贸易战"）。承接 translate-batch-16 的保留项说明。
+
+**修改**: `wiki/system-states.md:161` 已失效状态列表中 `冷战 (Cold War)` → `冷战`、`贸易战 (Trade War)` → `贸易战`（该行本已是中文在前、英文括注在后的格式，按用户口径去掉这两个英文括注）。同行其余六个状态（殖民、历史事件、入侵、虫群寄生、大革命、技术跃迁）的英文括注未提及，保留不动。
+
+**备注**: `abbreviations.md` 术语表英文列的 `Defunct States (Cold War, ...)` 属英文原文字段，保留。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] translate-batch-16 | BGS 状态名与 Hyperspace 裸用
 
 **操作类型**: 中文化批次 16（用户："继续中文化吧"）。从全库裸英文复扫中筛出最后一批有术语表依据的通用词。
