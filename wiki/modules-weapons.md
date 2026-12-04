@@ -330,7 +330,7 @@ type: entity
 - **守护者碎片炮**：类似 碎片炮，弹速 1,133 m/s、射程 1,700 m；Guardian 武器只能做 Anti-Guardian Zone Resistance 改造。
 - **Guardian Nanite Torpedo**：对普通目标伤害为 0，专用于 Titan 排气口轰炸。
 - **AX 多管机炮 / AX 导弹挂架**：对 Thargoid 有效，对人类船伤害低于普通型号；AX 导弹用于暴露 Interceptor 的心脏，AX MC 负责打心脏。**Enhanced AX** 版本伤害略高、弹速显著提高，基本没有额外代价。AX 武器数量受实验武器上限限制，可用 Experimental Weapon Stabiliser 扩容（见 [[modules-optional]]）。
-- **Remote Release Flak**：专打 Thargon Swarm，对其他目标几乎无效；也可用于炸掉小行星表面 outcrop 来收集 raw 材料。**Remote Release Flechette** 是 科技经纪商 解锁的另一种 remote release 武器：弹体碰到护盾会弹开而不引爆，需在贴近护盾目标时松手，让金属碎片造成船体/模块伤害并附加 Hull Breach。
+- **Remote Release Flak**：专打 Thargon Swarm，对其他目标几乎无效；也可用于炸掉小行星表面 outcrop 来收集原始材料。**Remote Release Flechette** 是 科技经纪商 解锁的另一种 remote release 武器：弹体碰到护盾会弹开而不引爆，需在贴近护盾目标时松手，让金属碎片造成船体/模块伤害并附加 Hull Breach。
 - **Enzyme Missile**：命中仅 5 伤害，随后 60 s 内持续腐蚀伤害，前 11 s 约造成总伤害的 1/3，之后逐渐衰减。
 
 ### 势力与专属变体

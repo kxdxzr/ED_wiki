@@ -192,9 +192,9 @@ Journal 文档还列有 `Exotic`、`Nebula`、`Rogue Planet`、`Stellar Remnant 
 | Composition | % Rock / Ice / Metal | 固体成分 | 决定矿物种类与扫描价值 |
 | Atmosphere Type | — | 大气类型 | 见下节；无大气显示 No atmosphere |
 | Atmosphere | % 各气体 | 大气成分 | 各项占比合计 100%；微量气体可能显示 0.0 |
-| Planet Materials | % | 地表 raw 材料 | 8–11 种；SRV 采集与工程材料来源 |
+| Planet Materials | % | 地表原始材料 | 8–11 种；SRV 采集与工程材料来源 |
 
-> 单位说明：System Map 的轨道/自转周期以**天**显示，半长轴以 **AU** 显示；温度用 **K**，气压用 **atm**。EDSM/Spansh 的 API 字段名与单位相同，可直接对照。行星材料是**地表可采集的 raw 材料**，与“固体成分（Rock/Ice/Metal）”不是同一项。
+> 单位说明：System Map 的轨道/自转周期以**天**显示，半长轴以 **AU** 显示；温度用 **K**，气压用 **atm**。EDSM/Spansh 的 API 字段名与单位相同，可直接对照。行星材料是**地表可采集的原始材料**，与“固体成分（Rock/Ice/Metal）”不是同一项。
 
 ## 大气与可着陆条件
 

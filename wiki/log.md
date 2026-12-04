@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] translate-batch-19 | wake 与 raw 裸用
+
+**操作类型**: 中文化批次 19（用户："继续中文化"）。
+
+**修改**（8 处）:
+- `wake`→尾流：`modules-utility.md` 2 处（扫描尾流 / 高能-低能尾流）、`signal-sources.md` 1 处（低能尾流信号）、`bounty-hunting.md` 1 处（Wake Scanner→尾流扫描仪）
+- 一致性修正：`materials.md`「高尾迹扫描」→「高能量尾流扫描」，与其余页面的「高能量尾流扫描」统一
+- `raw 材料`→原始材料：`celestial-bodies.md` 2 处、`modules-weapons.md` 1 处
+
+**备注**: 「尾流」沿用已有译法（尾流扫描仪 / 高能量尾流），术语表有「原始材料 | Raw Materials」。保留 `raw/` 文件路径、`Raw/Manufactured/Encoded` 材料类别字段、`Wake Data`/`Datamined Wake Exceptions` 等材料名，以及 `High Wake`/`Low Wake` 已有中文在前注记的写法；`尾迹扫描仪 | Wave Scanner`（SRV 扫描器）是另一模块，不动。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] incinerator-term | 译名由「焚化炉」改为「焚烧炉」
 
 **操作类型**: 术语口径调整（用户："译作焚烧炉吧先"）。
