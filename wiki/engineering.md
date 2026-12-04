@@ -312,7 +312,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 **流程**:
 1. 进入 HIP 12099，DSS 扫描 1 B，导航面板会出现 **Jameson Crash Site**；也可直接按坐标 **-54.38, -50.36** 飞到残骸。
 2. 降落后把 SRV 停在船骸后方，炮塔模式基本能覆盖主集群；最远的几个点需要往前挪一点。
-3. 扫完 9 个点，出现“storage full”后退出到主菜单再进（不必退桌面），重复扫描。
+3. 扫完 9 个点，出现“储物已满”后退出到主菜单再进（不必退桌面），重复扫描。
 4. 在 **Diaguandri 的 Ray Gateway**（约 2 跳）找 Encoded 材料交易商，把多余的 Adaptive Encryptors Capture / Atypical Encryption Archives 换成缺的 G5。通常 1–2 轮即可把 G5/G4 刷满。
 
 **Datamined Wake Exceptions** (SCO FSD 需要): 装配 Frame Shift Wake Scanner 在繁忙空间站外扫描高能量尾流。**Famine 状态**星系产出更高。或通过任务面板获取——任务奖励的编码材料数量已被大幅提升。
