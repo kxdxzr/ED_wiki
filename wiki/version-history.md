@@ -110,10 +110,10 @@ date: 2026-11-22
 | Kestrel Mk II | 小型战斗 | 2026-02-24（ARX）/ 2026-06-25（信用币） | 官方称当前机动性最高的船 |
 | Lynx Highliner | 大型客运 | 2026-04-28（信用币） | 直接信用币发售；批量撤离 |
 | Nomad | 舰载小艇 (SLV) | 2026-06-30（ARX）/ 2026-11-05（信用币） | 可着陆小船；Mk II Biological Scanner、固定 Pulse Laser；无 FSD |
-| Rhino | SRV | 2026-09-02（ARX）/ 信用币已开放（截至 2026-12-04） | 自 Scorpion 以来首辆新 SRV；地表采矿；60,387 Cr |
+| Rhino | SRV | 2026-09-02（ARX）/ 2026-12-03（信用币，Fandom 记载；官方公告待核） | 自 Scorpion 以来首辆新 SRV；地表采矿；60,387 Cr |
 | Anaconda Mk II | 大型多用途 | 2026-10-20（ARX） | SCO 兼容；舰船平衡；截至 2026-11-28 仍 ARX 独占 |
 
-> ARX 抢先期通常约 **3–4 个月或更长**（Nomad 约 4 个月），之后开放信用币购买；Lynx Highliner 例外，直接信用币发售。信用币开售一般以官方 Galnet “enters full production” 公告为准；Rhino 已开放信用币购买（2026-12-04 玩家实测，官方开售日期待核），Anaconda Mk II 截至 2026-11-28 仍只有 ARX。
+> ARX 抢先期通常约 **3–4 个月或更长**（Nomad 约 4 个月），之后开放信用币购买；Lynx Highliner 例外，直接信用币发售。信用币开售一般以官方 Galnet “enters full production” 公告为准；Rhino 于 2026-12-03 开放信用币购买（Fandom 记载 + 2026-12-04 玩家实测，官方 Galnet 公告待核），Anaconda Mk II 截至 2026-11-28 仍只有 ARX。
 
 ## 当前状态（2026-11-22）
 

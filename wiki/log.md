@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] srv-stats | 补全 SRV 数值表
+
+**操作类型**: 内容补全（用户："SRV呢"，承接上一条 SLF 数值表）。
+
+**来源**: Fandom ED Wiki 的 Scarab / Scorpion / Rhino 页（MediaWiki API 抓取 infobox，2026-12-04 核对）。
+
+**修改**:
+- `wiki/ship-operations.md` 的 SRV 对照表扩为 15 行完整规格：制造商/价格、定位、尺寸、车体质量、极速、装甲、护盾、货舱、燃料、座位/多人、武器、扫描器、专用装备、车库、可否工程改造。补上原先缺失的 Scarab 装甲/护盾 108/25 MJ、Scorpion 162/130 MJ。
+- **修正错误**：原表 Scorpion「货舱 30 t」实为车体质量误填，实际货舱 **2 t**（其车体质量 30 t）。
+- 新增武器细节注：Scarab 等离子重复炮 498 rpm / 1.2 动能伤害 / 800 m 射程 / 200 m 衰减 / 2,000 发（理论约 10 DPS，推算）；Scorpion 浪涌重复炮与 Aculeus 发射器用途；Rhino 炮塔盲区；三款均不可工程改造。
+- `wiki/version-history.md`：Rhino 信用币日期由「截至 2026-12-04」改为 **2026-12-03**（Fandom 记载 + 玩家实测，注明官方 Galnet 待核）。
+- `raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 新增第 38 节：浪涌重复炮、Aculeus 发射器。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] slf-stats | 补全舰载机（SLF）数值表
 
 **操作类型**: 内容补全（用户："舰载机的数值"）。原 wiki 只有「Taipan 最硬 / F63 最快 / Gu-97 最灵活」的定性描述，缺全部数字。
