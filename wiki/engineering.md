@@ -526,14 +526,14 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 ### Odyssey 工程师理念体系
 
-| 理念 | Bubble 工程师 | Colonia 替代 | 改装方向 |
-|------|-------------|-------------|---------|
-| **Strategic** | Domino Green → Kit Fowler → Yarden Bond | Rosa Dayette | 背包容量、追踪、稳定性、射程、消音器 |
-| **Force** | Hero Ferrari → Wellington Beck → Uma Laszlo | Eleanor Bresa | 伤害抗性、护盾、近战伤害、弹药、弹匣、换弹 |
-| **Dynamic** | Jude Navarro → Terra Velasquez → Oden Geiger | Baltanos | 移动速度、跳跃辅助、冲刺、氧气、操作速度 |
-| **Hybrid** | — | Yi Shen (需完成前三位) | 爆头伤害、夜视、更轻脚步、掩蔽型消音器 |
+| 理念 | 专精改装类型 | Bubble 工程师 | Colonia 工程师 |
+|------|-------------|---------------|----------------|
+| **Strategic** | 背包容量、追踪、稳定性、射程、消音器 | Domino Green、Wellington Beck、Oden Geiger | Rosa Dayette |
+| **Force** | 伤害抗性、护盾、近战伤害、弹药、弹匣、换弹 | Kit Fowler、Uma Laszlo、Jude Navarro | Eleanor Bresa |
+| **Dynamic** | 移动速度、跳跃辅助、冲刺、氧气、操作速度 | Yarden Bond、Hero Ferrari、Terra Velasquez | Baltanos |
+| **Hybrid** | 爆头伤害、夜视、更轻脚步、掩蔽型消音器 | — | Yi Shen（需完成前三位推荐） |
 
-> Odyssey 地面工程详情、逐级材料数据与工程师解锁链见 [[odyssey-materials]]。`raw/engineering-manifest-5-odyssey.md` 为旧版清单，升级数量与工程师分配已过时。
+> 理念是**工程师个人专精**，不按解锁链划分：三条 Bubble 链都是三种理念混合（Domino Green 战略 → Kit Fowler 力量 → Yarden Bond 动态；Hero Ferrari 动态 → Wellington Beck 战略 → Uma Laszlo 力量；Jude Navarro 力量 → Terra Velasquez 动态 → Oden Geiger 战略）。解锁链与每位工程师的具体可装改装见 [[odyssey-materials]]；`raw/engineering-manifest-5-odyssey.md` 为旧版清单，升级数量与理念分配已过时。
 
 ## 飞船改造蓝图详细参考
 
