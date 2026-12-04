@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] limpet-term | Limpet 译名改为「吸附式无人机」
+
+**操作类型**: 术语口径修正（用户指出："limpet 好像被翻译成吸附式无人机"；经确认范围为「术语表 + 裸 limpet」，不动已有的控制器名）。
+
+**修改**:
+- `raw/glossary-zh-en.md`、`wiki/abbreviations.md` 全量表词条 `无人机 | Limpet (Drone)` → `吸附式无人机 | Limpet (Drone)`
+- `wiki/modules-optional.md` 3 处、`wiki/modules-utility.md` 2 处（Hatch Breaker 吸附式无人机）、`wiki/alien-species.md`（研究型吸附式无人机（Research Limpet））
+
+**保留**: 全库已有控制器名（收集型/探矿型/维修型无人机控制器等）与 Sentinel 等非 Limpet 的「无人机」用法不动；历史日志中的旧表述不改写。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] translate-batch-18 | 站内设施与 UI 提示裸英文
 
 **操作类型**: 中文化批次 18（用户："继续"）。
