@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] verify-ody-philosophies-and-mods | 重排理念表并逐位核对改装选项
+
+**操作类型**: 结构纠错 + 数据核验（用户："理念和改装方向应该不是完全对应的吧"、"也核查一下每一个工程师的实际改造选项"）。
+
+**问题**: 原「Odyssey 工程师理念体系」表把整条解锁链归给一个理念，与事实不符。Fandom 工程师页逐位确认：三条 Bubble 链都是三种理念混合——Domino Green 战略 → Kit Fowler 力量 → Yarden Bond 动态；Hero Ferrari 动态 → Wellington Beck 战略 → Uma Laszlo 力量；Jude Navarro 力量 → Terra Velasquez 动态 → Oden Geiger 战略。Colonia：Baltanos 动态、Eleanor Bresa 力量、Rosa Dayette 战略、Yi Shen 混合。
+
+**修改**:
+- `wiki/engineering.md:529-536`：表头改为「理念 | 专精改装类型 | Bubble 工程师 | Colonia 工程师」，按理念列工程师而非按链；下方说明补上三条链的理念混合关系。`raw/engineering-manifest-5-odyssey.md` 标注为旧版清单，理念分配已过时。
+- `wiki/odyssey-materials.md`：改装反查表说明补上"13 位工程师已按 ED Field Manual 与 Fandom 逐位核对"与正反索引关系。
+
+**核验**: 按 ED Field Manual（2026-09-10 复审）、Fandom 各工程师页、NEWP 对照 13 位工程师的套装/武器改装集合；脚本比对 `odyssey-materials.md` 的「工程师 → 提供改装」表与工程师位置表「提供改装」列，**13/13 全部一致，0 差异**。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] full-philosophy-labels | 地面工程理念表改装方向改为完整名称
 
 **操作类型**: 措辞完整化（用户："目前的腿子魔改名字都改的太简了，往完整的改"）。承接 fix-philosophy-label / fix-philosophy-label-2。
