@@ -23,6 +23,7 @@ date: 2026-11-11
 | 红币 | Merc Coins | Operations 专属货币，用于兑换 MercGear 预改造装备、蓝图与地面装备改装；最多持有 9,999，每周获取软上限 1,000。 | [[operations]]、[[engineering]] |
 | Ops / 行动 | Operations | Odyssey 的 1–4 人多阶段 PvE 行动，混合步行与太空战斗；这里的 squad 是临时小队，不是 Squadron（中队）。 | [[operations]]、[[ship-operations]] |
 | 八角 | Thargoid | 异形种族 Thargoid 的中文社区简称（也作“八角怪”）；相关战斗玩法见反异形（AX）页。 | [[anti-xeno]] |
+| 八角基地 | Thargoid Sites | 社区口语，指 Thargoid 地表遗迹（Surface Site）、藤壶（Barnacle）、尖塔（Spire）与 Titan 墓地等站点；不是与八角舰船的战斗。类型、坐标、产出与战后状态见外星站点页。 | [[alien-sites]] |
 | 油勺 | Fuel Scoop | 燃料勺（Fuel Scoop）的社区简称，从 KGBFOAM 类恒星大气采集氢燃料；0 吨、不影响跳跃距离。 | [[modules-optional]]、[[exploration]]、[[ship-operations]] |
 | FC | Fleet Carrier | 舰队航母（德雷克级），可移动基地；社区也用“航母”简称。 | [[fleet-carriers]] |
 | EDDN | Elite Dangerous Data Network | 玩家数据上报网络，EDMC 等工具把市场/星系数据传到 Inara、EDSM、EliteBGS 等。 | [[tools-and-resources]]、[[community-goals]] |
@@ -1363,3 +1364,9 @@ date: 2026-11-11
 | 中文 | 英文 | 中文释义 | 英文释义 |
 | --- | --- | --- | --- |
 | 焚烧炉 | Incinerator | Firestorm Rescue 中袭击者装在空间站内圈的装置；用 Recon Limpet 骇入可临时降温（官方开发日志用词，中译为直译）。 | Incinerators installed around the inner dock by attackers; hacking them temporarily reduces heat (Frontier May 2026 Dev Log). |
+
+### 36. 2026-12-04 补充
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 八角基地 | Thargoid Sites | 中文社区口语，泛指 Thargoid 地表遗迹（Surface Site）、藤壶（Barnacle）、尖塔（Spire）与 Titan 墓地等站点；不含与八角舰船的战斗（见 [[anti-xeno]]）。 | Colloquial Chinese term for Thargoid sites — Surface Sites, Barnacles, Spires and Titan graveyards; distinct from combat against Thargoid ships. |

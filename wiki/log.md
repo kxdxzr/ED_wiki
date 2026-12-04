@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] alias-bajiao-jidi | 补上「八角基地」检索入口
+
+**操作类型**: 检索缺口修复（机器人群里被问“八角基地”时答“信息似乎缺失”）。
+
+**问题**: 内容其实在 `alien-sites.md`（Thargoid Surface Site / Barnacle / Spire / Titan 墓地），但社区口语“八角基地”没有任何词条或索引关键词，机器人检索不到。
+
+**修改**:
+- `wiki/abbreviations.md` 速查表新增 `八角基地 | Thargoid Sites | … | [[alien-sites]]`
+- `wiki/index.md` 的 `[[alien-sites]]` 摘要前置关键词“（社区口语“八角基地”）”
+- `wiki/alien-sites.md` 概述加注：社区口语“八角基地”指本页 Thargoid 站点，不含战斗（见 [[anti-xeno]]）
+- `raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 新增第 36 节词条 `八角基地 | Thargoid Sites`
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] remove-stale-10ly | 移除过时的 10 光年宣称范围
 
 **操作类型**: 事实更正（用户："完全移除10ly，这个已经是旧版本了"）。

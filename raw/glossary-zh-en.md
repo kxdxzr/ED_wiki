@@ -993,3 +993,9 @@ type: reference
 | 中文 | 英文 | 中文释义 | 英文释义 |
 | --- | --- | --- | --- |
 | 焚烧炉 | Incinerator | Firestorm Rescue 中袭击者装在空间站内圈的装置；用 Recon Limpet 骇入可临时降温（官方开发日志用词，中译为直译）。 | Incinerators installed around the inner dock by attackers; hacking them temporarily reduces heat (Frontier May 2026 Dev Log). |
+
+## 36. 2026-12-04 补充
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 八角基地 | Thargoid Sites | 中文社区口语，泛指 Thargoid 地表遗迹（Surface Site）、藤壶（Barnacle）、尖塔（Spire）与 Titan 墓地等站点；不含与八角舰船的战斗（见 [[anti-xeno]]）。 | Colloquial Chinese term for Thargoid sites — Surface Sites, Barnacles, Spires and Titan graveyards; distinct from combat against Thargoid ships. |
