@@ -93,13 +93,13 @@ type: entity
 
 ### Rebuy 与死亡处理
 
-飞船被毁或步行重伤后，**Pilots Federation Rescue Rangers** 会回收你，进入 **Redeployment（重新部署）** 界面并显示 **Incident Report**。
+飞船被毁或步行重伤后，**飞行员联合会（Pilots Federation）下属的 Rescue Rangers** 会回收你，进入 **Redeployment（重新部署）** 界面并显示 **Incident Report**。
 
 | 项目 | 规则 |
 |------|------|
 | **保留** | credits、已存储的飞船/模块、材料、飞行员等级与海军军衔 |
 | **失去** | 货舱货物、未出售的探索数据、未兑现的赏金/战斗债券；当前活跃任务视为失败 |
-| **保险** | Pilots Federation 覆盖至少 **95%** 船价——你支付约 **5%** 的 rebuy 费用 |
+| **保险** | 飞行员联合会（Pilots Federation）覆盖至少 **95%** 船价——你支付约 **5%** 的 rebuy 费用 |
 
 界面提供三种选择：
 
@@ -109,7 +109,7 @@ type: entity
 
 资金不足时：
 
-- 可向 **Bank of Zaonce** 贷款；额度取决于最高的 [[ranks|Pilots Federation 等级]]（Harmless/Penniless 等最低档 **10 万 Cr** → Elite **1,000 万 Cr**）
+- 可向 **Bank of Zaonce** 贷款；额度取决于最高的 [[ranks|飞行员联合会等级]]（Harmless/Penniless 等最低档 **10 万 Cr** → Elite **1,000 万 Cr**）
 - 贷款从后续收入中**自动扣除 10%** 偿还；未还贷款占用下一次贷款额度
 - 仍付不起时，可选择一艘**已存储的飞船**；否则只能接受免费 Sidewinder
 

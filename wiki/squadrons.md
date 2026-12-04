@@ -193,7 +193,7 @@ Vanguards 后，中队可选择被动特长加成全队。下表列出全部特�
 | **Colonisation Deliveries（殖民交付）** | 利润 **+15%**，以贸易债券发放 | 否 |
 | **CQC Rank（CQC 等级）** | CQC 等级获取 **+50%** | 否 |
 | **Mapping Efficiency（测绘效率）** | DSS 探针目标 **+25%** | 是 |
-| **PF Rank（PF 等级）** | 飞行员联邦等级获取 **+7.5%** | 是 |
+| **PF Rank（PF 等级）** | 飞行员联合会等级获取 **+7.5%** | 是 |
 | **Faction Influence（派系影响力）** | 影响力获取 **+5%** | 是 |
 | **FSD Synthesis（FSD 合成）** | 材料消耗 **-50%** | 否 |
 | **Limpet Synthesis（无人机合成）** | 材料消耗 **-50%** | 否 |

@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-探索是 Pilots Federation 认可的飞行员职业之一：驾驶舰船前往有人空间（Bubble）之外，扫描星系并出售星图数据赚取信用点与 Pilots Federation 探索等级。核心工具链是**发现扫描器（Discovery Scanner）→ 全光谱星系扫描器（FSS）→ 详细地表扫描器（DSS）**，出售对象是寰宇制图（Universal Cartographics，空间站服务）或特定**舰队航母**的 Cartographics 服务。
+探索是**飞行员联合会（Pilots Federation）**认可的飞行员职业之一：驾驶舰船前往有人空间（Bubble）之外，扫描星系并出售星图数据赚取信用点与飞行员联合会探索等级。核心工具链是**发现扫描器（Discovery Scanner）→ 全光谱星系扫描器（FSS）→ 详细地表扫描器（DSS）**，出售对象是寰宇制图（Universal Cartographics，空间站服务）或特定**舰队航母**的 Cartographics 服务。
 
 探索收入同时推进探索等级、与地球化候选（[[colonization]]）、Codex 图鉴（[[galaxy]]）、外星生物学采样（[[exobiology]]，见该页）都有交叉。
 

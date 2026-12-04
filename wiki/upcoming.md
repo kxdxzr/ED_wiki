@@ -36,7 +36,7 @@ type: entity
 
 ### PvP 犯罪
 
-- 玩家对玩家的犯罪由 **Pilots Federation** 单独分档处理，响应来自 **ATR**，赏金清偿昂贵。
+- 玩家对玩家的犯罪由**飞行员联合会（Pilots Federation）**单独分档处理，响应来自 **ATR**，赏金清偿昂贵。
 - 想纯 PvP 可关闭犯罪举报（turn off crime reporting）。
 
 ### 恶名度与 记录清理

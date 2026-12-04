@@ -152,7 +152,7 @@ AX 相关单位详见 [[anti-xeno]]。
 ## AX 冲突区 (AX Conflict Zone)
 
 - 仅出现在 **Incursion（入侵）** 状态的星系；威胁等级未标注
-- 敌方为连续波次的 Thargoid Interceptor + Scout，末波包含 Hydra；场上有少量协助的 Pilots Federation 飞船
+- 敌方为连续波次的 Thargoid Interceptor + Scout，末波包含 Hydra；场上有少量协助的飞行员联合会（Pilots Federation）飞船
 - Beyond 3.3 加入；战术与配装详见 [[anti-xeno]]
 
 ## 与 BGS 的关系

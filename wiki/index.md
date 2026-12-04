@@ -40,7 +40,7 @@ date: 2026-11-22
 | [[facilities]] | 设施与港口类型——T1/T2/T3设施、太空港口、行星港口、聚居地、枢纽；完整服务启用条件表、黑市政府类型规则、空间站内饰与命名系统 |
 | [[strong-weak-links]] | 强链与弱链机制——设施如何影响市场经济的核心机制，强链修正值、港口嵌套策略 |
 | [[system-states]] | 星系状态系统——25+种经济/治安/冲突/事件状态的触发、持续时间与影响；状态操纵指南、冲突规则表 |
-| [[factions]] | 派系系统——PMF、NPC派系、声望、影响力、资产与控制、政府类型与道德分类；常见/知名派系与组织（Pilots Federation、The Dark Wheel、Sirius、Core Dynamics、Faulcon DeLacy、Lakon、Gutamaya、Azimuth、Nova Paresa、Aegis 等） |
+| [[factions]] | 派系系统——PMF、NPC派系、声望、影响力、资产与控制、政府类型与道德分类；常见/知名派系与组织（飞行员联合会/Pilots Federation、The Dark Wheel、Sirius、Core Dynamics、Faulcon DeLacy、Lakon、Gutamaya、Azimuth、Nova Paresa、Aegis 等） |
 | [[ships]] | 飞船与配置推荐——运输船、战斗船、探索船、采矿船的 BGS 和殖民用途；货船升级路径（Lynx 0 Cr 预构舰→T6→T7→T8→T9→PC2 终局；长途运输常用 Anaconda（大型多用途）/里海；Cutter 不再作为运输目标）；采矿船仅保留 T11/Ana2/Cutter/Panther/Python/AspX 摘要，完整对比见 [[mining]]；含“其他舰船点评”（玩家口径的 13 艘小型/中型/大型补充点评）、EDSY 2026-10-21 全量 49 艘属性表（价格/默认配置/最大货舱/最远-满载跳跃/速度/机动评分/**护盾/装甲**；含 Ana1=Anaconda 护盾 362 / Ana2=Anaconda Mk II 护盾 403 的对比）、11 艘 SCO 优化船说明，以及轻装竞速配置的满魔改极速/助推参考表（G5 Dirty + Drag，标注质量上限） |
 | [[modules]] | 飞船模块目录——965 个变体 / 68 个类型；核心内部、可选内部、功能挂载、武器四类，含价格/质量/功耗/关键数值；新增 Mk II 变体索引（28 个型号、专属飞船与命名差异）、武器伤害类型/衰减/弹速与模块机制补充；DSS 段含 stock / 常规 G5 / 预改 V1 / Merc Long Range 对比（V1 探针 40，常规 G5 30）；Bulkheads 段含 49 艘船各型号装甲价格表（随船体定价） |
 | [[population]] | 人口系统——人口增长公式、渐近人口、生产系数的影响 |
@@ -56,7 +56,7 @@ date: 2026-11-22
 | [[new-player-guide]] | 新玩家入门指南——游戏版本、货币系统、核心游戏循环、游戏模式与 BGS 社区规范、人物创建/改名/删档与外观修改、服务器每周维护时间与时长、基本工具推荐；快速赚取信用币（社区口径）、教程资源（Steam 2026 图文 / Bilibili 旧视频 / 攻略链接库） |
 | [[settings]] | 游戏设置——画面预设与高成本选项、HUD 缩放/色盲/字幕、音量分层与输出设备、语言、外部摄影机与自由视角、控制与绑定备份；链接新手页与按键绑定 |
 | [[missions]] | 任务系统——任务板、8 类飞船/SRV 任务、威胁等级、非法/走私、队伍任务、VIP/散客客运、搜索救援、Odyssey 地面任务类别（递送/采购/回收/供电重启/盗窃/抢劫/入侵/刺杀/突袭/破坏/防守/定居点争夺战）与 BGS 关系 |
-| [[ranks]] | 飞行员等级与海军军衔——联邦/帝国海军各 14 级军衔及飞船/许可解锁；Pilots Federation 六类飞行员等级（Combat/Trade/Explorer/CQC/Mercenary/Exobiologist）、Elite I–V、Triple Elite 与 Elite 特权 |
+| [[ranks]] | 飞行员等级与海军军衔——联邦/帝国海军各 14 级军衔及飞船/许可解锁；飞行员联合会（Pilots Federation）六类飞行员等级（Combat/Trade/Explorer/CQC/Mercenary/Exobiologist）、Elite I–V、Triple Elite 与 Elite 特权 |
 | [[operations]] | 小队行动（Operations）——Odyssey 1–4 人 PvE 多阶段副本；入口与匹配、Operation Runner 部署/重生/补给、8 种行动的缩写（BT/FR/FA/RR/RP/TT/TP/US）、逐阶段流程与装备要求、Mercenary/Powerplay 模式、Merc Coins 奖励与每周软上限 |
 | [[ship-operations]] | 飞船基本操作——起飞停靠、超巡/超空间跃迁、SCO引擎、油勺、行星登陆、船体结构与完整度维修、热管理、空间站服务与规则、涂装与外观（Livery）、组队/共乘/NPC 船员/舰载机（含 SLF 全型号数值表）与 Nomad 小艇、模块评级、武器瞄准方式、合成系统、SRV 入门（Rhino 的 Large PVH 仅能装在可载 SLF 机库的船上，不需实际装 SLF）、Mass Lock 与 Low/High Wake 逃生、FSS/DSS 探索、Thargoid Hyperdiction、小队 Operations 摘要 |
 | [[galaxy-map]] | 星系图——Info/Navigation/Bookmarks/View/Options 五标签页、Display Options 图标开关、Economical/Fastest 路线规划与 FSD Boost、KGBFOAM 恒星过滤器、中子星 Jet Cone Boost、200 个人书签 + 100 中队书签、任务路线与数据购买 |
