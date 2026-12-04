@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] translate-batch-17 | credits / limpet / caustic 裸用
+
+**操作类型**: 中文化批次 17（用户："可以上传然后继续"；推送 13 个提交后继续）。从全库小写英文复扫中筛出有术语表依据的通用词。
+
+**修改**（11 处）:
+- `credits`→信用点：`squadrons.md` 2 处（Squadron Bank / Treasury）
+- `limpet`→无人机：`modules-optional.md` 3 处、`modules-utility.md` 2 处、`alien-species.md` 1 处（研究 limpet→研究型无人机（Research Limpet））
+- `caustic`→腐蚀：`modules-optional.md` 2 处（残留腐蚀、腐蚀抗性）、`modules-utility.md` 2 处（腐蚀导弹、腐蚀伤害）
+
+**备注**: 均为术语表已有条目（信用点 (Cr) / Limpet (Drone) / 腐蚀性损伤）。保留 `stock`、`roll`、`patch`、`relog`、`pips` 等社区惯例术语与 UI 字段名，未改。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] defunct-states-zh | 冷战/贸易战去掉英文括注
 
 **操作类型**: 措辞调整（用户："Cold War -> 冷战，Trade War -> 贸易战"）。承接 translate-batch-16 的保留项说明。

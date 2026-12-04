@@ -507,7 +507,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 ## Repair Limpet Controller（irlc）— 20 个变体
 
-> **AX 用途**：反异形战斗后船体常残留 caustic 腐蚀，先用 Decontamination 清除、再用 Repair 补船体；编队中也可互相维修。参见 [[anti-xeno]]。
+> **AX 用途**：反异形战斗后船体常残留腐蚀，先用 Decontamination 清除、再用 Repair 补船体；编队中也可互相维修。参见 [[anti-xeno]]。
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 维修容量 |
 |------|------|------|------|------|------|------|------|------|------|------|
@@ -625,7 +625,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 ### 工作机制
 
-- **每次发射前选功能**：把模块绑到射击组后，可在射击组里切换或分别绑定它支持的 limpet 类型；**每架 limpet 只执行一种功能**，发射后不能中途改职。
+- **每次发射前选功能**：把模块绑到射击组后，可在射击组里切换或分别绑定它支持的无人机类型；**每架无人机只执行一种功能**，发射后不能中途改职。
 - **共享活动上限**：`最大无人机` 是该模块所有功能合计的在飞数量。例：Mk II Mining 的 14 架包含所有 Prospector；Operations 的 4 架由 Collector / Hatch Breaker / Recon 共用。
 - **共用一套飞行参数**：活动范围、寿命、速度由模块决定；维修容量、燃料传输量、破解时间等功能参数另列。表中 `—` 表示该列不适用于此功能或数据未提供。
 - **启动 6 秒**：所有多用途控制器的 boot time 均为 6 s；被击毁或断电后重新上电需要等待。
@@ -745,10 +745,10 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 - **AFMU**：只能修模块，不能修船体、发电机或自身；被修模块必须先关闭，修完需手动重新开启；消耗专用维修弹药。装两台 AFMU 可以互相维修。
 - **HRP / MRP**：HRP 增加船体耐久与三系抗性，不增加护盾；MRP 吸收打到模块的伤害，保护内部模块，但对武器等外部模块只有约一半效果，且没有常规工程改造选项。
 - **Guardian Shield Reinforcement**：提供固定护盾 MJ，可叠加，需 Technology Broker 解锁。
-- **Meta-Alloy HRP**：只提供 caustic 抗性，不提供动能/热能/爆炸抗性，用于 Thargoid 武器或 Enzyme Missile 环境。
+- **Meta-Alloy HRP**：只提供腐蚀抗性，不提供动能/热能/爆炸抗性，用于 Thargoid 武器或 Enzyme Missile 环境。
 - **Fuel Scoop**：只在超巡中靠近可 scoop 的恒星时工作；scoop 率随级别/评级提高，同时受飞船散热能力限制。
 - **FSD Interdictor**：只能在超巡使用；tether 最大时长 3–16 s（随 class/rating），有效距离 = 时长 × 速度；默认有效角度 50°。目标逃脱或遇到天体遮挡会中断。
-- **Limpet Controller**：class 决定同时控制的 limpet 数量，rating 影响控制距离与寿命；limpet 是占用货舱的消耗品，可在空间站补充或合成。工程改造只适用于 **Collector / Prospector / Fuel Transfer / Hatch Breaker** 四种基础控制器；Repair、Decontamination、Recon、Research 与所有 Multi（含 Universal、Mk II Mining）都没有改造选项。多用途控制器每次发射前选功能，所有功能共享同一个在飞上限。各类型功能见上文“无人机控制器功能总览”与“Multi Limpet Controller”一节。
+- **Limpet Controller**：class 决定同时控制的无人机数量，rating 影响控制距离与寿命；无人机是占用货舱的消耗品，可在空间站补充或合成。工程改造只适用于 **Collector / Prospector / Fuel Transfer / Hatch Breaker** 四种基础控制器；Repair、Decontamination、Recon、Research 与所有 Multi（含 Universal、Mk II Mining）都没有改造选项。多用途控制器每次发射前选功能，所有功能共享同一个在飞上限。各类型功能见上文“无人机控制器功能总览”与“Multi Limpet Controller”一节。
 - **Passenger Cabin**：Economy / Business / First / Luxury 四档；VIP 占整间客舱，普通乘客按座位；Luxury 只能装在 Dolphin、Orca、Beluga Liner；客舱不能装 Military 槽。
 - **Planetary Vehicle Hangar**：只提供车库，不包含 SRV；需在行星表面或 Surface Port 部署。
 - **Vessel Hangar**：仅部分舰船可装，搭载 SLF/SLV；被击落的舰载机可在战斗中自动补充（80 秒/架，受总补充次数限制），回站 Restock 以 1,030 Cr/架补满次数。

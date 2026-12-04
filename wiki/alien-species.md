@@ -366,7 +366,7 @@ Guardian Sentinel 已确认出现在 Col 173 Sector QU-O d6-25、HD 63154、Synu
 
 ## 太空生物
 
-太空生物栖息于 **Notable Stellar Phenomena（NSP）**、Lagrange Cloud 与星云。它们不能用基因采样器采样；用 **短程成分扫描仪（Short Range Composition Scanner）** 记入 Codex，部分可用 **研究 limpet（Research Limpet）** 提取组织材料。
+太空生物栖息于 **Notable Stellar Phenomena（NSP）**、Lagrange Cloud 与星云。它们不能用基因采样器采样；用 **短程成分扫描仪（Short Range Composition Scanner）** 记入 Codex，部分可用 **研究型无人机（Research Limpet）** 提取组织材料。
 
 ### 软体动物（11 属 38 型）
 
