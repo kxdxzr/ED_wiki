@@ -15,13 +15,13 @@ type: entity
 
 许可可以是**永久**的，也可以是**临时**的。检查方式：右侧 HUD → Status → Permits。
 
-许可由 **Pilots Federation** 管理，通常是应派系请求、或因重大危险/威胁而封锁。许可持有派系一般会设定获取条件；许可星系可能提供独占稀有商品、飞船/模块折扣，或纯粹是独特地点。
+许可由**飞行员联合会（Pilots Federation）**管理，通常是应派系请求、或因重大危险/威胁而封锁。许可持有派系一般会设定获取条件；许可星系可能提供独占稀有商品、飞船/模块折扣，或纯粹是独特地点。
 
 ## 获取方式
 
 | 方式 | 说明 |
 |------|------|
-| 飞行员等级与海军军衔 | Pilots Federation 任一领域 Elite、CQC Prestige、联邦/帝国海军军衔 |
+| 飞行员等级与海军军衔 | 飞行员联合会任一领域 Elite、CQC Prestige、联邦/帝国海军军衔 |
 | 派系声望 | 与许可持有派系达到 Allied，在附近星系/常驻巨型飞船接**邀请任务**，完成即可 |
 | 限时活动 | 社区目标（CG）或特定活动，可能永久或临时发放 |
 
@@ -53,7 +53,7 @@ type: entity
 
 | 星系 | 许可持有者 | 条件 | 主要收益/备注 | 距 Sol (ly) |
 |------|------------|------|----------------|-------------|
-| Shinrarta Dezhra | Pilots Federation Local Branch | Combat/Trade/Explorer/Mercenary/Exobiology 任一 **Elite** | Pilots Federation 总部；Jameson Memorial 全船/模块 10% 折扣 | 64.43 |
+| Shinrarta Dezhra | Pilots Federation Local Branch | Combat/Trade/Explorer/Mercenary/Exobiology 任一 **Elite** | 飞行员联合会总部；Jameson Memorial 全船/模块 10% 折扣 | 64.43 |
 | CD-43 11917 | CQC Holdings | CQC **Prestige** | CQC 总部；Attilius Orbital 部分船 20%、部分模块 30% 折扣 | 80.86 |
 | Alioth | Alioth Independents | 与派系 **Allied** 后在 Alcor 的 Meredith's Dream 接邀请任务 | 联盟首都；Lakon 全系 5% 折扣；工程师 Bill Turner | 82.53 |
 
@@ -109,7 +109,7 @@ Bleia 1–5、Bovomit、Col 70 Sector、Col 97 Sector、Col 121 Sector、Cone Se
 | 设计上永不发放 | 4 Sextantis | Frontier 表示“永远不会发放许可”，无任务、无活动渠道 |
 | 限时 / 绝版 | 部分 CG / 活动许可 | 活动结束即停发，错过只能等官方复刻 |
 | 版本限制 | HIP 54530 | 邀请任务可在 Malchiodi Plant（Horizons）或 Ts'ao Tach 的 Grasp of Unity（Odyssey）接取；旧版有切回 Horizons 后许可被撤销的记录，以当前游戏内为准 |
-| 新手区一次性 | Pilots' Federation District | 取得任意 Pilots Federation 等级并在区外站点停靠后永久撤销，无法再次进入 |
+| 新手区一次性 | Pilots' Federation District | 取得任意飞行员联合会等级并在区外站点停靠后永久撤销，无法再次进入 |
 | 已默认开放 | HIP 22460 | Proteus Wave 事件后所有指挥官默认持有，不再需要扫描信标 |
 
 > 除 4 Sextantis 的“永不发放”外，其余“为什么”多为官方未公开 + 社区推测，不等于官方确认。
@@ -127,7 +127,7 @@ Bleia 1–5、Bovomit、Col 70 Sector、Col 97 Sector、Col 121 Sector、Cone Se
 
 ## Pilots' Federation District
 
-新手起始区 **Pilots' Federation District** 是一个半径约 **8 ly** 的许可区域（距 Sol 约 57.9 ly）。新飞行员选择在 Dromi 开始时自动获得许可；一旦获得任意 Pilots Federation 等级并在区域外站点停靠，许可**永久撤销**，无法再次进入。
+新手起始区 **Pilots' Federation District** 是一个半径约 **8 ly** 的许可区域（距 Sol 约 57.9 ly）。新飞行员选择在 Dromi 开始时自动获得许可；一旦获得任意飞行员联合会等级并在区域外站点停靠，许可**永久撤销**，无法再次进入。
 
 ## 注意事项
 
@@ -140,7 +140,7 @@ Bleia 1–5、Bovomit、Col 70 Sector、Col 97 Sector、Col 121 Sector、Cone Se
 
 ## 相关页面
 
-- [[ranks]] — Pilots Federation 等级与联邦/帝国海军军衔
+- [[ranks]] — 飞行员联合会等级与联邦/帝国海军军衔
 - [[galaxy]] — Sol、Achenar、Alioth、Shinrarta Dezhra 等著名星系
 - [[factions]] — 派系声望、邀请任务、PMF
 - [[engineering]] — 许可星系内的工程师（Bris Dekker、Tiana Fortune、Bill Turner、Marco Qwent）

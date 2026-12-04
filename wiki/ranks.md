@@ -5,11 +5,11 @@ type: entity
 
 # 飞行员等级与海军军衔 (Ranks)
 
-术语：**Pilots Federation Rank = 飞行员等级；Naval Rank = 海军军衔**。单独说「军衔」指联邦或帝国海军；战斗、贸易等类别及 Elite 属于飞行员等级。
+术语：**Pilots Federation Rank（飞行员联合会等级）= 飞行员等级；Naval Rank = 海军军衔**。单独说「军衔」指联邦或帝国海军；战斗、贸易等类别及 Elite 属于飞行员等级。
 
 ## 飞行员等级
 
-**Pilots Federation（飞行员联邦）** 管理飞行员等级。所有独立飞行员都是其持证成员，通过相应活动提升等级，共 **6 类**：
+**飞行员联合会（Pilots Federation）** 管理飞行员等级。所有独立飞行员都是其持证成员，通过相应活动提升等级，共 **6 类**：
 
 - **Combat（战斗）**
 - **Trade（贸易）**
@@ -25,7 +25,7 @@ type: entity
 
 海军专属飞船与任务属于下文的海军军衔系统。
 
-> Pilots Federation 还运营 **Rescue Rangers**：飞行员重伤或失去飞船时，由其免费回收并送入 Redeployment。
+> 飞行员联合会还运营 **Rescue Rangers**：飞行员重伤或失去飞船时，由其免费回收并送入 Redeployment。
 
 ## Elite 特权
 
@@ -123,7 +123,7 @@ type: entity
 
 ## CQC 竞技等级与 Prestige
 
-CQC 除了计入 Pilots Federation 的 CQC 等级外，还有独立的竞技等级（1-50）：
+CQC 除了计入飞行员联合会的 CQC 等级外，还有独立的竞技等级（1-50）：
 
 - 达到 **50 级** 后可选择重置回 1 级，获得一层 **Prestige**
 - 第一次 Prestige 会获得 **CD-43 11917** 星系许可，其中的 **Attilius Orbital** 提供武器、模块和小/中型战斗船 **20-30% 折扣**

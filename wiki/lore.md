@@ -73,7 +73,7 @@ date: 2026-11-19
 | **Frontier: First Encounters** | 1995 | 3250–3255 | 首次手写剧情与游戏内新闻；Thargoid 任务三部曲；首次暗示 INRA |
 | **Elite Dangerous** | 2014 | 3300 起 | Kickstarter 重生；多人模式、1:1 银河系；延续 Thargoid 叙事 |
 
-> 初代主角名为 **Commander Peter Jameson**——首位获得 Pilots Federation “Elite” 等级的飞行员。《Elite Dangerous》中执行 mycoid 投送任务的 **CMDR John Jameson** 是他的后代，也是工程师 **Lori Jameson** 的曾祖父；John 于 3151 年失踪，坠机点 3303 年在 **HIP 12099 1 B** 被发现，现为著名材料点，见 [[engineering]]。
+> 初代主角名为 **Commander Peter Jameson**——首位获得飞行员联合会（Pilots Federation）“Elite”等级的飞行员。《Elite Dangerous》中执行 mycoid 投送任务的 **CMDR John Jameson** 是他的后代，也是工程师 **Lori Jameson** 的曾祖父；John 于 3151 年失踪，坠机点 3303 年在 **HIP 12099 1 B** 被发现，现为著名材料点，见 [[engineering]]。
 
 ## 远古银河
 

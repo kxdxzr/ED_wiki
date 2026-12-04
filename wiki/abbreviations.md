@@ -48,7 +48,7 @@ date: 2026-11-11
 | NHSS | Non-Human Signal Source | 非人类信号源，Thargoid 相关信号（含 AX CZ、Titan 等）。 | [[anti-xeno]] |
 | HGE | High Grade Emissions | 高等级排放信号，高等级工程材料的主要来源之一。 | [[materials]]、[[engineering]] |
 | CG | Community Goal | 社区目标，全服共同推进的限时活动，按贡献发奖励。 | [[community-goals]] |
-| CQC | Close Quarters Combat | **近距离战斗竞技场**（1.4 更新加入）——独立匹配对战，无 NPC 补位；也是 Pilots Federation 六类等级之一，另有独立竞技等级 1–50 / Prestige 与 CD-43 11917 许可。 | [[ranks]]、[[permits]]、[[version-history]] |
+| CQC | Close Quarters Combat | **近距离战斗竞技场**（1.4 更新加入）——独立匹配对战，无 NPC 补位；也是飞行员联合会（Pilots Federation）六类等级之一，另有独立竞技等级 1–50 / Prestige 与 CD-43 11917 许可。 | [[ranks]]、[[permits]]、[[version-history]] |
 | Open / PG / Solo | Open / Private Group / Solo | 三种游戏模式：开放、私密组、单机；BGS 社区规范以所在团体规则为准。 | [[new-player-guide]]、[[pvp]] |
 | NEWP | New Pilots Initiative | 新手玩家组织，带新人入门与 BGS。 | [[player-groups]]、[[new-player-guide]] |
 | PTN | Pilots Trade Network | 玩家贸易/承包组织，订单主要在其 Discord 发布。 | [[tools-and-resources]]、[[trade-optimization]] |
@@ -58,6 +58,7 @@ date: 2026-11-11
 | MF | Minor Faction | 小派系，星系内除超级势力外的本地派系。 | [[factions]] |
 | SRV | Surface Recon Vehicle | 地面侦察车，从 SRV 舱部署，用于采集、扫描与地面战斗。 | [[ship-operations]]、[[materials]] |
 | Rhino / 犀牛 | Rhino | Vodel 的大型**地表采矿 SRV**（60,387 Cr，3 座，72 t 货舱，自带 Planetary Mineral Scanner / 精炼厂 / 最多 6 台并行 Mining Rig）；需 **Large Planetary Vehicle Hangar**（普通 PVH 不行；Mk II 为更轻变体，仅部分新船可装），不可工程改造。**关键：Large Planetary Vehicle Hangar 只能装在「具备舰载机库（SLF bay / Vessel Hangar）搭载能力」的船上**（13 艘兼容舰全部为 SLF-capable）——但这只是船体能力要求，**不需要实际装备 SLF、NPC 船员或共乘驾驶员**。反过来，能装 SLF 机库不等于能装 Rhino 机库：只有 Frontier 列出的兼容舰与槽位等级可以。 | [[mining]]、[[ship-operations]]、[[modules-optional]] |
+| 飞行员联合会 / PF | Pilots Federation (Pilot Federation) | 管理飞行员等级与星系许可的玩家组织；官方英文 Pilots Federation，也写作 Pilot Federation。旧译「飞行员联邦」已弃用（避免与超级大国「联邦」混淆）。 | [[ranks]]、[[factions]]、[[permits]] |
 | SLF | Ship-Launched Fighter | 舰载战斗机，从 **Vessel Hangar**（旧称 Fighter Hangar）部署，可由 NPC 或共乘 Crew 驾驶。 | [[ships]]、[[modules-optional]]、[[ship-operations]] |
 | SLV | Ship-Launched Vessel | 舰载载具（如 Nomad），从 Vessel Hangar 部署。 | [[exobiology]]、[[ships]] |
 | 腿子 | legs / on-foot combat | 社区黑话：指 Odyssey 的**步行战斗**（地面 CZ、定居点突袭、Operations 步战段），不是飞船或 SRV 战；相关材料见 [[odyssey-materials]]。 | [[odyssey]]、[[conflict-zones]]、[[operations]] |
@@ -1335,9 +1336,11 @@ date: 2026-11-11
 
 ### 33. 飞行员联合会军衔 (Pilot Federation Ranks)
 
+> 本库统一译名：**飞行员联合会**（官方英文名 Pilots Federation，也写作 Pilot Federation）；旧稿曾用「飞行员联邦」，为与超级大国「联邦（Federation）」区分，已不再使用。
+
 | 中文       | 英文                | 中文释义                                                                                                   | 英文释义                                                                                                                                                                                                      |
 | -------- | ----------------- | ------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 飞行员联合会   | Pilot Federation  | 管理所有指挥官军衔的组织——五大领域分别评定等级                                                                               | Organisation governing all commander ranks — five main disciplines (Combat, Trade, Exploration, Mercenary, Exobiologist) each independently rated, plus a sixth arena discipline (CQC) tracked separately |
+| 飞行员联合会   | Pilots Federation / Pilot Federation | 管理所有指挥官军衔的组织（旧译「飞行员联邦」）——五大领域分别评定等级                                                                               | Organisation governing all commander ranks (officially "Pilots Federation") — five main disciplines (Combat, Trade, Exploration, Mercenary, Exobiologist) each independently rated, plus a sixth arena discipline (CQC) tracked separately |
 | 战斗军衔     | Combat Rank       | 击杀舰船积累——从Harmless→Mostly Harmless→Novice→Competent→Expert→Master→Dangerous→Deadly→Elite→Elite I-V      | Earned through ship kills — Harmless→...→Elite→Elite I–V                                                                                                                                                  |
 | 贸易军衔     | Trade Rank        | 贸易利润积累——从Penniless→Mostly Penniless→Peddler→Dealer→Merchant→Broker→Entrepreneur→Tycoon→Elite→Elite I-V | Earned through trade profits — Penniless→...→Elite→Elite I–V                                                                                                                                              |
 | 探索军衔     | Exploration Rank  | 探索数据出售积累——从Aimless→Mostly Aimless→Scout→Surveyor→Trailblazer→Pathfinder→Ranger→Pioneer→Elite→Elite I-V | Earned through selling exploration data — Aimless→...→Elite→Elite I–V                                                                                                                                     |

@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-外星生物学是 Odyssey 实装的 Pilots Federation 认可职业（见 [[ranks]]）：穿**月神套装（Artemis）**（唯一可装**基因采样器（Genetic Sampler）**的套装）在行星表面采集外星物种样本，卖给**Vista 基因学（Vista Genomics）**（先驱补给所在站/哨站的Vista 基因学实验室柜台）换信用点。高风险高回报高投入的远程玩法，与星图探索（[[exploration]]）配套：**详细地表扫描器（DSS）**是找到生物信号的前提。完整 22 属 121 种目录见 [[alien-species]]。
+外星生物学是 Odyssey 实装的**飞行员联合会（Pilots Federation）**认可职业（见 [[ranks]]）：穿**月神套装（Artemis）**（唯一可装**基因采样器（Genetic Sampler）**的套装）在行星表面采集外星物种样本，卖给**Vista 基因学（Vista Genomics）**（先驱补给所在站/哨站的Vista 基因学实验室柜台）换信用点。高风险高回报高投入的远程玩法，与星图探索（[[exploration]]）配套：**详细地表扫描器（DSS）**是找到生物信号的前提。完整 22 属 121 种目录见 [[alien-species]]。
 
 风险提示：**舰船被毁 = 未售出的全部外生物数据与探索数据清零**，可能损失数天/数周进度；舰船被毁前务必先回有人空间出售。Solo/私人群组可避免玩家拦截（NPC 拦截见 [[supercruise-hyperspace]]）。
 

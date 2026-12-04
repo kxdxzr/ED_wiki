@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] pilots-federation | 统一 Pilots Federation 中译为「飞行员联合会」
+
+**操作类型**：通用英文中文化 + 译名统一。此前全库三套口径并存：术语表 §33 用「飞行员联合会/Pilot Federation」，`ranks.md` 用「飞行员联邦」，其余十余页直接留英文 `Pilots Federation`。本次按术语表既有译名统一为**飞行员联合会（Pilots Federation）**，并避免使用「飞行员联邦」以防与超级大国「联邦（Federation）」混淆。
+
+**修改**（15 个文件）：
+- 正文首次提及补中文并保留英文括注：[[exobiology]]、[[exploration]]、[[factions]]、[[galaxy]]、[[lore]]、[[conflict-zones]]、[[upcoming]]、[[permits]]、[[new-player-guide]]、[[ranks]]。
+- [[crime-and-punishment]] 赏金类型表为游戏内原名，保留 `Pilots Federation Bounty` 英文，表下补一句中文对照说明。
+- [[squadrons]] 的 `PF Rank`  perk 描述「飞行员联邦等级」改为「飞行员联合会等级」（perk 英文名保留）。
+- [[index]] 的 `factions`/`ranks` 摘要补中文译名与英文原名，便于检索。
+- `raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 同步：§33 词条英文列改为 `Pilots Federation / Pilot Federation`，加统一译名说明；`abbreviations.md` 速查节新增「飞行员联合会 / PF」词条。
+
+**保留英文**：`Pilots' Federation District`（游戏内区域专名）、`Rescue Rangers`、Fandom 来源页名列表、数据表内游戏原名。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] rhino-slfcable | 修正 Rhino 与 SLF 的关系：船需具备 SLF 机库能力
 
 **操作类型**：事实纠错（群内机器人答「Rhino 与 SLF 舰载战斗机无关」，但提问者所指是「船是否需要有 SLF 能力」；后者其实成立）。

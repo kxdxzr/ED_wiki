@@ -49,6 +49,8 @@ type: entity
 | Power Bounty（势力赏金） | Powerplay 势力 | 相关势力区域 | 与 Powerplay 犯罪相关，见 [[powerplay]] |
 | Pilots Federation Bounty | Pilots Federation | 所有非无政府星系 | 专为 PvP 犯罪签发，在非无政府星系全域有效 |
 
+> 表中 Pilots Federation 即**飞行员联合会**（管理飞行员等级与许可的组织）；本表为游戏内赏金类型，故保留英文原名。
+
 ## 扫描与执法
 
 - **基础扫描**：锁定目标后用传感器（Sensors）扫描，显示 `Clean` 或 `Wanted`。只反映当前辖区。
