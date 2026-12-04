@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] rhino-slfcable | 修正 Rhino 与 SLF 的关系：船需具备 SLF 机库能力
+
+**操作类型**：事实纠错（群内机器人答「Rhino 与 SLF 舰载战斗机无关」，但提问者所指是「船是否需要有 SLF 能力」；后者其实成立）。
+
+**核实**：Rhino 太大装不进普通 SRV 机库，改用 **Mk II Large Planetary Vehicle Hangar**；该机库**只能装在可装载 Ship-Launched Fighter Bay（SLF bay / Vessel Hangar）的船上**——Frontier 公布的 13 艘兼容舰全部为 SLF-capable，且与 `ships.md` EDSY 表「战斗舱」列完全对应。来源：Frontier 新闻《Rhino – Available Now Via ARX Early Access》（13 艘兼容舰与槽位等级）、Fandom `Rhino`（`hangar = Mk II Large Planetary Vehicle Hangar`，兼容舰表含 Vessel Hangar type/class 列）、评测预览（明确写 *"can only be equipped in ships that can carry a Ship Launched Fighter Bay"*）。注意反向不成立：能装 SLF 机库不代表能装 Rhino 机库（ED Field Manual 亦提醒）。
+
+**修改**：
+- `wiki/abbreviations.md` 速查 Rhino 词条、与 `raw/glossary-zh-en.md` 同步的全表中英文释义：补「Large PVH 只能装在具备 SLF 机库搭载能力的船上，但不需要实际装备 SLF / NPC 船员；反向不成立」。
+- `wiki/mining.md` 地表热点采矿「前置」、`wiki/ship-operations.md` SRV 小节：同步同一口径。
+- `wiki/index.md` 的 `ship-operations` 与 `mining` 摘要补关键词，便于机器人检索。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] ana1-shield | 补上 Ana1 护盾数值与 ana1/ana2 检索入口
 
 **操作类型**: 检索修复（群内机器人问「ana1和ana2护盾值大小比较」，答成「Ana2 403、Ana1 未提供」）。实际上 `ships.md` 的 EDSY 表早已记有 Anaconda 护盾 362，但机器人没取到；根因是（1）wiki 无 `ana1`/`安娜1` 别名，（2）`index.md` 的 `ships.md` 摘要只列了「价格/默认配置/货舱/跳跃/速度与机动评分」，没列护盾/装甲，（3）`abbreviations.md` 第 13 节另有一套口径不同的旧船体表（Anaconda 记 350/525，与 `ships.md` 的 362/945 冲突），容易误导。
