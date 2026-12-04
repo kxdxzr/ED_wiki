@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] slf-taipan-recommendation | Taipan 通用推荐与 AX1 F  caveat
+
+**操作类型**: 实战口径补充（用户："舰载机通常推荐taipan，AXMC版本的舰载机虽然DPS高但是有一半伤害是ax伤害对人类效果很差"）。
+
+**修改**: `wiki/ship-operations.md`
+- SLF「实战建议」新增：通用首选 **Taipan**（30 MJ / 45 装甲，容错最好）；**AX1 F 不能当通用型**——标称 DPS 55 虽为 SLF 最高，但 2× AX 多管机炮约一半伤害是 AX 伤害，对人类飞船效果很差；打人类目标用 Aegis F（固定脉冲激光 44）或 Gelid F（固定光束 45）。注明来自用户实战经验（2026-12-04）。
+- 规格表下方注记补一句：表中 DPS 为标称总 DPS，不等于对所有目标的实际伤害，AX1 F 的 55 对人类目标显著打折。
+
+**佐证**: Fandom《AX Multi-cannon》明确写该武器"designed primarily for combat against Thargoid ships, and consequently deals less damage against conventional human ships than a standard Multi-cannon"；「约一半为 AX 伤害」的具体拆分为用户实战口径，非官方数值。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] srv-stats | 补全 SRV 数值表
 
 **操作类型**: 内容补全（用户："SRV呢"，承接上一条 SLF 数值表）。
