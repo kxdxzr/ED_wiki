@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] slf-stats | 补全舰载机（SLF）数值表
+
+**操作类型**: 内容补全（用户："舰载机的数值"）。原 wiki 只有「Taipan 最硬 / F63 最快 / Gu-97 最灵活」的定性描述，缺全部数字。
+
+**来源**: Fandom ED Wiki《Ship-Launched Fighters》规格表（经 MediaWiki API 抓取 wikitext，2026-12-04 核对）；与本地术语表已有数字一致（Taipan 30 MJ/45、Gu-97 15/15、F63 25/25）。
+
+**修改**:
+- `wiki/ship-operations.md` 的 SLF 节新增 **19 行完整规格表**：型号/变体、速度（推进）与加速、俯仰/偏航/滚转、护盾 MJ、装甲、功能挂载、武器、DPS；全部 15,270 Cr。覆盖 F63 Condor 5 变体、Gu-97 5 变体、Taipan 6 变体（含 AX1 F）、Guardian XG7/8/9。
+- 补注：变体固定不可换、**不能工程改造**、有限弹药回母船补弹；定位量化（F63 327/554 最快、Gu-97 78/144/36 最灵活、Taipan 30 MJ/45 最硬）；修正原表 Taipan 制造商 Lakon→**Faulcon DeLacy**；部署距离补「26 km 警告 / 30 km 自爆倒计时」。
+- `wiki/index.md` 摘要加关键词「SLF 全型号数值表」。
+- `raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 新增第 37 节，收录 5 个 SLF 专属武器词条（等离子重复炮、碎片/高斯投射器、等离子充能器、AX 多管机炮的舰载机版本）。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] colonization-stale-pass | 殖民信息过时项清理
 
 **操作类型**: 事实核查（用户："看看殖民信息还有什么过时的"）。对照 `raw/audit20260723/colonization-audit.md`、官方 System Colonisation Guide / Dodec Update、NEWP 2026-11 指南逐项复核。
