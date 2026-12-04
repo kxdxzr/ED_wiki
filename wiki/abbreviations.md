@@ -308,6 +308,7 @@ date: 2026-11-11
 | New Big 3 / 新三大 | — | 群内及部分中文社区用法（**非官方，英文主流资料尚无统一定义**）：新一代大型船 **Caspian Explorer（里海）+ Panther Clipper Mk II（PC2）+ Anaconda Mk II（Ana2）**，分别对应长距探索、大宗货运、新一代多用途。 | [[ships]] |
 | 安娜 / Ana / Anna / Ann | Anaconda | Faulcon DeLacy 的大型多用途船（不是专用货船；中文名“水蟒”），可兼顾战斗、贸易与探索；社区简称“安娜”，英文社区常写 Ana/Anna/Ann。 | [[ships]] |
 | Ana2 / 安娜2 | Anaconda Mk II | 前缀与 Anaconda 的缩写 **Ana** 相同，即 Ana + Mk II（中文“安娜2”）；750 t 货舱、C8 配电、SCO 优化，可装 Mining Volley Repeater。 | [[ships]]、[[mining]] |
+| Ana1 / 安娜1 | Anaconda (original) | 与 Ana2 对应的社区称呼，指原版 Anaconda（官方名无 Mk I 后缀）；护盾 **362 MJ** / 装甲 945（EDSY stock）。Ana2 为 403 MJ / 1341，护盾高约 11%。 | [[ships]] |
 | PC2 | Panther Clipper Mk II | 最大货舱（1,238 t）的殖民/大宗运输旗舰。 | [[ships]]、[[trade-optimization]] |
 | 卡特 | Imperial Cutter | 帝国重型多用途船（中文名“帝国切割者”），需帝国海军军衔 **Duke** 解锁；社区简称“卡特”。 | [[ships]]、[[ranks]] |
 | 卡卡鲸 | Beluga Liner | Saud Kruger 的大型客运船（中文名“白鲸”），可装 Luxury 客舱，主打观光与客运；社区昵称“卡卡鲸”。 | [[ships]]、[[missions]] |
@@ -854,6 +855,8 @@ date: 2026-11-11
 
 ### 13. 飞船型号 (Ship Models)
 
+> ⚠️ 本节数值口径与 [[ships]] 的 EDSY stock 表不同（例如 Anaconda 此处记护盾 350 / 装甲 525，`ships.md` 记 362 / 945）。涉及护盾、装甲等具体数值的比较请以 [[ships]] 为准。
+
 #### 小型飞船 (Small — 16艘)
 
 | 中文                   | 英文                   | 中文释义                                                                                                                                              | 英文释义                                                                                                                                                                      |
@@ -917,6 +920,7 @@ date: 2026-11-11
 | Imperial Cutter       | Imperial Cutter       | 大型旗舰——200/320 m/s, MNV:?, 护盾:600MJ, 装甲:400, 船体:1100T, MLF:26, Crew:3, HP:[C4/C3/C3/C2/C2/C2/C2], Util:8, Opt:[C8/C8/C6/C6/C6/C5/C5/C4/C3/C1], Cr 208,969,450                | Large flagship — 200/320 m/s, MNV:0, Shield:600MJ, Armour:400, Hull:1100T, MLF:26, Crew:3, HP:[C4/C3/C3/C2/C2/C2/C2], Util:8, Opt:[C8/C8/C6/C6/C6/C5/C5/C4/C3/C1], Cr 208,969,450                |
 | Panther Clipper Mk II | Panther Clipper Mk II | 大型旗舰——180/250 m/s, MNV:?, 护盾:350MJ, 装甲:620, 船体:1200T, MLF:25, Crew:4, HP:[C3/C3/C2/C2/C2/C2/C1/C1/C1/C1], Util:6, Opt:[C8/C8/C7/C7/C6/C6/C6/C5/C5/C4/C2/C1], Cr 301,348,585 | Large flagship — 180/250 m/s, MNV:0, Shield:350MJ, Armour:620, Hull:1200T, MLF:25, Crew:4, HP:[C3/C3/C2/C2/C2/C2/C1/C1/C1/C1], Util:6, Opt:[C8/C8/C7/C7/C6/C6/C6/C5/C5/C4/C2/C1], Cr 301,348,585 |
 | 安娜2                   | Anaconda Mk II        | Anaconda 的 Mk II 变体，社区简称 Ana2（Ana + Mk II）；750 t 货舱、C8 配电、Mk II 采矿优化硬点                                                                                                      | Anaconda Mk II, community shorthand Ana2; 750 t cargo, class 8 distributor, Mk II mining-optimised hardpoints                                                                                    |
+| Ana1 / 安娜1            | Anaconda (original)   | 与 Ana2 对应的社区称呼，指原版 Anaconda（官方名无 Mk I 后缀）；EDSY stock 护盾 **362 MJ** / 装甲 945。Anaconda Mk II（Ana2）为护盾 **403 MJ** / 装甲 1341，护盾高约 11%。 | Community shorthand paired with Ana2, referring to the original Anaconda; stock shield 362 MJ / armour 945, vs Ana2 403 MJ / 1341. |
 | 响尾蛇                   | Sidewinder Mk I       | 新手船                                                                                                                                                                         | Starter ship                                                                                                                                                                                     |
 | 鹰                     | Eagle Mk II           | 小型战斗船（注意“隼”是 Kestrel Mk II，不是 Eagle）                                                                                                                                        | Small combat ship (note: “隼” refers to Kestrel Mk II, not Eagle)                                                                                                                                 |
 | 三大 / Big 3            | Big Three             | 英文社区对 Anaconda + Imperial Cutter + Federal Corvette 三艘大型船的统称；新三大为 Caspian Explorer + PC2 + Ana2（社区口径）                                                                       | English-community term for Anaconda + Imperial Cutter + Federal Corvette; “New Big 3” = Caspian Explorer + PC2 + Ana2 (community usage)                                                          |

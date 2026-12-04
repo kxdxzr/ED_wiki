@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] ana1-shield | 补上 Ana1 护盾数值与 ana1/ana2 检索入口
+
+**操作类型**: 检索修复（群内机器人问「ana1和ana2护盾值大小比较」，答成「Ana2 403、Ana1 未提供」）。实际上 `ships.md` 的 EDSY 表早已记有 Anaconda 护盾 362，但机器人没取到；根因是（1）wiki 无 `ana1`/`安娜1` 别名，（2）`index.md` 的 `ships.md` 摘要只列了「价格/默认配置/货舱/跳跃/速度与机动评分」，没列护盾/装甲，（3）`abbreviations.md` 第 13 节另有一套口径不同的旧船体表（Anaconda 记 350/525，与 `ships.md` 的 362/945 冲突），容易误导。
+
+**修改**:
+- `wiki/ships.md`：EDSY 大表下方加显式对比注：Ana1（Anaconda）护盾 **362 MJ** / 装甲 945；Ana2（Anaconda Mk II）护盾 **403 MJ** / 装甲 1341；Ana2 护盾高 41 MJ（约 11%）。
+- `wiki/index.md`：`ships.md` 摘要补「护盾/装甲」字段与 Ana1/Ana2 对比关键词。
+- `raw/glossary-zh-en.md` 与 `wiki/abbreviations.md`：新增 `Ana1 / 安娜1` 词条（速查节与第 13 节全表同步），并在第 13 节加口径警示：本节数值与 `ships.md` 的 EDSY stock 表口径不同，具体数值比较以 `ships.md` 为准。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] guardian-slf-vs-humans | 澄清 Guardian 舰载机对人类的伤害口径
 
 **操作类型**: 事实澄清（用户提出「那三个守护者舰载机也是这个情况」，即 AX1 F 那种高 DPS 含 AX 伤害、对人类差）。核对 Fandom 后发现**情况不同**，用户在选项中确认按精确口径写。
