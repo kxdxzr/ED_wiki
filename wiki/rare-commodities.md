@@ -184,7 +184,7 @@ type: entity
 
 ## 稀有商品与 Powerplay 功勋
 
-- **Soontill Relics**（Ngurii / Cheranovsky City）是社区“稀有商品刷功勋”路线的主要货源；当地控制派系处于 Boom 等状态时，单次供应可达 **400–600 t**。
+- **Soontill Relics**（Ngurii / Cheranovsky City）是社区“稀有商品刷功勋”路线的主要货源；当地控制派系处于经济繁荣（Boom）等状态时，单次供应可达 **400–600 t**。
 - 把稀有商品卖到 **200 ly 以外**、自己势力的 **Acquisition（争取）** 星系可换取 Powerplay 功勋；Reinforcement 有 −35% 基础减益（2025-07-03 起另加 −20%～+30% 滑动修正），卖到 Undermining 不加功勋。
 - 稀有商品**不能存放在舰队航母上**，否则失去功勋资格。
 - 完整路线、收益参考与飞船配置见 [[powerplay]] 的“功勋获取”小节，以及 [[guide-links#稀有商品刷功勋]]。

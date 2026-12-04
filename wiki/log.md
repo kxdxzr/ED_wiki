@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] translate-batch-16 | BGS 状态名与 Hyperspace 裸用
+
+**操作类型**: 中文化批次 16（用户："继续中文化吧"）。从全库裸英文复扫中筛出最后一批有术语表依据的通用词。
+
+**修改**（10 处）:
+- `Boom`→经济繁荣（首次标注英文）：`anarchy-factions.md`、`guide-links.md`、`powerplay.md`、`rare-commodities.md`、`signal-sources.md`
+- `War`→战争（conflict-zones.md 4 处；该页首处已有「战争（War）」注记，后续仅用中文）
+- `Hyperspace`→超空间（pvp.md 2 处，首次标注英文）
+
+**保留**: Fandom 页名中的 `War`、`Second Thargoid War` 等专名；`fsd-technology.md`/`supercruise-hyperspace.md` 的 `Hyperspace Jump` 复合英文；`Cold War`/`Trade War` 等历史状态专名；已中文优先注记的 `战争(War)` 等。
+
+**备注**: 均为术语表已有条目（经济繁荣/战争/超空间）。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] verify-ody-philosophies-and-mods | 重排理念表并逐位核对改装选项
 
 **操作类型**: 结构纠错 + 数据核验（用户："理念和改装方向应该不是完全对应的吧"、"也核查一下每一个工程师的实际改造选项"）。

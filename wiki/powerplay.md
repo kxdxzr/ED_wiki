@@ -277,7 +277,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 
 > 来源：[Bilibili 专栏《Elite Dangerous (精英危险) 稀有商品获取功勋》](https://www.bilibili.com/opus/1095775431451213833)，作者“看戏的戏中人”，2025-07-31 发布、2026-01-28 勘误。Powerplay 规则会调整，方法可能失效；完整步骤、飞船配置与时效说明见 [[guide-links#稀有商品刷功勋]]。
 
-- **买货**：在 **Ngurii** 的 **Cheranovsky City** 买入本地稀有商品 **Soontill Relics**；当地控制派系处于 Boom 等状态时，单次供应可达 **400–600 t**。
+- **买货**：在 **Ngurii** 的 **Cheranovsky City** 买入本地稀有商品 **Soontill Relics**；当地控制派系处于经济繁荣（Boom）等状态时，单次供应可达 **400–600 t**。
 - **卖货**：运到 **200 ly 以外**、属于自己势力的 **Acquisition（争取）** 星系出售。可获取状态包括 **Unoccupied、Expansion、Contest**；可用 Inara 的最近站点搜索筛选。
 - **减益**：**Reinforcement（巩固）** 活动有 **−35%** 基础减益；2025-07-03 起另加滑动修正：按过去 24h 的削弱活动在 **−20%～+30%** 间浮动（无防守星系为 −20%）。卖到 **Undermining（削弱/敌方区域）** 不加功勋，因此选择 **Acquisition（争取）** 星系。
 - **限制**：稀有商品**不能存放在舰队航母上**，否则失去功勋资格。
