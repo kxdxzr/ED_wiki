@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] translate-batch-18 | 站内设施与 UI 提示裸英文
+
+**操作类型**: 中文化批次 18（用户："继续"）。
+
+**修改**（6 处）:
+- `wiki/operations.md`：incinerator 后续裸用→焚化炉（2 处，首处已有「incinerator（焚化炉）」注记）；command deck→指挥甲板（Command Deck）、engineering deck→工程甲板（Engineering Deck）（后续一处仅用中文）、circuit breaker→断路器（circuit breaker）
+- `wiki/engineering.md`：UI 提示“storage full”→“储物已满”
+
+**备注**: 指挥甲板译法沿用 `fleet-carriers.md`。保留 `stock`/`roll`/`patch`/`relog`/`pips`/`waypoint`/`barter` 等社区惯例术语与工具/字段名。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] translate-batch-17 | credits / limpet / caustic 裸用
 
 **操作类型**: 中文化批次 17（用户："可以上传然后继续"；推送 13 个提交后继续）。从全库小写英文复扫中筛出有术语表依据的通用词。
