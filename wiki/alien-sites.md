@@ -10,6 +10,8 @@ date: 2026-11-20
 
 本页是精英：危险中 **Thargoid 与守护者（Guardian）站点**的导航目录：有哪些站点类型、在什么位置、能拿到什么、当前是否还有危险。站点背后的生物分类见 [[alien-species]]；Guardian 科技与材料解锁见 [[guardian-technology]]；Thargoid 战斗见 [[anti-xeno]]；远古史与两次战争见 [[lore]]。
 
+> 社区口语说的“**八角基地**”指本页的 Thargoid 站点——地表遗迹（Surface Site）、藤壶（Barnacle）、尖塔（Spire）与 Titan 墓地；不含与八角舰船的战斗，后者见 [[anti-xeno]]。
+
 > **时间口径（3312 年）**：第二次 Thargoid 战争已于 3310-12-18 随 Cocijo 在 Sol 被毁而结束；8 艘 Titan 全部被摧毁，45 处 Spire 全部停摆，原 Maelstrom 的腐蚀云已散去，只剩 Titan 残骸。3311-01-16，AXI 与 XSF 的联合行动清除了 HIP 22460 的最后一批 Thargoid，系统内的 Anti-Guardian Field 也随之消失。守护者遗迹则不受战争影响，防卫无人机（Sentinel）仍在巡逻。
 
 ## 站点速查
