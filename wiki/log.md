@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] colonization-stale-pass | 殖民信息过时项清理
+
+**操作类型**: 事实核查（用户："看看殖民信息还有什么过时的"）。对照 `raw/audit20260723/colonization-audit.md`、官方 System Colonisation Guide / Dodec Update、NEWP 2026-11 指南逐项复核。
+
+**已修（5 处）**:
+- `wiki/colonization.md`：T3 设施列表的「Dodec空间站（ARX付费）」→「自2026-05-07可用游戏内材料建造；50,000 ARX 仅提供一次性即时完成」（与同页技术经纪人段、`facilities.md:47` 一致）。ARX 独占是 2025-11 发布时的旧状态。
+- `wiki/colonization.md`：概述补「初为 Beta；2025-11-11 Dodec 更新结束 Beta 正式上线」；宣称费改「约2500万信用点（随主港口类型浮动）」（官方指南与 NEWP 都写明按港口类型变化）。
+- `wiki/source-ed-colonization-guide.md`：主港口建材「117%-125%」→「约115%-135%（原手册记 117%-125%，已过时）」；初始派系「6%」→「7%（原手册记 6%，已按官方更正）」。
+
+**已核对无需改**: 10 ly（上一条已删）、4 周时限、15 ly、24h 独占期与单人注意、7% 派系、CP 递增、星系统计、Dodec 技术经纪人、发展值软上限（已改为未确认）、建材溢价约 20%、Battle Weapon 服务经济、名称即时更新、拆除规则等，均与 2026-07 审计后的现行口径一致。
+
+**仍标注为未验证（未改）**: 架构师折扣「约3%」已标注社区估算、与 PowerPlay 叠加已标注未验证；自定义涂装「需停靠目标空间站并以架构师操作」（`colonization.md`、`facilities.md`）审计判 UNVERIFIABLE，仍按社区口径陈述，待有官方依据再改。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] alias-bajiao-jidi | 补上「八角基地」检索入口
 
 **操作类型**: 检索缺口修复（机器人群里被问“八角基地”时答“信息似乎缺失”）。
