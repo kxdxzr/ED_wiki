@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] rhino-credit-availability | Rhino 已开放信用币购买
+
+**操作类型**: 事实更正（用户："犀牛已经开放CR购买了"）。
+
+**修改**: `wiki/version-history.md`
+- “2024–2026 新船与载具”表 Rhino 行：`2026-09-02（ARX）` → `2026-09-02（ARX）/ 信用币已开放（截至 2026-12-04）`，备注改为“60,387 Cr”，删除“截至 2026-11-28 仍 ARX 独占”
+- 表下说明：改为“Rhino 已开放信用币购买（2026-12-04 玩家实测，官方开售日期待核）”，Anaconda Mk II 仍保留“截至 2026-11-28 仍只有 ARX”
+
+**佐证**: 用户游戏内实测。线上检索（Frontier 官方新闻/商店页、Fandom、Field Manual、第三方媒体）截至本次仍未索引到 Rhino 的“enters full production”公告或信用币开售日期，故只记“已开放（截至 2026-12-04）”，具体日期待官方公告再补。`mining.md`/`ship-operations.md`/术语表原已写 60,387 Cr，与本次更正一致，未改。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] translate-batch-19 | wake 与 raw 裸用
 
 **操作类型**: 中文化批次 19（用户："继续中文化"）。
