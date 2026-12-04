@@ -655,7 +655,7 @@ type: entity
 1. 在 Outfitting 购买 **Planetary Vehicle Hangar (PVH)**（可选内部模块，Class 2/4/6）
 2. PVH 购买时**附带一辆 SRV**。被摧毁后需通过 Restock 购买替换
 3. 拥有 *Odyssey* 的玩家可在军事经济空间站购买 **Scorpion**（战斗型 SRV）
-4. **Rhino**（大型地表采矿 SRV，Vodel，60,387 Cr）需 **Large Planetary Vehicle Hangar**（大型版机库；普通 PVH 装不下）；**Mk II Large Planetary Vehicle Hangar** 是更轻的同容量变体（C2/4/6 为 9/15/25.5 t，普通版 12/20/34 t），EDS Y 数据显示仅 Anaconda Mk II、Caspian Explorer、PC2、T11 可装。兼容舰共 13 艘：Alliance Crusader、Anaconda、Beluga、Caspian Explorer、Corvette、Federal Gunship、Cutter、Keelback（仅 C2–4）、Krait Mk II、PC2、T9、T10、T11（其余多为 C2–6），详见 [[modules-optional]] 与 [[mining]]
+4. **Rhino**（大型地表采矿 SRV，Vodel，60,387 Cr）需 **Large Planetary Vehicle Hangar**（大型版机库；普通 PVH 装不下）；**Mk II Large Planetary Vehicle Hangar** 是更轻的同容量变体（C2/4/6 为 9/15/25.5 t，普通版 12/20/34 t），EDS Y 数据显示仅 Anaconda Mk II、Caspian Explorer、PC2、T11 可装。兼容舰共 13 艘：Alliance Crusader、Anaconda、Beluga、Caspian Explorer、Corvette、Federal Gunship、Cutter、Keelback（仅 C2–4）、Krait Mk II、PC2、T9、T10、T11（其余多为 C2–6）。**Large PVH 只能装在具备舰载机库（SLF bay / Vessel Hangar）搭载能力的船上**（上述 13 艘兼容舰全部 SLF-capable），但**不需要实际装备 SLF 或 NPC 船员**；能装 SLF 机库不等于能装 Rhino 机库。详见 [[modules-optional]] 与 [[mining]]
 
 ### Scarab / Scorpion / Rhino
 
