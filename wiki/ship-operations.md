@@ -553,7 +553,7 @@ type: entity
 | **XG8 Javelin**（Guardian） | 316 (541) | 66/133/28 | 30 | 10 | 无 | 1× 碎片发射器 | 73 |
 | **XG9 Lance**（Guardian） | 316 (541) | 66/133/28 | 30 | 10 | 无 | 1× 高斯投射器 | 52 |
 
-> 常规三型定位由此可量化：**F63 Condor 最快**（327/554 m/s）、**Gu-97 最灵活**（78/144/36 °/s，但护盾装甲仅 15/15）、**Taipan 最硬**（30 MJ / 45 装甲，AX1 F 是唯一带 AX 多管机炮的 SLF）。Guardian 三型机动接近 Gu-97、护盾 30 MJ，但装甲只有 10。**表中 DPS 是标称总 DPS，不等于对所有目标的实际伤害**：AX1 F 的 55 DPS 含大量 AX 伤害，对人类目标显著打折。数据来自 Fandom ED Wiki《Ship-Launched Fighters》规格表（2026-12-04 核对）。
+> 常规三型定位由此可量化：**F63 Condor 最快**（327/554 m/s）、**Gu-97 最灵活**（78/144/36 °/s，但护盾装甲仅 15/15）、**Taipan 最硬**（30 MJ / 45 装甲，AX1 F 是唯一带 AX 多管机炮的 SLF）。Guardian 三型机动接近 Gu-97、护盾 30 MJ，但装甲只有 10。**表中 DPS 是标称总 DPS，不等于对所有目标的实际伤害**：AX1 F 的 55 DPS 含大量 AX 伤害，对人类目标显著打折；Guardian 三型的高 DPS 则围绕反 Thargoid 优化，但其武器**不是 AX 伤害**、对人类并非都打折（详见下方实战建议）。数据来自 Fandom ED Wiki《Ship-Launched Fighters》规格表（2026-12-04 核对）。
 
 > F63 Condor 制造商为 **Core Dynamics**，Taipan 为 **Faulcon DeLacy**，Gu-97 为 **Gutamaya**，Guardian 三型为 **Ram Tah**。
 
@@ -580,6 +580,7 @@ type: entity
 
 - 最便宜的 SLF 平台是 **Keelback**；中型首选 **Krait Mk II**（2 个NPC船员座位 + C6 机库）；大型/反异形常用 **Anaconda、Type-10、Federal Corvette、Imperial Cutter**。
 - **通用首选 Taipan**：三型里护盾/装甲最高（30 MJ / 45），容错最好，玩家通常推荐它作默认 SLF。**AX1 F 不能当通用型用**——虽然标称 DPS 55 为全 SLF 最高，但 2× AX 多管机炮约一半伤害是 AX 伤害，对人类飞船效果很差（AX 武器本为反异形设计，Fandom 明确写其对常规人类舰船伤害低于标准多管机炮）。打人类目标应选 **Aegis F**（固定脉冲激光 44）或 **Gelid F**（固定光束 45）。此口径来自用户实战经验（2026-12-04）。
+- **Guardian 三型不是 AX 武器，对人类不都差**：它们装的是 Guardian 科技武器（Trident 等离子自动炮为**绝对伤害**；Javelin 碎片发射器、Lance 高斯投射器为热能伤害），与 AX 多管机炮不同，**没有对人类伤害减半的惩罚**（Fandom《Guardian Gauss Cannon》原话：“Unlike AX weaponry it is still highly effective against human ships”）。但高 DPS 是围绕反 Thargoid 优化的，对人类价值因型号而异：**XG7 Trident 最适合打强人类船**——绝对伤害无视抗性，对平均抗性 >35% 的目标反而优于人类 SLF；**XG8 Javelin** 标称 73 DPS 全 SLF 最高，但弹丸慢、难命中，只对大型/慢速目标好；**XG9 Lance** 高斯过度穿甲，对人类低护甲硬度目标效率最低（三型里对人类最差）。三型护盾 30 MJ 但装甲仅 10，破盾后很脆。来源：Fandom 各型号页（2026-12-04 核对）。
 - NPC船员从 **Harmless** 雇起自己练，长期最省；不要同时养 3 个。
 - SLF 不要正面硬拼：利用速度和机动绕到目标盲区，母船负责拉仇恨。
 - 共乘最实用的组合是 **Helm + Gunner + Fighter Con**；Gunner 的 360° 炮塔视角能覆盖 Helm 看不到的角度。
