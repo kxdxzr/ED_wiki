@@ -987,3 +987,9 @@ type: reference
 | 研究型无人机 | Research Limpet | 从 Thargoid Interceptor、Scout 与显著恒星现象采集组织样本的一次性无人机。 | Disposable drone that harvests tissue samples from Thargoid Interceptors, Scouts and stellar phenomena. |
 | 守护者充能柱 | Guardian Energy Pylon | 守护者航标的立柱结构；需在 3 分钟内激活三根以暴露数据核心。 | Pylons at Guardian Beacons — three must be energised within 3 minutes to expose the data core. |
 | 未受控 | Uncontrolled System | PP 2.0 控制等级最低级，未被任何势力控制的星系；是争取（Acquisition）的目标。 | Lowest PP 2.0 control level — a system not controlled by any Power; target of Acquisition. |
+
+## 35. 2026-12-04 补充
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 焚烧炉 | Incinerator | Firestorm Rescue 中袭击者装在空间站内圈的装置；用 Recon Limpet 骇入可临时降温（官方开发日志用词，中译为直译）。 | Incinerators installed around the inner dock by attackers; hacking them temporarily reduces heat (Frontier May 2026 Dev Log). |

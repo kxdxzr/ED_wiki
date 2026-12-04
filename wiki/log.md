@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-04] incinerator-term | 译名由「焚化炉」改为「焚烧炉」
+
+**操作类型**: 术语口径调整（用户："译作焚烧炉吧先"）。
+
+**来源核对**: Frontier 官方 2026-05 开发日志明确写出袭击者在 inner dock 周围安装 incinerators，骇入可临时降温——英文原词 incinerator 无误；中文为直译，无官方中文译名。
+
+**修改**: `wiki/operations.md` 5 处「焚化炉」→「焚烧炉」（含首处 `incinerator（焚烧炉）` 注记）；`raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 新增词条 `焚烧炉 | Incinerator`（第 35 节，注明来源与直译性质）。
+
+**保留**: `wiki/log.md` 历史记录中的「焚化炉」旧表述不改写。
+
+**备注**: 校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] limpet-term | Limpet 译名改为「吸附式无人机」
 
 **操作类型**: 术语口径修正（用户指出："limpet 好像被翻译成吸附式无人机"；经确认范围为「术语表 + 裸 limpet」，不动已有的控制器名）。
