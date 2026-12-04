@@ -1046,7 +1046,7 @@ date: 2026-11-11
 | 资源提取点 | Resource Extraction Site | 行星环内的持久信号点，刷新矿工、海盗与安保飞船；按强度分 Low / High / Hazardous RES（HazRES），强度越高船越大、赏金越高；赏金狩猎主场，也能提升矿物产出 | Persistent signal source inside planetary rings spawning miners, pirates and system security; tiers Low / High / Hazardous RES (HazRES), larger ships and higher bounties at higher tiers; bounty-hunting hotspot that also boosts mineral yield |
 | 热区    | Hotspot                  | 行星环中特定矿物集中的区域——DSS扫描后可见。重叠热区可大幅提高目标矿物产量                         | Area of concentrated specific minerals in a planetary ring — revealed by DSS scanning. Overlapping hotspots dramatically boost target mineral yield            |
 | 深部核心  | Deep Core                | 仅有裂隙小行星内部含有的高价值矿物沉积——需震波装药开采                                    | High-value mineral deposits found only inside fissure asteroids — extracted with Seismic Charges                                                               |
-| 无人机   | Limpet (Drone)           | 一次性程序化遥控无人机——采矿需收集型+探矿型。存储于货架中，按吨计                              | Disposable programmable remote drones — Collector + Prospector needed for mining. Stored in cargo racks by ton                                                 |
+| 吸附式无人机 | Limpet (Drone)           | 一次性程序化遥控无人机——采矿需收集型+探矿型。存储于货架中，按吨计                              | Disposable programmable remote drones — Collector + Prospector needed for mining. Stored in cargo racks by ton                                                 |
 | 重叠热区  | Overlapping Hotspot      | 同种矿物两个以上热区的重叠区域，可大幅提升该矿物产量                                      | Region where two or more hotspots of the same mineral overlap, dramatically boosting yield for that mineral                                                    |
 
 ### 19. 探索与扫描 (Exploration & Scanning)
