@@ -5,6 +5,24 @@ type: log
 
 # 操作日志
 
+## [2026-12-05] silent-running | 纠正静默飞行描述中的 DSS/FSS 说法并补检索入口
+
+**操作类型**：事实纠错 + 检索修复（群内修订建议：机器人答静默飞行时称「仍可能被 DSS/FSS、尾流扫描仪等发现」，并提示 bot 似乎不知道「静默」是什么，怀疑索引或缩写表缺入口）。
+
+**核实**（Fandom `Silent Running`，Lead Designer Sandro Sammarco 说明）：
+- 静默飞行关闭散热口 → 热信号骤降，传感器上呈「幽灵/模糊接触」，别船知道有东西但难以锁定；**不是隐身**，近距离约 200–300 m（好传感器 500 m 以上）仍会解析为明确接触，开火等产热行为会立即暴露。护盾立即关闭且关闭期间不回充，内部热量累积。
+- **DSS / FSS 是玩家自己的探索扫描器**（Detailed Surface Scanner / Full Spectrum System Scanner），不用于发现其他飞船，与静默飞行无关；尾流扫描仪（Frame Shift Wake Scanner）扫的是跳跃尾流，也不是热信号探测。原答复把这三者列为「仍可能发现你」的手段，属错误。
+
+**修改**：
+- `wiki/ship-operations.md`：静默飞行条目下新增「不是隐身」说明，明确 DSS/FSS 与尾流扫描仪的无关性。
+- `raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` §19 的「静默飞行 / 热信号」词条中英文释义扩写为完整口径；并给 SRV 的 Wave Scanner（译名「尾迹扫描仪」）加注与飞船尾流扫描仪的区别。
+- `wiki/abbreviations.md` **速查节**新增「静默 / 静默飞行」「热信号」两条（此前只在 §19 全表，速查节没有）。
+- `wiki/index.md` 的 `ship-operations` 摘要补「静默飞行 Silent Running / 不是隐身 / DSS-FSS 无关 / <20% 热信号」关键词。
+
+**未改动**：`<20% 热信号` 的 AX 冷环口径、护盾关闭与 80 秒打印等既有内容不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-05] slf-purchase | 补上 SLF 与机库分开购买（同 SRV 情况）
 
 **操作类型**：预防性纠错（承接 SRV 购买流程修正，排查 SLF 描述是否有同类问题）。
