@@ -35,7 +35,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | NK / 凯恩 | Nakato Kaine | 纳卡托·凯恩 | 联盟 | Tionisla | 采矿/搜救 |
 | D / 海盗王 | Archon Delaine | 阿克恩·德莱恩 | 独立 | Harma | 走私/黑市 |
 | LYR / 李永瑞 | Li Yong-Rui | 李永瑞 | 独立 | Lembava | 探索/折扣 |
-| PA / 安塔尔 | Pranav Antal | 普拉纳夫·安塔尔 | 独立 | Polevnic | 外生物学/科技贸易 |
+| PA / 安塔尔 | Pranav Antal | 普拉纳夫·安塔尔 | 独立 | Polevnic | 外星生物学/科技贸易 |
 | YG / 格罗姆 | Yuri Grom | 尤里·格罗姆 | 独立 | Clayakarma | 混合 |
 
 > 英文简称采用 Fandom Powerplay 活动表的写法：`A` = Aisling Duval、`D` = Archon Delaine，以避免与 ALD、DP、ZT 等双字母简称混淆。中文昵称中，**“公主”指 Aisling Duval，“女皇”指 Arissa Lavigny-Duval，“阿彻”指 Jerome Archer（JA）**；Archon Delaine（D）通常称“德莱恩”或“海盗王”。
@@ -214,7 +214,7 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 |-----------|---------|
 | 赏金狩猎赚钱 | **Arissa Lavigny-Duval** (+100%) 或 **Jerome Archer** (+100%)；女皇领地还有公共 +20%/+40% 兑赏金加成 |
 | 探索+零运营成本 | **Li Yong-Rui** (+100% 探索数据, 免费维修/加油/弹药) |
-| 外星生物学 | **Pranav Antal** (+30% 外生物学, Colonia 强势) |
+| 外星生物学 | **Pranav Antal** (+30% 外星生物学, Colonia 强势) |
 | 采矿赚钱 | **Zemina Torval** (+45% 采矿) 或 **Nakato Kaine** (+50% 采矿) |
 | 稀有商品长途贸易 | **Edmond Mahon** (+50% 稀有商品) |
 | 走私/海盗/犯罪 | **Archon Delaine** (免罚免赏金, 武器毒品合法化) |
