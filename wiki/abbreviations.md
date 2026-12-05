@@ -163,7 +163,7 @@ date: 2026-11-11
 | GGG | Green Gas Giant | 绿色气态巨行星——稀有着色变体，不是独立天体类别，常用于打卡/拍照 | [[exploration]] |
 | FD | First Discovered | 首发现（FSS 首扫标签） | [[exploration]] |
 | FM | First Mapped | 首绘（DSS 首测标签，+50% 收益） | [[exploration]] |
-| FF | First Footfall | 首足（首次踏足无人天体） | [[exploration]]、[[exobiology]] |
+| FF | First Footfall | 首踩（首次踏足无人天体） | [[exploration]]、[[exobiology]] |
 | R2R | Road to Riches | 致富之路，按高价值天体规划的探索路线 | [[exploration]]、[[galaxy-map]] |
 | DSSA | Deep Space Support Array | 深空支援阵列，社区航母补给网络 | [[exploration]]、[[fleet-carriers]] |
 | KGBFOAM | — | 可舀燃料的恒星光谱型口诀（O/B/A/F/G/K/M） | [[exploration]]、[[ship-operations]] |
@@ -192,7 +192,7 @@ date: 2026-11-11
 | NK | Nakato Kaine | 纳卡托·凯恩 | 凯恩 | 联盟 | 采矿 +50%、搜救 +120% |
 | D | Archon Delaine | 阿克恩·德莱恩 | 海盗王 / 德莱恩 | 独立 | 黑市 +30%、控制区犯罪免罚 |
 | LYR | Li Yong-Rui | 李永瑞 | 李永瑞 | 独立 | 探索数据 +100%、运营免费、15% 折扣 |
-| PA | Pranav Antal | 普拉纳夫·安塔尔 | 安塔尔 | 独立 | 外生物学 +30%、科技贸易 +50% |
+| PA | Pranav Antal | 普拉纳夫·安塔尔 | 安塔尔 | 独立 | 外星生物学 +30%、科技贸易 +50% |
 | YG | Yuri Grom | 尤里·格罗姆 | 格罗姆 | 独立 | 赏金 +60%、探索 +15%、贸易 +15% |
 
 > `A`（Aisling Duval）与 `D`（Archon Delaine）是 Fandom Powerplay 活动表采用的单字母简称，避免与 ALD、DP、ZT 等混淆；社区也常直接用 Aisling、Delaine 或姓氏称呼。注意：**“阿彻”是 Jerome Archer（JA），不是 Archon Delaine（D）**；后者常称“德莱恩”或“海盗王”。
@@ -244,7 +244,7 @@ date: 2026-11-11
 | Arc Cutter | 电弧切割器 | 切割面板、取样。 |
 | Plasma Cutter | 等离子切割器 | 切割舱门与破坏。 |
 | Pioneer Supplies | 先驱补给 | 站内售卖套装与手持装备的商店。 |
-| Vista Genomics | 维斯塔基因组 | 出售外星生物数据的柜台。 |
+| Vista Genomics | Vista 基因学 | 出售外星生物数据的柜台。 |
 | Apex Interstellar | 顶点星际 | 站间出租车服务。 |
 | Frontline Solutions | 前线方案 | 地面冲突区投送服务。 |
 | Concourse | 大厅 | 站内社交与商店区。 |
@@ -258,7 +258,7 @@ date: 2026-11-11
 | 抗腐蚀货架 | Anti-Corrosion Cargo Rack | 又称耐腐蚀货舱、Corrosion Resistant Cargo Rack。 | [[modules-optional]] |
 | PP | Power Plant / PowerPlay | 两种含义：Power Plant 指发电机，为飞船提供电力；武器的 **Power Draw（MW）** 是 PP 的功率负载。PowerPlay 指权力游戏，具体含义取决于语境。 | [[engineering]]、[[powerplay]]、[[modules-weapons]] |
 | PD | Power Distributor | 配电器，调节 SYS（护盾）、ENG（推进器）、WEP（武器）三个子系统间的电力分配并管理电容；武器的 **Distributor Draw** 消耗 WEP 电容（EDSY 按每发计，光束按每秒计），与 Power Draw（PP 的 MW 负载）是不同属性，不能混称或视为相同数值。 | [[engineering]]、[[ship-operations]]、[[modules-weapons]] |
-| DSS | Detailed Surface Scanner | 详细表面扫描仪，向行星/环带发射探针进行测绘，揭示生物信号、资源热点与地表兴趣点；探索/外生物学常用。 | [[ship-operations]]、[[mining]]、[[exobiology]] |
+| DSS | Detailed Surface Scanner | 详细表面扫描仪，向行星/环带发射探针进行测绘，揭示生物信号、资源热点与地表兴趣点；探索/外星生物学常用。 | [[ship-operations]]、[[mining]]、[[exobiology]] |
 | FSS | Full Spectrum System Scanner | 任何飞船内置，用于识别所有天文物体和信号源；在 d-scan 之后按默认键进入界面。 | [[ship-operations]] |
 | MRP | Module Reinforcement Package | 模组强化包，把一部分模块伤害重定向到自身完整度池（**不是护盾**）；**不防过热造成的模块伤害**；多个 MRP 可叠加但收益递减，每个吸收一部分模块伤害，剩余伤害才传递给模块或下一个 MRP。 | [[modules-optional]]、[[engineering]] |
 | HRP | Hull Reinforcement Package | 船壳强化包，增加船壳血量和抗性。 | [[engineering]] |
@@ -1206,7 +1206,7 @@ date: 2026-11-11
 | 燃油鼠            | Fuel Rats                        | 玩家自组织燃料救援服务——成立以来完成超157,000次救援(96%成功率)。fuelrats.com                                                          | Player-organised fuel rescue service — over 157,000 rescues since founding (96% success rate; figures are live counters on fuelrats.com)                                                   |
 | 船体海豹           | Hull Seals                       | 玩家自组织船体维修救援服务——使用Repair Limpet在深空修复受损飞船                                                                      | Player-organised hull repair rescue service — uses Repair Limpets to fix damaged ships in deep space                                                                                       |
 | 精英危险过滤器        | Elite Dangerous Filter           | 本库维护者 CMDR kxdxzr 开发的社区工具：星系/站点自由组合筛选、满配站点与工程师沿途采购、殖民候选/海盗猎场/稀有商品；Windows EXE                                | Community tool by CMDR kxdxzr: combination filters for systems/stations, fully-outfitted station and engineer routing, colonisation candidates, pirate hunt, rare commodities; Windows EXE |
-| SrvSurvey      | SrvSurvey                        | 读取 Journal 在画面叠加实时信息窗口的独立工具（GPL-3.0）：外生物学、导航、工程与殖民采购辅助                                                       | Independent Journal-reading overlay tool (GPL-3.0) for exobiology, navigation, engineering and colonisation logistics                                                                      |
+| SrvSurvey      | SrvSurvey                        | 读取 Journal 在画面叠加实时信息窗口的独立工具（GPL-3.0）：外星生物学、导航、工程与殖民采购辅助                                                       | Independent Journal-reading overlay tool (GPL-3.0) for exobiology, navigation, engineering and colonisation logistics                                                                      |
 | 大卫·布拉本         | David Braben                     | Frontier Developments 创始人、前 ED 游戏总监（2022-08 卸任），1984 原版 Elite 共同作者；现任总监 Piers Jackson、制作人 Gauthier Verquerre | Frontier co-founder and former ED director (stepped down 2022-08), co-creator of the 1984 original Elite; current director Piers Jackson, producer Gauthier Verquerre                      |
 | EDDN           | Elite Dangerous Data Network     | 玩家数据上报网络，EDMC 等工具把市场/星系数据传到 Inara、EDSM 等                                                                     | Player data network relaying market/system data from EDMC to Inara, EDSM, etc.                                                                                                             |
 | EDDI           | Elite Dangerous Data Interface   | 语音伴随工具，事件播报与 VoiceAttack 集成                                                                                  | Voice companion tool with event announcements and VoiceAttack integration                                                                                                                  |

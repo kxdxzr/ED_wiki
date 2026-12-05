@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-05] exo-terms-cleanup | 统一 Exobiology 译名并清理两处旧译
+
+**操作类型**：术语一致性。用户问「exobiology 翻译成什么」——术语表与 `exobiology.md` 标题为**外星生物学 (Exobiology)**，上一轮 Pilots Federation 批次并未改动该词本身，只改了该页第 10 行的组织名。但排查发现旧译散落：
+
+- `abbreviations.md` 速查节 `First Footfall` 仍写「首足」（日志 2026-12-01 已统一为**首踩**）
+- `abbreviations.md` 速查节 `Vista Genomics` 仍写「维斯塔基因组」（日志 2026-12-01 已统一为 **Vista 基因学**，lexicon 亦用此译名）
+- 6 个页面 + 术语表共 12 处用「外生物学」简称，与术语表正式译名「外星生物学」不一致
+
+**修改**：`Vista 基因学`、`首踩` 两处旧译归位；`外生物学 → 外星生物学` 共 12 处（`abbreviations`、`data-freshness`、`engineering`、`modules-optional`、`powerplay`、`tools-and-resources`、`raw/glossary-zh-en.md`）。`wiki/log.md` 历史条目不改写，保留当时的「外生物学」写法。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-04] pilots-federation | 统一 Pilots Federation 中译为「飞行员联合会」
 
 **操作类型**：通用英文中文化 + 译名统一。此前全库三套口径并存：术语表 §33 用「飞行员联合会/Pilot Federation」，`ranks.md` 用「飞行员联邦」，其余十余页直接留英文 `Pilots Federation`。本次按术语表既有译名统一为**飞行员联合会（Pilots Federation）**，并避免使用「飞行员联邦」以防与超级大国「联邦（Federation）」混淆。

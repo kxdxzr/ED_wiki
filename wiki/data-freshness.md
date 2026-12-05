@@ -43,7 +43,7 @@ type: meta
 ### 已被独立佐证（可放心使用）
 
 - **材料**：146 种 = Raw 28 / Manufactured 71 / Encoded 47、等级映射与存储上限（Inara、E:D Black Box）；材料交易 1:3 / 6:1 / 跨类 ×6 全矩阵（E:D Black Box、Elite Wiki、Frontier 论坛）；Odyssey 33 种 Assets 与全部酒保值（Inara 逐项一致）。
-- **外生物学**：高价值种与首录 ×5、各属 CCR、Brain Tree 物种表、Electricae/Anemone 环境（Canonn、DSN、SrvSurvey、EDEXO 玩家日志价）。
+- **外星生物学**：高价值种与首录 ×5、各属 CCR、Brain Tree 物种表、Electricae/Anemone 环境（Canonn、DSN、SrvSurvey、EDEXO 玩家日志价）。
 - **飞船与模块**：制造商/SCO 优化/尺寸（Frontier 商店页）、75% 工程抗性上限（官方 4.3.0.1）、武器衰减起点（EDSY/Coriolis）、Limpet 工程资格（Inara 蓝图）、Plasma Slug 0.022 t/发（ED PvE Combat Wiki）、Rhino 规格与 9→12 钻机热修（官方 4.4.1.1）、Haz RES 20 km 翻倍、精炼厂 10 仓、Type-11 规格。
 - **玩法与剧情**：军衔解锁舰船/许可与邀请任务地点（Inara）、Law & Disorder 2026-12 全部机制（Frontier 10/11 月开发日志）、Powerplay 2.0 解锁矩阵与 Rank 100 福利（Inara + 官方 Q&A）、CG 档位与站点交任务规则（Inara/官方 CG 页）、Titan/Guardian 遗址数量与发现史（Canonn）、Interceptor 心数（AXI Wiki）、超级大国首都与领导人。
 - **版本日期**：官方更新说明可核的条目（1.0、Horizons、Beyond、Odyssey、Ascendancy 2024-10-31、Trailblazers 2025-02-26、4.3.0.1、4.4.0.0、4.4.0.2 等）。
@@ -59,7 +59,7 @@ type: meta
 
 ### 本次修正
 
-11 处外生物学过时价、Oya/Thor 摧毁日期、4.3.0.1 与 4.4.0.2 日期、CG 时长、联邦-帝国和约年份分歧、发电机 0% + 故障 20% 案例、Prospector 倍率等；逐项见 [[log]] 的 `fandom-source-audit` 条目。其余 Fandom-only 数据已就地加注口径来源，不作为官方事实。
+11 处外星生物学过时价、Oya/Thor 摧毁日期、4.3.0.1 与 4.4.0.2 日期、CG 时长、联邦-帝国和约年份分歧、发电机 0% + 故障 20% 案例、Prospector 倍率等；逐项见 [[log]] 的 `fandom-source-audit` 条目。其余 Fandom-only 数据已就地加注口径来源，不作为官方事实。
 
 ## 筛查方法
 

@@ -348,7 +348,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 - **预改 V1（推荐）**：Engineered Detailed Surface Scanner V1，人类 Technology Broker 解锁，固定两次 G5，探针半径 **40（相对 stock +100%）**。解锁材料 24 Niobium、28 Mechanical Components、22 Germanium、26 Mechanical Scrap；解锁直接获得 1 个模块，可重复解锁。预改的两条改造不能再改，追加其它工程会顶掉第二条。
 - **Merc Long Range（不推荐）**：4.4 MercGear，Merc Coins 购买，`iss_lrd` 仅适用于 Merc 模块；买入是基础级，要逐级升到 G5，升满探针半径同为 **40**，但更贵——**直接买 V1，不要买 Merc 版**。
 
-**结论**：DSS 装 1 个即可，优先 **V1（最终 40）**；没有 V1 时自改 G5（+50% → 30）；Merc 版没有额外收益。DSS 也是外生物学找生物信号蓝区的前提，见 [[exobiology]]。
+**结论**：DSS 装 1 个即可，优先 **V1（最终 40）**；没有 V1 时自改 G5（+50% → 30）；Merc 版没有额外收益。DSS 也是外星生物学找生物信号蓝区的前提，见 [[exobiology]]。
 
 ## Cargo Rack（icr）— 17 个变体
 
@@ -452,7 +452,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Hatch Breaker（货舱破解） | 附着目标货舱门，强制抛出货物 | 海盗、打捞 |
 | Decontamination（去污） | 清除目标船体的 caustic 腐蚀 | 反异形（AX） |
 | Recon（侦察） | 黑入巨型船与设施的数据点 | 数据、任务 |
-| Research（研究） | 从 Thargoid 或太空生物身上提取样本 | 反异形、外生物学 |
+| Research（研究） | 从 Thargoid 或太空生物身上提取样本 | 反异形、外星生物学 |
 | Multi（多用途） | 一个模块集成多种功能，组合见 Multi Limpet Controller 一节 | 节省槽位 |
 
 ## Collector Limpet Controller（iclc）— 20 个变体
