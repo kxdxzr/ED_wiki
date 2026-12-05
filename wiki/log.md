@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-05] silent-running-no-dss | 撤下静默飞行条目里的 DSS/FSS 说明
+
+**操作类型**：按用户指示回退上一条改动中的 DSS/FSS 对照说明——不希望在静默飞行语境里保留 DSS/FSS 字样，避免机器人继续把它们与「被发现」关联。
+
+**修改**：从 `wiki/ship-operations.md` 的「不是隐身」条目、`wiki/abbreviations.md` 速查节与 §19 全表、`raw/glossary-zh-en.md` §19、`wiki/index.md` 摘要中移除「DSS/FSS 是玩家自己的探索扫描器，与是否被发现无关」及相关尾流扫描仪对照句。**保留**「不是隐身、近距约 200–300 m 仍被解析、开火产热会暴露」以及检索入口（速查节 + index 关键词）。SRV Wave Scanner 与飞船尾流扫描仪的术语区别注记保留（与静默飞行无关，属独立译名歧义）。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-05] silent-running | 纠正静默飞行描述中的 DSS/FSS 说法并补检索入口
 
 **操作类型**：事实纠错 + 检索修复（群内修订建议：机器人答静默飞行时称「仍可能被 DSS/FSS、尾流扫描仪等发现」，并提示 bot 似乎不知道「静默」是什么，怀疑索引或缩写表缺入口）。
