@@ -1394,3 +1394,14 @@ date: 2026-11-11
 | --- | --- | --- | --- |
 | 浪涌重复炮 | Surge Repeater (SRV) | Scorpion 战斗 SRV 的速射等离子炮，持续射击会提高射速与精度；与等离子重复炮不同。 | Scorpion combat SRV rapid-fire plasma repeater; accuracy and rate of fire increase the longer it is fired. |
 | Aculeus 发射器 | Aculeus Launcher | Scorpion 战斗 SRV 的导弹发射器，支持无制导与锁定两种模式；对单兵护盾充能偏慢。 | Scorpion SRV missile launcher with dumbfire and lock-on modes. |
+
+### 39. 2026-12-05 补充（Operations 物件）
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 夹具 | Clamp | Firestorm Rescue 中锁死防爆门的装置；可用导弹摧毁，或用侦察无人机骇开。 | Device locking blast doors in Firestorm Rescue; destroy with missiles or hack with a Recon Limpet. |
+| 环境干扰器 | Environmental Jammer | Firestorm Rescue 中站体外侧的装置；摧毁可临时降温。 | External station device in Firestorm Rescue; destroying it temporarily reduces heat. |
+| 拾荒者 | Scavenger | Found Adrift 行动中废弃巨舰内的敌对 NPC。 | Hostile NPCs encountered inside the derelict megaship in Found Adrift. |
+| 保险库 | Vault | Found Adrift 行动中需打开的容器，内有机密材料。 | Container to open in Found Adrift holding classified material. |
+| 机密材料 | Classified Material | Found Adrift 行动的物理任务物品，需队员随身携带撤离。 | Physical mission item in Found Adrift that a commander must carry to extraction. |
+| 侦察无人机 | Recon Limpet | 从侦察型无人机控制器释放的消耗型无人机，可骇入数据点。 | Consumable drone launched from a Recon Limpet Controller to hack data points. |

@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-12-05] operations-terms | Operations 行动物件中文化并同步术语表
+
+**操作类型**：通用英文中文化（延续 5 页零头扫描）。`operations.md` 的 Firestorm Rescue / Found Adrift 流程里还留着裸英文物件名，按「首次中英标注、后续只用中文」处理；`incinerator（焚烧炉）` 早已按此口径写好，本次照齐。
+
+**修改**：
+- `wiki/operations.md` 8 处：`clamp→夹具`、`environmental jammer→环境干扰器`、`scavenger→拾荒者`、`vault→保险库`、`classified material→机密材料`、`Recon Limpet→侦察无人机`、`limpets→无人机`（首次均保留英文括注，后续中文）。
+- `raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 同步新增 §39「2026-12-05 补充（Operations 物件）」共 6 条新词（夹具/环境干扰器/拾荒者/保险库/机密材料/侦察无人机），四列格式与前文一致。
+- `wiki/index.md` 的 `operations` 摘要补上述物件关键词，便于机器人检索。
+
+**保留英文**：`Maverick` / `Dominator` 套装名、`Operation Runner`、UI 面板名（Contacts 等）、`Economy` 舱等游戏内专名。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-05] pd-disambiguation | Pulse Disruptor 不再缩写为 PD
 
 **操作类型**：缩写歧义修正。用户指出 `Pulse Disruptor` 不应缩写成 `PD`——本库 `PD` 早已固定为 **Power Distributor（配电器）**。`powerplay.md` 的「势力模块解锁顺序」表沿用了 INARA 攻略的 "Pulse Disruptor (PD)"，与全局口径冲突。
