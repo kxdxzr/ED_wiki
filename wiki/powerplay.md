@@ -353,18 +353,18 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 
 | 势力 | 34 | 39 | 44 | 50 | 57 | 63 | 70 | 76 | 83 | 88 | 91 | 97 |
 |------|----|----|----|----|----|----|----|----|----|----|----|----|
-| **Arissa Lavigny-Duval（ALD）** | IH | APA | ML | PS | EC | PHM | Ret | CC | CM | Cyto | PD | PFC |
-| **Aisling Duval（A）** | PS | IH | APA | ML | Ret | CC | PHM | CM | EC | PD | PFC | Cyto |
-| **Denton Patreus（DP）** | APA | ML | IH | PS | PHM | CM | Ret | EC | CC | PFC | PD | Cyto |
-| **Zemina Torval（ZT）** | ML | APA | IH | PS | CM | PHM | EC | PFC | Ret | Cyto | PD | CC |
-| **Felicia Winters（FW）** | PD | PFC | Ret | CC | PS | PHM | CM | EC | APA | IH | ML | Cyto |
-| **Jerome Archer（JA）** | PFC | PD | CM | EC | PHM | CC | APA | Cyto | PS | IH | Ret | ML |
-| **Edmund Mahon（EM）** | Ret | CC | PHM | EC | PS | CM | PD | APA | ML | IH | PFC | Cyto |
-| **Nakato Kaine（NK）** | CC | Ret | PHM | PD | EC | CM | PS | IH | APA | PFC | Cyto | ML |
-| **Archon Delaine（D）** | Cyto | CM | PFC | PD | APA | PHM | ML | EC | PS | CC | IH | Ret |
-| **Li Yong-Rui（LYR）** | PHM | EC | Ret | CC | PD | PS | CM | IH | ML | Cyto | PFC | APA |
-| **Pranav Antal（PA）** | EC | PHM | CM | PD | ML | Ret | CC | Cyto | PFC | PS | IH | APA |
-| **Yuri Grom（YG）** | CM | PHM | APA | EC | PFC | PD | PS | IH | Ret | CC | ML | Cyto |
+| **Arissa Lavigny-Duval（ALD）** | IH | APA | ML | PS | EC | PHM | Ret | CC | CM | Cyto | Pulse Disruptor | PFC |
+| **Aisling Duval（A）** | PS | IH | APA | ML | Ret | CC | PHM | CM | EC | Pulse Disruptor | PFC | Cyto |
+| **Denton Patreus（DP）** | APA | ML | IH | PS | PHM | CM | Ret | EC | CC | PFC | Pulse Disruptor | Cyto |
+| **Zemina Torval（ZT）** | ML | APA | IH | PS | CM | PHM | EC | PFC | Ret | Cyto | Pulse Disruptor | CC |
+| **Felicia Winters（FW）** | Pulse Disruptor | PFC | Ret | CC | PS | PHM | CM | EC | APA | IH | ML | Cyto |
+| **Jerome Archer（JA）** | PFC | Pulse Disruptor | CM | EC | PHM | CC | APA | Cyto | PS | IH | Ret | ML |
+| **Edmund Mahon（EM）** | Ret | CC | PHM | EC | PS | CM | Pulse Disruptor | APA | ML | IH | PFC | Cyto |
+| **Nakato Kaine（NK）** | CC | Ret | PHM | Pulse Disruptor | EC | CM | PS | IH | APA | PFC | Cyto | ML |
+| **Archon Delaine（D）** | Cyto | CM | PFC | Pulse Disruptor | APA | PHM | ML | EC | PS | CC | IH | Ret |
+| **Li Yong-Rui（LYR）** | PHM | EC | Ret | CC | Pulse Disruptor | PS | CM | IH | ML | Cyto | PFC | APA |
+| **Pranav Antal（PA）** | EC | PHM | CM | Pulse Disruptor | ML | Ret | CC | Cyto | PFC | PS | IH | APA |
+| **Yuri Grom（YG）** | CM | PHM | APA | EC | PFC | Pulse Disruptor | PS | IH | Ret | CC | ML | Cyto |
 
 **模块缩写对照**
 
@@ -372,7 +372,6 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 |------|------|-----------|
 | **PS** | Prismatic Shield Generator（公主盾） | 护盾 |
 | **PFC** | Pacifier Frag-Cannon（总统喷） | C3 固定 Frag |
-| **PD** | Pulse Disruptor | C2 固定 Pulse Laser |
 | **IH** | Imperial Hammer | C2 固定 Railgun |
 | **APA** | Advanced Plasma Accelerator | C3 固定 Plasma |
 | **Ret** | Retributor | C1 固定 Beam Laser |
@@ -382,6 +381,8 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 | **CM** | Containment Missile（Rocket Propelled FSD Disrupter） | C2 固定 Dumbfire |
 | **PHM** | Pack-Hound Missile Rack（李狗蛋） | C2 Seeker Missile |
 | **ML** | Mining Lance | C1 固定 Beam / 采矿 |
+
+> **缩写说明**：Pulse Disruptor 在本库**不缩写为 PD**——**PD 专指 Power Distributor（配电器）**；解锁矩阵中一律写全称 `Pulse Disruptor`。来源 INARA 攻略写作 "Pulse Disruptor (PD)"，此处按本库口径调整以避免歧义。
 
 > 各等级累计功勋：34 = 247,000；39 = 287,000；44 = 327,000；50 = 375,000；57 = 431,000；63 = 479,000；70 = 535,000；76 = 583,000；83 = 639,000；88 = 679,000；91 = 703,000；97 = 751,000。
 >
