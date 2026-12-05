@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-12-05] slf-purchase | 补上 SLF 与机库分开购买（同 SRV 情况）
+
+**操作类型**：预防性纠错（承接 SRV 购买流程修正，排查 SLF 描述是否有同类问题）。
+
+**核实**：Fandom `Vessel Hangar` / `Fighter Hangar` 明确写 *"Ship-Launched Fighters and vessels are selected separately after the hangar is installed; buying the module does not include a craft"*，并直接类比 *"SLFs must be purchased separately, just as vehicles must be purchased separately from Planetary Vehicle Hangars"*。本库 SLF 描述**没有**「买机库附带一架 SLF」的错误说法，但一直没写「须单独购买」，与 SRV 那次属同类信息缺口。
+
+**修改**：
+- `wiki/ship-operations.md` SLF 小节、`wiki/modules-optional.md` Vessel Hangar 机制补充：写明机库不含 SLF/SLV，装好机库后须在 Outfitting 单独选择购买；被击落后 80 秒打印、回站 Restock 1,030 Cr/架的既有口径不变。
+- `raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 的 `Vessel Hangar` 词条中英文释义、速查节同步补该说明。
+- `wiki/index.md` 的 `ship-operations` 摘要补关键词，便于机器人检索。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-05] srv-purchase | 修正 SRV 购买流程与 Rhino 兼容舰数
 
 **操作类型**：事实纠错（群内机器人问「如何购买 SRV」，答成「买 PVH 时附带一辆 SRV」）。根因是 wiki 自身写错：`ship-operations.md` 与两张术语表都写了「PVH 购买时附带一辆 SRV」。

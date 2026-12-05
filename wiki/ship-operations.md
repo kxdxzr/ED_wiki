@@ -514,7 +514,7 @@ type: entity
 
 ### Ship-Launched Fighter（SLF，舰载战斗机）
 
-- **机库**：需要 **舰载机库（Vessel Hangar）**（旧称 Fighter Hangar，C5–C7，仅部分船能装），同时可装 SLF 与 SLV（Nomad）。详细规格见 [[modules-optional]]。
+- **机库**：需要 **舰载机库（Vessel Hangar）**（旧称 Fighter Hangar，C5–C7，仅部分船能装），同时可装 SLF 与 SLV（Nomad）。**机库购买时不包含任何舰载机**：装好机库后须在 Outfitting 里**单独选择并购买 SLF/SLV**（与 SRV 需单独购买同理）；不同型号/配置可分别装入不同机库位。详细规格见 [[modules-optional]]。
 
 | 机库               | 机库位 | 总补充次数     | 备注               |
 | ---------------- | ---:| ---------:| ---------------- |
