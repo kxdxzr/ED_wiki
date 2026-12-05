@@ -5,6 +5,23 @@ type: log
 
 # 操作日志
 
+## [2026-12-05] srv-purchase | 修正 SRV 购买流程与 Rhino 兼容舰数
+
+**操作类型**：事实纠错（群内机器人问「如何购买 SRV」，答成「买 PVH 时附带一辆 SRV」）。根因是 wiki 自身写错：`ship-operations.md` 与两张术语表都写了「PVH 购买时附带一辆 SRV」。
+
+**核实**：
+- Fandom `Planetary Vehicle Hangar` 明确：*"The module does not include any vehicles, which must be purchased separately"*；ED Field Manual 亦写 *"Buying a hangar does not include a vehicle. Each bay must be stocked separately"*。Scarab 5,270 Cr、Scorpion 24,863 Cr 均为单独购买的载具价格，不是 PVH 的赠品。
+- 正确流程：Outfitting 买 PVH → 同一机库的 **Vehicle Bay** 子标签单独买 SRV；Scorpion 需 *Odyssey* + 军事经济地面港/站；被摧毁后在船坞 **Restock** 补购或 Outfitting 空槽重买。
+- EDSY `raw/module/ipvh.json` 的 `reserved` 船表与 `ifh.json`（Vessel Hangar）**完全一致**，印证「Large PVH 只能装在 SLF-capable 船上」；同时显示兼容舰已有 **14 艘**（Frontier 首发名单 13 艘，后加入 Anaconda Mk II）。
+
+**修改**：
+- `wiki/ship-operations.md`：改写 SRV 购买步骤；兼容舰 13→14 艘并补 Anaconda Mk II，加首发名单来源差异说明与 EDSY 佐证。
+- `raw/glossary-zh-en.md` 与 `wiki/abbreviations.md`：PVH 词条中英文释义改为「不含 SRV，需单独购买」；Rhino 词条兼容舰数 13→14（速查节与全表同步）。
+- `wiki/mining.md`：前置说明兼容舰数 13→14（含 Ana2）。
+- `wiki/index.md`：`ship-operations` 摘要补「PVH 不含 SRV」「Vehicle Bay 单独购买」「兼容舰 14 艘」，便于机器人检索。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-05] operations-terms | Operations 行动物件中文化并同步术语表
 
 **操作类型**：通用英文中文化（延续 5 页零头扫描）。`operations.md` 的 Firestorm Rescue / Found Adrift 流程里还留着裸英文物件名，按「首次中英标注、后续只用中文」处理；`incinerator（焚烧炉）` 早已按此口径写好，本次照齐。
