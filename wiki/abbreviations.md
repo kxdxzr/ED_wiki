@@ -257,7 +257,7 @@ date: 2026-11-11
 | 耐腐蚀货舱 | Anti-Corrosion Cargo Rack | 又称抗腐蚀货架、Corrosion Resistant Cargo Rack，用于运输腐蚀性货物；不是扩容货舱。 | [[modules-optional]] |
 | 抗腐蚀货架 | Anti-Corrosion Cargo Rack | 又称耐腐蚀货舱、Corrosion Resistant Cargo Rack。 | [[modules-optional]] |
 | PP | Power Plant / PowerPlay | 两种含义：Power Plant 指发电机，为飞船提供电力；武器的 **Power Draw（MW）** 是 PP 的功率负载。PowerPlay 指权力游戏，具体含义取决于语境。 | [[engineering]]、[[powerplay]]、[[modules-weapons]] |
-| PD | Power Distributor | 配电器，调节 SYS（护盾）、ENG（推进器）、WEP（武器）三个子系统间的电力分配并管理电容；武器的 **Distributor Draw** 消耗 WEP 电容（EDSY 按每发计，光束按每秒计），与 Power Draw（PP 的 MW 负载）是不同属性，不能混称或视为相同数值。 | [[engineering]]、[[ship-operations]]、[[modules-weapons]] |
+| PD | Power Distributor | 配电器，调节 SYS（护盾）、ENG（推进器）、WEP（武器）三个子系统间的电力分配并管理电容；武器的 **Distributor Draw** 消耗 WEP 电容（EDSY 按每发计，光束按每秒计），与 Power Draw（PP 的 MW 负载）是不同属性，不能混称或视为相同数值。**PD 专指配电器；Powerplay 的 Pulse Disruptor 不缩写为 PD，[[powerplay]] 解锁矩阵中写全称。** | [[engineering]]、[[ship-operations]]、[[modules-weapons]] |
 | DSS | Detailed Surface Scanner | 详细表面扫描仪，向行星/环带发射探针进行测绘，揭示生物信号、资源热点与地表兴趣点；探索/外星生物学常用。 | [[ship-operations]]、[[mining]]、[[exobiology]] |
 | FSS | Full Spectrum System Scanner | 任何飞船内置，用于识别所有天文物体和信号源；在 d-scan 之后按默认键进入界面。 | [[ship-operations]] |
 | MRP | Module Reinforcement Package | 模组强化包，把一部分模块伤害重定向到自身完整度池（**不是护盾**）；**不防过热造成的模块伤害**；多个 MRP 可叠加但收益递减，每个吸收一部分模块伤害，剩余伤害才传递给模块或下一个 MRP。 | [[modules-optional]]、[[engineering]] |

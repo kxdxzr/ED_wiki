@@ -337,7 +337,7 @@ type: entity
 
 > 下列武器的解锁等级随势力不同；完整 12 势力 × 12 模块对照表见 [[powerplay#势力模块解锁顺序]]。本页只列性能，不重复各势力等级。
 
-- **Pulse Disruptor**：Pulse Laser 变体，命中时有几率造成模块暂时失灵（malfunction），不直接摧毁模块；Powerplay merit 奖励。
+- **Pulse Disruptor**：Pulse Laser 变体，命中时有几率造成模块暂时失灵（malfunction），不直接摧毁模块；Powerplay merit 奖励。本库不缩写为 PD（PD = 配电器）。
 - **Cytoscrambler**：C1 固定 Burst Laser 变体，射程仅 1,000 m，穿透 1，专职破盾、对装甲几乎无效；Powerplay merit 奖励。
 - **Enforcer Cannon**：C1 固定 Multi-cannon 变体，单发伤害更高、射速更低，需要明显的枪管 spin-up；Powerplay merit 奖励。
 - **Concord Cannon**：C2 Cannon 变体，三连发点射，单发伤害低于普通 Cannon；Powerplay merit 奖励。

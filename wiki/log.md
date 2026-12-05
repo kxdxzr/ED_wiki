@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-12-05] pd-disambiguation | Pulse Disruptor 不再缩写为 PD
+
+**操作类型**：缩写歧义修正。用户指出 `Pulse Disruptor` 不应缩写成 `PD`——本库 `PD` 早已固定为 **Power Distributor（配电器）**。`powerplay.md` 的「势力模块解锁顺序」表沿用了 INARA 攻略的 "Pulse Disruptor (PD)"，与全局口径冲突。
+
+**核实**：INARA《A comprehensive Odyssey guide about Powerplay 2.0》确实用 PD 指 Pulse Disruptor；Fandom 与官方资料未给缩写。按本库口径处理，来源差异就地注明。
+
+**修改**：
+- `wiki/powerplay.md`：12 个势力 × 解锁矩阵中的 `PD` 单元格全部改为全称 `Pulse Disruptor`；「模块缩写对照」删除 `PD` 行，表下加缩写说明（PD 专指配电器，本库不用于 Pulse Disruptor，来源 INARA 用法的差异已注明）。
+- `wiki/abbreviations.md`：`PD` 速查词条补歧义说明，指向 [[powerplay]]。
+- `wiki/modules-weapons.md`：Pulse Disruptor 备注补「本库不缩写为 PD（PD = 配电器）」。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-05] exo-terms-cleanup | 统一 Exobiology 译名并清理两处旧译
 
 **操作类型**：术语一致性。用户问「exobiology 翻译成什么」——术语表与 `exobiology.md` 标题为**外星生物学 (Exobiology)**，上一轮 Pilots Federation 批次并未改动该词本身，只改了该页第 10 行的组织名。但排查发现旧译散落：
