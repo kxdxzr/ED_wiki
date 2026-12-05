@@ -751,7 +751,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 - **Limpet Controller**：class 决定同时控制的吸附式无人机数量，rating 影响控制距离与寿命；吸附式无人机是占用货舱的消耗品，可在空间站补充或合成。工程改造只适用于 **Collector / Prospector / Fuel Transfer / Hatch Breaker** 四种基础控制器；Repair、Decontamination、Recon、Research 与所有 Multi（含 Universal、Mk II Mining）都没有改造选项。多用途控制器每次发射前选功能，所有功能共享同一个在飞上限。各类型功能见上文“无人机控制器功能总览”与“Multi Limpet Controller”一节。
 - **Passenger Cabin**：Economy / Business / First / Luxury 四档；VIP 占整间客舱，普通乘客按座位；Luxury 只能装在 Dolphin、Orca、Beluga Liner；客舱不能装 Military 槽。
 - **Planetary Vehicle Hangar**：只提供车库，不包含 SRV；需在行星表面或 Surface Port 部署。
-- **Vessel Hangar**：仅部分舰船可装，搭载 SLF/SLV；被击落的舰载机可在战斗中自动补充（80 秒/架，受总补充次数限制），回站 Restock 以 1,030 Cr/架补满次数。
+- **Vessel Hangar**：仅部分舰船可装，搭载 SLF/SLV；**购买机库不含舰载机，SLF/SLV 需在 Outfitting 单独购买**；被击落的舰载机可在战斗中自动补充（80 秒/架，受总补充次数限制），回站 Restock 以 1,030 Cr/架补满次数。
 - **Docking Computer / Supercruise Assist**：Standard Docking Computer 只自动 docking，Advanced 还自动起飞；SCA 部分自动化超巡航行。
 - **Detailed Surface Scanner**：发射无限量探针，扫描行星/环带获取详细地图与成分。
 - **Refinery**：把采集的碎片精炼为商品；bin 数量决定可同时处理的矿物种类。
