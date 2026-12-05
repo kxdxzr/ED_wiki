@@ -57,7 +57,7 @@ date: 2026-11-22
 | [[settings]] | 游戏设置——画面预设与高成本选项、HUD 缩放/色盲/字幕、音量分层与输出设备、语言、外部摄影机与自由视角、控制与绑定备份；链接新手页与按键绑定 |
 | [[missions]] | 任务系统——任务板、8 类飞船/SRV 任务、威胁等级、非法/走私、队伍任务、VIP/散客客运、搜索救援、Odyssey 地面任务类别（递送/采购/回收/供电重启/盗窃/抢劫/入侵/刺杀/突袭/破坏/防守/定居点争夺战）与 BGS 关系 |
 | [[ranks]] | 飞行员等级与海军军衔——联邦/帝国海军各 14 级军衔及飞船/许可解锁；飞行员联合会（Pilots Federation）六类飞行员等级（Combat/Trade/Explorer/CQC/Mercenary/Exobiologist）、Elite I–V、Triple Elite 与 Elite 特权 |
-| [[operations]] | 小队行动（Operations）——Odyssey 1–4 人 PvE 多阶段副本；入口与匹配、Operation Runner 部署/重生/补给、8 种行动的缩写（BT/FR/FA/RR/RP/TT/TP/US）、逐阶段流程与装备要求、Mercenary/Powerplay 模式、Merc Coins 奖励与每周软上限 |
+| [[operations]] | 小队行动（Operations）——Odyssey 1–4 人 PvE 多阶段副本；入口与匹配、Operation Runner 部署/重生/补给、8 种行动的缩写（BT/FR/FA/RR/RP/TT/TP/US）、逐阶段流程与装备要求、Mercenary/Powerplay 模式、Merc Coins 奖励与每周软上限；Firestorm Rescue 夹具/焚烧炉/环境干扰器、Found Adrift 保险库/机密材料等行动物件 |
 | [[ship-operations]] | 飞船基本操作——起飞停靠、超巡/超空间跃迁、SCO引擎、油勺、行星登陆、船体结构与完整度维修、热管理、空间站服务与规则、涂装与外观（Livery）、组队/共乘/NPC 船员/舰载机（含 SLF 全型号数值表）与 Nomad 小艇、模块评级、武器瞄准方式、合成系统、SRV 入门（Rhino 的 Large PVH 仅能装在可载 SLF 机库的船上，不需实际装 SLF）、Mass Lock 与 Low/High Wake 逃生、FSS/DSS 探索、Thargoid Hyperdiction、小队 Operations 摘要 |
 | [[galaxy-map]] | 星系图——Info/Navigation/Bookmarks/View/Options 五标签页、Display Options 图标开关、Economical/Fastest 路线规划与 FSD Boost、KGBFOAM 恒星过滤器、中子星 Jet Cone Boost、200 个人书签 + 100 中队书签、任务路线与数据购买 |
 | [[galaxy]] | 银河结构与著名星系——4000 亿恒星系、42 个 Galactic Regions、Bubble 与旧世界、Colonia/Pleiades/煤袋/女巫头星云；Sol、Achenar、Alioth、Shinrarta Dezhra、Lave、Maia、HIP 22460、Sgr A*、Beagle Point、Hutton Orbital 等；银河之巅（HIP 58832 / Rackham's Peak）与 **Booze Cruise 酒水巡游**（PTN 社区活动：公共假日酒价暴涨、梯子航线、运酒利润）、**官方年度节日**（万圣节解谜、年末 Holiday Event、世界观年度节日表）；Great Annihilator、Collection of Wonders、Mitterand Hollow 等自然地标 |
