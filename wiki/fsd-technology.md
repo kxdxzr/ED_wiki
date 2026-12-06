@@ -55,7 +55,7 @@ Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五
 | **中子星 FSD 超充**                    | ×4（+300%）         | 飞入中子星喷流锥。每次消耗~1% FSD耐久。需 AFMU 维修                                   |
 | **白矮星 FSD 超充**                    | ×1.5（+50%）        | 不推荐——射流有效距离短、需贴到引力圈很近，禁区/SOI 大、危险高、FSD 损伤更明显、加成少 |
 | **FSD 注入合成**                       | +25% / +50% / +100% | 基础/标准/高级。单次跳跃消耗。不与中子星超充叠加                                      |
-| **SCO FSD**                            | 比旧FSD多~8%        | 日常不激活过充即为净正面升级                                                          |
+| **SCO FSD**                            | 比旧FSD多~8%        | 日常不激活过充即为净正面升级；**唯一结构性劣势是不能降级安装**（必须匹配槽位满级尺寸，低一级报 Incompatible Slot，不能像普通 FSD 装小一级减重） |
 | **V1 预改造 SCO FSD（Pre-Engineered SCO FSD）**          | 两种 G5 改造叠加      | 人类科技经纪商用材料兑换；内置 G5 Increased Range + Faster Boot，**不自带实验效果**，Mass Manager 需自找工程师加（见下节） |
 
 ### V1 预改造 SCO FSD（Pre-Engineered SCO FSD）
@@ -89,6 +89,7 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，即 *
 - **激活**：超巡中按 SCO 助推键
 - **效果**：速度爆发式提升——系内航行缩短至数十秒
 - **代价**：⚠️ 非优化船极端油耗（1,800–3,700 t/h）、极端发热、船体失控晃动
+- **安装限制（不激活过充时相对普通 FSD 的唯一劣势）**：SCO FSD 必须匹配飞船 FSD 槽位的**满级尺寸**，**不能装低一级来减重**——低级别会报 Incompatible Slot；普通 FSD 则可以降级安装省质量（见 [[ship-operations]]）。来源：Fandom `Frame Shift Drive (SCO)` / Outfitting。
 - **SCO 优化船**：共 **11 艘**（Anaconda Mk II、Caspian Explorer、Cobra Mk V、Corsair、Kestrel Mk II、Lynx Highliner、Mandalay、Panther Clipper Mk II、Python Mk II、Type-8 Transporter、Type-11 Prospector），完整列表见 [[ships#完整飞船属性参考]]；Nomad 无 FSD 不适用
 
 ### SCO 快捷进站法（"螺旋逼近"）

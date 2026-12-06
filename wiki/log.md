@@ -5,6 +5,24 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] sco-downgrade | 补上 SCO FSD 不能降级安装（机器人漏答的唯一劣势）
+
+**操作类型**：事实补全 + 检索修复（群内提问：SCO FSD 的劣势；机器人据 `fsd-technology` 答「没有额外劣势」，用户指出「唯一的劣势是不能降级」）。
+
+**核实**：Fandom `Frame Shift Drive (SCO)` / Outfitting：*\"Unlike standard Frame Shift Drives, only a full size Frame Shift Drive (SCO) is compatible with a ship's given FSD component slot. Using a lower class Frame Shift Drive (SCO) than the highest the ship can equip is not possible, producing an Incompatible Slot error.\"* 即不激活过充时，SCO FSD 相对普通 FSD 的结构性劣势就是**不能装低一级来减重**（普通 FSD 可以），激活过充的油耗/发热代价另算。
+
+**根因**：本库 `ship-operations.md` 已有这条，但措辞写成「不能装入更小的槽位」（意思反了）；机器人引用的 `fsd-technology.md` 完全没有，`index.md` 与术语表也没有，故检索不到。
+
+**修改**（5 个文件）：
+- `wiki/fsd-technology.md`：机器人所引的 SCO FSD 总表行补「唯一结构性劣势是不能降级安装」；SCO 章节新增「安装限制」条目，注明满级槽位 / Incompatible Slot / 普通 FSD 可降级，附 Fandom 来源。
+- `wiki/ship-operations.md`：原「不能装入更小的槽位」改为正确表述「必须匹配满级尺寸、不能装低一级减重，低级别报 Incompatible Slot」。
+- `wiki/index.md`：`fsd-technology` 摘要补检索关键词。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：SCO FSD 速查节与全表英中释义同步补此限制。
+
+**未改动**：过充油耗/发热、SCO 优化船清单、~8% 航程与预改 FSD 相关口径不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] fsd-mod-wording | 预改 FSD 的「两条/双 G5 蓝图」改称「两种 G5 改造」
 
 **操作类型**：术语措辞修正（用户指示：不该用「蓝图」称呼预改 FSD 自带的两项工程改造，改用「两种 G5 改造」）。
