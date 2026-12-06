@@ -5,6 +5,25 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] localize-batch20 | 补译正文首次出现的通用英文并同步 5 个新术语
+
+**操作类型**：中文化（用户「继续中文化吧」）。沿用既有口径：通用英文首次出现补中文，专有名词 / UI 字段 / 数据表 / 缩写保留英文。
+
+**核实**：全库扫描后，剩余未译的高价值通用英文多为「术语表已有译名、正文首次出现仍写英文」或「完全无词条」。已确认译名：FSD = 时空系切换引擎、KWS = 赏金扫描仪、ATR = 先进战术反应部队（均见 `raw/glossary-zh-en.md`）；「系统执法舰」在 `wiki/supercruise-hyperspace.md:119` 已有用法；「数据链接扫描仪」在 `wiki/missions.md:51` 已有用法；「超大质量黑洞」在 `wiki/celestial-bodies.md:103` 已有用法。新词无词条：Data Link Scanner、System Authority Vessel、Supermassive Black Hole、Nav Beacon、Compromised Nav Beacon。
+
+**修改**：
+- `wiki/engineering.md`：FSD 标题补「时空系切换引擎」；2 处 Data Link Scanner 补「数据链接扫描仪」。
+- `wiki/crime-and-punishment.md`：KWS 补「赏金扫描仪」、ATR 补「先进战术反应部队」、System Authority Vessel 补「系统执法舰」。
+- `wiki/anarchy-factions.md`：System Authority Vessel 补「系统执法舰」。
+- `wiki/celestial-bodies.md`：Supermassive Black Hole 补「超大质量黑洞」。
+- `wiki/alien-sites.md`：Data Link Scanner 补「数据链接扫描仪」。
+- `wiki/bounty-hunting.md`：Nav Beacon / Compromised Nav Beacon 标题补中文与 CNB 缩写。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：新增 §40「2026-12-06 补充（通用英文中文化）」，双向同步 5 个新术语（数据链接扫描仪、系统执法舰、超大质量黑洞、导航信标、受干扰导航信标）。
+
+**未改动**：蓝图名、模块名、商品/材料名、UI 状态（Wanted）、High/Low Wake 等惯用术语保持英文；数值与机制不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] remove-squadron-wording | 正文材料去掉「中队口径」来源标注
 
 **操作类型**：口径清理（用户要求「材料里不要写中队口径」）。

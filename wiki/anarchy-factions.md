@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-**Anarchy（无政府主义）** 是 Elite Dangerous 的一种政府类型，核心理念是“没有法律，就没有违法”。当星系的控制派系是 Anarchy 时，星系治安等级也变为 **Anarchy**：没有 System Authority Vessel 巡逻，没有 ATR，任何犯罪都不会产生罚款、赏金或派系声望损失。
+**Anarchy（无政府主义）** 是 Elite Dangerous 的一种政府类型，核心理念是“没有法律，就没有违法”。当星系的控制派系是 Anarchy 时，星系治安等级也变为 **Anarchy**：没有**系统执法舰（System Authority Vessel）**巡逻，没有 ATR，任何犯罪都不会产生罚款、赏金或派系声望损失。
 
 无人星系同样被归类为 Anarchy——没有文明、没有执法机构，自然也没有法律。
 

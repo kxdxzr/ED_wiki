@@ -282,7 +282,7 @@ Journal 文档还列有 `Exotic`、`Nebula`、`Rogue Planet`、`Stellar Remnant 
 - **Class IV/V 气态巨行星（gas giant）**——在非 A 类恒星系统中出现时相对少见，颜色最鲜艳。
 - **Ringed star（带环恒星）**——恒星带行星环，极稀有；Collection of Wonders 同时有带环红矮星、白矮星与中子星（见 [[galaxy]]）。
 - **双黑洞/多黑洞系统**——Great Annihilator、Collection of Wonders 等打卡点。
-- **Supermassive Black Hole**——只有 Sgr A\*，探索“成年礼”。
+- **超大质量黑洞（Supermassive Black Hole）**——只有 Sgr A\*，探索“成年礼”。
 - **沃尔夫-拉叶 / 碳星**——全恒星占比不足 0.1%，稀有截图目标。
 
 ### Notable Stellar Phenomena（NSP，显著星体现象）

@@ -1409,3 +1409,13 @@ date: 2026-11-11
 | 保险库 | Vault | Found Adrift 行动中需打开的容器，内有机密材料。 | Container to open in Found Adrift holding classified material. |
 | 机密材料 | Classified Material | Found Adrift 行动的物理任务物品，需队员随身携带撤离。 | Physical mission item in Found Adrift that a commander must carry to extraction. |
 | 侦察无人机 | Recon Limpet | 从侦察型无人机控制器释放的消耗型无人机，可骇入数据点。 | Consumable drone launched from a Recon Limpet Controller to hack data points. |
+
+### 40. 2026-12-06 补充（通用英文中文化）
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 数据链接扫描仪 | Data Link Scanner | 飞船与 SRV 自带的数据点扫描工具，用于读取地表数据点、守护者遗迹的 Ancient Data Terminal 等；与尾流扫描仪（Frame Shift Wake Scanner）不同。 | Scanning tool carried by ships and SRVs for reading surface data points and Guardian Ancient Data Terminals; distinct from the Frame Shift Wake Scanner. |
+| 系统执法舰 | System Authority Vessel | 星系本地安保巡逻舰，扫描通缉状态与违禁品，阳性即开火；Anarchy 星系不生成。 | Local security patrol vessel that scans for wanted status and contraband; absent in Anarchy systems. |
+| 超大质量黑洞 | Supermassive Black Hole | 质量极大的黑洞；游戏内已确认实例仅 Sagittarius A\*，贴近会快速积热，比普通黑洞更危险。 | Black hole of enormous mass; the only confirmed in-game instance is Sagittarius A\*, whose proximity heats ships rapidly. |
+| 导航信标 | Nav Beacon | 有人星系主星附近的治安信号源，商船、海盗、安保与赏金猎人混流；可作为赏金狩猎起点。 | Security signal source near the main star of populated systems, with traders, pirates, security and bounty hunters. |
+| 受干扰导航信标 | Compromised Nav Beacon (CNB) | 被海盗干扰的导航信标，海盗密度高、风险大；适合有战斗配置的指挥官。 | Nav Beacon compromised by pirates, with high pirate density and greater risk; suited to combat-ready commanders. |

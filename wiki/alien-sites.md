@@ -207,7 +207,7 @@ HIP 22460 是 Pleiades 附近的无人星系，有 **两处 Thargoid Surface Sit
 
 1. 攻击三个 **守护者充能柱（Guardian Energy Pylon）** 的特定点位为其充能。
 2. 第一个充能柱点亮后，必须在 **3 分钟**内点亮另外两个。
-3. 充能完成后数据核心暴露，用 **Data Link Scanner** 扫描。
+3. 充能完成后数据核心暴露，用**数据链接扫描仪（Data Link Scanner）**扫描。
 4. 获得一枚**远古钥匙**，同时收到一座**大型守护者建筑**的坐标。
 5. 可重复激活同一 Beacon 获取多枚 Key。
 
