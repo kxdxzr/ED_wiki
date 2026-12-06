@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] fsd-downgrade-note | 补注 FSD 降级通常不必要、仅极致减重才需要
+
+**操作类型**：措辞与口径修正（用户指示：降级使用通常不必要，只有需要极致减重的情况才需要）。
+
+**核实**：社区普遍口径是 FSD 降级装小一级虽省质量，但最优质量下降更多，多数船反而更短腿（Fandom `Jump range` 把「安装更高等级/级别的 FSD」列为提升航程手段，社区亦称 downsizing FSD 通常不划算）。因此原 `ship-operations.md` 的「**绝不能降级 FSD**——会彻底摧毁跳跃距离」过于绝对，改为「通常不必要，仅极致减重的特化配装才考虑，须 EDSY 实算」。
+
+**修改**（5 个文件）：
+- `wiki/fsd-technology.md`：SCO 安装限制条目末尾补降级通常不必要、仅极致减重配装才考虑。
+- `wiki/ship-operations.md`：D 级模块说明里的「绝不能降级 FSD」改为上述口径。
+- `wiki/index.md`：`fsd-technology` 摘要的 SCO 关键词同步补注。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：SCO FSD 速查节与全表英中释义补同句。
+
+**未改动**：SCO 不能降级安装的事实与 Incompatible Slot 口径不变；过充油耗/发热等代价不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] sco-downgrade | 补上 SCO FSD 不能降级安装（机器人漏答的唯一劣势）
 
 **操作类型**：事实补全 + 检索修复（群内提问：SCO FSD 的劣势；机器人据 `fsd-technology` 答「没有额外劣势」，用户指出「唯一的劣势是不能降级」）。
