@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] pp-rank-universal | 宣誓福利「Rank 100 满级值」改为全 12 势力通用口径
+
+**操作类型**：口径修正（用户指出：上一条补注的「需满级 PP」并非 LYR/Grom 特有，**所有势力都一样**）。
+
+**核实**：INARA 玩家指南写明 *"The permanent perks differ from one Power to another, and are progressively unlocked and strengthened as you rank up (e.g. perk unlocked at rank 5, increased every 10 to 15 ranks, and maximised at rank 100)"*；Fandom `Li Yong-Rui` 对 LYR 也写了同样的 Rank 5 → 每 10–15 级 → Rank 100 满值流程。所以各势力表中的百分比一律是 **Rank 100 满级值**，不是宣誓即享。
+
+**修改**：
+- `wiki/powerplay.md`：两处总说明改为「**全 12 势力通用**」并附来源；除已单独注明 Rank 100 的 LYR/Grom 外，其余 **10 个势力的福利摘要行逐行补**「表中数值为 Rank 100 满级值，Rank 5 起逐级增强」，确保机器人按任一势力检索都能拿到该前提。
+- `wiki/index.md`：`powerplay` 摘要关键词由 LYR 特例改为全 12 势力通用规则（仍保留 LYR 约 Rank 86 才满值的社区实测例）。
+
+**未改动**：各势力的具体数值、领地公共效果、模块解锁顺序不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] pp-explore-rank | 补注 LYR 探索 +100% 是 Rank 100 上限，需高 PP 等级
 
 **操作类型**：事实补全（群内修订建议：机器人答探索收益加成时直接说 LYR「+100% 探索数据收益」，用户指出缺少「需要满级 PP」）。
