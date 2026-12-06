@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] fsd-mod-wording | 预改 FSD 的「两条/双 G5 蓝图」改称「两种 G5 改造」
+
+**操作类型**：术语措辞修正（用户指示：不该用「蓝图」称呼预改 FSD 自带的两项工程改造，改用「两种 G5 改造」）。
+
+**修改**：全库 5 处 FSD 相关表述统一改称——`wiki/fsd-technology.md` 总表「两种 G5 改造叠加」与正文「到手只有两种 G5 改造」、`wiki/abbreviations.md` 速查节「两种 G5 改造叠加是优势」、`wiki/index.md` 与 `wiki/unlockables.md` 摘要/备注同步；通用词条 `Pre-Engineered Module` 的「拥有固定蓝图改造」也改为「拥有固定改造组合」（英文 `fixed blueprints` → `fixed engineering modifications`），避免把自带的改造称作蓝图。
+
+**未改动**：`engineering-blueprints.md` 等页面里作为 EDSY 数据结构/升级路径的「蓝图」一词是正确用法，保留不动；蓝图数值、材料、兑换/解锁分类均不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] fsd-no-experimental | 写明预改 FSD 不自带实验效果
 
 **操作类型**：事实补全（用户指示：预改 FSD 需提一下不自带实验性、要自己添加）。
