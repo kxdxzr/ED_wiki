@@ -76,7 +76,7 @@ date: 2026-11-22
 | [[odyssey-materials]] | Odyssey 材料（步战/腿子材料）全表——200 种可存储材料（33 Assets + 44 Goods + 123 Data）+ 6 消耗品；套装/武器 G1→G5 升级数量与信用点、14 种套装 + 11 种武器改装的材料/信用点/可安装工程师、酒保 barter 值、来源容器/数据端口、按经济类型找数据、Impact Site 三档、消耗品价格、Bubble 9 + Colonia 4 工程师解锁与推荐、获取路线与刷取优先级 |
 | [[anti-xeno]] | 反异形战斗 (AX)——Thargoid Interceptor 全变体、冷环（Cold Orbiting）技术、Titan 轰炸、飞船配置、武器与装备完整指南 |
 | [[fleet-carriers]] | 舰队航母 (Drake-Class)——购买/服务/燃料/运营/退役完整指南。16停机坪、500ly跳跃、25,000t货舱的移动空间站 |
-| [[fsd-technology]] | 超光速引擎技术——FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）、双模式（超空间/超巡）、跳跃距离加成、SCO过充、V1 预改造 SCO FSD（Pre-Engineered SCO FSD）的获取材料与 Titan Drive Component |
+| [[fsd-technology]] | 超光速引擎技术——FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）、双模式（超空间/超巡）、跳跃距离加成、SCO过充、V1 预改造 SCO FSD（Pre-Engineered SCO FSD）的获取材料、Titan Drive Component 与「**自带双 G5 蓝图但不自带实验效果，需自找工程师加 Mass Manager**」 |
 | [[unlockables]] | 解锁/兑换装备总表——人类科技经纪商装备（区分**永久解锁**与**按次兑换**：预改造 SCO FSD、预改 DSS、Modified Mining Laser 等是兑换、每次只给 1 个模块进本地存储，不是一次性解锁；耐腐蚀货架/Enzyme/Shock Cannon 等才是永久解锁；Sirius AX 导弹架、Azimuth 强化 AX 多管机炮、Bobblehead、耐腐蚀货架、预改 DSS、Enzyme/Modified Mining/Engineered Seeker、Sirius 散热片、Meta Alloy HRP、预改造 SCO FSD、Shock Cannon 等）及材料；守护者/Powerplay/军衔/CG/红币等其它解锁渠道索引 |
 | [[tools-and-resources]] | 第三方工具与资源——Inara/EDMC/Spansh/EDSY、**本库维护者开发的 Elite Dangerous Filter**（星系/站点自由组合筛选、满配站点与工程师沿途采购、殖民候选/海盗猎场/稀有商品等）、探索/语音/工程/战斗/HUD/BGS/殖民工具详解、承包商社区、救援/反异形社区（Fuel Rats/Hull Seals/AXI/EDCD）、外交平台与参考站点（EDCodex/EDAstro/GEC 银河探索目录）；各条目附官网/GitHub 链接 |
 | [[exploration]] | 探索 (Exploration)——探索等级利润表（Aimless→Elite V）、Honk/FSS/DSS 工具链、数据出售规则（20 ly 限制、首发现/首绘按出售判定、首绘 +50%）、扫描价值表（22 行中位值，Beyond 3.3 起）、可地球化倍率（WW ~2x/HMC ~6x/Rocky ~3x）、KGBFOAM 燃料舀取、DSSA 深空补给点、First Footfall |

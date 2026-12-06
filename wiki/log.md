@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] fsd-no-experimental | 写明预改 FSD 不自带实验效果
+
+**操作类型**：事实补全（用户指示：预改 FSD 需提一下不自带实验性、要自己添加）。
+
+**核实**：Fandom `Frame Shift Drive (SCO)`：*\"An experimental effect can be applied to these drives at an FSD engineer, as with normal engineering.\"* 预改造驱动自带的是两条 G5 蓝图（Increased Range + Faster Boot Sequence），**实验效果不在其中**；多位玩家指南也把「找工程师加 Mass Manager」作为独立步骤。此前本库只写「仍可再加 Mass Manager」，容易被读成自带。
+
+**修改**（5 个文件）：
+- `wiki/fsd-technology.md`：总表与正文显式写「**不自带任何实验效果**，到手只有两条 G5 蓝图，需自己找 FSD 工程师附加（探索常用 Mass Manager）」，并附 Fandom 原文。
+- `wiki/unlockables.md`：兑换条目备注补「不自带实验效果（Mass Manager 需自找工程师加）」。
+- `wiki/index.md`：`fsd-technology` 摘要补「自带双 G5 蓝图但不自带实验效果，需自找工程师加 Mass Manager」关键词。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：预改造 SCO FSD 速查节与全表英中释义同步；顺带修正通用词条 `Pre-Engineered Module` 原写「拥有固定改造**和实验效果**组合」的过度概括——改为固定蓝图、通常不自带实验效果，不要默认自带。
+
+**未改动**：蓝图数值、材料表、兑换/解锁分类、航程口径不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] exchange-vs-unlock | 写明科技商是材料兑换而非解锁（含其他兑换模组）
 
 **操作类型**：事实纠错（用户指示：写明白预改造 SCO FSD 是**兑换而非解锁**，其他兑换模组也一样）。
