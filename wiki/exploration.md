@@ -263,6 +263,7 @@ DSS 测绘收益由「扫描深度」和「是否达到效率目标」共同决�
 ## 日志与景点
 
 - **Tourist Beacon**：全银河 700+ 处，多为纯文本日志。
+- **未注册通讯信标（Unregistered Comms Beacon / UCB）**：自动卫星定时播放**加密音频**，多在整点、部分在 15/30/45 分；需靠近 500 m 内锁定收听，内容通常要解码，**多与社区解谜/剧情谜题相关**（Formidine Rift、Conflux 的 Dynasty 站点、Sol/Achenar/Gateway 数字信标等，见 Canonn Codex）；详见 [[signal-sources]]。
 - **地标星系**：银河之巅（HIP 58832 / Rackham's Peak）、Collection of Wonders、Great Annihilator、Mitterand Hollow 等见 [[galaxy]]。
 - **废弃聚居地**：INRA 基地、Project Dynasty 站点等，含音频日志（AX 剧情线相关，见 [[anti-xeno]]）。
 - **世代飞船（Generation Ship）**：全部可通过 Ship Log Uplink 下载音频日志（背景见 [[fsd-technology]]）。

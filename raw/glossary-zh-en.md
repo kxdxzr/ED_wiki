@@ -901,6 +901,7 @@ type: reference
 | 护航队信号源    | Convoy Dispersal Pattern         | NPC护航队信号源——货船与护卫编队，可交易/袭击/回收                        | Signal source where an NPC convoy (cargo ships with escorts) is dispersed — trade, piracy, or salvage opportunities               |
 | 炮火信号源     | Weapon Fire Detected             | 交战舰船信号源——可介入战斗获取赏金                                  | Signal source showing ships engaged in combat — intervene for bounty hunting                                                      |
 | 遇险信标      | Distress Beacon                  | 遇险求救信号源——常为海盗伏击或救援机会                                | Signal source with a ship in distress — often a pirate ambush or a rescue opportunity                                             |
+| 未注册通讯信标    | Unregistered Comms Beacon (UCB) | 自动通讯卫星，定时播放**加密音频**（多在整点，部分在 15/30/45 分）；导航面板 1000 ls 内可见，需靠近 500 m 内锁定接收；内容常需解码，**多与社区解谜/剧情谜题相关**（Formidine Rift、Conflux 的 Dynasty 站点、Sol/Achenar/Gateway 数字信标等）。 | Automated comms satellite broadcasting encoded audio at regular intervals (usually on the hour, some at 15/30/45 past); visible within 1000 ls, approach within 500 m and target to receive. Messages usually need deciphering and are often tied to community puzzles/mysteries (Formidine Rift, Conflux Dynasty sites, Sol/Achenar/Gateway numbers beacons). |
 
 ## 29. 空间站与港口类型 (Station & Port Types)
 

@@ -49,7 +49,7 @@ date: 2026-11-22
 | [[anarchy-factions]] | 无政府主义派系——无法无天机制、无安保/无罚款/无恶名、黑市与赃物、BGS 维护特殊规则（治安滑块锁中、放弃次要资产）、Odyssey 定居点突袭、2026-12 改称 Criminal |
 | [[bounty-hunting]] | 赏金狩猎——Wanted/Warrant 与 KWS 扫描、RES 四档/NAV/CNB、击杀判定与赏金凭证、典型赏金数值、Massacre/CZ 叠加、误伤与恶名 |
 | [[pvp]] | PvP 与约架——Open 随机遭遇 vs 双方约定的切磋；社区约架常见规则（禁 Drag / 奶光、配装与场地约定），规则仅对约架双方有效 |
-| [[signal-sources]] | 信号源——System Signal Source 与 USS 类型（Degraded/Encoded/Combat Aftermath/HGE/Convoy/Distress/Weapons Fire/NHSS）、Deep Space/Shipping Lane/SOI 刷新、HGE 材料表与刷法、固定/事件信号 |
+| [[signal-sources]] | 信号源——System Signal Source 与 USS 类型（Degraded/Encoded/Combat Aftermath/HGE/Convoy/Distress/Weapons Fire/NHSS）、Deep Space/Shipping Lane/SOI 刷新、HGE 材料表与刷法、固定/事件信号、**未注册通讯信标（UCB）加密音频与社区解谜（Formidine Rift / Conflux / Sol-Achenar-Gateway 数字信标）** |
 | [[materials-trading]] | 材料交易——三类 Material Trader 与经济/治安/人口条件、G1–G5 存储上限、同类别/跨类别兑换率（1:3 / 1:6 / 6:1）、类别表、刷材料与兑换策略 |
 | [[permits]] | 许可系统——许可锁星系、联邦/帝国军衔、Alioth/Shinrarta/CQC/工程师相关许可、独立派系邀请任务、不可进入区域与地方天体许可、航母限制 |
 | [[powerplay]] | 势力玩法 2.0——十二位势力领袖背景故事（Hengist 家族、Kumo Crew、Sirius Corporation、乌托邦 Simguru 等）与十二大势力中英文名、简称与中文昵称速查（公主/女皇/阿彻/海盗王等；ALD/A/DP/ZT/FW/JA/EM/NK/D/LYR/PA/YG；福利数值及宣誓、等级、地点条件待逐项核实）、新手宣誓与势力等级门槛、Power Contact、星系图筛选、巩固与削弱、与 BGS 的战略交互、势力模块解锁顺序（12 势力 × 12 模块等级表）、稀有商品刷功勋路线（Ngurii → 200 ly 外 Acquisition 星系）、「PP 信用币加成不计入飞行员等级经验，只有 Ethos 功勋加成加速 PP 自身等级」口径、**全 12 势力通用**：宣誓福利百分比都是 Rank 100 满级值、Rank 5 起逐级增强（LYR 探索 +100% 社区实测约 Rank 86 才满值） |
