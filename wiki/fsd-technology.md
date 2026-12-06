@@ -60,7 +60,7 @@ Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五
 
 ### V1 预改造 SCO FSD（Pre-Engineered SCO FSD）
 
-Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，即 **Pre-Engineered SCO FSD (V1)**。覆盖 **Class 2A–7A**，每级单独兑换（各需 1 个 TDC）。它自带 **G5 Increased Range + Faster Boot Sequence**：前者最优质量 **+55%**，后者最优质量 **+15%**、启动时间 −80%、热负荷 +20%（本库 `raw/engineering/edsy-engineering.json` 的 `cfsd_ir` / `cfsd_fb`）。玩家自己改造一个模块只能选其中一条蓝图，这才是它的核心优势；常被提到的「15% 提升」指 Faster Boot G5 的**最优质量 +15%**，并不是跃迁距离直接 +15%。仍可找工程师再加 **Mass Manager** 实验效果进一步增加航程。Fandom 口径为相对常规单蓝图工程改造约 **10% 跃迁距离提升**（随船体质量与驱动级别变化）；与「自行 G5 Increased Range + Mass Manager 的普通 SCO FSD」相比差距往往很小（常见 0–4 ly，部分船/级别普通 SCO 反而略胜），应以 EDSY 按具体配置实算为准。模块本身价值 0 Cr，因此不计入 rebuy。
+Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，即 **Pre-Engineered SCO FSD (V1)**。覆盖 **Class 2A–7A**，每级单独兑换（各需 1 个 TDC）。**这是材料兑换（purchase），不是一次性解锁（unlock）**：每交一次材料只得到 1 个模块，直接放进本地方舾装的存储；要第二台必须再交一份材料 + TDC，不能像已解锁模块那样用 Cr 无限购买。人类科技经纪商的其他预改造模块同理（Engineered FSD V1 非 SCO、预改 DSS V1、Engineered Seeker Missile Rack V1、Modified Mining Laser）；耐腐蚀货架、Enzyme 导弹架、Shock Cannon 等普通模块才是一次交材料后永久解锁、可用 Cr 续买。守护者 Modified 武器与救援巨舰的 Azimuth 强化 AX 多管机炮也是按次兑换。它自带 **G5 Increased Range + Faster Boot Sequence**：前者最优质量 **+55%**，后者最优质量 **+15%**、启动时间 −80%、热负荷 +20%（本库 `raw/engineering/edsy-engineering.json` 的 `cfsd_ir` / `cfsd_fb`）。玩家自己改造一个模块只能选其中一条蓝图，这才是它的核心优势；常被提到的「15% 提升」指 Faster Boot G5 的**最优质量 +15%**，并不是跃迁距离直接 +15%。仍可找工程师再加 **Mass Manager** 实验效果进一步增加航程。Fandom 口径为相对常规单蓝图工程改造约 **10% 跃迁距离提升**（随船体质量与驱动级别变化）；与「自行 G5 Increased Range + Mass Manager 的普通 SCO FSD」相比差距往往很小（常见 0–4 ly，部分船/级别普通 SCO 反而略胜），应以 EDSY 按具体配置实算为准。模块本身价值 0 Cr，因此不计入 rebuy。
 
 **兑换材料**（INARA 科技经纪商表，2026-11-26；括号为存储上限）：
 

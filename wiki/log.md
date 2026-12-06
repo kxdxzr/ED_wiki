@@ -5,6 +5,27 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] exchange-vs-unlock | 写明科技商是材料兑换而非解锁（含其他兑换模组）
+
+**操作类型**：事实纠错（用户指示：写明白预改造 SCO FSD 是**兑换而非解锁**，其他兑换模组也一样）。
+
+**核实**：Fandom `Technology Broker` 明确两类——**Unlocks**（交一次材料后永久可用 Cr 在任意同类经纪人处购买）与 **Purchases**（*\"One purchase using the required resources will add one of the corresponding item to local Outfitting storage. Additional items can be purchased with more resources.\"*）。`Frame Shift Drive (SCO)` 页对预改造驱动直写 *\"As it is not an unlock, subsequent drives will need to be purchased again. Each purchase requires materials and a Titan Drive Component.\"*
+
+- **永久解锁**：耐腐蚀货舱架、Enzyme 导弹架、Meta Alloy HRP、Remote Release Flechette、Shock Cannon 各变体；Bobblehead（Livery 免费）；守护者绝大多数模块/武器与 XG7/8/9；救援巨舰 Caustic Sink。
+- **按次兑换**：预改造 SCO FSD V1、Engineered FSD V1（非 SCO）、预改 DSS V1、Engineered Seeker Missile Rack V1、Modified Mining Laser；守护者 Modified Gauss/Plasma/Shard Cannon；救援巨舰 Azimuth 强化 AX 多管机炮与 Thargoid Pulse Neutraliser。
+
+本库 `unlockables.md` 原概述写「人类科技经纪商交一次材料即可永久解锁（仅 Guardian Modified 例外）」属错误。
+
+**修改**（5 个文件）：
+- `wiki/fsd-technology.md`：明确预改造 SCO FSD 是材料兑换（每次只给 1 个模块进本地存储、再要需再交材料 + TDC），并列举人类/守护者/救援巨舰的其他按次兑换模组作对照。
+- `wiki/unlockables.md`：概述改为区分解锁与兑换；新增来源与完整分类清单；小节标题改「装备（解锁 / 兑换）」，表头改「解锁 / 兑换材料」，15 行逐行标【解锁】/【兑换】。
+- `wiki/index.md`：`unlockables` 摘要补「区分永久解锁与按次兑换」关键词，便于机器人检索。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：`Technology Broker` / `Human Tech Broker` 词条与速查节、`预改造 SCO FSD` 词条中英文释义同步写明「按次兑换、非一次性解锁、每次只给 1 个模块」。
+
+**未改动**：材料数量表、蓝图数值、航程口径等既有事实不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] fsd-range | 纠正预改造 SCO FSD 的航程收益口径（15% 与 5–10 ly）
 
 **操作类型**：事实纠错（群内提问：wiki 写「比自行 G5 的 SCO FSD 多约 5–10 ly」，用户记得「一般是 15% 的提升」）。
