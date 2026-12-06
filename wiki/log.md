@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] pp-explore-rank | 补注 LYR 探索 +100% 是 Rank 100 上限，需高 PP 等级
+
+**操作类型**：事实补全（群内修订建议：机器人答探索收益加成时直接说 LYR「+100% 探索数据收益」，用户指出缺少「需要满级 PP」）。
+
+**核实**：Fandom `Li Yong-Rui`：宣誓福利「from Powerplay rank 5, with the quality of the benefits increasing every 10–15 Powerplay ranks until rank 100」，探索加成是 *"up to 100% over the original earnings"*——即 Rank 100 才到 +100%，不是宣誓即有。Frontier 论坛玩家实测统计 +100% 约在 **Rank 86（约 663,000 Merits）**；社区亦称需「max powerplay rank」才翻倍。Grom 的 +15% 探索数据同为 Rank 100 上限、低 Rank 更少。
+
+**修改**：
+- `wiki/powerplay.md`：LYR 福利摘要明确「+100% 为 Rank 100 上限、Rank 5 起解锁、每 10–15 级增强、社区实测约 Rank 86」；最佳活动、速选指南同步；Grom 的 +15% 探索数据标注同为 Rank 100 上限。
+- `wiki/abbreviations.md`：速查节 LYR 行同步（+100% 需高 PP 等级，非宣誓即有；15% 折扣无需宣誓）。
+- `wiki/index.md`：`powerplay` 摘要补检索关键词。
+
+**未改动**：15% 折扣属领地公共效果、无需宣誓、可叠加 Elite 2.5% 的既有口径不变；探索数据 Merits 在 Reinforcement 星系上交的规则不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] pp-leaders-bios | 补入 12 位势力领袖背景故事与加成/等级经验口径
 
 **操作类型**：事实补全（用户要求「pp 各个势力领袖的背景故事入库」，并追问「pp 的加成对获取等级经验有用么」）。
