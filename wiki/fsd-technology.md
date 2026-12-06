@@ -89,7 +89,7 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，即 *
 - **激活**：超巡中按 SCO 助推键
 - **效果**：速度爆发式提升——系内航行缩短至数十秒
 - **代价**：⚠️ 非优化船极端油耗（1,800–3,700 t/h）、极端发热、船体失控晃动
-- **安装限制（不激活过充时相对普通 FSD 的唯一劣势）**：SCO FSD 必须匹配飞船 FSD 槽位的**满级尺寸**，**不能装低一级来减重**——低级别会报 Incompatible Slot；普通 FSD 则可以降级安装省质量（见 [[ship-operations]]）。来源：Fandom `Frame Shift Drive (SCO)` / Outfitting。
+- **安装限制（不激活过充时相对普通 FSD 的唯一劣势）**：SCO FSD 必须匹配飞船 FSD 槽位的**满级尺寸**，**不能装低一级来减重**——低级别会报 Incompatible Slot；普通 FSD 则可以降级安装省质量（见 [[ship-operations]]）。来源：Fandom `Frame Shift Drive (SCO)` / Outfitting。**但降级使用通常不必要**：小一级 FSD 省下的质量远不抵最优质量的损失，多数船反而更短腿；只有追求极致减重的特化配装才会考虑，且须以 EDSY 实算确认。
 - **SCO 优化船**：共 **11 艘**（Anaconda Mk II、Caspian Explorer、Cobra Mk V、Corsair、Kestrel Mk II、Lynx Highliner、Mandalay、Panther Clipper Mk II、Python Mk II、Type-8 Transporter、Type-11 Prospector），完整列表见 [[ships#完整飞船属性参考]]；Nomad 无 FSD 不适用
 
 ### SCO 快捷进站法（"螺旋逼近"）
