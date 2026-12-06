@@ -269,7 +269,7 @@ date: 2026-11-11
 | GMRP | Guardian Module Reinforcement Package | 守护者模块加固包：吸收模块伤害，可与普通 MRP 叠加；科技经纪商解锁。 | [[guardian-technology]]、[[modules-optional]] |
 | GSRP | Guardian Shield Reinforcement Package | 守护者护盾增强包：提供固定护盾 MJ，可与普通护盾增强器叠加；科技经纪商解锁。 | [[guardian-technology]]、[[modules-optional]] |
 | FSD | Frame Shift Drive | 时空系切换引擎，第五代超光速引擎，融合超巡（系内）与超空间跳跃（跨星系）两种模式；平时也直接指这个核心内部模块。 | [[fsd-technology]]、[[engineering]]、[[modules-core]] |
-| 预改造 SCO FSD (V1) | Pre-Engineered SCO Frame Shift Drive (SCO) V1 | 人类科技经纪商用 Titan Drive Component 等材料兑换的预改造 SCO FSD；自带 G5 Increased Range + Faster Boot，可再加 Mass Manager，同级跳跃最远。 | [[fsd-technology]]、[[engineering]] |
+| 预改造 SCO FSD (V1) | Pre-Engineered SCO Frame Shift Drive (SCO) V1 | 人类科技经纪商用 Titan Drive Component 等材料兑换的预改造 SCO FSD；自带 G5 Increased Range + Faster Boot（最优质量分别 +55% / +15%），可再加 Mass Manager；双蓝图叠加是优势，但相对自行 G5 的普通 SCO FSD 航程差通常很小。 | [[fsd-technology]]、[[engineering]] |
 | TDC | Titan Drive Component | 死亡 Titan 残骸打捞的腐蚀性商品，用于兑换预改造 SCO FSD；需耐腐蚀货架。 | [[commodities]]、[[fsd-technology]]、[[alien-sites]] |
 | FSDB | Frame Shift Drive Booster | 守护者装备，提供额外固定数值的 FSD 跳跃距离加成。 | [[fsd-technology]]、[[engineering]] |
 | AFM | Auto Field-Maintenance Unit | 用于在不停靠的情况下维修模组，常用于探索船与甲抗船。 | [[engineering]]、[[fleet-carriers]] |

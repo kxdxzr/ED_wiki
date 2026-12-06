@@ -5,6 +5,23 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] fsd-range | 纠正预改造 SCO FSD 的航程收益口径（15% 与 5–10 ly）
+
+**操作类型**：事实纠错（群内提问：wiki 写「比自行 G5 的 SCO FSD 多约 5–10 ly」，用户记得「一般是 15% 的提升」）。
+
+**核实**：
+- 用户的 15% 指的是 **G5 Faster Boot Sequence 的最优质量 +15%**，不是跃迁距离直接 +15%。本库 `raw/engineering/edsy-engineering.json`：`cfsd_fb`（Faster Boot）G5 为最优质量 +15%、启动时间 −80%、热负荷 +20%、完整度 −15%；`cfsd_ir`（Increased Range）G5 为最优质量 +55%。预改造模块同时带这两条蓝图（玩家自己改造只能选一条），这才是它的核心优势。
+- Fandom `Frame Shift Drive (SCO)`：双蓝图 *\"results in an approximate 10% jump range increase (actual increase varies by ship mass and drive size)\"*；同页另写 A 级 SCO 的最优质量比老 Sirius 驱动高约 12%、单次燃料 +4%，**满工程的普通 5A SCO FSD 跃迁距离甚至超过 Engineered FSD V1**。社区实测（Reddit r/EliteDangerous、Frontier 论坛）也显示相对满改普通 SCO FSD 常只有 0–4 ly 差距，个别船/级别普通 SCO 略胜。
+- 因此 wiki 原「通常多约 5–10 ly」和「同级跳跃最远」均属夸大/无明确出处，予以更正。
+
+**修改**：
+- `wiki/fsd-technology.md`：正文补全两条蓝图的实际数值与出处，明确 15% 是最优质量加成、不是距离提升；改为 Fandom 约 10%（随船与驱动级别变化）、相对满改普通 SCO FSD 差距常仅 0–4 ly、以 EDSY 实算为准；总表「同级最远」改为「双 G5 蓝图叠加」。
+- `wiki/abbreviations.md` 速查节与 `wiki/unlockables.md`：同步去掉「同级跳跃最远」，改为双蓝图叠加且航程优势常有限。
+
+**未改动**：Class 2A–7A 材料表、0 Cr / 不计 rebuy、TDC 获取与腐蚀性货物说明不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] pesco-term | 彻底移除 PESCO 简写，统一用完整名 Pre-Engineered SCO FSD
 
 **操作类型**：术语口径修正（群内修订建议：机器人答复以「PESCO」为主术语，用户质疑「pesco 是什么鬼简写」，并明确要求「移除这个简写」）。

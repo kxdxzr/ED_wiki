@@ -56,11 +56,11 @@ Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五
 | **白矮星 FSD 超充**                    | ×1.5（+50%）        | 不推荐——射流有效距离短、需贴到引力圈很近，禁区/SOI 大、危险高、FSD 损伤更明显、加成少 |
 | **FSD 注入合成**                       | +25% / +50% / +100% | 基础/标准/高级。单次跳跃消耗。不与中子星超充叠加                                      |
 | **SCO FSD**                            | 比旧FSD多~8%        | 日常不激活过充即为净正面升级                                                          |
-| **V1 预改造 SCO FSD（Pre-Engineered SCO FSD）**          | 同级最远            | 人类科技经纪商用材料兑换；内置 G5 Increased Range + Faster Boot，仍可再加 Mass Manager（见下节） |
+| **V1 预改造 SCO FSD（Pre-Engineered SCO FSD）**          | 双 G5 蓝图叠加      | 人类科技经纪商用材料兑换；内置 G5 Increased Range + Faster Boot，仍可再加 Mass Manager（见下节） |
 
 ### V1 预改造 SCO FSD（Pre-Engineered SCO FSD）
 
-Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，即 **Pre-Engineered SCO FSD (V1)**。覆盖 **Class 2A–7A**，每级单独兑换（各需 1 个 TDC）。它自带 **G5 Increased Range + Faster Boot Sequence**，跳跃距离通常是同船同级中最远的；仍可找工程师再加 **Mass Manager** 实验效果进一步增加航程。社区实测因船体质量不同，通常比自行 G5 改造的 SCO FSD 多约 5–10 ly，但有少数船差距很小（以 EDSY 实算为准）。模块本身价值 0 Cr，因此不计入 rebuy。
+Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，即 **Pre-Engineered SCO FSD (V1)**。覆盖 **Class 2A–7A**，每级单独兑换（各需 1 个 TDC）。它自带 **G5 Increased Range + Faster Boot Sequence**：前者最优质量 **+55%**，后者最优质量 **+15%**、启动时间 −80%、热负荷 +20%（本库 `raw/engineering/edsy-engineering.json` 的 `cfsd_ir` / `cfsd_fb`）。玩家自己改造一个模块只能选其中一条蓝图，这才是它的核心优势；常被提到的「15% 提升」指 Faster Boot G5 的**最优质量 +15%**，并不是跃迁距离直接 +15%。仍可找工程师再加 **Mass Manager** 实验效果进一步增加航程。Fandom 口径为相对常规单蓝图工程改造约 **10% 跃迁距离提升**（随船体质量与驱动级别变化）；与「自行 G5 Increased Range + Mass Manager 的普通 SCO FSD」相比差距往往很小（常见 0–4 ly，部分船/级别普通 SCO 反而略胜），应以 EDSY 按具体配置实算为准。模块本身价值 0 Cr，因此不计入 rebuy。
 
 **兑换材料**（INARA 科技经纪商表，2026-11-26；括号为存储上限）：
 
