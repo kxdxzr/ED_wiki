@@ -62,7 +62,7 @@ date: 2026-11-20
 - **前置**：Odyssey + **Rhino SRV**（Vodel，60,387 Cr）与 **Large Planetary Vehicle Hangar**（大型行星车机库；普通 PVH 装不下 Rhino；**Mk II 版只是更轻的同容量变体，仅 Ana2 / 里海 / PC2 / T11 可装**）。**注意**：该机库只能装在**具备舰载机库（SLF bay / Vessel Hangar）搭载能力**的船上（兼容舰共 14 艘，含 Anaconda Mk II，全部为 SLF-capable），但**不需要实际装备 SLF 或配 NPC 船员**；反过来能装 SLF 机库的船不一定能装 Rhino 机库。
 - **找矿**：轨道上用 DSS 扫描可着陆行星，行星表面会出现新的采矿信号；在轨道巡航中选中信号，可在左侧 Contacts 面板看到该点的具体矿物与材料。
 - **部署**：飞船降到离地约 30 m 内投放 Rhino；驶入目标区后开启 **Planetary Mineral Scanner**，地面矿床以紫色高亮。
-- **放钻机**：把车停在矿床上方，用次要射击键（钻机舱）**按住**部署 Mining Rig；同一矿点可间隔放置多台。
+- **放钻机**：把车停在矿床上方，用次要射击键（钻机舱）**按住**部署 Mining Rig；同一矿点可部署多台，但**钻机之间需保持约 75 m 间距**（社区实测，部分报告 75–100 m）才能放下——这是单一矿点往往放不满 6 台的原因。
 - **回收**：钻机自动工作并装满内部存储（每台 12 单位）；在 Contacts 中选择钻机 → **Prepare for mineral collection**，钻机折叠后把车开到其正上方回收，矿石进入 Rhino 的机载精炼厂。
 - **转运**：Rhino 货舱 **72 t**，可召回母船后把成品转移至飞船货架。
 
@@ -72,7 +72,7 @@ date: 2026-11-20
 | Rhino 货舱 | 72 t |
 | Rhino 极速 / 装甲 / 护盾 | 45 m/s / 324 / 80 |
 | 随车钻机总数 | 12 台 |
-| 同时部署上限 | 6 台 |
+| 同时部署上限 | 6 台（硬上限；另需钻机间距约 75 m 才能部署下一台，社区实测，单一矿点常放不满 6 台） |
 | 单台钻机内部存储 | 12 单位 |
 | 热点耗尽后补给 | 约 2 周 |
 
@@ -165,7 +165,7 @@ date: 2026-11-20
 - **环带高价值核心矿**：Alexandrite（217,277）、Monazite（200,975）、Musgravite（198,613）、Grandidierite（197,292）、Rhodplumsite（176,839）、Serendibite（172,711）、Benitoite（149,395）、Void Opals（135,214）、LTD（106,353）。
 - **地表高价值矿**：Monazite（表内均价 268,661）、Alexandrite（229,207）、Grandidierite（213,547）、Iridium（208,463）、Periclase Dunite（204,168）、Thortveitite（203,892）、Serendibite（188,438）、Rhodplumsite（187,921）。
 - 同一商品在环带表与地表表中的价格不可直接比较：前者是商品库**银河均价**，后者是社区统计**卖价**；实际交易看 Inara / Spansh 的实时需求。
-- 地表 Rhino 的优势是**单人并行**：6 台钻机同时工作，适合在等待核心刷新或跑图途中顺路开采；缺点是部署/回收流程繁琐，单位时间收益未必超过成型的环带矿船。
+- 地表 Rhino 的优势是**单人并行**：最多 6 台钻机同时工作，适合在等待核心刷新或跑图途中顺路开采；缺点是部署/回收流程繁琐（钻机需相隔约 75 m 才能放下，单一矿点常难以放满 6 台），单位时间收益未必超过成型的环带矿船。
 
 ## 采矿船推荐
 
@@ -317,5 +317,5 @@ date: 2026-11-20
 - [[source-ed-steam-beginner-guide]] — Steam 新手教学 2026 版（第53-55章）
 - [[source-ed-bgs-guide]] — BGS 指南（采矿船配置、采矿与贸易桶）
 - Fandom ED Wiki：`Miner`（环带矿床表、地表热点表、Rhino 流程，2026-11-20 抓取）、`Rhino`、`Mining Rig`、`Alexandrite`、`Painite`、`Low Temperature Diamonds`、`Void Opals` 等商品页。
-- Frontier Forums：`Rhino Surface Hotspot list`（Connor11223，2026-09-04）；Reddit：地表矿床约两周刷新（2026-09-19）。
+- Frontier Forums：`Rhino Surface Hotspot list`（Connor11223，2026-09-04）、钻机需相隔约 75 m 的玩家反馈（`The Rhino, and mining rigs` / `take your first look at the Rhino`）；Reddit：地表矿床约两周刷新（2026-09-19）、钻机间距约 75 m 实测（r/EliteDangerous）。
 - `raw/commodities/_index.json` — 商品类型与银河均价（404 种商品）。
