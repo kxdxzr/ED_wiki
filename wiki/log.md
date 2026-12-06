@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] srv-dps | 补上 SRV 数值表缺失的 DPS 一行
+
+**操作类型**：事实补全（用户指出「SRV 的数值好像缺失 dps」）。
+
+**核实**：Fandom `Scarab` — 等离子重复炮塔 498 rpm（8.3 发/s）、每发 **1.2 动能伤害**、射程 800 m（200 m 起衰减）、备弹 2,000 发 → 推算约 **9.96 ≈ 10 DPS**（社区推算，非官方标称）。Fandom `Rhino` — 顶置双联防御 / 等离子炮塔，明确沿用 Scarab 同款双联重复炮（"keeps the powerful twin repeater from the Scarab"）→ 同口径推算约 10 DPS；炮塔无法瞄准过近目标。Fandom `Surge Repeater` — Scorpion 浪涌重复炮最高 10 发/s、越射越准，但**未公布单发伤害**；Fandom `Scorpion` — Aculeus 发射器为无制导/锁定导弹，有装填与锁定时间，**不适用持续 DPS 口径**。**三款 SRV 的官方规格表均未列 DPS，游戏内也不显示**，因此只能给推算值或注明无标称。
+
+**修改**：
+- `wiki/ship-operations.md`：SRV 三车对比表新增「武器 DPS（推算，非官方标称）」一行（Scarab 约 10 / Scorpion 无标称 / Rhino 约 10）；原武器细节引用块改写为分车型 DPS 说明，含来源与「非官方标称」提醒。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md` §38「SRV 武器」：浪涌重复炮词条补「最高 10 发/s、单发伤害未公开、无可靠 DPS」；Aculeus 补「导弹不适用持续 DPS 口径」；新增「双联等离子重复炮 / SRV Dual Repeater」词条（新术语已双向同步）。
+- `wiki/index.md`：`ship-operations` 摘要补检索关键词。
+
+**未改动**：三款 SRV 其余数值、PVH / Large PVH 规则、采矿流程不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] stronghold-carrier-transfer | 补入要塞航母大型船转移限制与停靠差异
 
 **操作类型**：事实补全（用户问「不同站点的区别有添加么，比如要塞航母不能往上运大船」，明确指 PP 要塞航母 Stronghold Carrier）。

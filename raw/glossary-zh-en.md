@@ -1020,8 +1020,9 @@ type: reference
 
 | 中文 | 英文 | 中文释义 | 英文释义 |
 | --- | --- | --- | --- |
-| 浪涌重复炮 | Surge Repeater (SRV) | Scorpion 战斗 SRV 的速射等离子炮，持续射击会提高射速与精度；与等离子重复炮不同。 | Scorpion combat SRV rapid-fire plasma repeater; accuracy and rate of fire increase the longer it is fired. |
-| Aculeus 发射器 | Aculeus Launcher | Scorpion 战斗 SRV 的导弹发射器，支持无制导与锁定两种模式；对单兵护盾充能偏慢。 | Scorpion SRV missile launcher with dumbfire and lock-on modes. |
+| 浪涌重复炮 | Surge Repeater (SRV) | Scorpion 战斗 SRV 的速射等离子炮，持续射击会提高射速与精度（Fandom：最高 10 发/s）；单发伤害未公开，**无可靠 DPS 数值**；与等离子重复炮不同。 | Scorpion combat SRV rapid-fire plasma repeater; accuracy and rate of fire increase the longer it is fired (Fandom: up to 10 shots/s). Damage per shot unpublished, so **no reliable DPS figure**; distinct from the Plasma Repeater. |
+| Aculeus 发射器 | Aculeus Launcher | Scorpion 战斗 SRV 的导弹发射器，支持无制导与锁定两种模式；属导弹（有装填/锁定），**不适用持续 DPS 口径**；对单兵护盾充能偏慢。 | Scorpion SRV missile launcher with dumbfire and lock-on modes; a missile weapon (reload/lock-on), so **no sustained DPS figure applies**; slow against personal shields. |
+| 双联等离子重复炮（SRV） | SRV Dual Repeater / Twin Repeater | Scarab 与 Rhino 的双联炮塔：498 rpm（8.3 发/s）× 1.2 动能伤害/发 ≈ **10 DPS**（社区推算，非官方标称）；Rhino 沿用同款。 | Dual repeater turret on the Scarab and Rhino SRVs: 498 rpm (8.3 shots/s) x 1.2 kinetic damage per shot = ~10 DPS (community calculation, not an official figure); the Rhino uses the same turret. |
 
 ## 39. 2026-12-05 补充（Operations 物件）
 
