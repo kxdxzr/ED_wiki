@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] ucb-puzzle | 补上未注册通讯信标的解谜属性与接收机制
+
+**操作类型**：事实补全（用户提问「未注册信标是什么，我印象里这些可能都是和解谜相关」）。
+
+**核实**：Fandom `Unregistered Comms Beacon`——自动通讯卫星，**广播通常加密、需要飞行员破解**；1000 ls 内出现在导航面板，脱离超巡后靠近 500 m 内锁定接收，不可扫描；多在整点广播，部分在 15/30/45 分。Canonn Research Group Codex 将其列为一系列社区谜题的载体：Formidine Rift / Conflux 的 Dynasty 信标（Keyed Caesar，密钥 `EXODUS`）、Sol/Achenar/Gateway 数字信标谜题、Nommai（`SCANTHEM`）、Pirate Trader（`JACKPOT`）等。 wiki 原只写「未注册通讯卫星；定时播放音频」「提供背景文本/音频」，漏了解谜属性。
+
+**修改**：
+- `wiki/signal-sources.md`：信号源表条目补全加密广播、接收流程（1000 ls / 500 m / 不可扫描）与解谜关联；探索用途说明改为明确区分 Tourist Beacon / Listening Post / UCB。
+- `wiki/exploration.md`：日志与景点段新增 UCB 条目（加密音频、解谜关联，指向 [[signal-sources]]）。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：§28 信号源新增「未注册通讯信标 / Unregistered Comms Beacon (UCB)」中英词条（新术语已双向同步）。
+- `wiki/index.md`：`signal-sources` 摘要补检索关键词。
+
+**未改动**：其余信号源类型与用途不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] pp-rank-universal | 宣誓福利「Rank 100 满级值」改为全 12 势力通用口径
 
 **操作类型**：口径修正（用户指出：上一条补注的「需满级 PP」并非 LYR/Grom 特有，**所有势力都一样**）。

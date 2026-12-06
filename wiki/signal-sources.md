@@ -61,7 +61,7 @@ USS 可出现在有人空间任何位置，偶尔也出现在无人星系；人�
 | Megaship | 持久/主力舰 | 可打捞货物、数据、材料；不显示在系统图 |
 | Tourist Beacon | 持久 | 旅游信标；提供历史/景点文本 |
 | Listening Post | 持久 | 深空监听站；播放音频信息 |
-| Unregistered Comms Beacon | 持久 | 未注册通讯卫星；定时播放音频 |
+| Unregistered Comms Beacon | 持久 | 未注册通讯信标（自动通讯卫星）；定时播放**加密音频**，多在整点、部分在 15/30/45 分；导航面板 1000 ls 内可见，脱离超巡后靠近 **500 m** 内锁定接收，不可扫描。**广播内容多与社区解谜/剧情谜题相关**——Formidine Rift / Conflux 的 Dynasty 信标（Keyed Caesar 密钥 `EXODUS`）、Sol/Achenar/Gateway 数字信标谜题、Nommai / Pirate Trader 等（Canonn Codex），不是普通背景音效 |
 | Debris Field | 持久 | 残骸场；可打捞 |
 | Notable Stellar Phenomena | 持久 | 独特有机/无机天体；可扫 Codex |
 | Experimental Habitat | 持久 | 人造 NSP 变体；内部实体不能扫 Codex |
@@ -117,7 +117,7 @@ HGE 是刷 **G4/G5 制造材料**的核心信号源：威胁 0，现场只有漂
 ## 任务、探索与 AX
 
 - **任务**：Mission Target 通常只在接受任务后出现；暗杀任务会引导你去特定 USS 找目标，可能先遇到受损运输船询问最后位置。
-- **探索**：Notable Stellar Phenomena 可扫 Codex；Tourist Beacon、Listening Post、Unregistered Comms Beacon 提供背景文本/音频。
+- **探索**：Notable Stellar Phenomena 可扫 Codex；Tourist Beacon 提供景点文本、Listening Post 播放音频；**Unregistered Comms Beacon 的加密广播多与社区解谜/剧情谜题相关**（Formidine Rift、Conflux、Sol/Achenar/Gateway 数字信标等，见 Canonn Codex），不能当成一般背景音效。
 - **反异形**：Non-Human Signal Source（NHSS）是 Thargoid 遭遇的统称，威胁 0–9 对应不同变体与虫群规模；AX CZ 是连续波次战场。详见 [[anti-xeno]]。
 - **Powerplay**：Crime Sweep、Military Strike、Resistance Pocket、Violent Protest、Armed Revolt 是各势力扩张期的特殊冲突区，债券以 Power 名义发行（见 [[powerplay]]）。
 
