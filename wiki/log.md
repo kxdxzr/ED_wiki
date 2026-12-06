@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] pp-leaders-bios | 补入 12 位势力领袖背景故事与加成/等级经验口径
+
+**操作类型**：事实补全（用户要求「pp 各个势力领袖的背景故事入库」，并追问「pp 的加成对获取等级经验有用么」）。
+
+**核实**：
+- 逐页抓取 Fandom 12 位领袖人物页（MediaWiki `action=parse` API），据 GalNet 与游戏内简介整理背景；Kaine 的「独立平台」属政治立场、阵营仍是联盟，Grom 的全称「Euryale Gaia Pilots Union」在 Fandom 人物页未明示，故正文只用 EG Pilots / EG Union。
+- 加成与等级经验：Fandom `Combat` 与 INARA 冲级指南——战斗等级按击杀时双方**相对等级**给 XP，与赏金额无关；Fandom `Trader`——贸易等级按市场交易利润计算；Frontier 论坛《PowerPlay 2.0 Trade Merits》Ian Doncaster——PP 的贸易加成以**独立凭证（Team Trade 类）**发放、不并入市场成交金额，且不改变功勋基数。探索等级按同一凭证机制推断（标注未直接验证）。只有 Ethos 偏好活动的功勋加成（约 +50%）加速 PP 自身 Loyalty Rank。
+
+**修改**：
+- `wiki/powerplay.md`：在「十二大势力速查」后新增「势力领袖背景故事（12 位）」表（每势力 1–3 句，含身份、阵营理念、关键年份事件），并附「势力加成与等级经验别混」说明块。
+- `wiki/index.md`：`powerplay` 摘要补「十二位势力领袖背景故事」与「PP 信用币加成不计入飞行员等级经验」检索关键词。
+
+**未改动**：势力奖励数值、模块解锁顺序、活动规则、功勋机制等既有内容不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] fsd-downgrade-note | 补注 FSD 降级通常不必要、仅极致减重才需要
 
 **操作类型**：措辞与口径修正（用户指示：降级使用通常不必要，只有需要极致减重的情况才需要）。
