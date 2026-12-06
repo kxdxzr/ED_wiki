@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] mining-rig-spacing | 补上 Mining Rig 之间的部署间距
+
+**操作类型**：事实补全（群内修订建议：机器人复述地表热点采矿流程时「缺失采矿机间隔」）。
+
+**核实**：
+- Fandom `Mining Rig`：*\"Several rigs can be installed in one deposit zone, but the rigs are installed at a certain distance from each other which limits the simultaneous number per zone.\"* —— 确认存在间距规则，但未给数值。
+- 数值来自社区实测、非官方数据：Frontier 论坛玩家反馈钻机需相隔约 **75 m** 才能部署（并建议下调至 50 m）、Arstechnica 论坛称需间隔 75–100 m 才难放满 6 台、Reddit r/EliteDangerous 实测「about 75 meters or so」。本库按社区口径标注「约 75 m，部分报告 75–100 m」，不作官方定值。
+
+**修改**：
+- `wiki/mining.md`：部署步骤补「钻机之间需约 75 m 间距才能放下，是单点放不满 6 台的原因」；数据表「同时部署上限 6 台」补硬上限与间距的关系；优劣势说明与来源列表同步。
+- `wiki/index.md`：`mining` 摘要补「钻机需相隔约 75 m 才能部署，单点常放不满 6 台」关键词，便于机器人检索。
+- `raw/glossary-zh-en.md`、`wiki/abbreviations.md`：Rhino 词条中英文释义及速查节同步补间距说明；顺手修正英文释义里遗留的「all 13 compatible ships」为 14（中文此前已改，英文漏改）。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-05] silent-running-no-dss | 撤下静默飞行条目里的 DSS/FSS 说明
 
 **操作类型**：按用户指示回退上一条改动中的 DSS/FSS 对照说明——不希望在静默飞行语境里保留 DSS/FSS 字样，避免机器人继续把它们与「被发现」关联。
