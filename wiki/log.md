@@ -5,6 +5,25 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] stronghold-carrier-transfer | 补入要塞航母大型船转移限制与停靠差异
+
+**操作类型**：事实补全（用户问「不同站点的区别有添加么，比如要塞航母不能往上运大船」，明确指 PP 要塞航母 Stronghold Carrier）。
+
+**核实**：
+- 官方 Ascendancy（PP 2.0）更新说明 + Fandom `Powerplay`：要塞航母仅对**本势力宣誓**的指挥官开放，敌对势力航母会开火；船坞/配船库存优于多数港口。
+- Steam 讨论 600775381612549703（2025-04-10，Polevnik 的 Pranav Antal 要塞航母，多人复现）：用 Shipyard「转移飞船」运**大型船**（T9 / Anaconda / Cutter）报 **"exceeds dock size"**，中小船可转移；同一航母能买 Anaconda，手动飞抵大型船也能停靠存船。Fandom `Landing Pad` 记 Megaship 仅 1 个大坪、NPC 占住可能触发判定失败。属**玩家实测/疑似 bug，未官方确认**，是否修复未验证。
+- INARA 要塞航母站点页（GCRV 2743 / CD-54 9671 / Sirius / LP 932-12 / Daibo）：Landing pad = Large，含 Shipyard / Outfitting 服务。
+
+**修改**：
+- `wiki/powerplay.md` 要塞航母表新增「停靠权限」「船坞/配船」「大型船转移限制（玩家实测）」三行，并在表后加来源与保守口径说明（手动飞抵可靠，不依赖转移）。
+- `wiki/fleet-carriers.md` 航母 vs 空间站对比表后补一条：要塞航母不是玩家航母、仅宣誓者停靠、大型船转移实测失败，指向 [[powerplay]]。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md` §39 要塞航母行同步限制说明。
+- `wiki/index.md` `powerplay` 摘要补检索关键词。
+
+**未改动**：玩家拥有的 Drake-Class 航母仍可存/转移大型船（8 大坪）的既有口径不变；其他站点类型差异（前哨站无大坪、T1 行星港只有中坪等）维持原表。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] ucb-puzzle | 补上未注册通讯信标的解谜属性与接收机制
 
 **操作类型**：事实补全（用户提问「未注册信标是什么，我印象里这些可能都是和解谜相关」）。

@@ -457,9 +457,14 @@ PowerPlay 2.0 于 **3310年10月**（2024年10月31日随 Ascendancy 更新实�
 |------|------|
 | **出现条件** | 仅在 Stronghold 星系——且该星系非排除系统 |
 | **盟友福利** | 装备**极度精良的市场**、可获取**势力专属商品** |
+| **停靠权限** | **仅对该势力宣誓的指挥官可停靠**；未宣誓者/敌对势力航母会拒绝停靠，敌对航母还会主动开火（官方 Ascendancy 更新说明、Fandom） |
+| **船坞/配船** | 船坞与配船库存**优于多数港口**；INARA 实测条目为 Large 停机坪 + Shipyard / Outfitting 服务，**可购买大型船** |
+| **大型船转移限制（玩家实测）** | 在此航母用 Shipyard「转移飞船」运**大型船**（Type-9 / Anaconda / Imperial Cutter 等）会报 **"exceeds dock size"**，但同站可直接购买 Anaconda、手动飞抵也能停靠存船。疑似与巨船类站点大型停机坪少且被 NPC 占住有关，**未官方确认**；要把大船放上去应**自己飞过去**，不要依赖转移 |
 | **敌对目标** | 直接**攻击航母**或**窃取护卫船的数据和商品**是最高效的削弱手段之一 |
 | **识别** | Galaxy Map 中 **双层四角星** 图标。右上角大圆点=航母存在 |
 | **势力冲突区债券** | Power CZ 的战斗债券以 Power 名义发行，可在本 Power 的 Stronghold Carrier 的 Combat Bond Contact 兑现；见 [[conflict-zones]] |
+
+> **关于「大船运不上要塞航母」**：这是**飞船转移功能**的玩家实测限制/疑似 bug，不是停机坪尺寸设定——Steam 讨论（2025-04-10，Polevnik 的 Pranav Antal 要塞航母，多人复现）：中小船都能转移过去，唯独大型船（Type-9 / Anaconda / Cutter）报 "exceeds dock size"；同一航母可以买 Anaconda，自己飞大型船过去也能停靠并存船。Fandom `Landing Pad` 记巨船（Megaship）形态只有 **1 个大型停机坪**，NPC 停靠后不消失、常占住大坪，可能是判定失败原因。保守口径：**无法保证把大型船转移到要塞航母，手动飞抵是可靠办法**；该限制是否已在后续版本修复未验证，以游戏内为准。来源：[Steam 讨论](https://steamcommunity.com/app/359320/discussions/0/600775381612549703/)、Fandom `Powerplay` / `Landing Pad`、INARA 要塞航母站点页。
 
 ### 需注意
 

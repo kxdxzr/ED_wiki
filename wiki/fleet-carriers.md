@@ -123,6 +123,7 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 | 恶名度 | 船主可选择是否允许 | 无政府主义站点唯一可选 |
 
 > ⚠️ **关键限制**：玩家殖民地**无飞船材料商人**（Raw/Manufactured/Encoded），航母也无。Odyssey 材料可通过酒保（Bartender）交换。
+> ⚠️ **要塞航母（Stronghold Carrier）不是玩家航母**：PP 势力专属 NPC 母舰，**只允许对该势力宣誓的指挥官停靠**，船坞/配船库存更好；且玩家实测**大型船无法通过 Shipyard 转移过去**（报 "exceeds dock size"），需自己飞抵。详见 [[powerplay]]。
 
 ---
 
