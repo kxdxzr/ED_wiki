@@ -28,8 +28,8 @@ type: entity
 | **Corrosion Resistant Cargo Rack**（4E） | 可选内部 | Meta-Alloys 16、Radiation Baffle 22、Neofabric Insulation 12、Iron 26、Chemical Manipulators 18 | 运 TDC / Thargoid 腐蚀性货物必装；[[modules-optional#耐腐蚀货舱--抗腐蚀货架]] |
 | **Engineered Detailed Surface Scanner V1**（1I） | 可选内部 | Mechanical Scrap 26、Germanium 22、Mechanical Components 28、Niobium 24 | 探针半径 40（普通 G5 仅 30）；[[modules-optional]] |
 | **Enzyme Missile Rack**（2B 固定中型） | 武器 | Radiation Baffle 6、Thargoid Energy Cell 16、Thargoid Organic Circuitry 18、Molybdenum 16、Tungsten 15 | 持续腐蚀伤害；[[modules-weapons]] |
-| **Engineered Frame Shift Drive**（5A，非 SCO） | 核心内部 | Tellurium 26、Electrochemical Arrays 26、Chemical Processors 28、Datamined Wake Exceptions 18 | 不需要 TDC，但已被 PESCO 全面超越；[[fsd-technology]] |
-| **Engineered Frame Shift Drive (SCO) V1 / PESCO**（2A–7A） | 核心内部 | 每级 1 个 **Titan Drive Component** + Datamined Wake Exceptions 10–16、Tellurium 14–28、Electrochemical Arrays 6–14、Chemical Processors 9–18、Propulsion Elements 4–12 | 同级跳跃最远；逐级材料表与 TDC 获取见 [[fsd-technology]] |
+| **Engineered Frame Shift Drive**（5A，非 SCO） | 核心内部 | Tellurium 26、Electrochemical Arrays 26、Chemical Processors 28、Datamined Wake Exceptions 18 | 不需要 TDC，但已被预改造 SCO FSD 全面超越；[[fsd-technology]] |
+| **Engineered Frame Shift Drive (SCO) V1**（Pre-Engineered SCO FSD；2A–7A） | 核心内部 | 每级 1 个 **Titan Drive Component** + Datamined Wake Exceptions 10–16、Tellurium 14–28、Electrochemical Arrays 6–14、Chemical Processors 9–18、Propulsion Elements 4–12 | 同级跳跃最远；逐级材料表与 TDC 获取见 [[fsd-technology]] |
 | **Sirius Heat Sink Launcher**（3C） | 功能挂载 | Mechanical Scrap 8、Niobium 6、Vanadium 6、Mechanical Components 5 | 弹药量比自改版本多一发；[[modules-utility]]、[[engineering]] |
 | **Meta Alloy Hull Reinforcement**（1E） | 可选内部 | Meta-Alloys 16、Reinforced Mounting Plate 12、Focus Crystals 25、Aberrant Shield Pattern Analysis 22、Configurable Components 20 | 只给 caustic 抗性；[[modules-optional]] |
 | **Modified Mining Laser**（1A 固定小型） | 武器 | Osmium 16、Arsenic 20、Rhenium 24、Phosphorus 28 | 预改造采矿激光；[[engineering-blueprints]] |
@@ -56,7 +56,7 @@ Guardian 模块、武器和 XG7/XG8/XG9 舰载机需要守护者科技经纪人�
 
 - [[engineering]] — 工程改造与工程师解锁
 - [[guardian-technology]] — 守护者科技解锁
-- [[fsd-technology]] — PESCO 与 Guardian FSD Booster
+- [[fsd-technology]] — 预改造 SCO FSD 与 Guardian FSD Booster
 - [[modules]] — 模块总目录（stock 数值）
 - [[powerplay]] — 势力模块解锁顺序
 - [[permits]] — 许可解锁

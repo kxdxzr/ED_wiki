@@ -56,11 +56,11 @@ Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五
 | **白矮星 FSD 超充**                    | ×1.5（+50%）        | 不推荐——射流有效距离短、需贴到引力圈很近，禁区/SOI 大、危险高、FSD 损伤更明显、加成少 |
 | **FSD 注入合成**                       | +25% / +50% / +100% | 基础/标准/高级。单次跳跃消耗。不与中子星超充叠加                                      |
 | **SCO FSD**                            | 比旧FSD多~8%        | 日常不激活过充即为净正面升级                                                          |
-| **V1 预改造 SCO FSD（PESCO）**          | 同级最远            | 人类科技经纪商用材料兑换；内置 G5 Increased Range + Faster Boot，仍可再加 Mass Manager（见下节） |
+| **V1 预改造 SCO FSD（Pre-Engineered SCO FSD）**          | 同级最远            | 人类科技经纪商用材料兑换；内置 G5 Increased Range + Faster Boot，仍可再加 Mass Manager（见下节） |
 
-### V1 预改造 SCO FSD（PESCO）
+### V1 预改造 SCO FSD（Pre-Engineered SCO FSD）
 
-Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，社区称 **PESCO**（Pre-Engineered SCO）。覆盖 **Class 2A–7A**，每级单独兑换（各需 1 个 TDC）。它自带 **G5 Increased Range + Faster Boot Sequence**，跳跃距离通常是同船同级中最远的；仍可找工程师再加 **Mass Manager** 实验效果进一步增加航程。社区实测因船体质量不同，通常比自行 G5 改造的 SCO FSD 多约 5–10 ly，但有少数船差距很小（以 EDSY 实算为准）。模块本身价值 0 Cr，因此不计入 rebuy。
+Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，即 **Pre-Engineered SCO FSD (V1)**。覆盖 **Class 2A–7A**，每级单独兑换（各需 1 个 TDC）。它自带 **G5 Increased Range + Faster Boot Sequence**，跳跃距离通常是同船同级中最远的；仍可找工程师再加 **Mass Manager** 实验效果进一步增加航程。社区实测因船体质量不同，通常比自行 G5 改造的 SCO FSD 多约 5–10 ly，但有少数船差距很小（以 EDSY 实算为准）。模块本身价值 0 Cr，因此不计入 rebuy。
 
 **兑换材料**（INARA 科技经纪商表，2026-11-26；括号为存储上限）：
 
@@ -73,14 +73,14 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，社�
 | 6A | 1 | 15 | 28 | 12 | 16 | 8 |
 | 7A | 1 | 16 | 28 | 14 | 18 | 12 |
 
-> 另有非 SCO 的 **Engineered Frame Shift Drive 5A**（Tellurium 26、Electrochemical Arrays 26、Chemical Processors 28、Datamined Wake Exceptions 18），不需要 TDC，但已被 PESCO 全面超越。
+> 另有非 SCO 的 **Engineered Frame Shift Drive 5A**（Tellurium 26、Electrochemical Arrays 26、Chemical Processors 28、Datamined Wake Exceptions 18），不需要 TDC，但已被预改造 SCO FSD 全面超越。
 
 **Titan Drive Component（TDC）** 是关键门槛：
 
 - **来源**：只能在**死亡 Titan 的残骸区**打捞（Titan Graveyard，见 [[alien-sites]]）；扫描货运船也可能发现载荷，可用 Manifest Scanner 识别。
 - **风险**：TDC 是**腐蚀性货物**，在货舱中会产生周期性腐蚀伤害，可能损坏模块甚至货舱门导致丢失。务必装 **Corrosion Resistant Cargo Rack**（见 [[modules-optional#耐腐蚀货舱--抗腐蚀货架]]），并带腐蚀吸收器（Caustic Sink）+ Collector Limpet。
 - **建议打法（用户口径）**：用**高速小船**带 **RG（Rail Gun）**定点击毁残骸区里不需要的材料/货物——清掉非 TDC 掉落物后更容易刷新出新的掉落（包括 TDC）。同时装 **Point Defence（点防）**拦截海盗的**破舱无人机（Hatch Breaker Limpet）**，避免货舱被撬、TDC 被偷。相关模块见 [[modules-weapons]]、[[modules-utility]]。
-- **用途**：除 PESCO 外没有其他工程用途；商品条目见 [[commodities]]。
+- **用途**：除兑换预改造 SCO FSD 外没有其他工程用途；商品条目见 [[commodities]]。
 
 ## 超巡过充（SCO）
 
@@ -119,7 +119,7 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，社�
 ## 相关页面
 
 - [[engineering]] — FSD工程改造详解
-- [[unlockables]] — 解锁装备总表（PESCO 与其他科技经纪商装备）
+- [[unlockables]] — 解锁装备总表（预改造 SCO FSD 与其他科技经纪商装备）
 - [[ship-operations]] — FSD操作、超巡/超空间跳跃
 - [[ships]] — 各船型的FSD数据与SCO优化状态
 - [[security]] — High Wake/Low Wake 在PvP逃生中的应用

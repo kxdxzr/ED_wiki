@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-06] pesco-term | 彻底移除 PESCO 简写，统一用完整名 Pre-Engineered SCO FSD
+
+**操作类型**：术语口径修正（群内修订建议：机器人答复以「PESCO」为主术语，用户质疑「pesco 是什么鬼简写」，并明确要求「移除这个简写」）。
+
+**核实**：Fandom 确有 *"sometimes referred to as the PESCO drive"* 的说法，但这是社区口头简称、非官方缩写，用户不接受把它当简写使用。按指示全文移除，不再保留俗称注记。
+
+**修改**（8 个文件，全库 0 处 PESCO 残留）：
+- `wiki/fsd-technology.md`：章节标题与总表改为「V1 预改造 SCO FSD（Pre-Engineered SCO FSD）」；正文只保留游戏内名 **Engineered Frame Shift Drive (SCO)** 与完整名 **Pre-Engineered SCO FSD (V1)**，删掉整句 PESCO 俗称说明。
+- `wiki/abbreviations.md`：速查节主术语由 `PESCO` 改为「预改造 SCO FSD (V1) / Pre-Engineered SCO Frame Shift Drive (SCO) V1」，§ 全表英中释义同步；TDC 两处「兑换 PESCO FSD」改为「兑换预改造 SCO FSD」。
+- `raw/glossary-zh-en.md`：全表对应两行同步移除。
+- `wiki/index.md`、`wiki/unlockables.md`、`wiki/materials.md`、`wiki/commodities.md`：所有 PESCO 表述改为完整名「预改造 SCO FSD / Pre-Engineered SCO FSD」。
+
+**未改动**：模块效果、Class 2A–7A 材料表、5–10 ly 社区实测、TDC 获取与腐蚀性货物说明等事实内容不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] mining-rig-spacing | 补上 Mining Rig 之间的部署间距
 
 **操作类型**：事实补全（群内修订建议：机器人复述地表热点采矿流程时「缺失采矿机间隔」）。
