@@ -26,7 +26,7 @@ type: entity
 
 ## 常见改造目标
 
-### FSD (Frame Shift Drive) — 最重要的改造
+### FSD（Frame Shift Drive，时空系切换引擎）— 最重要的改造
 - **增加跳跃距离 (Increased Range)**: 最高优先级。G5改造 + 实验效果"Mass Manager（质量优化）"——优化FSD最优质量系数，等效增加跳跃距离。
 - **实验效果选择（旧 manifest 原文）**: G4 及以上 FSD 推荐 **Mass Manager**；G3 及以下推荐 **Deep Charge**。
 - FSD改造是新手最先应追求的改造
@@ -298,7 +298,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 这里是初代《Elite》（1984）玩家角色 **CMDR John Jameson** 的坠机点，社区称“前代主角坠机点”。残骸是一艘 Cobra Mk III（舷号 JJ-386），周围一圈通信控制点可扫描。
 
-**装备**: SRV + 行星车库、DSS（首次定位用）、SRV 自带的 Data Link Scanner。无需武器、货舱或无人机。
+**装备**: SRV + 行星车库、DSS（首次定位用）、SRV 自带的**数据链接扫描仪（Data Link Scanner）**。无需武器、货舱或无人机。
 
 **产出**: 2024 年 18.08 更新后由 4 个扫描点增加到 **9 个**，每个点约 30+ 单位：
 
@@ -579,7 +579,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 **5. 在 Machine 投放 Ancient Relic**: 所有 Sentinels 被消灭后，驶过 Machine 前方的三角孔，从 SRV 货舱中**丢弃(abandon)** Ancient Relic。
 
-**6. 扫描数据终端**: Machine 打开露出发光球体。用 **Data Link Scanner** 扫描——获得 **1 Guardian Module Blueprint Fragment**。击败最后一批 Sentinels。
+**6. 扫描数据终端**: Machine 打开露出发光球体。用**数据链接扫描仪（Data Link Scanner）**扫描——获得 **1 Guardian Module Blueprint Fragment**。击败最后一批 Sentinels。
 
 **7. 收集 Guardian 材料**: 切换到 Solo 模式。留在建筑南半部（远离 Machine 以避免生成 Sentinels）。射击周边倾斜塔和悬垂结构上的**可破坏面板**获取 Power Cells 和 Technology Components（每次拾取 3 单位）。
 

@@ -37,7 +37,7 @@ type: entity
 - 非法闯入（Trespassing）。
 - 摧毁发电机等设施/财产。
 
-赏金记在**玩家**名下，但犯事时使用的飞船会被标记为 **Wanted**（步行犯罪若未动用飞船，飞船保持干净）。基础扫描（用 Sensors 锁定目标）只能看到当前司法辖区内的赏金；**Kill Warrant Scanner（KWS）**可以列出目标在所有辖区的罚款/赏金，包括步行状态下的记录。
+赏金记在**玩家**名下，但犯事时使用的飞船会被标记为 **Wanted**（步行犯罪若未动用飞船，飞船保持干净）。基础扫描（用 Sensors 锁定目标）只能看到当前司法辖区内的赏金；**赏金扫描仪（Kill Warrant Scanner，KWS）**可以列出目标在所有辖区的罚款/赏金，包括步行状态下的记录。
 
 > **Wanted 与 Warrant 的区别**：`WANTED` 表示在当前辖区有效，可以合法击毁；`WARRANT` 表示只在其他辖区有效。摧毁只有 `WARRANT` 的飞船，在当前辖区**仍然算犯罪**。
 
@@ -111,7 +111,7 @@ type: entity
 ### 恶名度的后果
 
 - 恶名度 > 0 时，**不能**在 Security Contact 自首结案，**不能**使用星际代理人支付赏金。
-- 恶名度越高，越容易招来 **ATR（Advanced Tactical Response）**。ATR 使用工程化 Burst Laser（Reverberating Cascade）和 Prismatic Shield，能瞬间打瘫护盾；见到 ATR 的正确反应是立即 **High Wake** 离开，不要 Low Wake。
+- 恶名度越高，越容易招来 **ATR 先进战术反应部队（Advanced Tactical Response）**。ATR 使用工程化 Burst Laser（Reverberating Cascade）和 Prismatic Shield，能瞬间打瘫护盾；见到 ATR 的正确反应是立即 **High Wake** 离开，不要 Low Wake。
 - ATR 在**无政府星系不会出现**；地面定居点实例中也不会出现（见 [[security]]）。
 
 ### 降低恶名度
@@ -156,7 +156,7 @@ IF 同时也是兑现**赏金券（Bounty Voucher）**和**战斗债券**的备�
 如果星系控制派系是 **Anarchy** 政府：
 
 - 任何犯罪都**没有罚款、没有赏金、不掉派系声望**。
-- 没有 System Authority Vessel，也没有 ATR。
+- 没有**系统执法舰（System Authority Vessel）**，也没有 ATR。
 - 飞船基础扫描不会显示 `Wanted`；要查其他星系赏金必须用 KWS。
 - 无人星系也按 Anarchy 处理。
 

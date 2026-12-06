@@ -45,7 +45,7 @@ type: entity
 - 刷新可以“重摇”：无人时重新进入 RES，或退出重登，船种/数量会重新生成。
 - 高治安 + High/HazRES 通常是最佳组合；但随机性很大，运气差时 HighRES 也可能很空。
 
-### Nav Beacon / Compromised Nav Beacon
+### 导航信标（Nav Beacon）/ 受干扰导航信标（Compromised Nav Beacon，CNB）
 
 - **Nav Beacon**：每个有人星系主星附近都有；NPC 流量大，商船、海盗、安保、赏金猎人都会经过。适合新手和“边做任务边顺手打”。
 - **Compromised Nav Beacon（CNB）**：部分星系出现的受干扰导航信标，海盗密度高、风险大；适合有战斗配置的玩家。
