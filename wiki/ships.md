@@ -181,7 +181,7 @@ type: entity
 
 ### Nomad（舰载探索小艇 / SLV）
 
-> Nomad 是 Faulcon DeLacy 制造的**第一艘 Ship-Launched Vessel（SLV）**，也是游戏中**第一艘有可进入内部空间的小型载具**。2026-06-30 随 Operations 更新以 ARX 抢先体验推出，**2026-11-05 起可用信用币在游戏内购买**。它不在下方 49 艘属性表内（无 FSD），定位是**低空地表探索与外星生物采样辅助**——不是战斗 SLF，也不能完全替代 SRV。部署机制见 [[ship-operations]]，机库规则见 [[modules-optional#Vessel Hangar（ifh）— 12 个变体]]，采样流程见 [[exobiology]]。
+> Nomad 是 Faulcon DeLacy 制造的**第一艘 Ship-Launched Vessel（SLV）**，也是游戏中**第一艘有可进入内部空间的小型载具**。2026-06-30 随 Operations 更新以 ARX 抢先体验推出，**2026-11-05 起可用信用币在游戏内购买**。它不在下方 49 艘属性表内（无 FSD），定位是**低空地表探索与外星生物采样辅助**——不是战斗 SLF，也不能完全替代 SRV。部署机制见 [[ship-operations]]，机库规则见 [[modules-optional#舰载机库（Vessel Hangar，ifh）— 12 个变体]]，采样流程见 [[exobiology]]。
 
 **官方规格**（[Frontier 商店页](https://www.elitedangerous.com/store/ships/nomad)）：极速 **255 m/s**、Boost **302 m/s**、机动 **8/10**、护盾 **60**、装甲 **81**、质量 **20 t**、尺寸 **14.51 × 11.06 × 4.38 m**（长×宽×高）；**无 FSD（跳跃 0 LY）**、无多乘员座位、无停机坪要求。ARX 预构包 Standard **16,520** / Stellar **33,000** / Galactic **60,000**，购买附赠 Mk I + Mk II 机库模块（Mk II 更轻）。
 
