@@ -1052,3 +1052,16 @@ type: reference
 | 强信号源 | Strong Signal Source | 暗示大量船的遭遇信号，常用于任务，可能刷海盗；已移除的旧信号类型，勿与命名信号（SSS）混淆。| Signal source hinting at many ships, often used in missions; may spawn pirates. Removed legacy type, not to be confused with named sources (SSS). |
 | 纳米鱼雷发射器 | Nanite Torpedo Launcher | 投掷守护者纳米鱼雷的发射器；Titan 反守护者场中不被摧毁，是守护者装备的例外。| Launcher for Guardian Nanite Torpedoes; exempt from Titan anti-Guardian fields, unlike other Guardian modules. |
 | 行星矿物扫描仪 | Planetary Mineral Scanner | Rhino SRV 搭载的扫描工具，开启后地表矿床以紫色高亮。| Scanner fitted on the Rhino SRV that highlights surface deposits in purple. |
+
+## 41. 2026-12-08 补充（特殊命名装备）
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 天狼星 AX 导弹架 | Sirius AX Missile Rack | 天狼星科技商用材料永久解锁的 AX 导弹架（3C 固定大型 / 2E 固定中型），对 Thargoid 有效。| Permanently unlocked AX missile rack from Sirius Tech Broker (3C fixed large / 2E fixed medium), effective vs Thargoid. |
+| Azimuth 强化 AX 多管机炮 | Azimuth Enhanced AX Multi-cannon | 救援巨舰按次兑换的预改造强化 AX 多管机炮（3C 万向大型 / 2E 万向中型），强于基础版 Enhanced AX MC；基础版可在救援巨舰用 Cr 买。| Pre-engineered Enhanced AX Multi-cannon exchanged at Rescue Megaships (3C gimbal large / 2E gimbal medium), stronger than the base version available for credits. |
+| 天狼星散热片发射器 | Sirius Heat Sink Launcher | 天狼星科技商永久解锁的 3C 散热片发射器，弹药量比自行 G5 Ammo Capacity 改造多一发（4 vs 约 3），相对 stock 2 发为 +2 发。| Permanently unlocked 3C Heat Sink Launcher from Sirius Tech Broker; one more ammo than a self-engineered G5 Ammo Capacity build (4 vs ~3), i.e. +2 over stock's 2. |
+| 预改详细表面扫描仪 V1 | Engineered Detailed Surface Scanner V1 | 人类科技经纪商按次兑换的预改 DSS，固定探针半径 40（stock 20、常规 G5 30），不能再改。| Pre-engineered DSS exchanged one at a time at Human Tech Brokers; fixed probe radius 40 (stock 20, regular G5 30), no further engineering. |
+| 预改 FSD（非 SCO）| Engineered Frame Shift Drive | 人类科技经纪商 5A 按次兑换的预改 FSD，不需要 Titan Drive Component，已被预改造 SCO FSD 全面超越。| Pre-engineered 5A FSD exchanged at Human Tech Brokers without a Titan Drive Component; fully superseded by the Pre-Engineered SCO FSD. |
+| 预改制导导弹挂架 | Engineered Seeker Missile Rack | 制导导弹挂架（Seeker Missile Rack）的预改版，2B 固定中型，按次兑换。| Pre-engineered variant of the Seeker Missile Rack, 2B fixed medium, exchanged one at a time. |
+| 改良守护者高斯炮 | Modified Guardian Gauss Cannon | 守护者高斯炮的预改版（C1/C2），按次兑换、非永久解锁；全变体 AX 武器中最高穿甲，心跳狙击首选。| Pre-engineered Guardian Gauss Cannon (C1/C2), exchanged one at a time; highest armour penetration among AX variants, preferred for heart-shot sniping. |
+| 摇头娃娃 | Bobblehead | 座舱装饰摆件，Meta-Alloys 10 + Thargoid Heart 1 永久解锁后 Livery 免费使用，无性能收益。| Cockpit decorative bobblehead; permanently unlocked with 10 Meta-Alloys and 1 Thargoid Heart, then free in Livery; no performance benefit. |

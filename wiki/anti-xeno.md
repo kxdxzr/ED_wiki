@@ -69,7 +69,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | **Module Reinforcement ×2-3** | 保护内部模块。最大 MRP 放在**非军用槽** | — |
 | **停机力场中和器（Shutdown Field Neutraliser，SFN）** | 对抗拦截机 EMP 停机脉冲。倒数第二个心被摧毁后触发 | Ammo Capacity |
 | **腐蚀吸收器（Caustic Sink）×2** | Maelstrom/Titan 战中吸收腐蚀伤害。AXCZ 非必需但强烈推荐 | Ammo Capacity |
-| **Heatsink ×2-3** | 冷环 必需——保持 <20% 热信号 | Ammo Capacity (Sirius预改造=额外+2发) |
+| **Heatsink ×2-3** | 冷环 必需——保持 <20% 热信号 | Ammo Capacity（Sirius 预改造 4 发，较 stock +2、较自改 +1） |
 | **Enhanced Xeno Scanner (2km)** | 扫描后允许子目标锁定心跳。Gimballed AXMC 必需 | — |
 
 ### 武器推荐
