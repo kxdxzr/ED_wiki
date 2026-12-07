@@ -278,9 +278,9 @@ Journal 文档还列有 `Exotic`、`Nebula`、`Rogue Planet`、`Stellar Remnant 
 
 - **GGG（Green Gas Giant，绿色气态巨行星）**——绿色着色气态巨行星的社区叫法；**视觉变体，不是独立类别**，收益按对应 Class I–V/生命/富氦气巨计算（见 [[exploration]]）。
 - **氦气巨（Helium gas giant）**——极稀有，发现后常上报 Canonn/探索组织。
-- **Water giant（水巨）**——稀有，外观像厚水汽大气的气巨。
+- **水巨（Water giant）**——稀有，外观像厚水汽大气的气巨。
 - **Class IV/V 气态巨行星（gas giant）**——在非 A 类恒星系统中出现时相对少见，颜色最鲜艳。
-- **Ringed star（带环恒星）**——恒星带行星环，极稀有；Collection of Wonders 同时有带环红矮星、白矮星与中子星（见 [[galaxy]]）。
+- **带环恒星（Ringed star）**——恒星带行星环，极稀有；Collection of Wonders 同时有带环红矮星、白矮星与中子星（见 [[galaxy]]）。
 - **双黑洞/多黑洞系统**——Great Annihilator、Collection of Wonders 等打卡点。
 - **超大质量黑洞（Supermassive Black Hole）**——只有 Sgr A\*，探索“成年礼”。
 - **沃尔夫-拉叶 / 碳星**——全恒星占比不足 0.1%，稀有截图目标。

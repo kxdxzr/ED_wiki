@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] localize-batch26 | 正文补译与「中文在前」写法收尾
+
+**操作类型**：中文化（用户「提交一下，然后继续」中的「继续」）。本批不新增术语词条——所用译名均已在标题、正文或术语表中出现。
+
+**修改**：
+- `wiki/alien-species.md`：Notable Stellar Phenomena（NSP）补中文「显著星体现象」（用户上一轮确认的译名）。
+- `wiki/alien-sites.md`：2 处 Thargoid Surface Site → 「地表遗迹（Thargoid Surface Site）」（标题已译，正文补齐）。
+- `wiki/anti-xeno.md`：相关页面摘要里的 Thargoid Surface Site、Spire、Titan 墓地 → 「地表遗迹、尖塔、泰坦墓地」。
+- `wiki/bounty-hunting.md`：Compromised Nav Beacon（CNB）→ 「受干扰导航信标（Compromised Nav Beacon，CNB）」。
+- `wiki/celestial-bodies.md`：Ringed star、Water giant 改为「中文（英文）」顺序（带环恒星、水巨）。
+- `wiki/engineering-experimental.md`：Target Lock Breaker（锁定破坏者）改为「锁定破坏者（Target Lock Breaker）」。
+
+**未改动**：专有名词、材料/商品名、UI 字段、数据表、数值与机制；`wiki/log.md` 历史条目。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] nsp-cn-name-revert | NSP 译名回退为「显著星体现象」并统一 Research Limpet 词条
 
 **操作类型**：用户指定译名（「我觉得是显著星体现象更好」），回退上一批的间接依据改动。
