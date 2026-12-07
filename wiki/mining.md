@@ -28,7 +28,7 @@ date: 2026-11-20
 
 辅助装备：
 
-- **Detailed Surface Scanner (DSS)**：向行星环发射探针可显示热点；对可着陆行星扫描可发现地表采矿信号。
+- **详细表面扫描仪（Detailed Surface Scanner，DSS）**：向行星环发射探针可显示热点；对可着陆行星扫描可发现地表采矿信号。
 - **脉冲波分析仪（Pulse Wave Analyser）**：在环带中脉冲扫描，高亮有可采矿床（尤其核心）的小行星。
 - **Prospector Limpet**：查看小行星成分与矿床位置；勘探过的岩石产量提升（社区实测：E 1.5× / D 2× / C 2.5× / B 3× / A 3.5×，Frontier 未公布）。
 - **收集无人机**：自动收集碎片，是吨/小时的关键。
@@ -44,7 +44,7 @@ date: 2026-11-20
 - **效率**: 约5000万Cr/小时（Python 配置；Type-11 Prospector 可进一步提高）
 
 ### 次表层采矿 (Sub-surface Mining)
-- 用 **Sub-surface Displacement Missile** 打击岩石上标记的次表层矿床。
+- 用**浅层开采导弹（Sub-surface Displacement Missile）**打击岩石上标记的次表层矿床。
 - 命中后界面会出现一条能量/进度条，按住扳机让导弹在岩石内推进，在最佳区间释放才能取得完整碎片；过早或过晚都会减产。
 - 适合在环带中遇到高价值次表层矿（如 icy 环的 Tritium、LTD）时补充收益，不必只盯着核心。
 
@@ -268,7 +268,7 @@ date: 2026-11-20
 
 - 用 **DSS** 探测行星环，寻找 **Platinum 热点**；**2–3 个热点重叠**是收益最高的点，重叠虽被削弱但仍明显优于单热点。
 - 找最近重叠用 **Miner's Tool**（https://edtools.cc/miner）；社区汇总的知名重叠：
-  - **Omicron Capricorni B** B1 Ring A（2× Pt 重叠，约 130 ly from Sol，有社区映射）
+  - **Omicron Capricorni B** B1 Ring A（2× Pt 重叠，距 Sol 约 130 ly，有社区映射）
   - **Col 285 Sector KM-V d2-106** Planet 5 Ring A（2× Pt 重叠）
   - **Hyades Sector DB-X d1-112** Planet 2 Ring A（Pt/Painite 重叠）、**HIP 100449** Planet 5 Ring A（Pt/Painite）
   - **GCRV 1568** AB1 Ring A（2× Painite）

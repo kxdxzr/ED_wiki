@@ -32,7 +32,7 @@ Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五
 
 星系内超光速航行。压缩飞船前方的空间框架实现 FTL。
 
-- 进入/退出受 **Mass Lock Factor（质量锁定系数）** 影响——被高MLF舰船拖慢充能
+- 进入/退出受**质量锁定系数（Mass Lock Factor，MLF）**影响——被高 MLF 舰船拖慢充能
 - 留下**超巡尾流（Low Wake Signature）**——可被尾流扫描仪读取
 - 充能时间：~5秒
 

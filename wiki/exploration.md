@@ -79,7 +79,7 @@ DSS 测绘收益由「扫描深度」和「是否达到效率目标」共同决�
 
 - **数据质量层级**：Honk 底价（约 500 Cr）＜ FSS 完整扫描 ＜ DSS 测绘 ＜ 首发现/首绘加成。
 - **天体类型**：最值钱的行星是 Earth-like World（ELW）、水世界（Water World，WW）、Ammonia World（AW）和一切可地球化候选；最值钱的恒星是黑洞和中子星。最不值钱的是岩石/冰/岩冰天体（社区统称 "rice"）。
-- **可地球化性**：位于恒星宜居带（Goldilocks zone）的候选获得倍率——可地球化候选只出现在水世界（约 2×）、High Metal Content（约 6×）、Metal-Rich 与 Rocky（约 3×）。
+- **可地球化性**：位于恒星宜居带（Goldilocks zone）的候选获得倍率——可地球化候选只出现在水世界（约 2×）、高金属含量天体（High Metal Content，约 6×）、Metal-Rich 与 Rocky（约 3×）。
 - **质量**：同类天体内质量越大越值钱（可地球化除外时仍小于更高级类天体）。
 - **首发现（FD）**：FSS 首发现标签带来显著加成（见下表 FSS+FD 列）。
 

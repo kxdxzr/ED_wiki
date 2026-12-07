@@ -114,7 +114,7 @@ type: entity
 
 **数据回收/盗窃（Data Recovery/Theft）**
 
-- 用本地导航信标或发现扫描仪定位地点，然后用 SRV 的 **Data Link Scanner** 与数据点交互
+- 用本地导航信标或发现扫描仪定位地点，然后用 SRV 的**数据链接扫描仪（Data Link Scanner）**与数据点交互
 - 地点通常是随机生成的前哨或建筑，而非真正的定居点
 - 有 Skimmer（部分埋在地下）和防御炮塔保护
 - 数据点有时是 Public，但通常是 Private，位于禁入区（Trespass Zone）
@@ -157,7 +157,7 @@ type: entity
 
 队伍任务最多可在 **4 人队伍** 中共享；单人也能做，但要求很高，推荐组队。
 
-- 类型包括：**暗杀（Assassination）、货运（Delivery）、屠杀（Massacre）、Source and Return**
+- 类型包括：**暗杀（Assassination）、货运（Delivery）、屠杀（Massacre）、取物返回（Source and Return）**
 - 任务板中以特殊图标标记；由一名队员接取后，在 **Transactions** 面板点击分享
 - 队友会收到收件箱消息，并在自己的 Transactions 面板选择接受或拒绝
 - **每名玩家同时只能分享一个任务**，因此 4 人队伍最多同时有 4 个活跃队伍任务
@@ -226,7 +226,7 @@ type: entity
 ### 信号源
 
 - **Degraded Emissions** 和 **Distress Call** 有时会出现救援活动，也可能有正在执行救援的船只
-- **High Grade Emissions** 和 **编码排放（Encoded Emissions）** 也可能带救援活动
+- **高规格排放（High Grade Emissions，HGE）**和 **编码排放（Encoded Emissions）** 也可能带救援活动
 
 ### 受损空间站疏散要点
 
@@ -241,7 +241,7 @@ Fandom 给出的参考收益约为每人 **1 万 Cr**：Type-6 装 52 人约 **5
 
 ### 救援支持工具
 
-- **Fuel Transfer Limpet**：为其他飞船加油
+- **燃料传输无人机（Fuel Transfer Limpet）**：为其他飞船加油
 - **Repair Limpet**：修复船体；维修量由控制器**级别**决定（1/3/5/7 级 = 单架 60/180/310/450），同级 E→A 维修量不变，只影响范围与功耗，详见 [[modules-optional]]
 - **Beam Laser + Regeneration Sequence**：恢复友军护盾
 - **Decontamination Limpet**：在 AX 冲突区域清除船体上的腐蚀性物质

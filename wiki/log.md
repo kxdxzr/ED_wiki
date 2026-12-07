@@ -5,6 +5,23 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] localize-batch21 | 补译采矿/任务/探索/守护者/工程通用英文，统一 GGG 译名
+
+**操作类型**：中文化（用户「继续」）。沿用既有口径：通用英文首次出现补中文，专有名词 / UI 字段 / 数据表 / 缩写保留英文；术语表已有译名优先。
+
+**修改**：
+- `wiki/mining.md`：DSS → 详细表面扫描仪（Detailed Surface Scanner，DSS）；Sub-surface Displacement Missile → 浅层开采导弹；「约 130 ly from Sol」→「距 Sol 约 130 ly」。
+- `wiki/missions.md`：Data Link Scanner → 数据链接扫描仪；Source and Return → 取物返回；High Grade Emissions → 高规格排放（HGE）；Fuel Transfer Limpet → 燃料传输无人机。
+- `wiki/exploration.md`：High Metal Content → 高金属含量天体。
+- `wiki/guardian-technology.md`：3 个 HRP/MRP/SRP 标题中文化，统一为「中文（英文全称，缩写）」顺序。
+- `wiki/fsd-technology.md`：Mass Lock Factor 统一为「质量锁定系数（Mass Lock Factor，MLF）」中英顺序。
+- `wiki/celestial-bodies.md`：GGG 译名由「绿色气巨」改为「绿色气态巨行星」，与 `wiki/exploration.md`、`raw/glossary-zh-en.md` 第 716 行口径一致。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：§40 新增「取物返回 / Source and Return」词条，双向同步。
+
+**未改动**：矿物/材料名、UI 按钮与字段、数据表中的游戏内英文名称、缩写本身保持英文；数值与机制不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-06] localize-batch20 | 补译正文首次出现的通用英文并同步 5 个新术语
 
 **操作类型**：中文化（用户「继续中文化吧」）。沿用既有口径：通用英文首次出现补中文，专有名词 / UI 字段 / 数据表 / 缩写保留英文。
