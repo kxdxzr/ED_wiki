@@ -15,7 +15,7 @@ date: 2026-11-09
 | 常规武器蓝图 | 10 | Efficient、Overcharged、Long Range 等；适用武器见每条蓝图 |
 | 常规核心内部 | 18 | 发电机、推进器、FSD、能量分配器、传感器 |
 | 通用模块蓝图 | 4 | 轻型化、强化、护盾化、反守护者区域抗性 |
-| 常规可选内部 | 14 | 护盾生成器、护盾电池、FSD 拦截器、HRP、表面扫描仪 |
+| 常规可选内部 | 14 | 护盾生成器、护盾电池、FSD 拦截器、HRP、详细表面扫描仪 |
 | 常规功能模块 | 11 | 护盾增强器、弹药容量、扫描仪 |
 | 常规装甲板 | 5 | 5 种抗性/重型/轻型化 |
 | Merc 蓝图 | 6 | 需要红币（Merc Coins）；仅用于对应的 MercGear 模块 |
@@ -439,7 +439,7 @@ Multi-Cannon 另有 **红币预改造变体 Rapid Phase**（`wpn_rp`）。它属
 
 ## 可选内部蓝图（14 条常规）
 
-护盾生成器、护盾电池、FSD 拦截器、HRP 与表面扫描仪。货舱架、燃料勺、MRP 的 Merc/预改造蓝图见后文。
+护盾生成器、护盾电池、FSD 拦截器、HRP 与详细表面扫描仪。货舱架、燃料勺、MRP 的 Merc/预改造蓝图见后文。
 
 ### Enhanced, Low Power（增强低功耗）
 
@@ -600,7 +600,7 @@ Multi-Cannon 另有 **红币预改造变体 Rapid Phase**（`wpn_rp`）。它属
 
 ### Expanded Radius（扩大半径）
 
-**蓝图 ID**：`iss_er` ｜ **游戏内名称**：Expanded Probe Scanning Radius（扩大探针扫描半径）｜ **适用**：表面扫描仪
+**蓝图 ID**：`iss_er` ｜ **游戏内名称**：Expanded Probe Scanning Radius（扩大探针扫描半径）｜ **适用**：详细表面扫描仪
 
 | 属性 | G1 | G2 | G3 | G4 | G5 |
 |------|---|---|---|---|---|

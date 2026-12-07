@@ -66,7 +66,7 @@ date: 2026-11-11
 | 腿子 | legs / on-foot combat | 社区黑话：指 Odyssey 的**步行战斗**（地面 CZ、定居点突袭、Operations 步战段），不是飞船或 SRV 战；相关材料见 [[odyssey-materials]]。 | [[odyssey]]、[[conflict-zones]]、[[operations]] |
 | 步战材料 / 奥德赛材料 | Odyssey materials | 套装与手持武器工程使用的独立材料池（Assets / Goods / Data），**不用于飞船模块**；俗称“腿子材料”。 | [[odyssey-materials]]、[[engineering]] |
 | SCB | Shield Cell Bank | 护盾电池，消耗弹药瞬间回盾。 | [[modules-optional]]、[[engineering]] |
-| KWS | Kill Warrant Scanner | 击杀授权扫描仪，扫描目标以获取其他星系的赏金。 | [[modules-utility]]、[[security]] |
+| KWS | Kill Warrant Scanner | 赏金扫描仪，扫描目标以获取其他星系的赏金。 | [[modules-utility]]、[[security]] |
 | 园艺 | planting | 社区黑话：以敌方飞船的 Power Plant（发电机）子系统为主要攻击目标，击毁该模块以使敌船爆炸；因 plant 一词戏称“园艺”。 | [[ship-operations]]、[[bounty-hunting]]、[[conflict-zones]] |
 | CP | Construction Point | 殖民建筑点：T1 设施产出 T2 CP、T2 产出 T3 CP，用于建造更高级设施。 | [[colonization]]、[[colonization-planning]] |
 
