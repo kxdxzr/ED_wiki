@@ -5,6 +5,27 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] localize-batch22 | 统一三处译名口径并补译模块/武器页通用英文
+
+**操作类型**：中文化（用户「继续」）。沿用既有口径：通用英文首次出现补中文，专有名词 / UI 字段 / 数据表 / 缩写保留英文；术语表已有译名优先。
+
+**核实**：扫描发现三处正文与术语表口径不一致——`signal-sources.md` 用「高能排放」而术语表为「高规格排放」；`modules-utility.md` 用「赏金券扫描仪」而术语表为「赏金扫描仪」；`engineering.md` 用「表面扫描仪 (DSS)」而术语表为「详细表面扫描仪」。另有一批模块/武器标题与正文首次出现仍写英文，术语表已有对应译名（守护者高斯炮、守护者纳米鱼雷、详细表面扫描仪、时空系切换引擎、质量锁定系数、赏金扫描仪、浅层开采导弹）。「次表层萃取导弹」无词条，按 Titan 救援导弹用途定译。
+
+**修改**：
+- `wiki/signal-sources.md`：3 处「高能排放」→「高规格排放」（含标题与来源引用）。
+- `wiki/modules-utility.md`：2 处「赏金券扫描仪」→「赏金扫描仪」。
+- `wiki/engineering.md`：「表面扫描仪 (DSS)」→「详细表面扫描仪 (DSS)」。
+- `wiki/modules-optional.md`：DSS 标题补「详细表面扫描仪（Detailed Surface Scanner，iss）」。
+- `wiki/modules-weapons.md`：Guardian Gauss Cannon / Guardian Nanite Torpedo 标题与正文补中文；Sub-surface Displacement Missile → 浅层开采导弹；Sub-surface Extraction Missile → 次表层萃取导弹。
+- `wiki/ship-operations.md`：FSD 补「时空系切换引擎」。
+- `wiki/supercruise-hyperspace.md`：Mass Lock Factor 标题统一为「质量锁定系数（Mass Lock Factor，MLF）」中英顺序。
+- `wiki/trade-optimization.md`、`wiki/upcoming.md`：Kill Warrant Scanner / KWS 补「赏金扫描仪」。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：§40 新增「次表层萃取导弹 / Sub-surface Extraction Missile」词条，双向同步。
+
+**未改动**：EDSY 模块数据表、材料/蓝图名、UI 字段、缩写本身保持英文；数值与机制不变。`wiki/log.md` 历史条目中的旧译名按规则不重写。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] localize-batch21 | 补译采矿/任务/探索/守护者/工程通用英文，统一 GGG 译名
 
 **操作类型**：中文化（用户「继续」）。沿用既有口径：通用英文首次出现补中文，专有名词 / UI 字段 / 数据表 / 缩写保留英文；术语表已有译名优先。

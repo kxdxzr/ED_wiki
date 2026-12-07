@@ -302,7 +302,7 @@ type: entity
 
 ### A 级优先级（按重要性排列）
 
-1. **FSD (Frame Shift Drive)** — 总是先 A 级。跳跃距离是最大的生活质量因素
+1. **FSD（Frame Shift Drive，时空系切换引擎）** — 总是先 A 级。跳跃距离是最大的生活质量因素
 2. **发电机** — 为后续 A 级模块供电
 3. **推进器（Thrusters）** — 速度和机动性的核心
 4. **Power 能量分配器（Distributor）** — 助推频率、武器射击、护盾充能

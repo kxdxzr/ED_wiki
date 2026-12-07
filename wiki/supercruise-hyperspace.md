@@ -44,7 +44,7 @@ Frame Shift Drive（FSD，见 [[fsd-technology]]）提供两种超光速航行�
 
 低于行星上空某一高度后，Mass Lock 只对超空间生效（超巡 / Glide 中不受限）。
 
-### Mass Lock Factor (MLF)
+### 质量锁定系数（Mass Lock Factor，MLF）
 
 MLF 是**每款船型的固定数值**，与实际船重无关，只影响从普通空间充能进入超巡（Supercruise）的时间：两船 MLF 差距越大，超巡充能从标准 **5 秒**拉长到 **30–80+ 秒**。船间距离对充能时间没有显著影响。**超空间完全免疫 MLF**——战斗中被咬住时，直接充能超空间走人通常比挣扎超巡更快。
 

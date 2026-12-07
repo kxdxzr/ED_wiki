@@ -330,7 +330,7 @@ AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%
 | Guardian Frame Shift Drive Booster | 4 | H | 3,245,010 | 1.3 | 1.65 | 9.3 |
 | Guardian Frame Shift Drive Booster | 5 | H | 6,483,100 | 1.3 | 2.14 | 10.5 |
 
-## Detailed Surface Scanner（iss）— 1 个变体
+## 详细表面扫描仪（Detailed Surface Scanner，iss）— 1 个变体
 
 > **使用场景**：只能在**超巡**中使用，且必须处于**分析模式**；接近目标天体后减速到低/最低超巡速度（30 km/s），再对准目标发射探针。常规空间无法发射探针（3.3 之后的 DSS）。
 
