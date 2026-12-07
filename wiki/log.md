@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] fsd-experimental-retrieval | 修复 FSD 魔改推荐漏提 Deep Charge 的检索缺口
+
+**操作类型**：bot 查询暴露的检索层修复（群内问「FSD魔改推荐」，回答只提 Mass Manager 未提 Deep Charge）。
+
+**核实**：资料库并非没有 Deep Charge——`engineering.md:31` 写了「G4 及以上 Mass Manager、G3 及以下 Deep Charge」，`abbreviations.md:954` / `raw/glossary-zh-en.md:579` 有词条，`engineering-experimental.md:170` 有属性表。但正文把它标为「旧 manifest 原文」、`index.md` 的 engineering / fsd-technology 摘要均无该关键词，检索时容易被降权或漏召回。按「bot 查询暴露缺口→修检索层」的约定处理。
+
+**修改**：
+- `wiki/engineering.md`：FSD 段改为明确的实验效果二选一——Mass Manager（质量优化，最优质量 +4%、不增单跳燃料，Class 5+ 标准）与 Deep Charge（深度充能，单跳最大燃料 +10%、功耗 +5%，Class 2–4 换 <1% 极限单跳、油耗更高）；列出两者相同材料并指向 [[engineering-experimental]]。
+- `wiki/index.md`：engineering 摘要补「FSD 二选一：Mass Manager 质量优化 / Deep Charge 深度充能」，fsd-technology 摘要补两个实验效果关键词。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：Deep Charge 词条口径由按工程等级（G4/G5）统一为按模块尺寸（Class 2–4 / Class 5+），并保留旧资料说法作注。
+
+**未改动**：工程数值、材料需求、机制与 SCO FSD 相关说明。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] odyssey-mission-first | 补记「任务常是腿子材料最快来源」口径
 
 **操作类型**：事实补充（用户提出「很多材料的最快获取方式实际上是做任务」）。
