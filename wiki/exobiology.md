@@ -127,7 +127,7 @@ type: entity
 ## 与其他系统的关系
 
 - 等级体系总览见 [[ranks]]；Exobiology Elite 同样解锁 Shinrarta Dezhra 许可
-- 探索工具链（Honk/FSS/DSS）与数据出售见 [[exploration]]；地表操作见 [[ship-operations]]
+- 探索工具链（发现扫描/FSS/DSS）与数据出售见 [[exploration]]；地表操作见 [[ship-operations]]
 - Odyssey 地面玩法总览见 [[odyssey]]；套装与手持装备见 [[modules-optional]]（Odyssey 装备节）
 - 八角尖塔相关物种与 AX 环境见 [[anti-xeno]]
 
