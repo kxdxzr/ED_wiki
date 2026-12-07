@@ -276,7 +276,7 @@ Journal 文档还列有 `Exotic`、`Nebula`、`Rogue Planet`、`Stellar Remnant 
 
 ### 值得打卡的稀有类型
 
-- **GGG（Green Gas Giant，绿色气巨）**——绿色着色气巨的社区叫法；**视觉变体，不是独立类别**，收益按对应 Class I–V/生命/富氦气巨计算（见 [[exploration]]）。
+- **GGG（Green Gas Giant，绿色气态巨行星）**——绿色着色气态巨行星的社区叫法；**视觉变体，不是独立类别**，收益按对应 Class I–V/生命/富氦气巨计算（见 [[exploration]]）。
 - **Helium gas giant（氦气巨）**——极稀有，发现后常上报 Canonn/探索组织。
 - **Water giant（水巨）**——稀有，外观像厚水汽大气的气巨。
 - **Class IV/V 气态巨行星（gas giant）**——在非 A 类恒星系统中出现时相对少见，颜色最鲜艳。

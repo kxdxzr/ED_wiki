@@ -69,7 +69,7 @@ type: entity
 
 C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[[exploration]]）。
 
-### Guardian Hull Reinforcement Package（HRP）
+### 守护者船体增强（Guardian Hull Reinforcement Package，HRP）
 
 同等级比普通 HRP（见 [[modules-core]]）装甲值高约 15–25%，且自带**腐蚀（caustic）抗性**；但**没有**普通 HRP 的动能/爆炸抗性项。E/D 双评级均存在，功率锁定（不可部分供电关闭）。
 
@@ -88,7 +88,7 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 
 腐蚀抗性使其成为 Thargoid 腐蚀环境（Hydra/Titan 交战、腐蚀壳剥落）配装的常规件（见 [[anti-xeno]]）。
 
-### Guardian Module Reinforcement Package（MRP）
+### 守护者模块加固（Guardian Module Reinforcement Package，MRP）
 
 给内部模块提供模块保护值（module protection），Thargoid 战配装核心件。完整度（integrity）为保护池：
 
@@ -105,7 +105,7 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 | 5 | E | 331,780 | 32 | 424 | 0.81 |
 | 5 | D | 995,330 | 16 | 385 | 0.88 |
 
-### Guardian Shield Reinforcement Package（SRP）
+### 守护者护盾增强（Guardian Shield Reinforcement Package，SRP）
 
 无质量以外的额外耗电面，纯**护盾值加成**（shieldrnf，MJ），与 Bi-Weave/普通护盾发生器叠加：
 
