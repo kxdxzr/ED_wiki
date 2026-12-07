@@ -22,13 +22,13 @@ type: entity
 ### 实验效果 (Experimental Effects)
 - 在改造达到一定等级后，可附加一个特殊实验效果
 - 每个模块只能有一个实验效果
-- 提供独特的超出数值范围的加成（如FSD的"Mass Manager（质量优化）"等效增加跳跃距离、热扩散等）
+- 提供独特的超出数值范围的加成（如FSD的"Mass Manager（质量管理器）"等效增加跳跃距离、热扩散等）
 
 ## 常见改造目标
 
 ### FSD（Frame Shift Drive，时空系切换引擎）— 最重要的改造
 - **增加跳跃距离 (Increased Range)**: 最高优先级。G5改造 + 实验效果，二选一：
-  - **Mass Manager（质量优化）**：FSD 最优质量 +4%，等效增加跳跃距离且不增加单跳燃料；Class 5 及以上 FSD 的标准选择，探索/旅行标配。
+  - **Mass Manager（质量管理器）**：FSD 最优质量 +4%，等效增加跳跃距离且不增加单跳燃料；Class 5 及以上 FSD 的标准选择，探索/旅行标配。
   - **Deep Charge（深度充能）**：单跳最大燃料 +10%、功耗 +5%，换取小幅单跳距离提升（Class 2–4 上约 <1%）；代价是油耗更高，追求燃油效率仍选 Mass Manager。
   - 选择口径：Class 5+ 用 **Mass Manager**；Class 2–4 可用 **Deep Charge** 换极限单跳距离，但 Mass Manager 更通用。两者材料相同（5× Atypical Disrupted Wake Echoes、3× Galvanising Alloys、1× Eccentric Hyperspace Trajectories），见 [[engineering-experimental]]。
 - FSD改造是新手最先应追求的改造

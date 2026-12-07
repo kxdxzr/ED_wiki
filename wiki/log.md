@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] mass-manager-cn-name | Mass Manager 译名改为「质量管理器」
+
+**操作类型**：用户指定译名（「Mass Manager（质量优化）改为质量管理器」）。
+
+**核实**：全库正文与术语表共 10 行、13 处「质量优化」（术语表独立词条、Deep Charge 词条内引用、实验效果表、engineering / fsd-technology 正文、index 摘要）。`engineering-audit.md` 仅含英文 Mass Manager，无中文旧译，未动。
+
+**修改**：上述 10 行全部改为「质量管理器」，含 `wiki/abbreviations.md`、`raw/glossary-zh-en.md` 的术语表镜像。全库已无「质量优化」残留（历史日志按规则不重写）。
+
+**未改动**：英文原名 Mass Manager、缩写、数值、材料、机制。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] fsd-experimental-retrieval | 修复 FSD 魔改推荐漏提 Deep Charge 的检索缺口
 
 **操作类型**：bot 查询暴露的检索层修复（群内问「FSD魔改推荐」，回答只提 Mass Manager 未提 Deep Charge）。

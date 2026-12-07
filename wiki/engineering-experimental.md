@@ -169,7 +169,7 @@ EDSY 的文字说明通常只有一句，上表已把可确认的触发条件、
 |----------|------|----------|------|
 | Deep Charge（深度充能） | 功耗 +5%、单跳最大燃料 +10% | Power Draw（功耗） +5%；Max Fuel per Jump（单跳最大燃料） +10% | 5× Atypical Disrupted Wake Echoes、3× Galvanising Alloys、1× Eccentric Hyperspace Trajectories |
 | Double Braced（双重支撑） | 完整度 +25% | Integrity（完整度） +25% | 5× Atypical Disrupted Wake Echoes、3× Galvanising Alloys、1× Configurable Components |
-| Mass Manager（质量优化） | 完整度 -8%、FSD 最优质量 +4% | Integrity（完整度） -8%；Optimised Mass（FSD 最优质量） +4% | 5× Atypical Disrupted Wake Echoes、3× Galvanising Alloys、1× Eccentric Hyperspace Trajectories |
+| Mass Manager（质量管理器） | 完整度 -8%、FSD 最优质量 +4% | Integrity（完整度） -8%；Optimised Mass（FSD 最优质量） +4% | 5× Atypical Disrupted Wake Echoes、3× Galvanising Alloys、1× Eccentric Hyperspace Trajectories |
 | Stripped Down（轻量化） | 质量 -10% | Mass（质量） -10% | 5× Atypical Disrupted Wake Echoes、3× Galvanising Alloys、1× Proto Light Alloys |
 | Thermal Spread（热扩散） | FSD 热负荷 -10% | Thermal Load（FSD 热负荷） -10% | 5× Atypical Disrupted Wake Echoes、3× Galvanising Alloys、1× Heat Vanes、3× Grid Resistors |
 

@@ -50,7 +50,7 @@ Frame Shift Drive（FSD，时空系切换引擎）是人类当前使用的第五
 
 | 方法                                   | 加成                | 说明                                                                                  |
 | -------------------------------------- | ------------------- | ------------------------------------------------------------------------------------- |
-| **FSD 工程改造 G5（Increased Range）** | 显著                | 最高优先级。Felicity Farseer / Elvira Martuuk 提供。实验效果 Mass Manager（质量优化） |
+| **FSD 工程改造 G5（Increased Range）** | 显著                | 最高优先级。Felicity Farseer / Elvira Martuuk 提供。实验效果 Mass Manager（质量管理器） |
 | **Guardian FSD Booster**               | +4.0 ~ +10.5 ly     | 守护者技术助推器。每船限装一个。Tech Broker 一次性解锁全部 Class 1-5                  |
 | **中子星 FSD 超充**                    | ×4（+300%）         | 飞入中子星喷流锥。每次消耗~1% FSD耐久。需 AFMU 维修                                   |
 | **白矮星 FSD 超充**                    | ×1.5（+50%）        | 不推荐——射流有效距离短、需贴到引力圈很近，禁区/SOI 大、危险高、FSD 损伤更明显、加成少 |
