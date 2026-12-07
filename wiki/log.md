@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] nsp-original-mark | 显著星体现象所有出现处补标英文原文
+
+**操作类型**：用户要求「标注原文」（「Notable Stellar Phenomena 要标注原文」）。
+
+**核实**：正文 3 处（`alien-species.md`、`celestial-bodies.md` 标题、`signal-sources.md`）已在中文译名后括注 Notable Stellar Phenomena；术语表/缩写表的中文列仍有 5 处只写中文（NSP 条目 1 处 + Research Limpet 控制器/无人机各 2 处，含镜像）。
+
+**修改**：`wiki/abbreviations.md`、`raw/glossary-zh-en.md` 共 5 处中文释义补为「显著星体现象（Notable Stellar Phenomena）」/「显著星体现象（Notable Stellar Phenomena，可扫 Codex 的持久信号源）」。终检确认全库每一处「显著星体现象」都紧邻英文原文。
+
+**未改动**：中文译名本身、缩写 NSP、英文原名、数值与机制。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] localize-batch26 | 正文补译与「中文在前」写法收尾
 
 **操作类型**：中文化（用户「提交一下，然后继续」中的「继续」）。本批不新增术语词条——所用译名均已在标题、正文或术语表中出现。
