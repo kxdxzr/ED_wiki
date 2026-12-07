@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] odyssey-mission-first | 补记「任务常是腿子材料最快来源」口径
+
+**操作类型**：事实补充（用户提出「很多材料的最快获取方式实际上是做任务」）。
+
+**核实**：全库扫描后确认原「获取路线」只把任务写成「稳定途径」（`odyssey-materials.md:567`），未强调速度。独立查证 Frontier 论坛《Everything We Know about Engineers and Materials in Odyssey》：Power Regulator 任务奖励「likely faster and more reliable」、Schematic「fairly common as mission rewards」；社区指南亦称做两个地面任务可拿齐升级材料本体，仅少数配方/派系数据不在奖励池内。
+
+**修改**：
+- `wiki/odyssey-materials.md`：「4. 任务奖励」新增引用块，明确任务常比反复 relog 刷容器/端口更快，典型材料为 Power Regulator、Suit/Weapon Schematic、Biochemical Agent / Lazarus 等高价值违禁品及部分 Data，并提示接任务前先看奖励；「刷取优先级」推荐顺序改为任务板优先（原 5 条顺延为 6 条），「来源」补论坛信源。
+- `wiki/index.md`：`odyssey-materials` 摘要补检索关键词「任务奖励常为最快途径」。
+
+**未改动**：材料表、工程师解锁条件、数值与 relog/Impact Site 等既有机制；`wiki/log.md` 历史条目。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] localize-batch27 | 工程/采矿/任务页补译与两处译名统一
 
 **操作类型**：中文化（用户「继续汉化吧」）。
