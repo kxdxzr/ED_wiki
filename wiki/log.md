@@ -5,6 +5,24 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] localize-batch27 | 工程/采矿/任务页补译与两处译名统一
+
+**操作类型**：中文化（用户「继续汉化吧」）。
+
+**核实**：术语表已有译名的通用词在正文仍写英文；另发现两处译名不一致——`mining.md` 写「地震炸药 / 磨料爆破器」，术语表为「震波装药发射器 / 磨蚀激光」。行星矿物扫描仪无独立词条。
+
+**修改**：
+- `wiki/engineering.md`：Frame Shift Wake Scanner → 尾流扫描仪；Collector Limpet Controller → 收集型无人机控制器；Guardian FSD Booster → 守护者FSD增强器（含半角括号统一为全角）；Nanite Torpedo Launcher → 纳米鱼雷发射器；2 个标题半角括号统一为全角。
+- `wiki/exploration.md`：Expanded Probe Scanning Radius → 扩大探针扫描半径。
+- `wiki/mining.md`：地震炸药 → 震波装药发射器、磨料爆破器 → 磨蚀激光；Planetary Mineral Scanner → 行星矿物扫描仪；Multi Limpet Controller → 多用途无人机控制器。
+- `wiki/missions.md`：Hatch Breaker Limpet → 破舱无人机。
+- `wiki/fsd-technology.md`：Corrosion Resistant Cargo Rack → 抗腐蚀货架；Collector Limpet → 收集无人机。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：§40 新增「行星矿物扫描仪 / Planetary Mineral Scanner」词条，双向同步。
+
+**未改动**：专有名词、材料/商品名、UI 字段、数据表格、数值与机制；UI 按钮（Prepare for mineral collection）保留英文。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] nsp-original-mark | 显著星体现象所有出现处补标英文原文
 
 **操作类型**：用户要求「标注原文」（「Notable Stellar Phenomena 要标注原文」）。

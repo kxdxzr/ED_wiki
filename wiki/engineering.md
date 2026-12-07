@@ -315,7 +315,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 3. 扫完 9 个点，出现“储物已满”后退出到主菜单再进（不必退桌面），重复扫描。
 4. 在 **Diaguandri 的 Ray Gateway**（约 2 跳）找 Encoded 材料交易商，把多余的 Adaptive Encryptors Capture / Atypical Encryption Archives 换成缺的 G5。通常 1–2 轮即可把 G5/G4 刷满。
 
-**Datamined Wake Exceptions** (SCO FSD 需要): 装配 Frame Shift Wake Scanner 在繁忙空间站外扫描高能量尾流。**Famine 状态**星系产出更高。或通过任务面板获取——任务奖励的编码材料数量已被大幅提升。
+**Datamined Wake Exceptions** (SCO FSD 需要): 装配**尾流扫描仪（Frame Shift Wake Scanner）**在繁忙空间站外扫描高能量尾流。**Famine 状态**星系产出更高。或通过任务面板获取——任务奖励的编码材料数量已被大幅提升。
 
 **被动获取**: 装配广角传感器在超巡中自动扫描 NPC——每3-5个NPC掉落编码数据。
 
@@ -345,7 +345,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 - **Twin Peaks（Ruthenium）**：双峰 void，起点在三条陨石坑之间的狭窄山脉旁；3 个 patch 直线排列。
 - **Ostrich（Yttrium）**：鸵鸟形 void 覆盖极点，起点在头和眼上方；3 个 patch，近乎直线。
 
-**装备**: Flak Launcher（破片发射器）、Collector Limpet Controller（建议 4–8 架）、货舱与足量 limpets；SRV 可选。**不需要 DSS**；旧版的生物信号定位已失效，按坐标直飞即可。
+**装备**: Flak Launcher（破片发射器）、**收集型无人机控制器（Collector Limpet Controller）**（建议 4–8 架）、货舱与足量 limpets；SRV 可选。**不需要 DSS**；旧版的生物信号定位已失效，按坐标直飞即可。
 
 **流程**:
 1. 直接按起点坐标飞到树群上方/旁边；脑树是地表实体，靠近就能看到。**Biological Signals 只存在于旧版本，现行版本只能顺着坐标找。**
@@ -553,7 +553,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 守护者模块是一次性解锁——解锁后可在任意守护者科技经纪人（Guardian Technology Broker）处用 Cr 购买任意等级和数量。
 
-### 守护者FSD增强器 (Guardian FSD Booster) ⭐ 最重要
+### 守护者FSD增强器（Guardian FSD Booster）⭐ 最重要
 
 提供 **+4.0 ~ +10.5 ly** 固定跳跃距离加成（按 Class 1-5）。与工程改造、中子超充和 FSD 注入**叠加**。
 
@@ -591,7 +591,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 **10. 解锁**: 前往守护者科技经纪人——推荐 **LHS 28, Flade Enterprise**（Li Yong-Rui 势力范围，享 15% 折扣）。在 Contacts → Technology Broker 中解锁。解锁后所有 Class 1-5 均可在任何守护者科技经纪人处以 Cr 购买。
 
-> 每个飞船只能装**一个** Guardian FSD Booster。解锁是一次性的——不需要为每个尺寸或飞船单独解锁。
+> 每个飞船只能装**一个守护者FSD增强器（Guardian FSD Booster）**。解锁是一次性的——不需要为每个尺寸或飞船单独解锁。
 
 ### 其他守护者模块速查
 
@@ -604,7 +604,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 > Obelisk Data 在 Ancient Ruins（同星球的 Ancient Ruins 1 POI）或专门的 Ancient Ruins 站点获取——这些站点没有 Sentinels，可在 SRV 中安全地重登刷取。
 
-> ⚠️ **Titan 反守护者场警告**: 守护者模块（Gauss/Shard/Plasma/Guardian HRP/MRP）在 Titan 附近会被**摧毁**。Titan 战中仅使用人类 AX 武器 + Nanite Torpedo Launcher（例外——不受反守护者场影响）。参见 [[anti-xeno]] 获取完整 AX 装备指南。
+> ⚠️ **Titan 反守护者场警告**: 守护者模块（Gauss/Shard/Plasma/Guardian HRP/MRP）在 Titan 附近会被**摧毁**。Titan 战中仅使用人类 AX 武器 + 纳米鱼雷发射器（Nanite Torpedo Launcher，例外——不受反守护者场影响）。参见 [[anti-xeno]] 获取完整 AX 装备指南。
 
 ## MercGear — Merc Coins 改造项目
 
@@ -653,7 +653,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 > 用户口径（2026-11-10）：Fragment Cannon 除 OC + Screening Shell 外，另一个推荐是红币预改造 **Double Screaming**，社区也称 **“尖叫喷”**，**爆发输出非常高**，适合近距离一轮爆发。G5 数据：连发速率 18 发/秒、连发弹数 2、弹匣 +166.6%、总弹量 +67.8%；代价是最大射程 −7.5%、质量 +60%。完整逐级数值见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]]。
 
-### 预改造核心模块 (Pre-Engineered Core Modules)
+### 预改造核心模块（Pre-Engineered Core Modules）
 
 | 模块 | 规格 | 模组价格 | 魔改总消耗 (G2–G5) | 合计 | 效果 |
 |------|------|---------:|-------------------:|-----:|------|
@@ -664,7 +664,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | **Support Focused Power Distributor** | 6A | 550 | 140 | **690** | 同上 |
 | **Balanced Power Distributor** | 5A | 500 | 225 | **725** | 中等全属性提升+降低功耗。+质量/−完整性。通用升级 |
 
-### 预改造可选内部模块 (Pre-Engineered Optional Modules)
+### 预改造可选内部模块（Pre-Engineered Optional Modules）
 
 > 下表为 **MercGear（红币模块）** 的预改造模块；人类科技商的 DSS V1 不是 Merc 模块，见上文「其他 Optional 内部模块」。
 

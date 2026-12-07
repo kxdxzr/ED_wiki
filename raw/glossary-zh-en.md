@@ -1051,3 +1051,4 @@ type: reference
 | 弱信号源 | Weak Signal Source | 暗示少量船的遭遇信号，常用于任务，可能刷走私 NPC。| Signal source hinting at a few ships, often used in missions; may spawn smuggler NPCs. |
 | 强信号源 | Strong Signal Source | 暗示大量船的遭遇信号，常用于任务，可能刷海盗；已移除的旧信号类型，勿与命名信号（SSS）混淆。| Signal source hinting at many ships, often used in missions; may spawn pirates. Removed legacy type, not to be confused with named sources (SSS). |
 | 纳米鱼雷发射器 | Nanite Torpedo Launcher | 投掷守护者纳米鱼雷的发射器；Titan 反守护者场中不被摧毁，是守护者装备的例外。| Launcher for Guardian Nanite Torpedoes; exempt from Titan anti-Guardian fields, unlike other Guardian modules. |
+| 行星矿物扫描仪 | Planetary Mineral Scanner | Rhino SRV 搭载的扫描工具，开启后地表矿床以紫色高亮。| Scanner fitted on the Rhino SRV that highlights surface deposits in purple. |
