@@ -49,7 +49,7 @@ USS 可出现在有人空间任何位置，偶尔也出现在无人星系；人�
 | Search and Rescue Patrol | USS | 0 | 装备 Fuel Transfer Limpet 的巡逻船，可给没油的船加油 |
 | Weapons Fire | USS | 1–5 | 主要是海盗；也可能有安保舰和中性船 |
 
-> **SSS / 命名信号**：Cruise Ship、Seeking Foods、Seeking Meds 等在 Fandom 表中标为 SSS，指有明确名称的系统信号源，不需要先扫描解锁类型；不要与已移除的 Strong Signal Source 混淆。
+> **SSS / 命名信号**：Cruise Ship、Seeking Foods、Seeking Meds 等在 Fandom 表中标为 SSS，指有明确名称的系统信号源，不需要先扫描解锁类型；不要与已移除的强信号源（Strong Signal Source）混淆。
 
 ## 固定与事件信号
 
@@ -117,16 +117,16 @@ HGE 是刷 **G4/G5 制造材料**的核心信号源：威胁 0，现场只有漂
 ## 任务、探索与 AX
 
 - **任务**：Mission Target 通常只在接受任务后出现；暗杀任务会引导你去特定 USS 找目标，可能先遇到受损运输船询问最后位置。
-- **探索**：Notable Stellar Phenomena 可扫 Codex；Tourist Beacon 提供景点文本、Listening Post 播放音频；**Unregistered Comms Beacon 的加密广播多与社区解谜/剧情谜题相关**（Formidine Rift、Conflux、Sol/Achenar/Gateway 数字信标等，见 Canonn Codex），不能当成一般背景音效。
-- **反异形**：Non-Human Signal Source（NHSS）是 Thargoid 遭遇的统称，威胁 0–9 对应不同变体与虫群规模；AX CZ 是连续波次战场。详见 [[anti-xeno]]。
+- **探索**：显著恒星现象（Notable Stellar Phenomena，NSP）可扫 Codex；Tourist Beacon 提供景点文本、Listening Post 播放音频；**Unregistered Comms Beacon 的加密广播多与社区解谜/剧情谜题相关**（Formidine Rift、Conflux、Sol/Achenar/Gateway 数字信标等，见 Canonn Codex），不能当成一般背景音效。
+- **反异形**：非人类信号源（Non-Human Signal Source，NHSS）是 Thargoid 遭遇的统称，威胁 0–9 对应不同变体与虫群规模；AX CZ 是连续波次战场。详见 [[anti-xeno]]。
 - **Powerplay**：Crime Sweep、Military Strike、Resistance Pocket、Violent Protest、Armed Revolt 是各势力扩张期的特殊冲突区，债券以 Power 名义发行（见 [[powerplay]]）。
 
 ## 已移除的信号类型
 
 以下旧信号已被移除或替换，旧攻略里仍可能出现：
 
-- **Weak Signal Source**：暗示少量船，常用于任务，可能刷走私 NPC。
-- **Strong Signal Source**：暗示大量船，常用于任务，可能刷海盗。
+- **弱信号源（Weak Signal Source）**：暗示少量船，常用于任务，可能刷走私 NPC。
+- **强信号源**：暗示大量船，常用于任务，可能刷海盗。
 - **Seeking Luxuries**：大型货船收购 Performance Enhancers。
 
 ## 相关页面

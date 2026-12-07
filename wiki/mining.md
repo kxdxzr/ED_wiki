@@ -295,7 +295,7 @@ date: 2026-11-20
 
 > 更高阶的效率来自 **Mapped Mining（映射采矿）**：记住高产小行星的精确位置形成固定开采序列（见下节）。
 
-### Mapped Mining（映射采矿）
+### 映射采矿（Mapped Mining）
 
 最高效率——提前记忆高产小行星的精确位置形成开采序列，跳过找矿探测时间。社区映射路线见 r/EliteMiners 的汇总帖；常见映射点如 Omicron Capricorni B B1 Ring A。映射会随版本/热点调整失效，出发前核对最近更新。
 
