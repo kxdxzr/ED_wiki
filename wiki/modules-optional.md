@@ -15,7 +15,7 @@ type: entity
 
 > **使用场景**：燃料勺、FSD 拦截器与 DSS 只能**在超巡中使用**；无人机（limpet）只能在**常规空间**发射，无法在超巡中部署。DSS 还需处于**分析模式**，并减速到低/最低超巡速度后才能发射探针。
 
-## Shield Generator（isg）— 55 个变体
+## 护盾生成器（Shield Generator，isg）— 55 个变体
 
 > **PD 消耗口径**：本表“PD 消耗 (SYS, MW)”是护盾生成器从 **SYS 电容**取用的 Distributor Draw（EDSY `genpwr`，每恢复 1 护盾单位），全系 stock 均为 **0.60 MW**。它与武器消耗 WEP 电容的 Distributor Draw 不是同一路电容，也不是发电机 Power Draw。
 
@@ -77,7 +77,7 @@ type: entity
 | Shield Generator | 8 | A | 162,586,490 | 160.0 | 5.60 | 0.60 | 1,800.0 | 120.0% | 40.0% | -20.0% | 50.0% |
 | Prismatic Shield Generator | 8 | A | 243,879,730 | 320.0 | 8.40 | 0.60 | 1,800.0 | 150.0% | 40.0% | -20.0% | 50.0% |
 
-## Shield Cell Bank（iscb）— 40 个变体
+## 护盾电池库（Shield Cell Bank，iscb）— 40 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 护盾恢复/秒 | 持续 (s) | 总弹药 |
 |------|------|------|------|------|------|------|------|------|
@@ -122,7 +122,7 @@ type: entity
 | Shield Cell Bank | 8 | B | 10,899,760 | 256.0 | 2.88 | 56.0 | 17.1 | 5 |
 | Shield Cell Bank | 8 | A | 27,249,390 | 160.0 | 3.36 | 65.0 | 17.1 | 4 |
 
-## Auto Field-Maintenance Unit（iafmu）— 40 个变体
+## 自动现场维修单元（Auto Field-Maintenance Unit，iafmu）— 40 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 功耗 (MW) | 维修容量 | 维修速率 |
 |------|------|------|------|------|------|------|
@@ -171,7 +171,7 @@ type: entity
 
 AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%，代价是**功耗翻倍**（8A 从 4.20 → 8.40 MW）。AFMU 极少被直接打坏，完整性收益很小，功耗翻倍反而挤占发电余量——**通常不改**；真要保 AFMU，优先靠 MRP 而不是工程。
 
-## Guardian Shield Reinforcement（isrp）— 10 个变体
+## 守护者护盾增强（Guardian Shield Reinforcement，isrp）— 10 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 护盾强化 |
 |------|------|------|------|------|------|------|
@@ -186,7 +186,7 @@ AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%
 | Guardian Shield Reinforcement Package | 5 | E | 331,780 | 32.0 | 1.16 | 198.0 |
 | Guardian Shield Reinforcement Package | 5 | D | 995,330 | 16.0 | 1.26 | 215.0 |
 
-## Hull Reinforcement Package（ihrp）— 20 个变体
+## 船体增强套件（Hull Reinforcement Package，ihrp）— 20 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 船体强化 | 动能抗性 | 热能抗性 | 爆炸抗性 |
 |------|------|------|------|------|------|------|------|------|
@@ -211,7 +211,7 @@ AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%
 | Hull Reinforcement Package | 5 | D | 450,000 | 16.0 | 390.0 | 2.5% | 2.5% | 2.5% |
 | Guardian Hull Reinforcement Package | 5 | D | 995,330 | 16.0 | 488.0 | — | 2.0% | — |
 
-## Module Reinforcement Package（imrp）— 20 个变体
+## 模块加固套件（Module Reinforcement Package，imrp）— 20 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 模块保护 (%) |
 |------|------|------|------|------|------|
@@ -249,7 +249,7 @@ AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%
 
 > 注：G1 买入状态 stock × (1+G1%) = 20 t / 358.75 / 61.5%；G5 满级 stock × (1+G5%) = 32 t / 437.5 / 75%（**不是**在 G1 基础上再乘 G5，之前版本那样算会重复叠加，已修正）。
 
-## Meta-Alloy Hull Reinforcement（imahrp）— 10 个变体
+## 元合金船体增强（Meta-Alloy Hull Reinforcement，imahrp）— 10 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 船体强化 | 腐蚀抗性 |
 |------|------|------|------|------|------|------|
@@ -320,7 +320,7 @@ AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%
 
 **结论**：普通燃料勺可不改；很在意加油速度且愿意花 Merc Coins 时，可直接考虑 Scoop Rate Enhanced。逐级数值见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]]。
 
-## Guardian FSD Booster（ifsdb）— 5 个变体
+## 守护者FSD增强器（Guardian FSD Booster，ifsdb）— 5 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 跳跃加成 (ly) |
 |------|------|------|------|------|------|------|
@@ -350,7 +350,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 **结论**：DSS 装 1 个即可，优先 **V1（最终 40）**；没有 V1 时自改 G5（+50% → 30）；Merc 版没有额外收益。DSS 也是外星生物学找生物信号蓝区的前提，见 [[exobiology]]。
 
-## Cargo Rack（icr）— 17 个变体
+## 货架（Cargo Rack，icr）— 17 个变体
 
 ### 耐腐蚀货舱 / 抗腐蚀货架
 
@@ -376,7 +376,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Cargo Rack (Cap: 256) | 8 | E | 3,829,870 | 256 |
 | Mk II Cargo Rack (Cap: 384) | 8 | D | 4,929,320 | 384 |
 
-## Refinery（ir）— 20 个变体
+## 精炼厂（Refinery，ir）— 20 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 功耗 (MW) | 精炼仓位数 |
 |------|------|------|------|------|------|
@@ -405,7 +405,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 精炼厂同样只有通用 Shielded（`misc_sh`）：G5 完整性 +300%、功耗 +100%。精炼厂几乎不会被打坏，多出来的完整性没有实战价值，反而占电——**不改**。
 
-## Frame Shift Drive Interdictor（ifsdi）— 20 个变体
+## FSD拦截器（Frame Shift Drive Interdictor，ifsdi）— 20 个变体
 
 > **使用场景**：只能在**超巡**中拦截同样处于超巡的目标；无法在常规空间使用。
 
@@ -432,7 +432,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Frame Shift Drive Interdictor | 4 | B | 7,112,450 | 16.0 | 0.49 | 15.0 | 50 |
 | Frame Shift Drive Interdictor | 4 | A | 21,337,340 | 10.0 | 0.57 | 16.0 | 50 |
 
-## Experimental Weapon Stabiliser（iex）— 2 个变体
+## 实验武器稳定器（Experimental Weapon Stabiliser，iex）— 2 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 稳定上限 |
 |------|------|------|------|------|------|------|
@@ -455,7 +455,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Research（研究） | 从 Thargoid 或太空生物身上提取样本 | 反异形、外星生物学 |
 | Multi（多用途） | 一个模块集成多种功能，组合见 Multi Limpet Controller 一节 | 节省槽位 |
 
-## Collector Limpet Controller（iclc）— 20 个变体
+## 收集型无人机控制器（Collector Limpet Controller，iclc）— 20 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 多目标速度 (m/s) |
 |------|------|------|------|------|------|------|------|------|------|------|
@@ -480,7 +480,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Collector Limpet Controller | 7 | B | 3,499,200 | 128.0 | 0.83 | 4 | 2,380 | 420 | 200 | 60 |
 | Collector Limpet Controller | 7 | A | 6,998,400 | 128.0 | 0.97 | 4 | 2,040 | 720 | 200 | 60 |
 
-## Prospector Limpet Controller（iplc）— 20 个变体
+## 探矿型无人机控制器（Prospector Limpet Controller，iplc）— 20 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 最大速度 (m/s) | 采矿加成 (x) |
 |------|------|------|------|------|------|------|------|------|------|
@@ -505,7 +505,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Prospector Limpet Controller | 7 | B | 3,499,200 | 128.0 | 0.97 | 8 | 10,200 | 200 | 3.0 |
 | Prospector Limpet Controller | 7 | A | 6,998,400 | 80.0 | 0.83 | 8 | 11,900 | 200 | 3.5 |
 
-## Repair Limpet Controller（irlc）— 20 个变体
+## 维修型无人机控制器（Repair Limpet Controller，irlc）— 20 个变体
 
 > **AX 用途**：反异形战斗后船体常残留腐蚀，先用 Decontamination 清除、再用 Repair 补船体；编队中也可互相维修。参见 [[anti-xeno]]。
 
@@ -534,7 +534,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 > **维修容量 = 单架无人机一次投放能修复的船体总量**，只随控制器**级别（尺寸）**提高：1 级 60 → 3 级 180 → 5 级 310 → 7 级 450。同级内 E→A 的维修量完全相同，评级只影响活动范围（同级别 E 最短、A 最远）、质量与功耗（D 级最轻、功耗最低）；级别同时决定可同时活动的无人机数（1/2/3/4）与可携带数量，因此高级别控制器的总维修量也更高。长时间 AX 或救援优先选高级别；1 级只适合槽位紧张时的应急。
 
-## Fuel Transfer Limpet Controller（iftlc）— 20 个变体
+## 燃料传输型无人机控制器（Fuel Transfer Limpet Controller，iftlc）— 20 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 燃料传输 (t) |
 |------|------|------|------|------|------|------|------|------|------|------|
@@ -559,7 +559,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Fuel Transfer Limpet Controller | 7 | B | 3,499,200 | 128.0 | 0.97 | 8 | 2,040 | 60 | 200 | 1 |
 | Fuel Transfer Limpet Controller | 7 | A | 6,998,400 | 80.0 | 0.83 | 8 | 2,380 | 60 | 200 | 1 |
 
-## Hatch Breaker Limpet Controller（ihblc）— 21 个变体
+## 破舱型无人机控制器（Hatch Breaker Limpet Controller，ihblc）— 21 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 破解时间 (s) | 目标距离 (m) |
 |------|------|------|------|------|------|------|------|------|------|------|------|
@@ -585,7 +585,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Hatch Breaker Limpet Controller | 7 | B | 3,499,200 | 128.0 | 0.84 | 18 | 5,260 | 120 | 500 | 3 | 5,160 |
 | Hatch Breaker Limpet Controller | 7 | A | 6,998,400 | 80.0 | 0.98 | 12 | 6,120 | 120 | 500 | 2 | 6,020 |
 
-## Decontamination Limpet Controller（idlc）— 4 个变体
+## 去污型无人机控制器（Decontamination Limpet Controller，idlc）— 4 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) | 维修容量 |
 |------|------|------|------|------|------|------|------|------|------|------|
@@ -594,7 +594,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Decontamination Limpet Controller | 5 | E | 145,800 | 20.0 | 0.50 | 3 | 1,300 | 300 | 200 | 120 |
 | Decontamination Limpet Controller | 7 | E | 1,312,200 | 128.0 | 0.97 | 4 | 2,040 | 300 | 200 | 180 |
 
-## Recon Limpet Controller（inlc）— 4 个变体
+## 侦察型无人机控制器（Recon Limpet Controller，inlc）— 4 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 最大速度 (m/s) | 破解时间 (s) |
 |------|------|------|------|------|------|------|------|------|------|
@@ -603,13 +603,13 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Recon Limpet Controller | 5 | E | 75,800 | 20.0 | 0.50 | 1 | 1,700 | 100 | 13 |
 | Recon Limpet Controller | 7 | E | 612,200 | 128.0 | 0.97 | 1 | 2,000 | 100 | 10 |
 
-## Research Limpet Controller（islc）— 1 个变体
+## 研究型无人机控制器（Research Limpet Controller，islc）— 1 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 最大无人机 | 活动范围 (m) | 寿命 (s) | 最大速度 (m/s) |
 |------|------|------|------|------|------|------|------|------|------|
 | Research Limpet Controller | 1 | E | 1,749,600 | 1.3 | 0.40 | 1 | 5,000 | 300 | 200 |
 
-## Multi Limpet Controller（imlc）— 11 个变体
+## 多用途无人机控制器（Multi Limpet Controller，imlc）— 11 个变体
 
 > Odyssey Update 9（2021-12-09）加入 **Mining / Operations / Rescue / Universal / Xeno** 五个系列；Mk II Mining 是 Type-11 Prospector 的专属强化采矿版。多用途控制器在**普通舾装用 credits 出售**，不需要 Tech Broker 解锁；**全部不能工程改造**（没有 Lightweight / Reinforced / Shielded，只有 Collector / Prospector / Fuel Transfer / Hatch Breaker 四种基础控制器可改）。
 
@@ -655,7 +655,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 > 表中数值为 EDSY 2026-10-21 的 `imlc` 数据；所有型号启动时间 6 s、均无工程改造。Mk II Mining 的 `reserved` 槽位只允许 Type-11 Prospector，其他船不能安装。
 
-## Passenger Cabin（ipc）— 23 个变体
+## 客舱（Passenger Cabin，ipc）— 23 个变体
 
 > 客舱用于 [[missions#客运合同 (Passenger Contracts)]] 的 VIP/散客合同；Luxury 客舱只能装在 Beluga Liner、Dolphin、Orca 上。
 
@@ -685,7 +685,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | First Class Passenger Cabin | 6 | C | 552,700 | 40.0 | 12 | F |
 | Luxury Class Passenger Cabin | 6 | B | 4,974,300 | 40.0 | 8 | L |
 
-## Planetary Vehicle Hangar（ipvh）— 18 个变体
+## 行星车辆机库（Planetary Vehicle Hangar，ipvh）— 18 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 车库数 |
 |------|------|------|------|------|------|------|
@@ -708,7 +708,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Planetary Vehicle Hangar | 6 | G | 691,200 | 17.0 | 1.80 | 1 |
 | Planetary Vehicle Hangar | 6 | H | 576,000 | 34.0 | 0.60 | 1 |
 
-## Vessel Hangar（ifh）— 12 个变体
+## 舰载机库（Vessel Hangar，ifh）— 12 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 机库位 | 总补充次数 |
 |------|------|------|------|------|------|------|------|
@@ -727,7 +727,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 > **机库位**是可同时存放/部署的机库数；**总补充次数**是两库合计可 3D 打印的架数（C6 = 8×2，C7 = 15×2）。每架被击毁后需 **80 秒** 重新打印；回站 **Restock** 以 **1,030 Cr/架** 补满次数。Mk II 版本质量为普通版一半、容量相同。Vessel Hangar 同时搭载 SLF 与 SLV（Nomad），Guardian 战斗机也用普通 Vessel Hangar。部署规则见 [[ship-operations#组队、共乘与舰载机]]。
 
-## Docking Computer / Supercruise Assist（ifa）— 3 个变体
+## 停靠电脑 / 超巡辅助（Docking Computer / Supercruise Assist，ifa）— 3 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 功耗 (MW) |
 |------|------|------|------|------|

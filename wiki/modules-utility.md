@@ -17,7 +17,7 @@ type: entity
 
 > **PD 消耗**：本页只有箔条发射器（Chaff Launcher）、散热片发射器（Heat Sink Launcher）与腐蚀吸收器发射器（Caustic Sink Launcher）在 EDSY 中有 `distdraw`（MW，按每次使用计），列在下表；其他 Utility 在 EDSY 中没有该字段，故不列 PD 列。它与发电机 Power Draw 是不同属性，不能混称。
 
-## Shield Booster（usb）— 5 个变体
+## 护盾增强器（Shield Booster，usb）— 5 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 护盾加成 (%) |
 |------|------|------|------|------|------|------|
@@ -27,7 +27,7 @@ type: entity
 | Shield Booster | 0 | B | 122,000 | 3.0 | 1.00 | 16.0% |
 | Shield Booster | 0 | A | 281,000 | 3.5 | 1.20 | 20.0% |
 
-## Kill Warrant Scanner（ukws）— 5 个变体
+## 赏金扫描仪（Kill Warrant Scanner，ukws）— 5 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 扫描距离 (m) | 扫描时间 (s) | 最大角度 (°) |
 |------|------|------|------|------|------|------|------|------|
@@ -37,7 +37,7 @@ type: entity
 | Kill Warrant Scanner | 0 | B | 365,700 | 1.3 | 1.60 | 3,500 | 10.0 | 15 |
 | Kill Warrant Scanner | 0 | A | 1,097,100 | 1.3 | 3.20 | 4,000 | 10.0 | 15 |
 
-## Frame Shift Wake Scanner（ufsws）— 5 个变体
+## 尾流扫描仪（Frame Shift Wake Scanner，ufsws）— 5 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 扫描距离 (m) | 扫描时间 (s) | 最大角度 (°) |
 |------|------|------|------|------|------|------|------|------|
@@ -47,7 +47,7 @@ type: entity
 | Frame Shift Wake Scanner | 0 | B | 365,700 | 1.3 | 1.60 | 3,500 | 10.0 | 15 |
 | Frame Shift Wake Scanner | 0 | A | 1,097,100 | 1.3 | 3.20 | 4,000 | 10.0 | 15 |
 
-## Manifest Scanner（ucs）— 5 个变体
+## 货舱扫描仪（Manifest Scanner，ucs）— 5 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 扫描距离 (m) | 扫描时间 (s) | 最大角度 (°) |
 |------|------|------|------|------|------|------|------|------|
@@ -57,7 +57,7 @@ type: entity
 | Manifest Scanner | 0 | B | 365,700 | 1.3 | 1.60 | 3,500 | 10.0 | 15 |
 | Manifest Scanner | 0 | A | 1,097,100 | 1.3 | 3.20 | 4,000 | 10.0 | 15 |
 
-## Pulse Wave Analyser（upwa）— 5 个变体
+## 脉冲波分析仪（Pulse Wave Analyser，upwa）— 5 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 扫描距离 (m) | 扫描时间 (s) | 最大角度 (°) |
 |------|------|------|------|------|------|------|------|------|
@@ -67,32 +67,32 @@ type: entity
 | Pulse Wave Analyser | 0 | B | 365,700 | 1.3 | 1.60 | 21,000 | 3.0 | 15 |
 | Pulse Wave Analyser | 0 | A | 1,097,100 | 1.3 | 3.20 | 24,000 | 3.0 | 15 |
 
-## Chaff Launcher（ucl）— 1 个变体
+## 箔条发射器（Chaff Launcher，ucl）— 1 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | PD 消耗 (MW) | 干扰时长 (s) | 总弹药 |
 |------|------|------|------|------|------|------|------|------|
 | Chaff Launcher | 0 | I | 8,500 | 1.3 | 0.20 | 4.00 | 20 | 10 |
 
-## Electronic Countermeasure（uec）— 1 个变体
+## 电子对抗（Electronic Countermeasure，uec）— 1 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 范围 (m) | 持续 (s) | 冷却 (s) |
 |------|------|------|------|------|------|------|------|------|
 | Electronic Countermeasure | 0 | F | 12,500 | 1.3 | 0.20 | 3,000 | 3.0 | 10.0 |
 
-## Point Defence（upd）— 1 个变体
+## 点防御炮塔（Point Defence，upd）— 1 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | DPS | 射程 (m) | 总弹药 |
 |------|------|------|------|------|------|------|------|------|
 | Point Defence | 0 | I | 18,550 | 0.5 | 0.20 | 2.00 | 2,500 | 10,000 |
 
-## Heat Sink Launcher（uhsl）— 2 个变体
+## 散热片发射器（Heat Sink Launcher，uhsl）— 2 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | PD 消耗 (MW) | 散热持续 (s) | 散热强度 | 总弹药 |
 |------|------|------|------|------|------|------|------|------|------|
 | Heat Sink Launcher | 0 | I | 3,500 | 1.3 | 0.20 | 2.00 | 10 | 100 | 2 |
 | Caustic Sink Launcher | 0 | I | 50,000 | 1.7 | 0.60 | 2.00 | — | — | 5 |
 
-## Xeno Scanner / Neutraliser（uex）— 5 个变体
+## 异形扫描仪 / 中和器（Xeno Scanner / Neutraliser，uex）— 5 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 扫描距离 (m) | 扫描时间 (s) | 屏障范围 | 屏障持续 (s) | 屏障强度 |
 |------|------|------|------|------|------|------|------|------|------|------|
