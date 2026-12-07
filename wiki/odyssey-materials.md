@@ -562,6 +562,8 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 
 ### 4. 任务奖励
 
+> **很多材料的最快获取方式其实是做任务**，而不是反复 relog 刷容器/数据端口——任务会按完成次数稳定给指定物品，且不受容器随机刷新影响。典型：Power Regulator（任务奖励比坠机点更快、更可靠，坠机点开出可用调节器的概率极低）、Suit/Weapon Schematic（任务奖励常见且可靠）、Biochemical Agent / Lazarus 等高价值违禁品，以及部分 Data。接任务前先看任务板奖励，再决定要不要去刷点。
+
 - **Restore / Reactivate Power** 任务奖励 Power Regulator（定居点供电），也是 Jude Navarro 的会面任务类型。
 - 递送、采购、回收、Covert Heist/Theft 等任务奖励物品/数据；Covert 任务同时用于 Terra Velasquez 解锁。
 - 任务板是获取高价值物品（Biochemical Agent、Lazarus 等）的稳定途径。
@@ -590,11 +592,12 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 
 推荐顺序：
 
-1. **先刷 Manufacturing Instructions**：Impact Site 或 Industrial/Extraction 数据端口，所有升级都缺。
-2. **再刷 Graphene**：农业/研究/安保储物柜，三套套装共需 84 个。
-3. **确定主用套装与武器**，不要平均升级。
-4. **每周四看 Pioneer Supplies**：G3 预改造能跳过大量材料。
-5. **按工程师链解锁**：先 Domino Green、Hero Ferrari、Jude Navarro 三位公开起点。
+1. **先看任务板**：很多材料（Power Regulator、Schematic、高价值违禁品、部分 Data）做任务比反复刷容器/端口更快更可靠，有合适奖励就优先接。
+2. **再刷 Manufacturing Instructions**：Impact Site 或 Industrial/Extraction 数据端口，所有升级都缺。
+3. **再刷 Graphene**：农业/研究/安保储物柜，三套套装共需 84 个。
+4. **确定主用套装与武器**，不要平均升级。
+5. **每周四看 Pioneer Supplies**：G3 预改造能跳过大量材料。
+6. **按工程师链解锁**：先 Domino Green、Hero Ferrari、Jude Navarro 三位公开起点。
 
 ## 相关页面
 
@@ -614,3 +617,4 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 - `raw/engineering-manifest-5-odyssey.md`（2026-07-23）：工程师位置、旧版材料清单与获取指南；升级数量与工程师分配已按物品页更正。
 - EDOMH（ED Odyssey Materials Helper）本地化表：消耗品中文名与分类。
 - 社区口径：酒保兑换、relog 刷取、Impact Site、Pioneer Supplies 刷新规则；具体数值以游戏内为准。
+- Frontier 论坛《Everything We Know about Engineers and Materials in Odyssey》：Power Regulator 任务奖励比坠机点更快更可靠、Schematic 任务奖励常见且可靠（2026-12-07 核对）。
