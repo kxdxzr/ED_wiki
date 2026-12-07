@@ -256,7 +256,7 @@ Journal 文档还列有 `Exotic`、`Nebula`、`Rogue Planet`、`Stellar Remnant 
 
 | 术语 | 中文 | 探索要点 |
 |------|------|----------|
-| Asteroid belt / Belt cluster | 小行星带/星带 | Honk/FSS 会给出信号，但 **DSS 测绘无收益**；同一条带扫一处即整条“发现”；可找采矿热点 |
+| Asteroid belt / Belt cluster | 小行星带/星带 | 发现扫描/FSS 会给出信号，但 **DSS 测绘无收益**；同一条带扫一处即整条“发现”；可找采矿热点 |
 | Planetary ring | 行星环 | 类型分 Icy / Rocky / Metal-rich / Metallic；可找热点采矿，本身不是独立扫描收益目标 |
 | Lagrange point (L1–L5) | 拉格朗日点 | 恒星/行星的 L 点常生成 Notable Stellar Phenomena 与拉格朗日云 |
 | Non-sequence object | 非序列天体 | 不在 O–Y 光谱序列中的天体（黑洞、中子星等）；星系图有独立的 Non Sequence Stars 过滤项，关掉全部恒星类型后剩下的暗点多为黑洞系统 |

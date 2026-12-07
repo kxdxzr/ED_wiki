@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] honk-cn-name | Honk 统一译名为「发现扫描」
+
+**操作类型**：用户指定译名（「把 honk 改为发现扫描吧」）。
+
+**核实**：全库 Honk 出现在 7 个正文文件 + 2 个术语表镜像。此前 `wiki/exploration.md:45` 写作「Honk（发现扫描）」，`wiki/abbreviations.md` 与 `raw/glossary-zh-en.md` 的发现扫描仪/全光谱星系扫描器释义用 Honk，且无独立词条。另有审计报告与历史日志提及 Honk，按规则不改。
+
+**修改**：
+- `wiki/exploration.md`：5 处 Honk → 发现扫描；首句改为「发现扫描（Honk）」并删去重复的英文词源句。
+- `wiki/ship-operations.md`：流程表与步骤里的 Honk →「发现扫描（Honk）」/「发现扫描」。
+- `wiki/celestial-bodies.md`、`wiki/exobiology.md`、`wiki/index.md`：工具链写法 Honk/FSS/DSS → 发现扫描/FSS/DSS。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：发现扫描仪与全光谱星系扫描器中文释义里的 Honk → 发现扫描（英文释义列保留 Honk）；§40 新增「发现扫描 / Honk」词条，双向同步。
+
+**未改动**：英文释义列与首次出现括注中的 Honk（保留英文原文）；`wiki/log.md` 历史条目、audit 报告；数值与机制。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] localize-batch24 | 收尾：缩写表与蓝图页遗留译名统一
 
 **操作类型**：中文化收尾（用户「继续」）。
