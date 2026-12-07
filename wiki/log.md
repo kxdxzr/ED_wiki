@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] nsp-cn-name-revert | NSP 译名回退为「显著星体现象」并统一 Research Limpet 词条
+
+**操作类型**：用户指定译名（「我觉得是显著星体现象更好」），回退上一批的间接依据改动。
+
+**核实**：上一批把 NSP 从资料库原有的「显著星体现象」改为「显著恒星现象」，依据是 Research Limpet 词条释义里的顺带用法；但 ed.winfxk lexicon 三份文件均无 NSP 条目，该依据并非更高优先级口径。用户判定「显著星体现象」更好，故回退。
+
+**修改**：`wiki/celestial-bodies.md`（NSP 标题）、`wiki/signal-sources.md:120`、`wiki/abbreviations.md`（NSP 条目 + Research Limpet 控制器/无人机 2 条）、`raw/glossary-zh-en.md`（Research Limpet 2 条），共 7 处「显著恒星现象」→「显著星体现象」。全库已无「显著恒星现象」残留。
+
+**未改动**：`wiki/log.md` 历史条目（含上一批的改动记录）按规则不重写，只追加本条；英文原名 Notable Stellar Phenomena 与缩写 NSP 不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] fuel-limpet-cn-name | Fuel Transfer Limpet Controller 统一为「燃料传输无人机控制器」
 
 **操作类型**：用户指定译名（「燃料传输无人机控制器」）。

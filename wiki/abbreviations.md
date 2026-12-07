@@ -172,7 +172,7 @@ date: 2026-11-11
 | NS | Neutron Star | 中子星 | [[celestial-bodies]]、[[fsd-technology]] |
 | WD | White Dwarf | 白矮星 | [[celestial-bodies]]、[[fsd-technology]] |
 | BH | Black Hole | 黑洞 | [[celestial-bodies]] |
-| NSP | Notable Stellar Phenomena | 显著恒星现象（可扫 Codex 的持久信号源） | [[celestial-bodies]]、[[signal-sources]] |
+| NSP | Notable Stellar Phenomena | 显著星体现象（可扫 Codex 的持久信号源） | [[celestial-bodies]]、[[signal-sources]] |
 | BEZ | Body Exclusion Zone | 天体禁区：超巡撞上会被强制退出并受损；Y 型褐矮星与白矮星最容易误判。 | [[celestial-bodies]]、[[supercruise-hyperspace]] |
 | Bubble / 文明区 | The Bubble / Core Systems | 以 Sol 为中心、半径约 200 ly 的人类核心聚居区；中文也叫**核心区、泡泡、文明区**，"出文明区"即离开该区域。 | [[galaxy]] |
 | Colonia | Colonia | **专有地名**，指距 Sol 约 22,000 ly 的第二人类聚居区（可指星系、星云或区域）；**不是**英文 colonization（殖民）的缩写或同义词。 | [[galaxy]]、[[lore]] |
@@ -732,7 +732,7 @@ date: 2026-11-11
 | 燃料传输无人机控制器      | Fuel Transfer Limpet Controller         | 将飞船燃料传输至目标舰船——游戏内为数不多的外部加油方式之一                                                                                                 | Transfers fuel from your ship to a target vessel — one of the few ways to refuel another ship externally                                                                               |
 | 维修型无人机控制器        | Repair Limpet Controller                | 维修目标舰船的受损船体——空间站外为数不多的船体维修方式之一                                                                                                 | Repairs a target ship's damaged hull — one of the few ways to hull-repair outside of stations                                                                                          |
 | 去污型无人机控制器        | Decontamination Limpet Controller       | 清除船体装甲上的腐蚀性物质（Thargoid腐蚀伤害）并恢复少量船体完整性                                                                                          | Removes corrosive substances from hull armour (Thargoid caustic damage) and restores a small amount of hull integrity                                                                  |
-| 研究型无人机控制器        | Research Limpet Controller              | 从Thargoid Interceptor、Scout和显著恒星现象中采集组织样本                                                                                      | Collects tissue samples from Thargoid Interceptors, Scouts, and Notable Stellar Phenomena                                                                                              |
+| 研究型无人机控制器        | Research Limpet Controller              | 从Thargoid Interceptor、Scout和显著星体现象中采集组织样本                                                                                      | Collects tissue samples from Thargoid Interceptors, Scouts, and Notable Stellar Phenomena                                                                                              |
 | 侦察型无人机控制器        | Recon Limpet Controller                 | 骇入巨型飞船和设施的数据点以窃取数据                                                                                                             | Hacks data points on megaships and installations to steal data                                                                                                                         |
 | 采矿多用途控制器         | Mining Multi Limpet Controller          | 多功能控制器——同时具备Collector + Prospector功能。Mk II版本为优化版                                                                               | Multi-function controller combining Collector + Prospector functions. Mk II version is improved                                                                                        |
 | 行动多用途控制器         | Operations Multi Limpet Controller      | 多功能控制器——同时具备Collector + Hatch Breaker + Recon功能                                                                                | Multi-function controller combining Collector + Hatch Breaker + Recon functions                                                                                                        |
@@ -1365,7 +1365,7 @@ date: 2026-11-11
 | 数据 | Data (Odyssey) | Odyssey 三类可存储材料之一（123 种）；从定居点数据端口下载或任务奖励，只能出售。 | One of the three Odyssey microresource categories (123 of 200); downloaded at data ports or earned from missions, sell only. |
 | FSD注入 | FSD Injection | 材料合成的单次跳跃加成：Basic +25% / Standard +50% / Premium +100%；不与中子星/白矮星超充叠加。 | Single-jump range boost synthesised from materials: +25% / +50% / +100%; does not stack with neutron/white-dwarf boost. |
 | 超巡过充 | Supercruise Overcharge (SCO) | SCO FSD 的系内短时超速能力；燃料消耗与发热显著增加，SCO 优化船可大幅缓解。 | Short burst of in-system FTL speed from SCO FSDs; sharply increased fuel use and heat, reduced on SCO-optimised ships. |
-| 研究型无人机 | Research Limpet | 从 Thargoid Interceptor、Scout 与显著恒星现象采集组织样本的一次性无人机。 | Disposable drone that harvests tissue samples from Thargoid Interceptors, Scouts and stellar phenomena. |
+| 研究型无人机 | Research Limpet | 从 Thargoid Interceptor、Scout 与显著星体现象采集组织样本的一次性无人机。 | Disposable drone that harvests tissue samples from Thargoid Interceptors, Scouts and stellar phenomena. |
 | 守护者充能柱 | Guardian Energy Pylon | 守护者航标的立柱结构；需在 3 分钟内激活三根以暴露数据核心。 | Pylons at Guardian Beacons — three must be energised within 3 minutes to expose the data core. |
 | 未受控 | Uncontrolled System | PP 2.0 控制等级最低级，未被任何势力控制的星系；是争取（Acquisition）的目标。 | Lowest PP 2.0 control level — a system not controlled by any Power; target of Acquisition. |
 
