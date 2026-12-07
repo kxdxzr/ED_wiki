@@ -285,7 +285,7 @@ Journal 文档还列有 `Exotic`、`Nebula`、`Rogue Planet`、`Stellar Remnant 
 - **超大质量黑洞（Supermassive Black Hole）**——只有 Sgr A\*，探索“成年礼”。
 - **沃尔夫-拉叶 / 碳星**——全恒星占比不足 0.1%，稀有截图目标。
 
-### 显著恒星现象（Notable Stellar Phenomena，NSP）
+### 显著星体现象（Notable Stellar Phenomena，NSP）
 
 持久信号源，出现在恒星/行星拉格朗日点、行星环或（少见）星带中。每个实例包含一种太空生物，另可附带至多两种无机实体：
 

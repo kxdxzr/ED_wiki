@@ -117,7 +117,7 @@ HGE 是刷 **G4/G5 制造材料**的核心信号源：威胁 0，现场只有漂
 ## 任务、探索与 AX
 
 - **任务**：Mission Target 通常只在接受任务后出现；暗杀任务会引导你去特定 USS 找目标，可能先遇到受损运输船询问最后位置。
-- **探索**：显著恒星现象（Notable Stellar Phenomena，NSP）可扫 Codex；Tourist Beacon 提供景点文本、Listening Post 播放音频；**Unregistered Comms Beacon 的加密广播多与社区解谜/剧情谜题相关**（Formidine Rift、Conflux、Sol/Achenar/Gateway 数字信标等，见 Canonn Codex），不能当成一般背景音效。
+- **探索**：显著星体现象（Notable Stellar Phenomena，NSP）可扫 Codex；Tourist Beacon 提供景点文本、Listening Post 播放音频；**Unregistered Comms Beacon 的加密广播多与社区解谜/剧情谜题相关**（Formidine Rift、Conflux、Sol/Achenar/Gateway 数字信标等，见 Canonn Codex），不能当成一般背景音效。
 - **反异形**：非人类信号源（Non-Human Signal Source，NHSS）是 Thargoid 遭遇的统称，威胁 0–9 对应不同变体与虫群规模；AX CZ 是连续波次战场。详见 [[anti-xeno]]。
 - **Powerplay**：Crime Sweep、Military Strike、Resistance Pocket、Violent Protest、Armed Revolt 是各势力扩张期的特殊冲突区，债券以 Power 名义发行（见 [[powerplay]]）。
 
