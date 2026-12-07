@@ -138,7 +138,7 @@ type: entity
 |:---|:---|:---|
 | **Inara.cz** | 综合数据库——搜索星系、派系、商品、贸易路线、工程师需求 | https://inara.cz |
 | **ED Market Connector** | 自动上报游戏数据到Inara等数据库 | https://github.com/EDCD/EDMarketConnector |
-| **Spansh** | 贸易路线规划、殖民搭桥规划、"财富之路"探索路线 | https://spansh.co.uk |
+| **Spansh** | 中子星路线规划、贸易路线规划、殖民搭桥规划、舰队航母路线、财富之路探索路线、掠夺品定位器、星系/天体搜索 | https://spansh.co.uk |
 | **Coriolis / EDSY** | 飞船配置模拟器 | https://coriolis.io / https://edsy.org |
 | **Elite Observatory** | 探索辅助(含外星生物学识别插件) | https://github.com/Xjph/ObservatoryCore |
 | **EDOMH** | Odyssey 材料追踪——套装/武器改装、工程师解锁与材料需求 | https://edomh.nl |
