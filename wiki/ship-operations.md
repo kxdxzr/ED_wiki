@@ -107,7 +107,7 @@ type: entity
 
 燃料完全耗尽 → 发电机（Power Plant） 停机 → 飞船失去动力，只能依靠：
 
-- **燃料传输型无人机控制器（Fuel Transfer Limpet Controller）**：其他玩家用无人机为你输油
+- **燃料传输无人机控制器（Fuel Transfer Limpet Controller）**：其他玩家用无人机为你输油
 - **Fuel Rats**：玩家救援组织，https://fuelrats.com/
 
 > 燃料耗尽后**无法自救**。预防：长途前装油勺、路线用 KGBFOAM 过滤器、随时保留一次跳跃的余量，并记住最后一个可油勺恒星。
