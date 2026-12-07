@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-12-08] special-gear-terms | 补齐特殊命名装备的术语表词条
+
+**操作类型**：用户追问「Sirius Heat Sink 有入库吗」后扩展（「应该是还有其他的东西也是这种有特殊名字的」）。
+
+**核实**：`Sirius Heat Sink Launcher` 以英文名记录在 `unlockables.md:37`，`engineering.md:124` 有中文说明，`index.md:80` 有检索关键词，但术语表无独立词条。系统扫描 `unlockables.md:29–42` 特殊装备表与守护者/Powerplay 装备后，确认以下 8 个带特殊名字的装备在 `abbreviations.md` / `raw/glossary-zh-en.md` 均无独立词条：Sirius AX Missile Rack、Azimuth Enhanced AX Multi-cannon、Sirius Heat Sink Launcher、Engineered Detailed Surface Scanner V1、Engineered Frame Shift Drive（非 SCO）、Engineered Seeker Missile Rack、Modified Guardian Gauss Cannon、Bobblehead。Modified Mining Laser、Remote Release Flechette、Shock Cannon、抗腐蚀货架、Meta Alloy HRP、Enzyme 导弹架、改良守护者等离子/破片炮、Prismatic/Pacifier 等已有词条，未重复添加。
+
+**修改**：
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：新增 §41「2026-12-08 补充（特殊命名装备）」，双向同步 8 个词条（中英释义对应），中文译名沿用正文已有用法（天狼星 AX 导弹架、Azimuth 强化 AX 多管机炮、天狼星散热片发射器、预改详细表面扫描仪 V1、预改 FSD（非 SCO）、预改制导导弹挂架、改良守护者高斯炮、摇头娃娃）。
+- `wiki/unlockables.md`、`wiki/anti-xeno.md`：Sirius 散热片数字加基准说明——stock 2 发 → 预改 4 发，较 stock +2、较自行 G5 改造（约 3 发）+1，消除「多一发 / +2 发」的表面矛盾。
+
+**未改动**：其他装备数值、机制与解锁条件。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] traditional-to-simplified | 清理正文繁体字残留
 
 **操作类型**：用户追问 bot 回答为何是繁体（「繁体字是bot的问题还是什么地方有繁体字」）。
