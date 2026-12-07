@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] spansh-loot-finder-remove | 移除 Spansh「掠夺品定位器 / Loot Finder」不实条目
+
+**操作类型**：事实纠错（用户追问「掠夺品定位器这个是什么」）。
+
+**核实**：查证 Spansh 官网 `https://spansh.co.uk/` 当前工具列表——Route Planners 为 Neutron Plotter、Galaxy Plotter、Road to Riches、Fleet Carrier Router、Expressway to Exomastery、Colonisation Plotter、Engineer Plotter、Trade Planner；Search 为 Systems / Bodies / Stations。**没有 Loot Finder**。「掠夺品定位器（Loot Finder）」是旧词条遗留的错误信息；上一批按修订建议补全 Spansh 功能时未逐项核实就保留，属操作失误。
+
+**修改**：`wiki/abbreviations.md`、`raw/glossary-zh-en.md` 的 Spansh 词条与 `wiki/new-player-guide.md` 的 Spansh 工具行，删去「掠夺品定位器 / Loot Finder」，按官网重写为 Neutron Plotter（社区常称 Neutron Router）、Galaxy Plotter、Trade Planner、Road to Riches、Expressway to Exomastery、Colonisation Plotter、Engineer Plotter、Fleet Carrier Router、Systems/Bodies/Stations 搜索。全库已无「掠夺品定位器」「Loot Finder」残留。
+
+**未改动**：其他工具描述、数值与机制。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] revision-notes-4 | 按修订建议记事本补激光 PD 消耗与 Spansh 功能
 
 **操作类型**：用户提供的修订建议记事本（`修订建议记事本-ec7bc5a4d1410ca2.md`，4 条）。
