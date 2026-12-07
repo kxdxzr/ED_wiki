@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] fuel-limpet-cn-name | Fuel Transfer Limpet Controller 统一为「燃料传输无人机控制器」
+
+**操作类型**：用户指定译名（「燃料传输无人机控制器」）。
+
+**核实**：资料库原有两种译名并存——`abbreviations.md`、`raw/glossary-zh-en.md`、`modules-optional.md` 标题、`ship-operations.md` 写「燃料传输**型**无人机控制器」；`modules.md`、`engineering-blueprints.md` 写「燃料传输无人机控制器」。按用户指定统一为后者。锚点扫描确认无链接指向该标题，改标题安全。
+
+**修改**：上述 4 处「燃料传输型无人机控制器」→「燃料传输无人机控制器」。`Fuel Transfer Limpet`（无人机本体）的「燃料传输无人机」译名不变。
+
+**未改动**：数据表内模块名、EDSY 缩写、数值与机制；`wiki/log.md` 历史条目。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] localize-batch25 | 信号源/操作类通用术语中文化与标题格式统一
 
 **操作类型**：中文化（用户「继续中文化吧」）。沿用既有口径：通用英文首次出现补中文并保留英文括注，专有名词 / UI 按钮 / 数据表 / 缩写保留英文；术语表已有译名优先。
