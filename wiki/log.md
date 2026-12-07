@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] dss-cn-name | 统一「详细地表扫描器」变体并扩写 DSS 完整释义
+
+**操作类型**：用户追问 DSS 完整中文翻译后继续完善（「继续」）。
+
+**核实**：全库扫描发现 4 处变体译名「详细地表扫描器」（`exploration.md:10/47`、`exobiology.md:10/19`），与术语表「详细表面扫描仪」不一致。术语表两个镜像各有 2 条 DSS 词条，释义均偏简略（仅提探针与 POI），未覆盖使用条件、效率奖励、数据层级与工程数值。
+
+**修改**：
+- `wiki/exploration.md`、`wiki/exobiology.md`：4 处「详细地表扫描器」→「详细表面扫描仪」。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：两处 DSS 词条统一扩写为完整释义——探针测绘行星表面与环带、永久显示 POI/生物信号/资源热点；仅超巡分析模式、减速到低/最低超巡速度发射、90% 覆盖自动补全、效率奖励；数据价值层级；Class 1 可选模块需自装；常规蓝图 Expanded Probe Scanning Radius 与预改 V1 探针半径 40（stock 20 / G5 30）。英文释义同步对应。
+
+**未改动**：缩写表 DSS 简写索引、数据表字段、数值与机制；`wiki/log.md` 历史条目。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] honk-cn-name | Honk 统一译名为「发现扫描」
 
 **操作类型**：用户指定译名（「把 honk 改为发现扫描吧」）。
