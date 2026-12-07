@@ -29,7 +29,7 @@ date: 2026-11-20
 
 ## 如何找点
 
-- **导航面板**：守护者建筑 / 航标通常在 1,000 ls 内出现在导航面板；Thargoid Surface Site 在行星扫描后以 **“Unknown Structure Scan”** 标记出现。
+- **导航面板**：守护者建筑 / 航标通常在 1,000 ls 内出现在导航面板；地表遗迹（Thargoid Surface Site）在行星扫描后以 **“Unknown Structure Scan”** 标记出现。
 - **DSS**：对可着陆行星使用详细表面扫描仪，可发现地表信号与采矿点；Thargoid/Guardian 遗迹也会以地表 POI 形式显示。
 - **坐标**：地表站点用纬度/经度定位。先沿目标经度飞，再调整纬度，或在轨道上用飞船朝向对齐后俯冲；大型站点从高空可见。
 - **数据库**：完整坐标表用 Canonn Research、EDSM、Spansh 或 Inara 查；本页只列代表性与常用站点。
@@ -128,7 +128,7 @@ date: 2026-11-20
 
 ### HIP 22460（Proteus Wave 遗址）
 
-HIP 22460 是 Pleiades 附近的无人星系，有 **两处 Thargoid Surface Site**。3308-08-09，Salvation / Azimuth 在这里的 Thargoid Structure 上启动了 **Proteus Wave**，试图一次性关闭所有 Thargoid 舰船；结果装置被反制，人类舰队几乎全灭，Thargoid 全面入侵 Bubble。
+HIP 22460 是 Pleiades 附近的无人星系，有**两处地表遗迹（Thargoid Surface Site）**。3308-08-09，Salvation / Azimuth 在这里的 Thargoid Structure 上启动了 **Proteus Wave**，试图一次性关闭所有 Thargoid 舰船；结果装置被反制，人类舰队几乎全灭，Thargoid 全面入侵 Bubble。
 
 此后系统长期被 Thargoid 占据，并存在压制 Guardian/Hybrid 模块的 Anti-Guardian Field。3311-01-10，AXI 与 Xeno Strike Force 发起封锁；**3311-01-16 系统被宣布清除**，Anti-Guardian Field 消失。现在可进入探索，但仍是历史遗址而非活跃战场。进入需要许可，所有玩家默认持有。
 

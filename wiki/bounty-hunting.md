@@ -48,7 +48,7 @@ type: entity
 ### 导航信标（Nav Beacon）/ 受干扰导航信标（Compromised Nav Beacon，CNB）
 
 - **Nav Beacon**：每个有人星系主星附近都有；NPC 流量大，商船、海盗、安保、赏金猎人都会经过。适合新手和“边做任务边顺手打”。
-- **Compromised Nav Beacon（CNB）**：部分星系出现的受干扰导航信标，海盗密度高、风险大；适合有战斗配置的玩家。
+- **受干扰导航信标（Compromised Nav Beacon，CNB）**：部分星系出现的受干扰导航信标，海盗密度高、风险大；适合有战斗配置的玩家。
 
 ### 空间站外围
 
