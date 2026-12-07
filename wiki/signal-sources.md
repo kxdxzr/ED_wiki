@@ -80,7 +80,7 @@ USS 可出现在有人空间任何位置，偶尔也出现在无人星系；人�
 | Seeking Weapons | 持久 | War/Civil War 附近；出售武器 |
 | Cruise Ship | 命名信号 | 航道上的客船 |
 
-## 高能排放（High Grade Emissions，HGE）
+## 高规格排放（High Grade Emissions，HGE）
 
 HGE 是刷 **G4/G5 制造材料**的核心信号源：威胁 0，现场只有漂浮材料和偶尔一艘非敌对船（会自行离开）。掉落由**信号所属派系的归属与状态**决定：
 
@@ -96,7 +96,7 @@ HGE 是刷 **G4/G5 制造材料**的核心信号源：威胁 0，现场只有漂
 规则细节：
 
 - 信号会分配给某个派系，内容按该派系的条件生成；一个派系满足多个条件时，按隐藏优先级选一种。联邦/帝国派系永远只出本阵营的复合材料/护盾，不会出其他 G5。
-- HGE 常见于 **Deep Space**，偶尔在 SOI；人口 ≥100 万的高人口星系最常见，10 亿+ 更稳定。Frontier 未公布明确生成公式——**人口影响刷新频率，不改变掉落种类**（掉落由控制派系归属/状态决定）；上表 Pharmaceutical Isolators 的 `瘟疫爆发 + 人口 > 100 万` 是唯一把人口写进掉落判定的条件。佐证：[Inara 材料指南](https://inara.cz/elite/logbook/90280)、[edmining](https://edmining.com/material-mining)、Fandom 高能排放 页；Issue Tracker 亦有玩家报告低人口系统不出 HGE，属玩家报告非官方说明。
+- HGE 常见于 **Deep Space**，偶尔在 SOI；人口 ≥100 万的高人口星系最常见，10 亿+ 更稳定。Frontier 未公布明确生成公式——**人口影响刷新频率，不改变掉落种类**（掉落由控制派系归属/状态决定）；上表 Pharmaceutical Isolators 的 `瘟疫爆发 + 人口 > 100 万` 是唯一把人口写进掉落判定的条件。佐证：[Inara 材料指南](https://inara.cz/elite/logbook/90280)、[edmining](https://edmining.com/material-mining)、Fandom 高规格排放 页；Issue Tracker 亦有玩家报告低人口系统不出 HGE，属玩家报告非官方说明。
 - 联邦/帝国星系里的 HGE 状态通常显示为 `N/A` 或 `安居乐业（Civil Liberty）`。
 - 刷法：用 Inara 找高人口 + 目标状态的星系 → 进 HGE → 收集无人机捡完 → 退出重登/重新进入刷新 → 重复到满仓。
 - 材料上限：G5 每种 **100**，别刷过头（见 [[materials-trading]]）。
@@ -144,5 +144,5 @@ HGE 是刷 **G4/G5 制造材料**的核心信号源：威胁 0，现场只有漂
 
 ## 来源
 
-- Fandom ED Wiki：System Signal Sources、Unidentified Signal Source、高能排放、资源提取点（Resource Extraction Site），以及各 USS 子类型页面（2026-11-11 抓取）。
+- Fandom ED Wiki：System Signal Sources、Unidentified Signal Source、高规格排放、资源提取点（Resource Extraction Site），以及各 USS 子类型页面（2026-11-11 抓取）。
 - 本地 [[engineering]]、[[materials]]、[[anti-xeno]]、[[conflict-zones]] 的既有口径。

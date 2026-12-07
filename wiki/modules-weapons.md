@@ -195,7 +195,7 @@ type: entity
 | Seismic Charge Launcher | 炮塔 | 2 | B | 445,570 | 4.0 | 1.20 | 0.24 | 15.00 | 15.00 | 35 | 1,000 | 1 | 72 | 1.0 |
 | Sub-surface Extraction Missile | 固定 | 2 | B | 843,170 | 4.0 | 1.00 | 0.21 | 2.50 | 5.00 | 25 | — | 1 | 96 | 2.0 |
 
-## Guardian Gauss Cannon（hexgg）— 2 个变体
+## 守护者高斯炮（Guardian Gauss Cannon，hexgg）— 2 个变体
 
 | 名称 | 挂点 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | PD 消耗 (MW) | DPS | 单发伤害 | 穿透 | 射程 (m) | 弹匣 | 总弹药 | 装填 (s) |
 |------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
@@ -224,7 +224,7 @@ type: entity
 | Guardian Shard Cannon | 炮塔 | 3 | D | 5,865,030 | 8.0 | 1.39 | 1.20 | 124.00 | 6.20 | 60 | 1,700 | 5 | 180 | 5.0 |
 | Guardian Shard Cannon | 固定 | 3 | C | 1,461,350 | 8.0 | 1.68 | 1.40 | 190.00 | 9.50 | 60 | 1,700 | 5 | 180 | 5.0 |
 
-## Guardian Nanite Torpedo（hextp）— 2 个变体
+## 守护者纳米鱼雷（Guardian Nanite Torpedo，hextp）— 2 个变体
 
 | 名称 | 挂点 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | PD 消耗 (MW) | DPS | 单发伤害 | 弹速 (m/s) | 弹匣 | 总弹药 | 装填 (s) |
 |------|------|------|------|------|------|------|------|------|------|------|------|------|------|
@@ -321,14 +321,14 @@ type: entity
 - **Abrasion Blaster**：打掉 Surface Deposit，弹速 667 m/s、射程 1,000 m。
 - **采矿长矛（Mining Lance）**：带采矿功能的 Beam Laser 变体，射程 2,000 m，战斗伤害高于普通 采矿激光；是 Powerplay 奖励。
 - **采矿连发器（Mining Volley Repeater）**：Type-11 Prospector 与 Anaconda Mk II 专属，激光采矿工具，能提高碎片数量与高密度碎片的概率。
-- **Sub-surface Displacement Missile**：打入次表层沉积物；**震波装药发射器（Seismic Charge Launcher）** 需把装药嵌入 fissure，按住扳机蓄力，装药强度决定爆炸效果，嵌入后 120 s 倒计时。**Sub-surface Extraction Missile** 是 Titan 人类救援专用改型，可钻入 sub-surface storage chamber 释放 Bio-Storage Capsule。
+- **浅层开采导弹（Sub-surface Displacement Missile）**：打入次表层沉积物；**震波装药发射器（Seismic Charge Launcher）** 需把装药嵌入 fissure，按住扳机蓄力，装药强度决定爆炸效果，嵌入后 120 s 倒计时。**次表层萃取导弹（Sub-surface Extraction Missile）** 是 Titan 人类救援专用改型，可钻入 sub-surface storage chamber 释放 Bio-Storage Capsule。
 
 ### Guardian / AX / 特殊
 
-- **Guardian Gauss Cannon**：即时命中，穿甲 140，衰减 1,500 m；对 Thargoid 有效，也可打人类船，但对人类船通常不如同级工程 Railgun 划算。
+- **守护者高斯炮（Guardian Gauss Cannon）**：即时命中，穿甲 140，衰减 1,500 m；对 Thargoid 有效，也可打人类船，但对人类船通常不如同级工程 Railgun 划算。
 - **守护者等离子充能器**：弹速 1,200 m/s、衰减 1,000 m；比 等离子加速器 伤害低，但发热更低、弹药更多、弹速更高；不能做常规工程改造。
 - **守护者碎片炮**：类似 碎片炮，弹速 1,133 m/s、射程 1,700 m；Guardian 武器只能做 Anti-Guardian Zone Resistance 改造。
-- **Guardian Nanite Torpedo**：对普通目标伤害为 0，专用于 Titan 排气口轰炸。
+- **守护者纳米鱼雷（Guardian Nanite Torpedo）**：对普通目标伤害为 0，专用于 Titan 排气口轰炸。
 - **AX 多管机炮 / AX 导弹挂架**：对 Thargoid 有效，对人类船伤害低于普通型号；AX 导弹用于暴露 Interceptor 的心脏，AX MC 负责打心脏。**Enhanced AX** 版本伤害略高、弹速显著提高，基本没有额外代价。AX 武器数量受实验武器上限限制，可用 Experimental Weapon Stabiliser 扩容（见 [[modules-optional]]）。
 - **Remote Release Flak**：专打 Thargon Swarm，对其他目标几乎无效；也可用于炸掉小行星表面 outcrop 来收集原始材料。**Remote Release Flechette** 是 科技经纪商 解锁的另一种 remote release 武器：弹体碰到护盾会弹开而不引爆，需在贴近护盾目标时松手，让金属碎片造成船体/模块伤害并附加 Hull Breach。
 - **Enzyme Missile**：命中仅 5 伤害，随后 60 s 内持续腐蚀伤害，前 11 s 约造成总伤害的 1/3，之后逐渐衰减。

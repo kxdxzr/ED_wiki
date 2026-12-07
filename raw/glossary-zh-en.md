@@ -1045,3 +1045,4 @@ type: reference
 | 导航信标 | Nav Beacon | 有人星系主星附近的治安信号源，商船、海盗、安保与赏金猎人混流；可作为赏金狩猎起点。 | Security signal source near the main star of populated systems, with traders, pirates, security and bounty hunters. |
 | 受干扰导航信标 | Compromised Nav Beacon (CNB) | 被海盗干扰的导航信标，海盗密度高、风险大；适合有战斗配置的指挥官。 | Nav Beacon compromised by pirates, with high pirate density and greater risk; suited to combat-ready commanders. |
 | 取物返回 | Source and Return | 任务类型：从指定地点取回物体再返回交付；与暗杀、货运、屠杀并列。 | Mission type: retrieve an item from a location and return it for delivery; listed alongside Assassination, Delivery and Massacre. |
+| 次表层萃取导弹 | Sub-surface Extraction Missile | Titan 人类救援专用导弹改型，可钻入次表层储藏室（sub-surface storage chamber）释放生物存储胶囊。| Human-rescue missile variant used in Titan operations; drills into sub-surface storage chambers to release Bio-Storage Capsules. |
