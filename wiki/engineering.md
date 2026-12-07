@@ -27,8 +27,10 @@ type: entity
 ## 常见改造目标
 
 ### FSD（Frame Shift Drive，时空系切换引擎）— 最重要的改造
-- **增加跳跃距离 (Increased Range)**: 最高优先级。G5改造 + 实验效果"Mass Manager（质量优化）"——优化FSD最优质量系数，等效增加跳跃距离。
-- **实验效果选择（旧 manifest 原文）**: G4 及以上 FSD 推荐 **Mass Manager**；G3 及以下推荐 **Deep Charge**。
+- **增加跳跃距离 (Increased Range)**: 最高优先级。G5改造 + 实验效果，二选一：
+  - **Mass Manager（质量优化）**：FSD 最优质量 +4%，等效增加跳跃距离且不增加单跳燃料；Class 5 及以上 FSD 的标准选择，探索/旅行标配。
+  - **Deep Charge（深度充能）**：单跳最大燃料 +10%、功耗 +5%，换取小幅单跳距离提升（Class 2–4 上约 <1%）；代价是油耗更高，追求燃油效率仍选 Mass Manager。
+  - 选择口径：Class 5+ 用 **Mass Manager**；Class 2–4 可用 **Deep Charge** 换极限单跳距离，但 Mass Manager 更通用。两者材料相同（5× Atypical Disrupted Wake Echoes、3× Galvanising Alloys、1× Eccentric Hyperspace Trajectories），见 [[engineering-experimental]]。
 - FSD改造是新手最先应追求的改造
 - FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）详见 [[fsd-technology]]
 
