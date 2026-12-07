@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] revision-notes-4 | 按修订建议记事本补激光 PD 消耗与 Spansh 功能
+
+**操作类型**：用户提供的修订建议记事本（`修订建议记事本-ec7bc5a4d1410ca2.md`，4 条）。
+
+**逐条核实与处理**：
+1. 「缺失采矿机间隔」——资料库**已有**：`mining.md:65` 写了钻机需约 75 m 间距，`index.md:71` 摘要、`abbreviations.md:62/743`、`raw/glossary-zh-en.md:368` 也都有。属 bot 回答未引用到，资料库无需改。
+2. 「pesco是什么鬼简写」——全库扫描 **0 处** PESCO，是 bot 回答里自造的简写，资料库无需改。正式名为预改造 SCO FSD（Pre-Engineered SCO FSD），无 PESCO 简写。
+3. 「除了热负荷还有pd消耗」——术语表三种激光词条只写了热负荷/功耗，未写 PD 消耗；`modules-weapons.md` 表格有 PD 消耗列但 bot 引用的是术语表。已按 1 级固定规格补入：光束激光 1.94 MW（三类最高）、爆发激光 0.25 MW、脉冲激光 0.30 MW。
+4. 「Spansh 功能描述写少了」——术语表只写中子星路线/财富之路/掠夺品定位器三项。已补全为中子星路线、贸易路线、财富之路、殖民搭桥、舰队航母路线、掠夺品定位器、星系/天体搜索。
+
+**修改**：`wiki/abbreviations.md`、`raw/glossary-zh-en.md` 的三种激光与 Spansh 词条（中英释义同步）；`wiki/new-player-guide.md` 的 Spansh 工具行同步补全功能列表。
+
+**未改动**：数值表格、机制、其他页面。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] mass-manager-cn-name | Mass Manager 译名改为「质量管理器」
 
 **操作类型**：用户指定译名（「Mass Manager（质量优化）改为质量管理器」）。
