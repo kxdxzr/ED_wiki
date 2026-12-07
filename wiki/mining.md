@@ -50,7 +50,7 @@ date: 2026-11-20
 
 ### 核心爆破采矿 (Core Mining)
 - **适用矿物**: 虚空蛋白石(Void Opals)、低温钻石(LTDs)、铝榴石(Alexandrite)等
-- **必需装备**: 脉冲波分析仪(Pulse Wave Analyser)、地震炸药(Seismic Charge Launcher)、磨料爆破器(Abrasion Blaster)
+- **必需装备**：脉冲波分析仪（Pulse Wave Analyser）、震波装药发射器（Seismic Charge Launcher）、磨蚀激光（Abrasion Blaster）
 - **流程**:
   1. 使用脉冲波分析仪扫描小行星带 → 寻找发亮目标
   2. 探测无人机附着小行星 → 确认核心裂隙
@@ -61,7 +61,7 @@ date: 2026-11-20
 ### 地表热点采矿（Rhino，4.4.1.0）
 - **前置**：Odyssey + **Rhino SRV**（Vodel，60,387 Cr）与 **Large Planetary Vehicle Hangar**（大型行星车机库；普通 PVH 装不下 Rhino；**Mk II 版只是更轻的同容量变体，仅 Ana2 / 里海 / PC2 / T11 可装**）。**注意**：该机库只能装在**具备舰载机库（SLF bay / Vessel Hangar）搭载能力**的船上（兼容舰共 14 艘，含 Anaconda Mk II，全部为 SLF-capable），但**不需要实际装备 SLF 或配 NPC 船员**；反过来能装 SLF 机库的船不一定能装 Rhino 机库。
 - **找矿**：轨道上用 DSS 扫描可着陆行星，行星表面会出现新的采矿信号；在轨道巡航中选中信号，可在左侧 Contacts 面板看到该点的具体矿物与材料。
-- **部署**：飞船降到离地约 30 m 内投放 Rhino；驶入目标区后开启 **Planetary Mineral Scanner**，地面矿床以紫色高亮。
+- **部署**：飞船降到离地约 30 m 内投放 Rhino；驶入目标区后开启**行星矿物扫描仪（Planetary Mineral Scanner）**，地面矿床以紫色高亮。
 - **放钻机**：把车停在矿床上方，用次要射击键（钻机舱）**按住**部署 Mining Rig；同一矿点可部署多台，但**钻机之间需保持约 75 m 间距**（社区实测，部分报告 75–100 m）才能放下——这是单一矿点往往放不满 6 台的原因。
 - **回收**：钻机自动工作并装满内部存储（每台 12 单位）；在 Contacts 中选择钻机 → **Prepare for mineral collection**，钻机折叠后把车开到其正上方回收，矿石进入 Rhino 的机载精炼厂。
 - **转运**：Rhino 货舱 **72 t**，可召回母船后把成品转移至飞船货架。
@@ -282,7 +282,7 @@ date: 2026-11-20
 
 **4. 装备细节**
 
-- **Prospector 必须 A 级**：等级越高，单块岩石出的碎片越多；**Multi Limpet Controller 不要当 Prospector 用**（C 级会显著减少碎片），只拿它当 collector 可以。
+- **Prospector 必须 A 级**：等级越高，单块岩石出的碎片越多；**多用途无人机控制器（Multi Limpet Controller）不要当 Prospector 用**（C 级会显著减少碎片），只拿它当 collector 可以。
 - **T11 专属**：采矿连发器 自带额外碎片，不要再装普通采矿激光；瞄准避免打碎碎片或打到自己，也不建议带战斗机/武器。
 - 把搜集的碎片加入 Ignore 列表，避免精炼槽被不想要的矿堵住。
 
