@@ -38,7 +38,7 @@ date: 2026-11-20
 
 ## Thargoid 站点
 
-### Thargoid Surface Site（地表遗迹）
+### 地表遗迹（Thargoid Surface Site）
 
 3303-06-26 在 **HIP 19026 B 1 C** 首次发现，此后确认 200+ 处。站点呈螺旋状，中央是类似拦截机（Interceptor）的有机结构，八条臂向外延伸；部分站点有坍塌区域（inactive），部分更完整（active）。
 
@@ -83,7 +83,7 @@ date: 2026-11-20
 
 > **Barnacle Matrix** 是 3308 年入侵后出现的更大规模结构，位于有薄氨大气的行星，由 **Revenant** 守卫；3309 年这些 Matrix 进一步生长为 **Spire**。现在 Matrix 已不再是独立可访问站点，直接看 Spire。
 
-### Spire（尖塔）
+### 尖塔（Spire）
 
 约 **6 km 高**（3 艘 Majestic 级首尾相接），是 Titan 的巨型精炼厂与补给站。3309-10-16 首次发现，3310 年时已知 **45 处**，全部位于薄大气行星。战时由 Banshee、Revenant、Orthrus、Cyclops 守卫；人类通过污染精炼厂削弱 Titan 防御。
 
@@ -107,7 +107,7 @@ date: 2026-11-20
 
 > 完整 45 处列表（含行星温度、重力、大气、生物数）见 Fandom `Thargoid Spire` 的 Known Locations 表。上表只取前 10 处，其中 Col 285 Sector PB-E b12-3 距主星仅 46 ls，最省超巡时间。
 
-### Titan Graveyard（泰坦墓地）
+### 泰坦墓地（Titan Graveyard）
 
 8 艘 Titan 全部被摧毁，残骸留在原 Maelstrom 星系。**腐蚀云已经散去**，可以安全接近；残骸周围漂浮或可破坏获得：
 

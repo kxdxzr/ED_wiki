@@ -30,7 +30,7 @@ Frame Shift Drive（FSD，见 [[fsd-technology]]）提供两种超光速航行�
 
 超巡中按过充键可临时大幅加速，代价是高热量与额外燃料消耗；SCO FSD 的机制、代价与优化船型详见 [[fsd-technology]]。
 
-## Mass Lock（质量锁定）
+## 质量锁定（Mass Lock）
 
 ### 范围锁定
 
@@ -120,7 +120,7 @@ MLF 是**每款船型的固定数值**，与实际船重无关，只影响从普
 | 赏金猎人 | 扫描赏金，阳性开火 |
 | 海盗 | 索取货物：可能立即开火吓你抛弃货物 / 喊话限期抛货 / 先扫货再勒索；空载或只有 Limpet 时会放行 |
 
-## Hyperdiction（泰坦拦截）
+## 泰坦拦截（Hyperdiction）
 
 Thargoid 舰船在**超空间跳跃过程中**将人拖出 Witchspace 的拦截形态（Hyperdiction），多发生在 Maelstrom 泰坦周边星系的跳跃路径上；应对与奖励（Unique Materials / Glacial 之类）见 [[anti-xeno]]。Guardian HRP/MRP 是减少 Hyperdiction 损失的标准配装（见 [[guardian-technology]]）。
 

@@ -107,7 +107,7 @@ type: entity
 
 燃料完全耗尽 → 发电机（Power Plant） 停机 → 飞船失去动力，只能依靠：
 
-- **Fuel Transfer Limpet Controller**：其他玩家用无人机为你输油
+- **燃料传输型无人机控制器（Fuel Transfer Limpet Controller）**：其他玩家用无人机为你输油
 - **Fuel Rats**：玩家救援组织，https://fuelrats.com/
 
 > 燃料耗尽后**无法自救**。预防：长途前装油勺、路线用 KGBFOAM 过滤器、随时保留一次跳跃的余量，并记住最后一个可油勺恒星。
@@ -146,7 +146,7 @@ type: entity
 ### 伤害与装甲
 
 - 护盾优先吸收伤害，护盾破裂后船体直接受损。少数效果（如 Phasing Sequence）可让部分伤害绕过护盾；Thargoid 腐蚀伤害会附着并持续腐蚀船体。
-- 武器有 **Armour Pierce Rating（穿透评级）**，船体有 **Armour Hardness（装甲硬度，由船型决定）**。穿透低于硬度时船体伤害会被削减——这是小型武器难伤大型舰的主要原因。
+- 武器有**穿透评级（Armour Pierce Rating）**，船体有**装甲硬度（Armour Hardness，由船型决定）**。穿透低于硬度时船体伤害会被削减——这是小型武器难伤大型舰的主要原因。
 - 船体的动能/热能/爆炸抗性由 船体装甲（Bulkheads） 材质与工程改造决定；具体数值见 [[modules-core]] 的 船体装甲 表。
 - 碰撞、过热、恒星辐射和 Thargoid 腐蚀也会直接损伤船体；船体耐久归零即爆炸。
 
@@ -183,7 +183,7 @@ type: entity
 > HUD 上的**热量百分比**就是船体温度（社区常称 hull temperature / internal temperature），是**全船共享的单一数值**，并非每个模块各有温度。来源：[Fandom Heat](https://elite-dangerous.fandom.com/wiki/Heat)、[HUD/Center](https://elite-dangerous.fandom.com/wiki/HUD/Center)（社区 Wiki，非官方）。
 
 - **正常区间**：约 **25–35%**，随船型、发电机等级与模块负载变化。
-- **热量来源**：能量武器（光束激光 / 等离子加速器尤其高）、Shield Cell Bank、FSD 充能、静默飞行（散热口关闭）、引擎推力与恒星辐射（油勺贴近恒星时升温很快）。
+- **热量来源**：能量武器（光束激光 / 等离子加速器尤其高）、护盾电池库（Shield Cell Bank）、FSD 充能、静默飞行（散热口关闭）、引擎推力与恒星辐射（油勺贴近恒星时升温很快）。
 - **散热途径**：默认经散热口辐射（同时产生热信号）；**散热片发射器**每座备弹 3 发，可在空间站补充或合成重装，瞬间把热量压到接近零；低排放发电机（Low Emissions 工程）可降低产热。
 - **阈值**：**超过 100%** 时模块开始持续受损（先模块、后船体），长时间高温最终导致船体损坏乃至爆炸；不同船的热容量差异很大（Dolphin 偏冷、Hauler 偏热）。
 - **隐蔽性**：热量越高越容易被扫描与锁定；静默飞行把热信号降到最低，但**护盾立即关闭**且内部温度持续上升。
@@ -431,13 +431,13 @@ type: entity
 
 ## 拾取与丢弃
 
-### Cargo Scoop（货舱门）
+### 货舱门（Cargo Scoop）
 
 - 默认键 `Home`——展开货舱门，同时**降低速度**
 - 对准漂浮物品→减速驶过→物品自动收入货舱
 - 使用左侧面板 Contacts 标签页**选中目标物品**可以追踪
 
-### Jettison（丢弃）
+### 丢弃（Jettison）
 
 - 右面板 → Inventory → 选择商品 → **Jettison**（丢弃）
 - **Abandon**（放弃）= 物品所有权释放，任何人均可拾取且**不触发犯罪**
@@ -513,7 +513,7 @@ type: entity
 - **母船被毁**：NPC 不会永久死亡；可在保险/重生界面支付 **2 万–225 万 Cr**（按等级）重新聘回，放弃则失去该NPC船员。
 - **角色面板**：按 `3` 查看NPC船员与舰载机；NPC 不会出现在驾驶舱里。
 
-### Ship-Launched Fighter（SLF，舰载战斗机）
+### 舰载战斗机（Ship-Launched Fighter，SLF）
 
 - **机库**：需要 **舰载机库（Vessel Hangar）**（旧称 Fighter Hangar，C5–C7，仅部分船能装），同时可装 SLF 与 SLV（Nomad）。**机库购买时不包含任何舰载机**：装好机库后须在 Outfitting 里**单独选择并购买 SLF/SLV**（与 SRV 需单独购买同理）；不同型号/配置可分别装入不同机库位。详细规格见 [[modules-optional]]。
 

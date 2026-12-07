@@ -169,7 +169,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 ### 核心循环
 
 1. **穿越 Maelstrom**——全程 Boost + 腐蚀吸收器吸收腐蚀 + 八角脉冲中和器（Thargoid Pulse Neutraliser）对抗脉冲波
-2. **轰炸热排放口**——Guardian Nanite Torpedo 锁定 Titan 背面的 8 个排气口。2-3枚即可，全部8枚 = 核心暴露最久
+2. **轰炸热排放口**——守护者纳米鱼雷（Guardian Nanite Torpedo）锁定 Titan 背面的 8 个排气口。2-3枚即可，全部8枚 = 核心暴露最久
 3. **攻击热能核心**——降至 Titan 腹面中央，核心升起发光（形似"凤梨/太空香蕉"）。用 AX 导弹挂架（AX Missile Rack）+ AX 多管机炮（AX Multi-Cannon）全力输出
 4. **撤退**——Boost 直线远离→返回小行星带→Xeno Limpet 维修+去污→重复
 
@@ -184,7 +184,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | **Experimental Weapon Stabiliser** (Size 5) | 允许同时安装**6门 AX 武器** |
 | **Low Emissions G5 发电机** | 非协商——<20% 热信号是 Titan 区生存的前提 |
 
-> ⚠️ Titan 的**反守护者场**会摧毁守护者模块（Nanite Torpedo Launcher 除外）——使用人类 AX 武器。8艘 Titan **已于 3310年12月全部被摧毁**——Titan 战法目前为历史参考。
+> ⚠️ Titan 的**反守护者场**会摧毁守护者模块——**纳米鱼雷发射器（Nanite Torpedo Launcher）除外**——使用人类 AX 武器。8艘 Titan **已于 3310年12月全部被摧毁**——Titan 战法目前为历史参考。
 
 ---
 

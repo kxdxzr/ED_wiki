@@ -5,6 +5,25 @@ type: log
 
 # 操作日志
 
+## [2026-12-07] localize-batch25 | 信号源/操作类通用术语中文化与标题格式统一
+
+**操作类型**：中文化（用户「继续中文化吧」）。沿用既有口径：通用英文首次出现补中文并保留英文括注，专有名词 / UI 按钮 / 数据表 / 缩写保留英文；术语表已有译名优先。
+
+**核实**：全库扫描后，剩余可中文化的通用英文集中在信号源类型、飞船操作模块名与少量「英文在前、中文括注在后」的标题。术语表已有译名：非人类信号源、尖塔、质量锁定系数、显著恒星现象（Research Limpet 词条）、守护者纳米鱼雷、燃料传输型无人机控制器、护盾电池库、守护者FSD增强器。弱信号源、强信号源、纳米鱼雷发射器无独立词条。
+
+**修改**：
+- `wiki/signal-sources.md`：Strong Signal Source → 强信号源（2 处）、Weak Signal Source → 弱信号源、Non-Human Signal Source → 非人类信号源（NHSS）、Notable Stellar Phenomena → 显著恒星现象（NSP，与术语表口径一致）。
+- `wiki/ship-operations.md`：Fuel Transfer Limpet Controller → 燃料传输型无人机控制器、Shield Cell Bank → 护盾电池库、Armour Pierce Rating / Armour Hardness → 穿透评级 / 装甲硬度；4 个标题统一为「中文（英文）」：货舱门、丢弃、舰载战斗机、质量锁定相关。
+- `wiki/anti-xeno.md`：Guardian Nanite Torpedo → 守护者纳米鱼雷、Nanite Torpedo Launcher → 纳米鱼雷发射器（并去掉嵌套括号）。
+- `wiki/trade-optimization.md`：Guardian FSD Booster → 守护者FSD增强器。
+- `wiki/celestial-bodies.md`：Helium gas giant → 氦气巨（中文在前）；NSP 标题改为「显著恒星现象（Notable Stellar Phenomena，NSP）」。
+- `wiki/alien-sites.md`、`wiki/mining.md`、`wiki/supercruise-hyperspace.md`：地表遗迹、尖塔、泰坦墓地、映射采矿、泰坦拦截等标题统一为「中文（英文）」。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：§40 新增弱信号源、强信号源、纳米鱼雷发射器 3 个词条，双向同步。
+
+**未改动**：专有名词（Thargoid、Titan、Odyssey）、蓝图名、UI 字段、材料/商品名、数据表与数值。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-07] dss-cn-name | 统一「详细地表扫描器」变体并扩写 DSS 完整释义
 
 **操作类型**：用户追问 DSS 完整中文翻译后继续完善（「继续」）。
