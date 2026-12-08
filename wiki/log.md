@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-08] high-value-ore-max-range | 补高价值矿最高价值范围
+
+**操作类型**：用户问「除了提供银河均价能不能提供最高价值范围」。
+
+**核实**：`mining.md` 地表热点表本就有「表内均价 / 最高 (Cr)」列（社区统计成交价，来源 Frontier 论坛 Rhino Surface Hotspot list，经 Fandom `Miner` 转载），只是检索层未把最高值显式列出；环带核心矿表只有 GAP，没有可靠的最高成交样本。
+
+**修改**：
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：§42「高价值矿」词条补「最高价值范围」——Iridium / Periclase Dunite / Thortveitite → 1,038,104、Monazite 268,661 → 865,908、Rhodplumsite 187,921 → 826,249、Alexandrite 229,207 → 714,088、Grandidierite 213,547 → 571,800、Serendibite 188,438 → 570,948 Cr/t；并注明约 **57 万–104 万 Cr/t**、来自需求叠加或偏远高价站、非保底价，环带核心矿无可靠最高样本。
+- `wiki/mining.md`：价格观察段补同口径的「最高价值范围」条目，保留需求叠加（Investment / Civil Liberty / Pirate Attack）说明。
+- `wiki/index.md`：`mining` 摘要补最高价检索词。
+
+**未改动**：GAP 数值、地表「表内均价/最高」原表、HGE 材料表。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-08] high-value-ore-by-method | 高价值矿按采矿方式区分并说明效率差异
 
 **操作类型**：用户指出「高价值矿物应该区分采矿方式，因为不同采矿方式的获取效率不一样」。

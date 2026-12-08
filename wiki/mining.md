@@ -168,6 +168,7 @@ date: 2026-11-20
   - **地表钻机（Rhino + Mining Rig，4.4.1.0）**：Monazite（社区均价 268,661）、Alexandrite（229,207）、Grandidierite（213,547）、Iridium（208,463）、Periclase Dunite（204,168）、Thortveitite（203,892）、Serendibite（188,438）、Rhodplumsite（187,921）。优势是**单人最多 6 台钻机并行**，适合等待核心刷新或跑图途中顺路采；缺点是部署/回收繁琐（钻机需相隔约 75 m，单一矿点常放不满 6 台），**单位时间收益未必超过成型环带矿船**。
 - 同一商品在环带表与地表表中的价格不可直接比较：前者是商品库**银河均价**，后者是社区统计**卖价**；同一矿也能用不同方式采（如 Monazite / Alexandrite 环带核心与地表均可），效率与价格口径都不同，实际交易看 Inara / Spansh 的实时需求。
 - **「高价值矿」不是 HGE**：HGE（High Grade Emissions，高等级排放信号）掉落的是 **G5 制造材料**，没有商品价格；高价值矿指可买卖的矿产品，其**银河均价（GAP）**见 [[commodities]] 与 `raw/commodities/_index.json`，环带表与地表表也逐项列出 GAP（地表表另列社区成交均价/最高价）。例：Alexandrite 217,277、Monazite 200,975、Musgravite 198,613、Grandidierite 197,292、Void Opals 135,214 Cr。
+- **最高价值范围（地表社区成交「表内均价 → 最高」，不是保底价）**：Iridium 208,463 → **1,038,104**、Periclase Dunite 204,168 → **1,038,104**、Thortveitite 203,892 → **1,038,104**、Monazite 268,661 → **865,908**、Rhodplumsite 187,921 → **826,249**、Alexandrite 229,207 → **714,088**、Grandidierite 213,547 → **571,800**、Serendibite 188,438 → **570,948** Cr/t。最高值常来自需求叠加（Investment / 安居乐业（Civil Liberty） / 海盗袭击（Pirate Attack））或偏远高价站，波动很大；环带核心矿表只有 GAP，没有可靠的最高成交样本。
 
 ## 采矿船推荐
 
