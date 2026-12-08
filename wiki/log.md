@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-08] fruit-terms-two-meanings | 「果子」补充脑树果实含义
+
+**操作类型**：用户纠正「果子不只是水晶碎片还有脑树的果子」。
+
+**核实**：上一批 §43 词条把「果子」单一映射为水晶碎片，漏了社区也用「果子」指 Brain Tree 树冠上打下来出 Phloem Excretion（G4 原始材料）的果实；`engineering.md:354` 已写明 Flak 打树冠释放 Phloem Excretion、按坐标直飞刷取，但没点明这也是「果子」所指。
+
+**修改**：
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：§43「果子」改为两种所指——① 水晶碎片（Crystal Shards）；② 脑树的果实（Flak 打树冠释放 Phloem Excretion），需按上下文区分；「果子园」改为可指两类点位，本库「旧果子园」仍专指水晶碎片历史路线，脑树点统一称「脑树 / Brain Tree 农场」。
+- `wiki/engineering.md`：脑树节加「果子口语歧义」提示块。
+- `wiki/index.md`：`engineering` 摘要补「社区『果子』也可指脑树果实」检索词。
+
+**未改动**：坐标表、刷取流程、材料数据。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-08] fruit-terms | 补「果子 / 果子园」社区简称词条
 
 **操作类型**：用户问「果子/果子园这些简称有加入么」。
