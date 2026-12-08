@@ -99,12 +99,25 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 - **卸载退款**：手动**卸载（Uninstall）**可选服务可退还**全额安装费（100%）**，但**不含此前已付的维护费**；想再用需按现价重装。**暂停（Suspend）不退款**，只降低周维护费。准备退役航母前应先在服务管理星系卸载服务并清空库存——社区多次实测不卸载就拿不回服务费用。
 - 服务占用航母的 25,000 吨货舱容量
 
+### 航母计算工具（维护费 / 氚耗 / 购买成本）
+
+| 工具 | 网址 | 功能 |
+|:---|:---|:---|
+| **NEWP Fleet Carrier Calculator** | https://newp.io/fc-calculator | 选服务（激活/暂停/关闭）、每周跳跃次数与距离、货舱货物与油箱氚量 → 购买成本、周维护费、每跳氚耗、航母存款可撑多久；纯前端计算、可分享链接。氚耗估算公式 `5 + 距离 × (25,000 + 货物 + 油箱氚) ÷ 200,000`（向上取整），服务即使暂停仍计入质量。服务数值于 2026-10-21 核对 |
+| **Wanderer's Toolbox Fleet Carrier Calculator** | https://wanderer-toolbox.com/useful-tools/fleet-carrier-calculator | 个人/中队航母，服务三态 + 每周跳跃，含月/年/3 年/5 年长期维护预算 |
+| **PTN Carrier Calculator** | https://pilotstradenetwork.com/tools/carrier-calculator | 个人/中队航母总价、周/月/年维护费与跳跃成本 |
+| **cmdralexxxa Fleet Carrier Calculator** | https://cmdralexxxa.github.io/carriercostcalc | 简洁版：服务三态、总价/周维护/剩余货舱 |
+| **Spansh Fleet Carrier Router** | https://spansh.co.uk/fleet-carrier | 整条航线的逐跳氚耗与沿途补给规划，不是成本计算器 |
+| **游戏内 Codex** | Commander → Stats → Fleet Carriers | 真实周账单（核心 + 可选服务 + 跳跃费），以游戏内数值为准 |
+
+> **注意**：CMDRs Toolbox（原含 FCC 航母计算器）已发布关停公告，其工具多数早已失效，不再作为推荐。第三方计算器只是估算，实际扣费看游戏内 Codex；维护费按上次维护到现在的服务状态按比例计，卸载/暂停时机不同会影响当周账单。
+
 ### Tritium 燃料
 - 油箱容量 1,000 吨；新航母自带 ~500 吨
 - 可在空间站购买（~45,000-50,000 Cr/吨）、从冰环开采、或存储在货舱中自行转移至油箱
 - Tritium **仅可在停靠航母时**转移入油箱
 - 跳跃消耗：~0.25 吨/ly。满载全配~66-133 吨/500ly
-- 规划工具：**Spansh 舰队航母 Router**、**CMDRs Toolbox FCC**
+- 规划工具：**Spansh Fleet Carrier Router**（整条航线氚耗与补给点）、**NEWP / Wanderer's Toolbox / PTN 航母计算器**（购买成本、周维护、每跳氚耗）；**CMDRs Toolbox（含 FCC）已正式关停**，不要再引用
 
 ### 关税设置
 - 船主可**按服务单独设置关税**（UC 和Vista 基因学除外——固定 25%）

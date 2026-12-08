@@ -1472,3 +1472,9 @@ date: 2026-11-11
 | 中文 | 英文 | 中文释义 | 英文释义 |
 | --- | --- | --- | --- |
 | 航母服务卸载 / 航母服务拆除 | Fleet Carrier service uninstall (refund) | 舰队航母可选服务（Shipyard、Outfitting、Refuel Station 等）在**舰队航母 Administration 星系**手动**卸载（Uninstall）**时，退还**全额安装费（100%）**，但**不含此前已付的周维护费**；想再用需按现价重新安装。**暂停（Suspend）不退款**，只降低周维护费。卸载只退服务安装费，不退船坞/配船库存与已消耗维护费；退役前先卸载服务，社区实测直接退役可能拿不回服务费用。见 [[fleet-carriers]]「服务管理」。| Uninstalling an optional Fleet Carrier service at a Fleet Carrier Administration system refunds the **full installation cost (100%)**, excluding maintenance fees already paid; reinstalling costs the full current price. Suspending a service gives no refund, only lower weekly upkeep. Stored ship/module stock and past upkeep are not refunded; uninstall services before decommissioning. See fleet-carriers.md. |
+
+### 47. 2026-12-09 补充（航母计算工具）
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 航母计算器 / 航母维护费计算器 | Fleet Carrier Calculator | 估算舰队航母**购买成本、每周维护费、每跳氚耗、存款续航**的第三方网页工具，不是游戏内功能。常用：**NEWP** https://newp.io/fc-calculator（服务三态、跳跃次数/距离、货舱与油箱氚量，纯前端可分享）、**Wanderer's Toolbox** https://wanderer-toolbox.com/useful-tools/fleet-carrier-calculator（含月/年/3 年/5 年长期维护）、**PTN** https://pilotstradenetwork.com/tools/carrier-calculator、**cmdralexxxa** https://cmdralexxxa.github.io/carriercostcalc；整条航线氚耗用 **Spansh Fleet Carrier Router** https://spansh.co.uk/fleet-carrier。实际扣费看游戏内 Codex（Commander → Stats → Fleet Carriers）。**CMDRs Toolbox（含 FCC）已关停**。氚耗社区公式 `5 + 距离 × (25,000 + 货物 + 油箱氚) ÷ 200,000`（向上取整，暂停服务仍计入质量）。见 [[fleet-carriers]]、[[tools-and-resources]]。| Third-party web tools (not in-game) for estimating Fleet Carrier purchase cost, weekly upkeep, Tritium per jump and bank runway: NEWP (client-side, shareable), Wanderer's Toolbox (long-term budgets), PTN, cmdralexxxa; use Spansh Fleet Carrier Router for full-route fuel planning. Real weekly bill is in the in-game Codex. CMDRs Toolbox (incl. FCC) has shut down. See fleet-carriers.md and tools-and-resources.md. |

@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-09] carrier-calculators | 补「航母计算器」检索层并移除已关停工具
+
+**操作类型**：群内 @bot 问「航母计算器」，bot 答「当前 Bot 没有提供该功能」，用户指出「应该是有不少航母维护费之类的计算工具」。
+
+**核实**：`fleet-carriers.md:107` 仅有一行「规划工具：Spansh 舰队航母 Router、CMDRs Toolbox FCC」，全库无「计算器 / calculator」词条，`index.md` 摘要也无检索词，bot 无从召回。外部核对：**CMDRs Toolbox 官网已发布关停公告**（「has now officially been shut down」，多数工具早已失效），该推荐已过期；现行可用的航母计算器有 NEWP（newp.io/fc-calculator，服务三态+跳跃+氚耗、纯前端可分享，服务数值 2026-10-21 核对）、Wanderer's Toolbox（含月/年/3 年/5 年预算）、PTN Carrier Calculator、cmdralexxxa（GitHub Pages），航线氚耗用 Spansh Fleet Carrier Router；真实周账单以游戏内 Codex（Commander → Stats → Fleet Carriers）为准。NEWP 氚耗公式 `5 + 距离 × (25,000 + 货物 + 油箱氚) ÷ 200,000` 向上取整、暂停服务仍计入质量。
+
+**修改**：
+- `wiki/fleet-carriers.md`：替换已关停的 CMDRs Toolbox 推荐；新增「航母计算工具（维护费 / 氚耗 / 购买成本）」节，列出 4 个计算器 + Spansh Router + 游戏内 Codex，附公式、关停提示与「以游戏内账单为准」。
+- `wiki/tools-and-resources.md`：新增「舰队航母计算工具」节与同样 5 个链接，标注 CMDRs Toolbox 关停。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：新增 §47「航母计算器 / 航母维护费计算器」双向词条，含工具清单、网址、公式与交叉引用。
+- `wiki/index.md`：`fleet-carriers`、`tools-and-resources` 摘要补「航母计算器」检索词。
+
+**未改动**：服务安装费/维护费数值表、计算公式数值本身。
+
+**备注**：bot 回复中「没有该功能」指其自身指令（航母状态/HGE/全配件），不是资料库缺内容；本批补的是知识层。校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-09] carrier-service-refund | 补航母服务卸载退款口径并修正术语表矛盾
 
 **操作类型**：用户问「航母服务拆除以后退钱吗」。

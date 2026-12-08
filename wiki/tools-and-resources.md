@@ -285,6 +285,19 @@ type: entity
 | **各势力Discord** | 势力范围内的派系协调 |
 
 
+## 舰队航母计算工具
+
+| 工具 | 网址 | 用途 |
+|:---|:---|:---|
+| **NEWP Fleet Carrier Calculator** | https://newp.io/fc-calculator | 购买成本 + 周维护 + 每跳氚耗 + 存款续航，服务三态、可分享链接 |
+| **Wanderer's Toolbox** | https://wanderer-toolbox.com/useful-tools/fleet-carrier-calculator | 个人/中队航母，含月/年/3 年/5 年长期维护 |
+| **PTN Carrier Calculator** | https://pilotstradenetwork.com/tools/carrier-calculator | 个人/中队航母总价与周/月/年维护、跳跃成本 |
+| **cmdralexxxa** | https://cmdralexxxa.github.io/carriercostcalc | 简洁版购买价/周维护/剩余货舱 |
+| **Spansh Fleet Carrier Router** | https://spansh.co.uk/fleet-carrier | 航线逐跳氚耗与补给规划 |
+
+> **CMDRs Toolbox（含 FCC）已关停**，其链接不再可用。真实周账单以游戏内 Codex（Commander → Stats → Fleet Carriers）为准；详见 [[fleet-carriers]]「航母计算工具」。
+
+
 ## 常用网页与参考站点
 
 | 站点 | 内容 |
