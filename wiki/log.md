@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-09] heatmap-retrieval | 补「探索热力图」检索层（bot 曾找不到）
+
+**操作类型**：用户反馈「之前问 bot 热力图他找不到这个」，其中「这个」即上条补的 EDAstro 词条。
+
+**核实**：全库（含术语表、`index.md` 摘要、正文）此前均无「热力图 / heat map」任何命中，bot 无内容可召回；但 EDAstro 官网 `mapcharts/galaxy.html` 明确提供 Visited Systems 的 Indexed / Logarithmic Heat Map、Region/Sector 叠加、10+/20+ per 10 ly 筛选与 Exploration Saturation 图，`mapcharts/descriptions.html` 说明按玩家上报星系数为像素着色，`mapcharts/video.html` 提供每周更新的延时热力图视频（带衰减 / 衰减+累计）。该类图非游戏内功能、非 Frontier 官方。
+
+**修改**：
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：新增 §45「探索热力图」双向词条，写明 EDAstro 来源、Indexed/Logarithmic 两种、叠加/筛选/探索饱和度、延时视频、三个官网链接，以及「只反映上报密度、不等于真实探索度」。
+- `wiki/tools-and-resources.md`：EDAstro 工具表与详解补热力图关键词；新增「探索热力图」独立详解条（含三个链接与口径说明）。
+- `wiki/exploration.md`：「日志与景点」补第三方探索热力图提示与交叉引用。
+- `wiki/index.md`：`tools-and-resources` 与 `exploration` 摘要补「探索热力图 / visited-systems heat map」检索词。
+
+**未改动**：游戏内星系图（[[galaxy-map]]）与其他第三方工具条目。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-09] edastro-glossary | 补 EDAstro 术语表词条
 
 **操作类型**：用户提出「edastro」。

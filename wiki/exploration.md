@@ -267,6 +267,7 @@ DSS 测绘收益由「扫描深度」和「是否达到效率目标」共同决�
 - **地标星系**：银河之巅（HIP 58832 / Rackham's Peak）、Collection of Wonders、Great Annihilator、Mitterand Hollow 等见 [[galaxy]]。
 - **废弃聚居地**：INRA 基地、Project Dynasty 站点等，含音频日志（AX 剧情线相关，见 [[anti-xeno]]）。
 - **世代飞船（Generation Ship）**：全部可通过 Ship Log Uplink 下载音频日志（背景见 [[fsd-technology]]）。
+- **探索热力图（第三方，非游戏内功能）**：EDAstro 的 visited-systems heat map 用颜色显示玩家上报星系密度（Indexed / Logarithmic、Region/Sector 叠加、探索饱和度），可用来找「哪里已被探索 / 哪里偏门」；**只反映上报数据，不等于真实探索度**。入口与口径见 [[tools-and-resources]]「参考站点详解」EDAstro 条。
 - 着陆与足迹：默认 **行星进近套件（Planetary Approach Suite）** 可降零大气天体；**高级行星进近套件（Advanced Planetary Approach Suite）** 可降 0–0.1 atm 微弱大气天体。无人天体着陆自动获得 **首踩（First Footfall）**标签并有探索加成；离 Bubble 越远原始天体越多。
 
 ## 与其他系统的关系
