@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-12-08] fruit-terms | 补「果子 / 果子园」社区简称词条
+
+**操作类型**：用户问「果子/果子园这些简称有加入么」。
+
+**核实**：`engineering.md:293/359`、`index.md:68`、`materials-trading.md:154`、`materials.md:18`、`signal-sources.md:115` 已在正文使用「旧果子园」指 HIP 36601 / Outotz LS-K D8-3 的水晶碎片历史路线；`ed.winfxk` 词库 ID 45「元素起步」也提到「老东西一般习惯去果子园刷」。但 `abbreviations.md` / `raw/glossary-zh-en.md` 均无「果子」「果子园」词条，bot 查询这些简称时检索不到定义。社区（巴哈姆特 2024 攻略）也以「果子园」指 Raw Material Farming。
+
+**修改**：`wiki/abbreviations.md`、`raw/glossary-zh-en.md` 新增 §43「社区刷材料简称」双向词条两条：
+- **果子** = 水晶碎片（Crystal Shards）社区俗称，可射击掉落 G4/G5 原始材料，也泛指其刷取点；正式名 Crystal Shard。
+- **果子园** = 水晶碎片刷材料点位，尤其「旧果子园」HIP 36601 / Outotz LS-K D8-3；旧版 DSS 生物信号已失效、现行按坐标直飞；与 Brain Tree 脑树农场是不同类型材料点，勿混为一谈。「新果子园」社区指向不一，不采用。
+
+**未改动**：正文页面、坐标表、水晶碎片材料数据。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-08] high-value-ore-max-range | 补高价值矿最高价值范围
 
 **操作类型**：用户问「除了提供银河均价能不能提供最高价值范围」。
