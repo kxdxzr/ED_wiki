@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-08] powerplay-public-effects | 补领地公共效果缺口并明确三个势力无公共效果
+
+**操作类型**：用户提供 12 势力领地公共效果清单并指出「这里有不少没有记载的」。
+
+**核实**：
+- 官方 4.0.19.01 更新说明只列 3 项公共效果（Aisling 帝国奴隶/毒品违禁、Archon 黑市强制开放、Antal Fortified/Stronghold 关闭黑市）；Fandom `Powerplay` 的 Power Benefits 表只列宣誓福利；INARA Powerplay 2.0 指南同样只列宣誓福利。
+- Fandom `Discounts`（Active Discounts，Powerplay-related）另列两项生效中的公共折扣，此前资料库漏记：**Denton Patreus** 领地内 Imperial Eagle/Courier/Clipper/Cutter **−10%**（所有空间站）；**Edmund Mahon** Fortified/Stronghold 星系 Cargo Rack / Hull Reinforcement Package **−20%**（守护者 HRP/护盾强化包显示但不适用）。
+- **Zemina Torval、Felicia Winters、Nakato Kaine** 在官方更新说明、Fandom `Powerplay`/`Discounts`、INARA 指南均无公共效果记录，其福利全部需宣誓，属实「无公共效果」，不是资料库遗漏。NamuWiki 的相关「Faction Buff」是 PP 1.0 旧数据，不采信。
+- 结论：12 势力中 9 个有已记录公共效果，3 个没有。
+
+**修改**：`wiki/powerplay.md` 在说明区新增「哪些势力有公共效果」总览；为 Patreus、Mahon 补齐此前漏记的公共折扣行；为 Torval、Winters、Kaine 补「无」行并注明不是遗漏。`wiki/index.md` 摘要补入公共效果检索关键词（赏金凭证 +20%/+40%、Imperial 船只 −10%、Cargo Rack/HRP −20%、飞船模块 −15%、黑市开/关、毒品违禁；三势力无）以便 bot 检索命中。
+
+**未改动**：宣誓福利数值、模块解锁顺序、活动列表、其他页面。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-08] special-gear-terms | 补齐特殊命名装备的术语表词条
 
 **操作类型**：用户追问「Sirius Heat Sink 有入库吗」后扩展（「应该是还有其他的东西也是这种有特殊名字的」）。
