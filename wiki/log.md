@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-09] carrier-service-refund | 补航母服务卸载退款口径并修正术语表矛盾
+
+**操作类型**：用户问「航母服务拆除以后退钱吗」。
+
+**核实**：`fleet-carriers.md`「服务管理」此前只有安装/卸载/暂停须在航母 Administration 星系进行、暂停与卸载区别，没有退款说明。外部核对：Fandom Fleet Carrier Outfitting / Shipyard 服务页（2026-07-29 更新）明确 `Refund amount if service is removed: FULL refund (Does not include already paid maintenance fees)`；Frontier 论坛实测帖（JonSatriani 2021-09）称在 carrier admin 星系卸载可选服务得 100% 退款；PTN 与 camenecium 指南同样说明卸载可退全额安装费、暂停只降维护。另发现术语表「航母退役」中文写「已安装服务不退款」而英文写「plus all installed services」，自相矛盾；退役时已装服务是否退款各来源说法不一（NEWP 说含已装服务、论坛/PTN 说需手动卸载才拿回），按存疑处理。
+
+**修改**：
+- `wiki/fleet-carriers.md`：服务管理段补「卸载退款」条——全额退安装费（100%）、不含已付维护费、暂停不退款、退役前先卸载服务。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：新增 §46「航母服务卸载 / 航母服务拆除」双向词条；修正「航母退役」中英文矛盾，改为「各来源说法不一，建议先手动卸载服务」。
+- `wiki/index.md`：`fleet-carriers` 摘要补「服务卸载全额退安装费（不含已付维护费）/暂停不退款」。
+
+**未改动**：服务安装费/维护费数值表、退役扣费数值（1.25 亿手续费、2.5 亿欠费阈值）。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-09] heatmap-retrieval | 补「探索热力图」检索层（bot 曾找不到）
 
 **操作类型**：用户反馈「之前问 bot 热力图他找不到这个」，其中「这个」即上条补的 EDAstro 词条。
