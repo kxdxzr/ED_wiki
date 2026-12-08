@@ -165,6 +165,7 @@ date: 2026-11-20
 - **环带高价值核心矿**：Alexandrite（217,277）、Monazite（200,975）、Musgravite（198,613）、Grandidierite（197,292）、Rhodplumsite（176,839）、Serendibite（172,711）、Benitoite（149,395）、Void Opals（135,214）、LTD（106,353）。
 - **地表高价值矿**：Monazite（表内均价 268,661）、Alexandrite（229,207）、Grandidierite（213,547）、Iridium（208,463）、Periclase Dunite（204,168）、Thortveitite（203,892）、Serendibite（188,438）、Rhodplumsite（187,921）。
 - 同一商品在环带表与地表表中的价格不可直接比较：前者是商品库**银河均价**，后者是社区统计**卖价**；实际交易看 Inara / Spansh 的实时需求。
+- **「高价值矿」不是 HGE**：HGE（High Grade Emissions，高等级排放信号）掉落的是 **G5 制造材料**，没有商品价格；高价值矿指可买卖的矿产品，其**银河均价（GAP）**见 [[commodities]] 与 `raw/commodities/_index.json`，环带表与地表表也逐项列出 GAP（地表表另列社区成交均价/最高价）。例：Alexandrite 217,277、Monazite 200,975、Musgravite 198,613、Grandidierite 197,292、Void Opals 135,214 Cr。
 - 地表 Rhino 的优势是**单人并行**：最多 6 台钻机同时工作，适合在等待核心刷新或跑图途中顺路开采；缺点是部署/回收流程繁琐（钻机需相隔约 75 m 才能放下，单一矿点常难以放满 6 台），单位时间收益未必超过成型的环带矿船。
 
 ## 采矿船推荐

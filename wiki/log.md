@@ -5,6 +5,24 @@ type: log
 
 # 操作日志
 
+## [2026-12-08] high-value-ore-gap | 补「高价值矿」价格检索层并纠正与 HGE 混淆
+
+**操作类型**：用户提供新修订建议（记事本 2026-12-08 18:02:38）——bot 回答「高价值矿（HGE）的价格这次资料没有直接给出可确认数值」被判为内容错误，「可能需要添加商品银河均价」。
+
+**核实**：
+- **数值本来就在库**：`mining.md:85–119` 环带矿物表、`mining.md:124–159` 地表热点表逐项列出银河均价（GAP），`mining.md:165–166` 直接给出高价值矿 GAP（Alexandrite 217,277 / Monazite 200,975 / Musgravite 198,613 / Grandidierite 197,292 / Void Opals 135,214）与地表社区均价（Monazite 268,661 等）；`commodities.md` 261 种标准商品含 GAP；`raw/commodities/_index.json` 404 种商品含 GAP。属 **bot 检索未命中**，不是资料缺失。
+- **bot 把两个概念混为一谈**：HGE = High Grade Emissions（高等级排放信号）是 **G5 制造材料**信号源，没有商品价格；`ed.winfxk` 词库把「高价值矿」（ID 96）与「hge」（ID 93）分列两条，前者是矿产品清单。bot 写成「高价值矿（HGE）」是错误等同。
+- 术语表原来没有「高价值矿」独立词条，只有 Deep Core 里顺带提到「高价值矿物沉积」。
+
+**修改**：
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：新增 §42「高价值矿 / High-value minerals」双向词条，按 ed.winfxk 词库列出核心矿 8 / 地表矿 9 / 其他 2 种，明确**不是 HGE**，给出 GAP 示例并指向 commodities.md 与 mining.md。
+- `wiki/mining.md`：价格观察段补一条「高价值矿不是 HGE」及 GAP 数据源说明。
+- `wiki/index.md`：`mining`、`commodities` 两条摘要补入高价值矿名称与具体 GAP 数值作为检索关键词。
+
+**未改动**：现有 GAP 数值、HGE 材料表、商品目录数据。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-08] torval-slave-discount | 厘清托瓦尔「奴隶折扣」的 PP1/PP2 口径
 
 **操作类型**：用户追问「Zemina Torval好像有某种奴隶折扣？」，复核上一批写的「无公共效果」是否过绝对。
