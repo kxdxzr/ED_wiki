@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-08] new-fruit-orchard | 确认「新果子园」= 脑树农场并补词条
+
+**操作类型**：用户问「新果子园有没有」，经确认社区口径为**脑树农场**。
+
+**核实**：此前资料库只在 `engineering.md:326` 以否定句出现一次（「不是『新果子园』或水晶碎片点」），外部公开资料（巴哈姆特《果子園指南》等）未使用「新果子园」一词、只分别称「果子園」（水晶碎片）与「腦樹農場」；用户确认后按社区口径定案：新果子园 = Brain Tree 脑树农场（近 Bubble 坐标点位），旧果子园 = HIP 36601 / Outotz LS-K D8-3 水晶碎片路线。
+
+**修改**：
+- `wiki/engineering.md:326`：否定句改为「这张脑树点位图就是社区说的『新果子园』（与旧果子园水晶碎片路线相对）」。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：§43「果子园」条目改为分旧/新两种；新增「新果子园 / New Fruit Orchard (Brain Tree farm)」独立双向词条，写明 Synuefe / HR 3230 / 35 G. Carinae 等距 Sol 约 418–461 ly 点位、按坐标直飞、Flak 打树冠释放 Phloem Excretion、Biological Signals 为旧机制。
+- `wiki/index.md`：`engineering` 摘要补「旧果子园水晶碎片 / 新果子园脑树农场」检索词。
+
+**未改动**：坐标表、刷取流程、材料数据。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-08] fruit-terms-two-meanings | 「果子」补充脑树果实含义
 
 **操作类型**：用户纠正「果子不只是水晶碎片还有脑树的果子」。
