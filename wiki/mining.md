@@ -162,11 +162,12 @@ date: 2026-11-20
 
 ## 价格与收益观察
 
-- **环带高价值核心矿**：Alexandrite（217,277）、Monazite（200,975）、Musgravite（198,613）、Grandidierite（197,292）、Rhodplumsite（176,839）、Serendibite（172,711）、Benitoite（149,395）、Void Opals（135,214）、LTD（106,353）。
-- **地表高价值矿**：Monazite（表内均价 268,661）、Alexandrite（229,207）、Grandidierite（213,547）、Iridium（208,463）、Periclase Dunite（204,168）、Thortveitite（203,892）、Serendibite（188,438）、Rhodplumsite（187,921）。
-- 同一商品在环带表与地表表中的价格不可直接比较：前者是商品库**银河均价**，后者是社区统计**卖价**；实际交易看 Inara / Spansh 的实时需求。
+- **高价值矿必须按采矿方式区分——获取效率差异很大，不能只看单价**：
+  - **核心爆破（Seismic Charge，需探矿找有裂隙的小行星）**：Alexandrite（GAP 217,277）、Monazite（200,975）、Musgravite（198,613）、Grandidierite（197,292）、Rhodplumsite（176,839）、Serendibite（172,711）、Benitoite（149,395）、Void Opals（135,214）、LTD（106,353）。**单价最高，但找点 + 炸矿 + 收碎片耗时长，单位时间吨数低**，适合追求单趟高价的玩法。
+  - **激光 / 次表层（Metallic / Icy 热点，连续输出 + 收集器回收）**：代表 Platinum（58,263，Metallic 核+激）、LTD（106,353，Icy 核+激，也可核心）。**单价低于核心矿，但吨/小时稳定**；成型矿船（[[mining#采矿船推荐|Type-11 Prospector]] + 采矿连发器 + Mk II 采矿多用途控制器）长期刷钱常优于追高单价核心矿。
+  - **地表钻机（Rhino + Mining Rig，4.4.1.0）**：Monazite（社区均价 268,661）、Alexandrite（229,207）、Grandidierite（213,547）、Iridium（208,463）、Periclase Dunite（204,168）、Thortveitite（203,892）、Serendibite（188,438）、Rhodplumsite（187,921）。优势是**单人最多 6 台钻机并行**，适合等待核心刷新或跑图途中顺路采；缺点是部署/回收繁琐（钻机需相隔约 75 m，单一矿点常放不满 6 台），**单位时间收益未必超过成型环带矿船**。
+- 同一商品在环带表与地表表中的价格不可直接比较：前者是商品库**银河均价**，后者是社区统计**卖价**；同一矿也能用不同方式采（如 Monazite / Alexandrite 环带核心与地表均可），效率与价格口径都不同，实际交易看 Inara / Spansh 的实时需求。
 - **「高价值矿」不是 HGE**：HGE（High Grade Emissions，高等级排放信号）掉落的是 **G5 制造材料**，没有商品价格；高价值矿指可买卖的矿产品，其**银河均价（GAP）**见 [[commodities]] 与 `raw/commodities/_index.json`，环带表与地表表也逐项列出 GAP（地表表另列社区成交均价/最高价）。例：Alexandrite 217,277、Monazite 200,975、Musgravite 198,613、Grandidierite 197,292、Void Opals 135,214 Cr。
-- 地表 Rhino 的优势是**单人并行**：最多 6 台钻机同时工作，适合在等待核心刷新或跑图途中顺路开采；缺点是部署/回收流程繁琐（钻机需相隔约 75 m 才能放下，单一矿点常难以放满 6 台），单位时间收益未必超过成型的环带矿船。
 
 ## 采矿船推荐
 
