@@ -323,7 +323,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 #### 原始材料 (Raw) → 脑树新点位（社区坐标图）
 
-> 这张社区整理的点位图给出的是 **Brain Tree 脑树农场**，不是“新果子园”或水晶碎片点。**Biological Signals 是旧版本机制**，现行版本不再通过 DSS 生物信号定位树群；按坐标直接飞到树群，再按方位角在 patch 之间移动。图中 8 个点位距 Sol 约 **418–461 ly**，可作为 HIP 36601 水晶碎片路线的近距离替代。
+> 这张社区整理的点位图给出的是 **Brain Tree 脑树农场**，也就是社区说的 **「新果子园」**（对应 HIP 36601 / Outotz LS-K D8-3 水晶碎片路线的「旧果子园」）。**Biological Signals 是旧版本机制**，现行版本不再通过 DSS 生物信号定位树群；按坐标直接飞到树群，再按方位角在 patch 之间移动。图中 8 个点位距 Sol 约 **418–461 ly**，可作为 HIP 36601 水晶碎片路线的近距离替代。
 >
 > **同一实体**：这里的脑树与 [[exobiology]] / [[alien-species]] 中可采样的 **Brain Tree 属**（Aureum、Roseum 等 8 种）是同一类地表生物；同一批树既能打出材料，也能用月神套装的基因采样器采样（采样流程见 [[exobiology]]，物种条件见 [[alien-species]]）。区别只在目标：刷 G4 材料不用做生物学采样，做外星生物学职业则按采样流程走。
 >
