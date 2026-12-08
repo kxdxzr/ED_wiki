@@ -5,6 +5,23 @@ type: log
 
 # 操作日志
 
+## [2026-12-08] torval-slave-discount | 厘清托瓦尔「奴隶折扣」的 PP1/PP2 口径
+
+**操作类型**：用户追问「Zemina Torval好像有某种奴隶折扣？」，复核上一批写的「无公共效果」是否过绝对。
+
+**核实**：确实存在三种易混说法，须分开：
+1. **PP 1.0 公共效果（真实但已旧）**：领地内 Imperial Slaves 与矿石 **−10% 购买折扣，无需宣誓**。2015 年 Frontier 论坛与 Reddit 均有玩家实测（「Imperial Slaves in her control systems are the cheapest… 10% discount… no pledge needed」）。
+2. **PP 2.0 现行**：官方 4.0.19.01、Fandom `Discounts` 生效列表、Fandom `Powerplay`、INARA 指南均**无**托瓦尔的购买折扣条目。社区 2025-11 Reddit 仅报告「Torval territories produce higher quantities of Imperial Slaves」——产量/供应提升，不是购买折扣，未经官方证实。
+3. **宣誓福利（已在库）**：+45%（INARA 口径）/+50%（Fandom 口径）帝国奴隶利润，Rank 100 满级、需宣誓，不是折扣。
+
+另核实 Frontier 论坛 Pask 的 PP2 非宣誓效果清单把 Nakato Kaine 写成 +20% 兑赏金，但同论坛 Ian Doncaster 明确说 Kaine 是「+20% for followers, +0% for everyone else」，故 Kaine「无公共效果」维持不变。
+
+**修改**：`wiki/powerplay.md` — 说明区总览把 Torval 从「三个没有」改为「无已确认现行公共效果，但有 PP1 旧折扣与社区产量报告」；Torval 行改为区分上述三点。`wiki/index.md` 检索关键词同步。
+
+**未改动**：宣誓福利数值、其他势力、装备与经济页面。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-08] powerplay-public-effects | 补领地公共效果缺口并明确三个势力无公共效果
 
 **操作类型**：用户提供 12 势力领地公共效果清单并指出「这里有不少没有记载的」。
