@@ -1440,3 +1440,9 @@ date: 2026-11-11
 | 预改制导导弹挂架 | Engineered Seeker Missile Rack | 制导导弹挂架（Seeker Missile Rack）的预改版，2B 固定中型，按次兑换。| Pre-engineered variant of the Seeker Missile Rack, 2B fixed medium, exchanged one at a time. |
 | 改良守护者高斯炮 | Modified Guardian Gauss Cannon | 守护者高斯炮的预改版（C1/C2），按次兑换、非永久解锁；全变体 AX 武器中最高穿甲，心跳狙击首选。| Pre-engineered Guardian Gauss Cannon (C1/C2), exchanged one at a time; highest armour penetration among AX variants, preferred for heart-shot sniping. |
 | 摇头娃娃 | Bobblehead | 座舱装饰摆件，Meta-Alloys 10 + Thargoid Heart 1 永久解锁后 Livery 免费使用，无性能收益。| Cockpit decorative bobblehead; permanently unlocked with 10 Meta-Alloys and 1 Thargoid Heart, then free in Livery; no performance benefit. |
+
+### 42. 2026-12-08 补充（高价值矿与价格）
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 高价值矿 | High-value minerals | 可高价值买卖的矿产品集合（ed.winfxk 词库口径）：核心矿 8 种（Alexandrite、Benitoite、Grandidierite、Monazite、Musgravite、Rhodplumsite、Serendibite、Void Opals）、地表矿 9 种（Bastnasite、Diamond、Helium、Helium-3、Iridium、Periclase Dunite、Ruby、Sapphire、Thortveitite）、其他 2 种（Low Temperature Diamonds、Platinum）。**不是 HGE**：HGE（High Grade Emissions，高等级排放信号）是制造材料信号源、无商品价格。银河均价（GAP）见 commodities.md 与 mining.md 环带/地表表，例：Alexandrite 217,277、Monazite 200,975、Musgravite 198,613、Void Opals 135,214 Cr。| Tradeable high-value mineral commodities (ed.winfxk lexicon): 8 core minerals (Alexandrite, Benitoite, Grandidierite, Monazite, Musgravite, Rhodplumsite, Serendibite, Void Opals), 9 surface minerals (Bastnasite, Diamond, Helium, Helium-3, Iridium, Periclase Dunite, Ruby, Sapphire, Thortveitite), plus Low Temperature Diamonds and Platinum. **Not HGE**: High Grade Emissions is a signal source for Manufactured materials and has no commodity price. Galactic Average Prices are in commodities.md and the mining.md tables, e.g. Alexandrite 217,277, Monazite 200,975, Musgravite 198,613, Void Opals 135,214 Cr. |
