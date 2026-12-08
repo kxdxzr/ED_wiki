@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-09] edastro-glossary | 补 EDAstro 术语表词条
+
+**操作类型**：用户提出「edastro」。
+
+**核实**：EDAstro 此前只在 `tools-and-resources.md:297/312/315`（工具表 + 参考站点详解）与 `index.md:81`（tools-and-resources 摘要）出现，`abbreviations.md` / `raw/glossary-zh-en.md` 均无词条，bot 查询 EDAstro 只能命中工具表、查不到定义。外部核对官网 About / Data Sources / API Details 页：站名 Elite Dangerous Astrometrics 由 CMDR Orvidius 维护，Astrometrics 取《星际迷航：航海家号》「星图测绘」之意而非天文学 Astrometry；约 2.08 亿星系、公开 API（限速 100 次/15 分钟）、数据来自 EDDN / EDSM 玩家上报、可能不完全准确；同时托管 GEC 社区 POI 目录。
+
+**修改**：`wiki/abbreviations.md`、`raw/glossary-zh-en.md` 新增 §44「第三方工具」双向词条 **EDAstro / 精英危险天体测量 (Elite Dangerous Astrometrics)**，写明交互式银河图/图表、Galactic Records、旅行史视频生成器、2.08 亿星系数据库与 API、EDMC / EDDiscovery 上报、非官方与数据准确性提示，并带出 GEC 身份与 `tools-and-resources.md` 交叉引用。
+
+**未改动**：`tools-and-resources.md` 正文、`index.md` 摘要（已含 EDAstro/GEC 关键词）。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-08] new-fruit-orchard | 确认「新果子园」= 脑树农场并补词条
 
 **操作类型**：用户问「新果子园有没有」，经确认社区口径为**脑树农场**。
