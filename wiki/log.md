@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-09] cnb-spawn-systems | 补 CNB 生成星系条件与找法
+
+**操作类型**：用户问「一般来说是什么星系会出现这个受损信标」，澄清后确认指 **CNB（受干扰导航信标 / Compromised Nav Beacon）**。
+
+**核实**：`bounty-hunting.md:51` 原仅写「部分星系出现、海盗密度高」，`abbreviations.md` / `glossary-zh-en.md` 的 CNB 词条也未写生成星系，bot 无法回答「什么星系会有」。外部核对：Fandom `Nav Beacon`——CNB 是导航信标被入侵/攻击的变体，进场 HUD 显示 `System Link Error: Security response unavailable`、安保不响应；PMC CNB 列表（2015 实测）显示低治安星系占多数，但也有中治安、带战争/内战或不带冲突的星系；Frontier 论坛多条实测指出 **CNB 并非无政府星系专属**，治安低、海盗/犯罪派系影响力高（未掌权）时更易出现，玩家可通过 BGS 促成（社区推断、非官方机制）。CNB 属固定信号源，需离站后靠近约 1,000 ls 才在导航面板显示；Bounty Hunting Systems 工具（Elite Dangerous Utilities / hozbase）有 `Has CNB` 列可筛选。
+
+**修改**：
+- `wiki/bounty-hunting.md`：CNB 条目补 HUD 提示、生成星系（低治安为主 / 中治安与战争内战亦可、**非仅无政府**、社区 BGS 推断标注非官方）与找法（1,000 ls、Bounty Hunting Systems 工具）。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：CNB 双向条目同步生成条件与找法；缩写速查条目补「非仅无政府」。
+- `wiki/index.md`：`bounty-hunting` 摘要补「CNB 生成星系」检索词。
+
+**未改动**：NAV/RES/HazRES 规则、赏金数值表、`security.md` 治安表。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-09] maintenance-exclusion | 「每周维护」词条补排除说明
 
 **操作类型**：bot 曾回答「服务器每周维护周四、六 UTC 18:00–21:00」，用户追问「周六是哪来的」。核查确认资料库无「周六 / UTC 18:00」任何命中，官方口径为每周四 07:00 UTC；属 bot 侧生成错误。

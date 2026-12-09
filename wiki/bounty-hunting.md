@@ -48,7 +48,9 @@ type: entity
 ### 导航信标（Nav Beacon）/ 受干扰导航信标（Compromised Nav Beacon，CNB）
 
 - **Nav Beacon**：每个有人星系主星附近都有；NPC 流量大，商船、海盗、安保、赏金猎人都会经过。适合新手和“边做任务边顺手打”。
-- **受干扰导航信标（Compromised Nav Beacon，CNB）**：部分星系出现的受干扰导航信标，海盗密度高、风险大；适合有战斗配置的玩家。
+- **受干扰导航信标（Compromised Nav Beacon，CNB）**：导航信标被入侵/攻击后的变体，进场 HUD 提示 `System Link Error: Security response unavailable`——**安保不会响应**，高赏金通缉船密集，适合有战斗配置的玩家。
+  - **什么星系会有**：多见于**低治安（Low Security）**星系、海盗/犯罪派系影响力高的星系，也可见于中治安（Medium）星系并常伴随战争 / 内战状态；**并非只有无政府（Anarchy）星系才有**（社区实测与 CNB 星系列表一致）。社区认为犯罪派系影响力上升但未掌权时更容易出现，玩家也可通过 BGS 促成（非官方确认机制）。
+  - **找法**：Bounty Hunting Systems 工具（Elite Dangerous Utilities / hozbase，带 `Has CNB` 列）可筛选附近 CNB；CNB 属固定信号源，需**离开空间站**、靠近约 **1,000 ls** 才会出现在导航面板，FSS 也可扫出。
 
 ### 空间站外围
 

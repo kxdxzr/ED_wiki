@@ -42,7 +42,7 @@ date: 2026-11-11
 | AXI | Anti-Xeno Initiative | 反异形倡议组织，AX 配装与战术的社区权威。 | [[anti-xeno]]、[[player-groups]] |
 | CZ | Conflict Zone | 冲突区，War / Civil War 状态下的太空或地面战场。官方全称是 **Conflict Zone**；社区口语有时误称 Combat Zone。 | [[conflict-zones]]、[[conflict-management]] |
 | RES | Resource Extraction Site | 资源开采点（Resource Extraction Site），行星环内的持久赏金狩猎信号源；按强度分 Low / High / Hazardous RES（HazRES）。 | [[missions]]、[[mining]] |
-| CNB | Compromised Nav Beacon | 受干扰导航信标，高密度海盗刷新区。 | [[missions]]、[[security]] |
+| CNB | Compromised Nav Beacon | 受干扰导航信标，高密度海盗刷新区；多见于低治安/海盗势力星系，非仅无政府星系。 | [[bounty-hunting]]、[[security]] |
 | NAV | Nav Beacon | 导航信标，扫描可获取星系星图数据，也刷新海盗。 | [[exploration]]、[[galaxy-map]] |
 | USS | Unidentified Signal Source | 不明信号源，超巡中随机出现的信号点统称。 | [[ship-operations]]、[[materials]] |
 | NHSS | Non-Human Signal Source | 非人类信号源，Thargoid 相关信号（含 AX CZ、Titan 等）。 | [[anti-xeno]] |
@@ -1418,7 +1418,7 @@ date: 2026-11-11
 | 系统执法舰 | System Authority Vessel | 星系本地安保巡逻舰，扫描通缉状态与违禁品，阳性即开火；Anarchy 星系不生成。 | Local security patrol vessel that scans for wanted status and contraband; absent in Anarchy systems. |
 | 超大质量黑洞 | Supermassive Black Hole | 质量极大的黑洞；游戏内已确认实例仅 Sagittarius A\*，贴近会快速积热，比普通黑洞更危险。 | Black hole of enormous mass; the only confirmed in-game instance is Sagittarius A\*, whose proximity heats ships rapidly. |
 | 导航信标 | Nav Beacon | 有人星系主星附近的治安信号源，商船、海盗、安保与赏金猎人混流；可作为赏金狩猎起点。 | Security signal source near the main star of populated systems, with traders, pirates, security and bounty hunters. |
-| 受干扰导航信标 | Compromised Nav Beacon (CNB) | 被海盗干扰的导航信标，海盗密度高、风险大；适合有战斗配置的指挥官。 | Nav Beacon compromised by pirates, with high pirate density and greater risk; suited to combat-ready commanders. |
+| 受干扰导航信标 | Compromised Nav Beacon (CNB) | 导航信标被入侵/攻击后的变体，进场提示 `System Link Error: Security response unavailable`、**安保不响应**，高赏金通缉船密集。**生成星系**：多见于**低治安（Low Security）**与海盗/犯罪派系影响力高、战争/内战中的星系，也可见于中治安星系；**并非只有无政府（Anarchy）星系才有**。靠近约 1,000 ls 才在导航面板显示，可用 Bounty Hunting Systems 工具按 `Has CNB` 筛选。见 [[bounty-hunting]]、[[security]]。 | A Nav Beacon compromised by hacking/attack: HUD shows "System Link Error: Security response unavailable" (no security response), with dense high-bounty wanted ships. **Found mostly in Low Security systems and systems with strong pirate/criminal faction influence or war/civil war, also in Medium security — not exclusive to Anarchy.** Appears in the nav panel within ~1,000 ls; find via Bounty Hunting Systems tools with a "Has CNB" column. See bounty-hunting.md. |
 | 取物返回 | Source and Return | 任务类型：从指定地点取回物体再返回交付；与暗杀、货运、屠杀并列。 | Mission type: retrieve an item from a location and return it for delivery; listed alongside Assassination, Delivery and Massacre. |
 | 次表层萃取导弹 | Sub-surface Extraction Missile | Titan 人类救援专用导弹改型，可钻入次表层储藏室（sub-surface storage chamber）释放生物存储胶囊。| Human-rescue missile variant used in Titan operations; drills into sub-surface storage chambers to release Bio-Storage Capsules. |
 | 多用途无人机控制器 | Multi Limpet Controller | 集成多种无人机功能的控制器，如采矿版（收集+探矿）与行动版（收集+破舱+侦察）。| Controller combining multiple limpet functions, e.g. Mining (Collector+Prospector) and Operations (Collector+Hatch Breaker+Recon) variants. |

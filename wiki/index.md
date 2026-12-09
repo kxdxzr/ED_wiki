@@ -47,7 +47,7 @@ date: 2026-11-22
 | [[security]] | 治安系统——安全值、治安滑块、星系安全等级、ATR先进战术反应部队、恶名度机制、无政府主义派系特殊治安 |
 | [[crime-and-punishment]] | 犯罪与惩罚——罚款/赏金/热船热模块、恶名度 0–10 与衰减、ATR、拘留中心与破产、星际代理人洗白、无政府空间例外；Law & Disorder（2026-12）重构预告 |
 | [[anarchy-factions]] | 无政府主义派系——无法无天机制、无安保/无罚款/无恶名、黑市与赃物、BGS 维护特殊规则（治安滑块锁中、放弃次要资产）、Odyssey 定居点突袭、2026-12 改称 Criminal |
-| [[bounty-hunting]] | 赏金狩猎——Wanted/Warrant 与 KWS 扫描、RES 四档/NAV/CNB、击杀判定与赏金凭证、典型赏金数值、Massacre/CZ 叠加、误伤与恶名 |
+| [[bounty-hunting]] | 赏金狩猎——Wanted/Warrant 与 KWS 扫描、RES 四档/NAV/CNB（CNB 生成星系：低治安/海盗势力、非仅无政府；1,000 ls 内导航面板可见）、击杀判定与赏金凭证、典型赏金数值、Massacre/CZ 叠加、误伤与恶名 |
 | [[pvp]] | PvP 与约架——Open 随机遭遇 vs 双方约定的切磋；社区约架常见规则（禁 Drag / 奶光、配装与场地约定），规则仅对约架双方有效 |
 | [[signal-sources]] | 信号源——System Signal Source 与 USS 类型（Degraded/Encoded/Combat Aftermath/HGE/Convoy/Distress/Weapons Fire/NHSS）、Deep Space/Shipping Lane/SOI 刷新、HGE 材料表与刷法、固定/事件信号、**未注册通讯信标（UCB）加密音频与社区解谜（Formidine Rift / Conflux / Sol-Achenar-Gateway 数字信标）** |
 | [[materials-trading]] | 材料交易——三类 Material Trader 与经济/治安/人口条件、G1–G5 存储上限、同类别/跨类别兑换率（1:3 / 1:6 / 6:1）、类别表、刷材料与兑换策略 |
