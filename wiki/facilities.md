@@ -156,10 +156,10 @@ type: entity
 
 | 道德类别 | 黑市政策 | 包含政府类型 |
 |:---|:---|:---|
-| 社会类 (Social) | **开启** | 共产主义、邦联制、合作制、民主制、神权制(部分) |
-| 犯罪类 (Criminals) | **开启** | 无政府主义 |
-| 公司类 (Corporations) | **关闭** | 公司制 |
-| 专制类 (Autocrats) | **关闭** | 独裁制、封建制、世袭制、监狱殖民地 |
+| 社会类 (Social) | **开启** | 共产主义（Communism）、邦联制（Confederacy）、合作制（Cooperative）、民主制（Democracy）、神权制（Theocracy，部分） |
+| 犯罪类 (Criminals) | **开启** | 无政府主义（Anarchy） |
+| 公司类 (Corporations) | **关闭** | 公司制（Corporate） |
+| 专制类 (Autocrats) | **关闭** | 独裁制（Dictatorship）、封建制（Feudal）、世袭制（Patronage，本库作「赞助制」）、监狱殖民地（Prison Colony） |
 
 > 注：某些派系（如叛逆的玩家派系）具有非典型的道德观，实际表现可能与上表不完全一致。
 

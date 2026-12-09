@@ -143,13 +143,13 @@ type: entity
 
 | 犯罪类 | 独裁类 | 企业类 | 社会类 |
 |:---|:---|:---|:---|
-| 无政府主义者 | 独裁政府 | 企业联合体 | 公社 |
-| | 封建领主 | | 合作组织 |
-| | 赞助体制 | | 民主制度 |
-| | 监狱殖民地 | | **邦联** |
-| | 神权政治*(部分) | | 神权政治*(部分) |
+| 无政府主义（Anarchy） | 独裁（Dictatorship） | 公司制（Corporate） | 共产主义（Communism） |
+| | 封建制（Feudal） | | 合作制（Cooperative） |
+| | 赞助制（Patronage） | | 民主制（Democracy） |
+| | 监狱殖民地（Prison Colony） | | **邦联（Confederacy）** |
+| | 神权制（Theocracy）*(部分) | | 神权制（Theocracy）*(部分) |
 
-*神权政治的确切分类取决于NPC原生还是PMF，两者不同。
+*神权制（Theocracy）的确切分类取决于NPC原生还是PMF，两者不同。
 
 ## 已失效状态
 

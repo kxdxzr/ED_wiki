@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-09] government-proper-nouns | 政体名称标注英文原文
+
+**操作类型**：用户指定「政体应该都属于专有名词所以需要标注原文」。
+
+**核实**：术语表 `abbreviations.md` / `glossary-zh-en.md` 的「政府类型」表本就有中文 / 英文两列，但正文多处枚举政体时只写中文：`factions.md` 的政体行与理念表、`system-states.md` 的政府类型分类表、`facilities.md` 黑市表、`colonization.md` 制造条件、`lore.md` 政体行，均无英文原文。
+
+**修改**：
+- `wiki/factions.md`、`wiki/lore.md`：三大超级大国「政体」行补英文（Corporate Democracy / Hereditary Autocratic Monarchy / Decentralised Cooperative / Consensus Democracy）。
+- `wiki/factions.md`、`wiki/system-states.md`、`wiki/facilities.md`、`wiki/colonization.md`：政府类型枚举逐项标注英文原文（Anarchy / Dictatorship / Feudal / Patronage / Prison Colony / Communism / Confederacy / Cooperative / Democracy / Theocracy / Corporate）。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：政府类型表后补「译名口径」提示——政体属专有名词，正文引用须标注英文原文。
+- 顺带把 `facilities.md` 专制类表里的「世袭制」标注为 Patronage（本库作「赞助制」），避免与游戏内政府类型对不上。
+
+**未改动**：各页 incidental 的「无政府星系 / 无政府主义派系」等日常表述（未逐处加注）、术语表既有中英对照表本身、`index.md` 摘要。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-09] hardpoint-term | hardpoint 译名统一为「武器槽」
 
 **操作类型**：用户指定「hardpoint 应该翻译成武器槽」。

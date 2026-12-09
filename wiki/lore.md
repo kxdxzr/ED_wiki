@@ -165,7 +165,7 @@ Barnacles 对武器免疫、不可扫描。Thargoid Interceptor 会造访并抽�
 | 维度 | 联邦 (Federation) | 帝国 (Empire) | 联盟 (Alliance) |
 |------|-------------------|---------------|-----------------|
 | 首都 | Mars, Sol | Achenar | Alioth |
-| 政体 | 企业民主制 | 世袭君主制 | 去中心化合作社 / 共识民主 |
+| 政体 | 企业民主制（Corporate Democracy） | 世袭君主制（Hereditary Monarchy） | 去中心化合作社（Decentralised Cooperative） / 共识民主（Consensus Democracy） |
 | 特点 | 巨型企业与民主程序共存；法制严格；企业游说力量巨大 | 皇帝为最高权威；参议院家族（Duval、Patreus、Torval 等）支撑；荣誉文化与决斗传统 | 无单一领袖（首相仅为发言人）；无统一海军，依赖地方防御力量 |
 | 历史包袱 | 最古老超级大国；军事实力强 | 帝国奴隶制（债务/犯罪奴役，有法律保护） | 由对联邦企业控制与帝国专制同时不满的星系联合而成；最年轻、最松散 |
 | 当代领袖 | President **Felicia Winters**；PP 2.0 势力 **Jerome Archer** | Emperor **Arissa Lavigny-Duval**；改革派 **Aisling Duval** | PM **Edmond Mahon**；PP 2.0 势力 **Nakato Kaine** |

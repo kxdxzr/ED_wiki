@@ -170,8 +170,8 @@ $$每周信用点 = 星系得分 \times \approx 10,000 \text{ Cr} \times (1 + �
 - 要获得全套精炼商品，需要一个轨道+一个行星精炼厂
 
 **Q: 如何制造 Battle Weapon、Combat Stabiliser？**
-- **Battle Weapon**: 需要由共产主义/独裁制/无政府主义/封建制派系控制的高科、工业或**服务**经济港口
-- **Combat Stabiliser**: 需要由无政府主义/独裁制/共产主义/封建制派系控制的高科港口（仅高科经济）
+- **Battle Weapon**: 需要由共产主义（Communism）/ 独裁制（Dictatorship）/ 无政府主义（Anarchy）/ 封建制（Feudal）派系控制的高科、工业或**服务**经济港口
+- **Combat Stabiliser**: 需要由无政府主义（Anarchy）/ 独裁制（Dictatorship）/ 共产主义（Communism）/ 封建制（Feudal）派系控制的高科港口（仅高科经济）
 - **Emergency Power Unit**: 由 Akhenaten 星系30光年内的高科和精炼轨道港口生产，地面工业港口也可生产（不受30光年限制）；Trailblazer巨型飞船为第三个来源
 
 **Q: 如何让星际代理人出现在我的空间站？**

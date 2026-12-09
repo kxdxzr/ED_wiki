@@ -17,7 +17,7 @@ type: entity
 |------|------|------|------|
 | 成立 | 2242年 — **最古老** | 2292年(共和国)→2314年(帝国) | ~3230年 — **最年轻** |
 | 首都 | Mars, Sol | Achenar | Alioth |
-| 政体 | 企业民主制 | 世袭专制君主制 | 去中心化合作社 |
+| 政体 | 企业民主制（Corporate Democracy） | 世袭专制君主制（Hereditary Autocratic Monarchy） | 去中心化合作社（Decentralised Cooperative） |
 | 现任领袖 | President Felicia Winters | Emperor Arissa Lavigny-Duval | PM Edmond Mahon |
 | 海军军衔 | 有 (联邦专属船/Sol许可) | 有 (帝国专属船/Achenar许可) | **无** |
 | 特色 | 巨型企业与民主共存 | **帝国奴隶制**、荣誉文化 | 共识民主、独立防御力量 |
@@ -72,10 +72,10 @@ type: entity
 **4大理念分类 (Ethos):**
 | 理念 | 包含政府类型 | 黑市 | 非法任务概率 |
 |------|-------------|------|--------------|
-| **犯罪类 (Criminals)** | 无政府主义 | 开放 | 很多 |
-| **社会类 (Social)** | 共产主义、邦联、合作、民主、神权(部分) | 开放 | 一般 |
-| **公司类 (Corporations)** | 公司 | 关闭 | 一般 |
-| **专制类 (Autocrats)** | 独裁、封建、赞助、监狱殖民地、神权(部分) | 关闭 | 一般 |
+| **犯罪类 (Criminals)** | 无政府主义（Anarchy） | 开放 | 很多 |
+| **社会类 (Social)** | 共产主义（Communism）、邦联（Confederacy）、合作（Cooperative）、民主（Democracy）、神权（Theocracy，部分） | 开放 | 一般 |
+| **公司类 (Corporations)** | 公司（Corporate） | 关闭 | 一般 |
+| **专制类 (Autocrats)** | 独裁（Dictatorship）、封建（Feudal）、赞助（Patronage）、监狱殖民地（Prison Colony）、神权（Theocracy，部分） | 关闭 | 一般 |
 
 > ⚠️ "联邦(Federal)"是**超级大国隶属**而非政府类型——联邦旗下的派系可有多种政府类型。专制和公司派系在**内乱（Civil Unrest）**状态下会临时开放黑市。
 

@@ -546,6 +546,8 @@ date: 2026-11-11
 | 神权制      | Theocracy     | 分类可变——NPC原生通常为社会类，PMF可为专制类                  | Classification variable — Theocracy appears in both the Social and Autocrat ethos lists; the exact classification depends on whether the faction is an NPC-native faction or a player-created PMF (the direction NPC=Social / PMF=Autocrat could not be fully verified) |
 | 公司制      | Corporate     | 企业类。黑市关闭（内乱期间例外），以利润为导向的商业治理                | Corporations ethos. Black market closed (except during Civil Unrest); profit-driven commercial governance                                                                                                                                                               |
 
+> **译名口径**：政体（政府类型）名称属游戏内**专有名词**，正文引用时应标注英文原文，如 无政府主义（Anarchy）、公司制（Corporate）、神权制（Theocracy）；完整中英对照见本节表格。
+
 #### 超级大国与隶属
 
 | 中文  | 英文          | 中文释义                                                | 英文释义                                                                                                                                    |
