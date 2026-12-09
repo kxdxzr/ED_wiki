@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-09] maintenance-exclusion | 「每周维护」词条补排除说明
+
+**操作类型**：bot 曾回答「服务器每周维护周四、六 UTC 18:00–21:00」，用户追问「周六是哪来的」。核查确认资料库无「周六 / UTC 18:00」任何命中，官方口径为每周四 07:00 UTC；属 bot 侧生成错误。
+
+**修改**：`wiki/abbreviations.md:429`、`raw/glossary-zh-en.md:54` 的「每周维护 / Weekly Maintenance」双向词条补排除说明——**只有周四 07:00 UTC（北京时间 15:00）这一次例行维护，无周六维护、不是 18:00**；大版本更新可能临时改期、以 Frontier 官方公告为准。中英文同步。
+
+**未改动**：`new-player-guide.md` 维护表、`bgs.md`、日志中既有维护记录。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-09] carrier-calculators | 补「航母计算器」检索层并移除已关停工具
 
 **操作类型**：群内 @bot 问「航母计算器」，bot 答「当前 Bot 没有提供该功能」，用户指出「应该是有不少航母维护费之类的计算工具」。
