@@ -227,7 +227,7 @@ type: entity
 
 MercGear：
 
-- 共 **15 件**：2 个蓝图 + 8 个预改造武器挂架 + 2 个预改造核心模块 + 3 个预改造可选内部模块
+- 共 **15 件**：2 个蓝图 + 8 个预改造武器槽 + 2 个预改造核心模块 + 3 个预改造可选内部模块
 - 所有 MercGear 为基础级，需拜访对应工程师进一步升级
 - 完整清单与效果见 [[engineering#MercGear — Merc Coins 改造项目]]
 - 蓝图数值见 [[engineering-blueprints]]

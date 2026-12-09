@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-09] hardpoint-term | hardpoint 译名统一为「武器槽」
+
+**操作类型**：用户指定「hardpoint 应该翻译成武器槽」。
+
+**核实**：`raw/lexicon-winfxk.md/.json` 无 hardpoint 词条，按用户逐条口径定案。全库此前混用「武器挂点 / 武器挂载 / 武器挂架 / 硬点 / 挂点」五种译法；`modules-weapons.md`、`modules.md` 表格标题与分类标签、`bounty` 外的 `mining.md` / `ship-operations.md` / `engineering.md` 等正文均有。需与 **Utility Slot / Utility Mount（功能挂点）** 区分，后者不是武器槽。
+
+**修改**：
+- `wiki/modules-weapons.md`、`wiki/modules.md`：标题、分类标签、21 张表的「挂点」列统一改为「武器槽」。
+- `wiki/mining.md`、`wiki/ship-operations.md`、`wiki/modules-utility.md`、`wiki/engineering.md`、`wiki/upcoming.md`、`wiki/version-history.md`、`wiki/operations.md`、`wiki/source-ed-steam-beginner-guide.md`：正文旧译统一替换为「武器槽」；`engineering.md` 一处「SRB 硬点补热」按语义改为「SRB 武器补热」。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：既有「武器挂点」处同步改为「武器槽」（保留「功能挂点（Utility Slots）」表述）；新增 §48「武器槽 / Hardpoint」双向词条，写明旧译同义、Class 1–4、Fixed/Gimballed/Turret、与功能挂点区别、按 `U` 展开收起。
+- `wiki/index.md`：`modules` 摘要补「武器槽（Hardpoint）」。
+
+**未改动**：`wiki/log.md` 历史条目中的旧译、`audit/` 与 `raw/audit*` 归档记录、ed.winfxk 词库原文。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-09] cnb-spawn-systems | 补 CNB 生成星系条件与找法
 
 **操作类型**：用户问「一般来说是什么星系会出现这个受损信标」，澄清后确认指 **CNB（受干扰导航信标 / Compromised Nav Beacon）**。

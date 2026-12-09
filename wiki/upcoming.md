@@ -80,7 +80,7 @@ type: entity
 
 ## 已实装的相关前瞻（2026-10-20）
 
-- **Anaconda Mk II**：ARX 抢先体验上线，规格见 [[ships]]；官方数据显示 750 t 货舱、C8 配电、2 个 Mk II 采矿优化硬点等。
+- **Anaconda Mk II**：ARX 抢先体验上线，规格见 [[ships]]；官方数据显示 750 t 货舱、C8 配电、2 个 Mk II 采矿优化武器槽等。
 - **旧船再平衡**：Asp Scout、Federal Dropship、Imperial Clipper、Type-6、Type-7、Viper Mk IV、Sidewinder、Eagle、Caspian、Mandalay 获得槽位/跳跃/护盾/机动调整（见 [[version-history]]）。
 - **Found Adrift**：第 8 个免费 Operations 行动，见 [[operations]]。
 

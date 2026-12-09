@@ -103,7 +103,7 @@ date: 2026-11-22
 | Type-8 Transporter | 中型货船 | 2024-08-07（ARX）/ 2024-11-28（信用币） | SCO 优化货船 |
 | Mandalay | 中型探索 | 2024-10-31（ARX）/ 2025-02-26（信用币） | Zorgon Peterson；SCO 优化 |
 | Cobra Mk V | 小型多用途 | 2024-12-12（ARX） | 十周年船；2025-04-24 开放信用币 |
-| Corsair | 中型多用途 | 2025-04-08（ARX）/ 2025-07-04（信用币） | Gutamaya；3 大型 + 3 中型挂点 |
+| Corsair | 中型多用途 | 2025-04-08（ARX）/ 2025-07-04（信用币） | Gutamaya；3 大型 + 3 中型武器槽 |
 | Panther Clipper Mk II | 大型货船 | 2025-07-22（ARX）/ 2025-10-30（信用币） | 超大货舱；Mk II Cargo Rack |
 | Type-11 Prospector | 中型采矿 | 2025-09-29（ARX）/ 2026-01-22（信用币） | 采矿专用；Mk II 采矿模块 |
 | Caspian Explorer | 大型探索 | 2025-12-02（ARX）/ 2026-03-23（信用币） | C8 SCO FSD；探索向 |

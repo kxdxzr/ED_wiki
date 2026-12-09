@@ -18,7 +18,7 @@ type: entity
 | 核心内部模块 (Core Internals) | [[modules-core]] | 10 | 294 |
 | 可选内部模块 (Optional Internals) | [[modules-optional]] | 27 | 477 |
 | 功能挂载 (Utility Mounts) | [[modules-utility]] | 10 | 35 |
-| 武器挂载 (Hardpoints) | [[modules-weapons]] | 21 | 159 |
+| 武器槽 (Hardpoints) | [[modules-weapons]] | 21 | 159 |
 | **合计** | — | **68** | **965** |
 
 > `raw/module/isbs.json` 另存 3 个已内置化的 Discovery Scanner 旧变体，不计入上表的 965/68；它们保留用于历史配船解析。
@@ -74,27 +74,27 @@ type: entity
 | `upd` | Point Defence（点防御炮塔） | 功能挂载 | 1 |
 | `uhsl` | Heat Sink Launcher（散热片发射器） | 功能挂载 | 2 |
 | `uex` | Xeno Scanner / Neutraliser（异形扫描仪 / 中和器） | 功能挂载 | 5 |
-| `hpl` | Pulse Laser（脉冲激光） | 武器挂载 | 12 |
-| `hul` | Burst Laser（爆裂激光） | 武器挂载 | 12 |
-| `hel` | Beam Laser（光束激光） | 武器挂载 | 12 |
-| `hmc` | Multi-cannon（多管机炮） | 武器挂载 | 14 |
-| `hc` | Cannon（加农炮） | 武器挂载 | 12 |
-| `hfc` | Fragment Cannon（碎片炮） | 武器挂载 | 10 |
-| `hrg` | Rail Gun（电磁炮） | 武器挂载 | 3 |
-| `hpa` | Plasma Accelerator（等离子加速器） | 武器挂载 | 5 |
-| `hmr` | Missile Rack（导弹架） | 武器挂载 | 10 |
-| `htp` | Torpedo Pylon（鱼雷发射器） | 武器挂载 | 3 |
-| `hm` | Mine Launcher（水雷发射器） | 武器挂载 | 3 |
-| `hmtl` | Mining Laser（采矿激光） | 武器挂载 | 8 |
-| `hmtm` | Sub-surface Missile / Seismic Charge（次表面导弹 / 震爆炸药） | 武器挂载 | 7 |
-| `hexgg` | Guardian Gauss Cannon（守护者高斯炮） | 武器挂载 | 2 |
-| `hexgp` | Guardian Plasma Charger（守护者等离子充能器） | 武器挂载 | 6 |
-| `hexgs` | Guardian Shard Cannon（守护者碎片炮） | 武器挂载 | 6 |
-| `hextp` | Guardian Nanite Torpedo（守护者纳米鱼雷） | 武器挂载 | 2 |
-| `hexxc` | AX Multi-cannon（AX 多管机炮） | 武器挂载 | 10 |
-| `hexxm` | AX Missile Rack（AX 导弹架） | 武器挂载 | 8 |
-| `hex` | Remote Release / Enzyme（遥控释放 / 酶导弹） | 武器挂载 | 5 |
-| `hexsc` | Shock Cannon（震荡炮） | 武器挂载 | 9 |
+| `hpl` | Pulse Laser（脉冲激光） | 武器槽 | 12 |
+| `hul` | Burst Laser（爆裂激光） | 武器槽 | 12 |
+| `hel` | Beam Laser（光束激光） | 武器槽 | 12 |
+| `hmc` | Multi-cannon（多管机炮） | 武器槽 | 14 |
+| `hc` | Cannon（加农炮） | 武器槽 | 12 |
+| `hfc` | Fragment Cannon（碎片炮） | 武器槽 | 10 |
+| `hrg` | Rail Gun（电磁炮） | 武器槽 | 3 |
+| `hpa` | Plasma Accelerator（等离子加速器） | 武器槽 | 5 |
+| `hmr` | Missile Rack（导弹架） | 武器槽 | 10 |
+| `htp` | Torpedo Pylon（鱼雷发射器） | 武器槽 | 3 |
+| `hm` | Mine Launcher（水雷发射器） | 武器槽 | 3 |
+| `hmtl` | Mining Laser（采矿激光） | 武器槽 | 8 |
+| `hmtm` | Sub-surface Missile / Seismic Charge（次表面导弹 / 震爆炸药） | 武器槽 | 7 |
+| `hexgg` | Guardian Gauss Cannon（守护者高斯炮） | 武器槽 | 2 |
+| `hexgp` | Guardian Plasma Charger（守护者等离子充能器） | 武器槽 | 6 |
+| `hexgs` | Guardian Shard Cannon（守护者碎片炮） | 武器槽 | 6 |
+| `hextp` | Guardian Nanite Torpedo（守护者纳米鱼雷） | 武器槽 | 2 |
+| `hexxc` | AX Multi-cannon（AX 多管机炮） | 武器槽 | 10 |
+| `hexxm` | AX Missile Rack（AX 导弹架） | 武器槽 | 8 |
+| `hex` | Remote Release / Enzyme（遥控释放 / 酶导弹） | 武器槽 | 5 |
+| `hexsc` | Shock Cannon（震荡炮） | 武器槽 | 9 |
 
 ## Mk II 变体索引
 
@@ -130,7 +130,7 @@ type: entity
 - **功耗 (MW)**：模块占用的电力；配装时总功耗不能超过发电机输出。
 - **PD 消耗 (MW)**：武器或部分 Utility 从配电器电容取用的 Distributor Draw（非光束武器按每发、光束按每秒）；与“功耗 (MW)”的发电机负载不是同一属性。
 - **质量 (t)**：模块质量，影响跳跃距离与推进性能。
-- **武器挂点**：固定（F）伤害最高、万向（G）自动追踪、炮塔（T）自动开火但伤害最低。
+- **武器槽**：固定（F）伤害最高、万向（G）自动追踪、炮塔（T）自动开火但伤害最低。
 - **总弹药**：包含弹匣与备弹；能量武器通常为 `—`。
 
 ## 数据口径

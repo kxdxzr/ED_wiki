@@ -281,7 +281,7 @@ type: entity
 | **Shutdown Field Neutraliser (SFN)** | 防御/AX | 对抗Interceptor EMP停机脉冲。**按住**直到脉冲波过。有效范围Odyssey~3km      |
 | **Thargoid Pulse Neutraliser**       | 防御/AX | 对抗Titan巨型脉冲波（非Interceptor SFN——两者不同）                    |
 | **腐蚀吸收器（Caustic Sink）**          | 防御/AX | 吸收Thargoid腐蚀伤害。Maelstrom/Titan战必需。Ammo Capacity=7发/个    |
-| **Kill Warrant Scanner (KWS)**       | 扫描    | 揭露目标跨星系赏金——让赏金翻倍。G5 Fast Scan=~2.5秒扫描。需Combat Mode+硬点展开 |
+| **Kill Warrant Scanner (KWS)**       | 扫描    | 揭露目标跨星系赏金——让赏金翻倍。G5 Fast Scan=~2.5秒扫描。需Combat Mode+武器槽展开 |
 | **Frame Shift Wake Scanner**         | 扫描    | 扫描高/低能量尾流获取Datamined Wake Exceptions(编码数据)。Famine星系产出更高 |
 | **Manifest Scanner**                 | 扫描    | 扫描目标货舱内容物——PvP/海盗活动用                                    |
 | **Pulse Wave Analyser**              | 采矿    | 核心爆破标配——识别发光含核心小行星                                      |
@@ -368,10 +368,10 @@ type: entity
 
 | 模式               | HUD 颜色 | 可用工具                                             |
 | ---------------- | ------ | ------------------------------------------------ |
-| **Combat（战斗）**   | 橙/红色   | 武器、Kill Warrant Scanner、Data Link Scanner、硬点挂载工具 |
+| **Combat（战斗）**   | 橙/红色   | 武器、Kill Warrant Scanner、Data Link Scanner、武器槽挂载工具 |
 | **Analysis（分析）** | 蓝色     | Discovery Scanner、FSS、DSS、Composition Scanner    |
 
-> ⚠️ Data Link Scanner 需要 **Combat Mode** + 硬点展开；DSS/FSS 需要 **Analysis Mode**。提示 "Wrong cockpit mode" 时按 `M` 切换。
+> ⚠️ Data Link Scanner 需要 **Combat Mode** + 武器槽展开；DSS/FSS 需要 **Analysis Mode**。提示 "Wrong cockpit mode" 时按 `M` 切换。
 
 ### 开火组 (Fire Groups)
 
@@ -415,7 +415,7 @@ type: entity
 
 ### 五种扫描器
 
-| 扫描器                            | 模式       | 硬点  | 用途                                                           |
+| 扫描器                            | 模式       | 武器槽  | 用途                                                           |
 | ------------------------------ | -------- | --- | ------------------------------------------------------------ |
 | **Data Link Scanner**          | Combat   | 需展开 | 扫描数据点/信标/巨型飞船。**按住**扳机激活上下文命令                                |
 | **Composition Scanner**        | Analysis | 需展开 | 扫描有机/无机物体。CODEX 百科更新                                         |
@@ -608,7 +608,7 @@ type: entity
 | PIPS | SYS/ENG/WEP 快速分配 (`1`/`2`/`3`)、平衡(`4`)        |
 | 面板   | 左/中/右/通讯 (`1`/`2`/`3`/`4` 或 `F1`-`F4`)        |
 | 扫描器  | 切换驾驶舱模式(`M`)、FSS、DSS                          |
-| 战斗   | 展开/收起硬点(`U`)、Heatsink、Chaff、Shield Cell Bank  |
+| 战斗   | 展开/收起武器槽(`U`)、Heatsink、Chaff、Shield Cell Bank  |
 | 工具   | Landing Gear、Cargo Scoop(`Home`)、Night Vision |
 
 ### PvP / 逃生专用绑定

@@ -300,7 +300,7 @@ date: 2026-11-11
 | 李狗蛋 | Pack-Hound Missile Rack | Powerplay 变体，李永瑞特色的追踪导弹发射器；相对非 PP 版本一次射出 3 发而非 1 发，突防率更好。 | [[powerplay]]、[[engineering]] |
 | 和谐炮 | Concord Cannon | Powerplay 变体，牺牲单发伤害、穿甲值和船体破损伤害，换取更高射速和整体每秒伤害。 | [[powerplay]]、[[engineering]] |
 | 突击炮 | Shock Cannon | 动能武器，高射速、弹速快、弹药多；有固定/万向/炮塔，Class 1-3。游戏内中文亦作“震荡炮”。 | [[engineering]]、[[modules-weapons]] |
-| MVR | Mining Volley Repeater | 采矿连发器，C3 大型采矿硬点（T11/Ana2 可装），提高碎片数量与高密度碎片概率。 | [[mining]]、[[modules-weapons]] |
+| MVR | Mining Volley Repeater | 采矿连发器，C3 大型采矿武器槽（T11/Ana2 可装），提高碎片数量与高密度碎片概率。 | [[mining]]、[[modules-weapons]] |
 
 ## 飞船（Ship）
 
@@ -749,7 +749,7 @@ date: 2026-11-11
 
 ### 10. 功能模块 (Utility Mounts)
 
-> 安装于飞船外部功能挂点（Utility Slots），与武器挂点分离，用于辅助/防御设备。
+> 安装于飞船外部功能挂点（Utility Slots），与武器槽分离，用于辅助/防御设备。
 
 | 中文            | 英文                              | 中文释义                                                         | 英文释义                                                                                                                                                                |
 | ------------- | ------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -772,7 +772,7 @@ date: 2026-11-11
 
 ### 11. 武器与采矿工具 (Weapons & Mining Tools)
 
-> 安装于飞船武器挂点(Hardpoints)。四种尺寸：小型(Class 1)、中型(Class 2)、大型(Class 3)、巨型(Class 4)。三种挂载方式：固定(Fixed/最高伤害/免疫干扰)、万向节(Gimballed/自动追踪/被干扰弹克)、炮塔(Turret/360°自动/最低伤害)。
+> 安装于飞船武器槽（Hardpoints）。四种尺寸：小型(Class 1)、中型(Class 2)、大型(Class 3)、巨型(Class 4)。三种挂载方式：固定(Fixed/最高伤害/免疫干扰)、万向节(Gimballed/自动追踪/被干扰弹克)、炮塔(Turret/360°自动/最低伤害)。
 
 #### 激光武器 (Laser Weapons)
 
@@ -922,7 +922,7 @@ date: 2026-11-11
 | Caspian Explorer      | Caspian Explorer      | 大型探索——210/290 m/s, MNV:2, 护盾:500MJ, 装甲:345, 船体:950T, MLF:21, Crew:4, HP:[C3/C2/C2/C2/C2/C2/C2], Util:6, Opt:[C7/C6/C6/C5/C5/C5/C5/C4/C4/C3/C2/C1/C1/C1], Cr 194,861,290     | Large explorer — 210/290 m/s, MNV:2, Shield:500MJ, Armour:345, Hull:950T, MLF:21, Crew:4, HP:[C3/C2/C2/C2/C2/C2/C2], Util:6, Opt:[C7/C6/C6/C5/C5/C5/C5/C4/C4/C3/C2/C1/C1/C1], Cr 194,861,290     |
 | Imperial Cutter       | Imperial Cutter       | 大型旗舰——200/320 m/s, MNV:?, 护盾:600MJ, 装甲:400, 船体:1100T, MLF:26, Crew:3, HP:[C4/C3/C3/C2/C2/C2/C2], Util:8, Opt:[C8/C8/C6/C6/C6/C5/C5/C4/C3/C1], Cr 208,969,450                | Large flagship — 200/320 m/s, MNV:0, Shield:600MJ, Armour:400, Hull:1100T, MLF:26, Crew:3, HP:[C4/C3/C3/C2/C2/C2/C2], Util:8, Opt:[C8/C8/C6/C6/C6/C5/C5/C4/C3/C1], Cr 208,969,450                |
 | Panther Clipper Mk II | Panther Clipper Mk II | 大型旗舰——180/250 m/s, MNV:?, 护盾:350MJ, 装甲:620, 船体:1200T, MLF:25, Crew:4, HP:[C3/C3/C2/C2/C2/C2/C1/C1/C1/C1], Util:6, Opt:[C8/C8/C7/C7/C6/C6/C6/C5/C5/C4/C2/C1], Cr 301,348,585 | Large flagship — 180/250 m/s, MNV:0, Shield:350MJ, Armour:620, Hull:1200T, MLF:25, Crew:4, HP:[C3/C3/C2/C2/C2/C2/C1/C1/C1/C1], Util:6, Opt:[C8/C8/C7/C7/C6/C6/C6/C5/C5/C4/C2/C1], Cr 301,348,585 |
-| 安娜2                   | Anaconda Mk II        | Anaconda 的 Mk II 变体，社区简称 Ana2（Ana + Mk II）；750 t 货舱、C8 配电、Mk II 采矿优化硬点                                                                                                      | Anaconda Mk II, community shorthand Ana2; 750 t cargo, class 8 distributor, Mk II mining-optimised hardpoints                                                                                    |
+| 安娜2                   | Anaconda Mk II        | Anaconda 的 Mk II 变体，社区简称 Ana2（Ana + Mk II）；750 t 货舱、C8 配电、Mk II 采矿优化武器槽                                                                                                      | Anaconda Mk II, community shorthand Ana2; 750 t cargo, class 8 distributor, Mk II mining-optimised hardpoints                                                                                    |
 | Ana1 / 安娜1            | Anaconda (original)   | 与 Ana2 对应的社区称呼，指原版 Anaconda（官方名无 Mk I 后缀）；EDSY stock 护盾 **362 MJ** / 装甲 945。Anaconda Mk II（Ana2）为护盾 **403 MJ** / 装甲 1341，护盾高约 11%。 | Community shorthand paired with Ana2, referring to the original Anaconda; stock shield 362 MJ / armour 945, vs Ana2 403 MJ / 1341. |
 | 响尾蛇                   | Sidewinder Mk I       | 新手船                                                                                                                                                                         | Starter ship                                                                                                                                                                                     |
 | 鹰                     | Eagle Mk II           | 小型战斗船（注意“隼”是 Kestrel Mk II，不是 Eagle）                                                                                                                                        | Small combat ship (note: “隼” refers to Kestrel Mk II, not Eagle)                                                                                                                                 |
@@ -1478,3 +1478,9 @@ date: 2026-11-11
 | 中文 | 英文 | 中文释义 | 英文释义 |
 | --- | --- | --- | --- |
 | 航母计算器 / 航母维护费计算器 | Fleet Carrier Calculator | 估算舰队航母**购买成本、每周维护费、每跳氚耗、存款续航**的第三方网页工具，不是游戏内功能。常用：**NEWP** https://newp.io/fc-calculator（服务三态、跳跃次数/距离、货舱与油箱氚量，纯前端可分享）、**Wanderer's Toolbox** https://wanderer-toolbox.com/useful-tools/fleet-carrier-calculator（含月/年/3 年/5 年长期维护）、**PTN** https://pilotstradenetwork.com/tools/carrier-calculator、**cmdralexxxa** https://cmdralexxxa.github.io/carriercostcalc；整条航线氚耗用 **Spansh Fleet Carrier Router** https://spansh.co.uk/fleet-carrier。实际扣费看游戏内 Codex（Commander → Stats → Fleet Carriers）。**CMDRs Toolbox（含 FCC）已关停**。氚耗社区公式 `5 + 距离 × (25,000 + 货物 + 油箱氚) ÷ 200,000`（向上取整，暂停服务仍计入质量）。见 [[fleet-carriers]]、[[tools-and-resources]]。| Third-party web tools (not in-game) for estimating Fleet Carrier purchase cost, weekly upkeep, Tritium per jump and bank runway: NEWP (client-side, shareable), Wanderer's Toolbox (long-term budgets), PTN, cmdralexxxa; use Spansh Fleet Carrier Router for full-route fuel planning. Real weekly bill is in the in-game Codex. CMDRs Toolbox (incl. FCC) has shut down. See fleet-carriers.md and tools-and-resources.md. |
+
+### 48. 2026-12-09 补充（译名统一）
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 武器槽 | Hardpoint | 飞船外部安装**武器及部分工具**（采矿激光、Kill Warrant Scanner、Data Link Scanner 等）的挂点，分小型 / 中型 / 大型 / 巨型（Class 1–4），挂载方式为固定（Fixed）/ 万向（Gimballed）/ 炮塔（Turret）。**本库统一译作「武器槽」**，旧写法「武器挂点 / 武器挂载 / 硬点」为同义旧译。与 **功能挂点（Utility Slot / Utility Mount）** 不同——散热片、ECM、护盾电池等装在功能挂点，不占武器槽；按 `U` 展开 / 收起武器槽。见 [[modules-weapons]]、[[modules]]、[[ship-operations]]。 | Ship hardpoint: an external slot for weapons and some tools (mining lasers, KWS, Data Link Scanner), Class 1–4 with Fixed / Gimballed / Turret mounts. This wiki standardises on the Chinese term 武器槽 (weapon slot); 武器挂点 / 武器挂载 / 硬点 are legacy synonyms. Distinct from Utility Slots/Mounts (heat sinks, ECM, shield cell banks); press U to deploy/retract hardpoints. See modules-weapons.md. |
