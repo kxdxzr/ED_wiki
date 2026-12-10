@@ -405,7 +405,7 @@ date: 2026-11-11
 | 年度节日 / 假日活动 | Annual / Holiday Event   | Frontier 每年活动：万圣节 Galnet 解谜送外观、年末 Holiday Event（Twitch Drops/免费 ARX/送礼任务）；世界观另有新年、帝国日、圣诞节等                          | Frontier's annual events: Halloween Galnet puzzle with cosmetics, year-end Holiday Event (Twitch Drops, free ARX, gift deliveries); lore holidays include New Year, Empire Day, Christmas |
 | 执法与秩序       | Law & Disorder           | 2026-12-09 大型更新：UCB、KWS 移除、五档犯罪、船体恶名度、Record Cleaner、Criminal 星系、Copperhead 新船、FSD Destabiliser / Scanner Scrambler | Major 2026-12-09 update: Universal Crime Bounties, KWS removal, 5 crime tiers, notoriety on ship, Record Cleaner, Criminal systems, Copperhead ship, FSD Destabiliser / Scanner Scrambler |
 | 记录清理        | Record Cleaner           | Law & Disorder 新增服务：清除通缉/犯罪记录（以更新后游戏内规则为准）                                                                          | New service in Law & Disorder clearing wanted/criminal records (rules per in-game update)                                                                                                 |
-| 铜头蛇         | Copperhead               | Law & Disorder（2026-12-09）加入的新船                                                                                     | New ship added in Law & Disorder (2026-12-09)                                                                                                                                             |
+| 铜头蛇 | Copperhead | Faulcon DeLacy 2026-12-09 随 4.5.0.0 执法与秩序上线的**中型走私船**；中停机坪、默认 88 t 货舱、C7 配电、2 大型 + 4 中型武器槽、4 功能挂点，支持 SCO；ARX 抢先 16,520 / 33,000 / 60,000。两个专属模块见本节新增术语表，完整规格见 [[ships]]。 | Faulcon DeLacy medium smuggling ship released with Law & Disorder (4.5.0.0, 2026-12-09): medium pad, 88 t stock cargo, class 7 distributor, 2 large + 4 medium hardpoints, 4 utility mounts, SCO compatible; ARX early access 16,520 / 33,000 / 60,000. See ships.md. |
 
 ---
 
@@ -1486,3 +1486,15 @@ date: 2026-11-11
 | 中文 | 英文 | 中文释义 | 英文释义 |
 | --- | --- | --- | --- |
 | 武器槽 | Hardpoint | 飞船外部安装**武器及部分工具**（采矿激光、Kill Warrant Scanner、Data Link Scanner 等）的挂点，分小型 / 中型 / 大型 / 巨型（Class 1–4），挂载方式为固定（Fixed）/ 万向（Gimballed）/ 炮塔（Turret）。**本库统一译作「武器槽」**，旧写法「武器挂点 / 武器挂载 / 硬点」为同义旧译。与 **功能挂点（Utility Slot / Utility Mount）** 不同——散热片、ECM、护盾电池等装在功能挂点，不占武器槽；按 `U` 展开 / 收起武器槽。见 [[modules-weapons]]、[[modules]]、[[ship-operations]]。 | Ship hardpoint: an external slot for weapons and some tools (mining lasers, KWS, Data Link Scanner), Class 1–4 with Fixed / Gimballed / Turret mounts. This wiki standardises on the Chinese term 武器槽 (weapon slot); 武器挂点 / 武器挂载 / 硬点 are legacy synonyms. Distinct from Utility Slots/Mounts (heat sinks, ECM, shield cell banks); press U to deploy/retract hardpoints. See modules-weapons.md. |
+
+### 49. 2026-12-10 补充（4.5.0.0 新船与新模块）
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 铜头蛇 | Copperhead | Faulcon DeLacy 2026-12-09 随 4.5.0.0「执法与秩序」上线的**中型走私船**；中停机坪、默认 88 t 货舱、C7 配电、2 大型 + 4 中型武器槽、4 功能挂点，支持 SCO；ARX 抢先 16,520 / 33,000 / 60,000。见 [[ships]]。 | Faulcon DeLacy medium smuggling ship added in Law & Disorder (4.5.0.0, 2026-12-09): medium pad, 88 t stock cargo, class 7 distributor, 2 large + 4 medium hardpoints, 4 utility mounts, SCO compatible; ARX early access 16,520 / 33,000 / 60,000. See ships.md. |
+| 货舱清单扫描中和器 | Manifest Scan Neutraliser | **Copperhead 专属**功能挂点：需提前触发，使生效期间完成的货舱扫描向扫描方显示**空货舱**。 | Copperhead-only utility hardpoint: trigger ahead of a manifest scan so the completed scan reports an empty cargo hold to the scanning ship. |
+| 热排放稳定器 | Emissions Sink Stabiliser | **Copperhead 专属** 2 级可选内部：静默飞行时护盾**不再关闭**（约 50% 上限），代价是武器 / 系统电容容量与回充、极速与 Boost 下降。 | Copperhead-only size 2 optional internal: silent running no longer shuts shields off (about 50% max), at the cost of weapons/systems capacitor capacity and recharge, top and boost speed. |
+| 扫描扰频器 | Scanner Scrambler | 全船可用的功能挂点：**被动**延长被动扫描与货舱扫描耗时，为规避扫描争取时间。 | Utility hardpoint available to all ships: passively increases both passive and manifest scan times, buying time to evade detection. |
+| FSD 失稳器 | Frame Shift Drive Destabiliser | 小 / 中 / 大型武器槽的**水雷发射器**，全船可用：布设后在周围制造质量锁，阻止目标快速逃离；弹体可被击毁解除效果。 | Mine launcher for small/medium/large hardpoints, available to all ships: the deployed mine imposes a mass lock in the area to stop rapid escape; the slug can be destroyed to end the effect. |
+| 急速等离子加速器 | Rapid Plasma Accelerator | Merc Gear 大型武器槽新模块：增加弹丸飞行时间与射速，整体更易命中目标。 | New Merc Gear large hardpoint module: increases projectile flight time and rate of fire, making hits easier. |
+| 超低排放发电装置 | Super Low Emissions Powerplant | Merc Gear 核心内部新模块：「低排放」发电装置的替代版本，显著提升热效率。 | New Merc Gear core internal: an alternative to the Low Emissions power plant with significantly improved heat efficiency. |

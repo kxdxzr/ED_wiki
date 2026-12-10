@@ -431,6 +431,10 @@ type: entity
 |------|------|------|------|------|
 | Cargo Hatch | 1 | H | 0 | 0.60 |
 
+## 4.5.0.0 新增核心模块（Law & Disorder）
+
+- **超低排放发电装置（Super Low Emissions Powerplant）**：Merc Gear 新模块，「低排放」发电装置的替代版本，显著提升热效率。完整新模块清单见 [[modules]]。
+
 ## 机制补充
 
 以下为 Fandom ED Wiki 对应模块页的使用机制（2026-11-12 抓取），补充表格之外的行为差异。

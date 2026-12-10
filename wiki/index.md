@@ -1,7 +1,7 @@
 ---
 tags: [index]
 type: index
-date: 2026-11-22
+date: 2026-12-10
 ---
 
 # LLM-WIKI 索引：精英：危险 知识库
@@ -41,13 +41,13 @@ date: 2026-11-22
 | [[strong-weak-links]] | 强链与弱链机制——设施如何影响市场经济的核心机制，强链修正值、港口嵌套策略 |
 | [[system-states]] | 星系状态系统——25+种经济/治安/冲突/事件状态的触发、持续时间与影响；状态操纵指南、冲突规则表 |
 | [[factions]] | 派系系统——PMF、NPC派系、声望、影响力、资产与控制、政府类型与道德分类；常见/知名派系与组织（飞行员联合会/Pilots Federation、The Dark Wheel、Sirius、Core Dynamics、Faulcon DeLacy、Lakon、Gutamaya、Azimuth、Nova Paresa、Aegis 等） |
-| [[ships]] | 飞船与配置推荐——运输船、战斗船、探索船、采矿船的 BGS 和殖民用途；货船升级路径（Lynx 0 Cr 预构舰→T6→T7→T8→T9→PC2 终局；长途运输常用 Anaconda（大型多用途）/里海；Cutter 不再作为运输目标）；采矿船仅保留 T11/Ana2/Cutter/Panther/Python/AspX 摘要，完整对比见 [[mining]]；含“其他舰船点评”（玩家口径的 13 艘小型/中型/大型补充点评）、EDSY 2026-10-21 全量 49 艘属性表（价格/默认配置/最大货舱/最远-满载跳跃/速度/机动评分/**护盾/装甲**；含 Ana1=Anaconda 护盾 362 / Ana2=Anaconda Mk II 护盾 403 的对比）、11 艘 SCO 优化船说明，以及轻装竞速配置的满魔改极速/助推参考表（G5 Dirty + Drag，标注质量上限） |
-| [[modules]] | 飞船模块目录——965 个变体 / 68 个类型；核心内部、可选内部、功能挂载、武器槽（Hardpoint）四类，含价格/质量/功耗/关键数值；新增 Mk II 变体索引（28 个型号、专属飞船与命名差异）、武器伤害类型/衰减/弹速与模块机制补充；DSS 段含 stock / 常规 G5 / 预改 V1 / Merc Long Range 对比（V1 探针 40，常规 G5 30）；Bulkheads 段含 49 艘船各型号装甲价格表（随船体定价） |
+| [[ships]] | 飞船与配置推荐——运输船、战斗船、探索船、采矿船的 BGS 和殖民用途；货船升级路径（Lynx 0 Cr 预构舰→T6→T7→T8→T9→PC2 终局；长途运输常用 Anaconda（大型多用途）/里海；Cutter 不再作为运输目标）；采矿船仅保留 T11/Ana2/Cutter/Panther/Python/AspX 摘要，完整对比见 [[mining]]；含“其他舰船点评”（玩家口径的 13 艘小型/中型/大型补充点评）、EDSY 2026-10-21 全量 49 艘属性表（价格/默认配置/最大货舱/最远-满载跳跃/速度/机动评分/**护盾/装甲**；含 Ana1=Anaconda 护盾 362 / Ana2=Anaconda Mk II 护盾 403 的对比）、11 艘 SCO 优化船说明，以及轻装竞速配置的满魔改极速/助推参考表（G5 Dirty + Drag，标注质量上限）；Copperhead（铜头蛇，4.5.0.0 中型走私船：88 t 货舱、C7 配电、2 大 4 中武器槽、4 功能挂点、两专属模块、SCO、ARX 16,520/33,000/60,000） |
+| [[modules]] | 飞船模块目录——965 个变体 / 68 个类型；核心内部、可选内部、功能挂载、武器槽（Hardpoint）四类，含价格/质量/功耗/关键数值；新增 Mk II 变体索引（28 个型号、专属飞船与命名差异）、武器伤害类型/衰减/弹速与模块机制补充；DSS 段含 stock / 常规 G5 / 预改 V1 / Merc Long Range 对比（V1 探针 40，常规 G5 30）；Bulkheads 段含 49 艘船各型号装甲价格表（随船体定价）；4.5.0.0 新增模块表（货舱清单扫描中和器 / 热排放稳定器 / 扫描扰频器 / FSD 失稳器 / 急速等离子加速器 / 超低排放发电装置）；KWS 已移除 |
 | [[population]] | 人口系统——人口增长公式、渐近人口、生产系数的影响 |
 | [[security]] | 治安系统——安全值、治安滑块、星系安全等级、ATR先进战术反应部队、恶名度机制、无政府主义派系特殊治安 |
 | [[crime-and-punishment]] | 犯罪与惩罚——罚款/赏金/热船热模块、恶名度 0–10 与衰减、ATR、拘留中心与破产、星际代理人洗白、无政府空间例外；Law & Disorder（2026-12）重构预告 |
 | [[anarchy-factions]] | 无政府主义派系——无法无天机制、无安保/无罚款/无恶名、黑市与赃物、BGS 维护特殊规则（治安滑块锁中、放弃次要资产）、Odyssey 定居点突袭、2026-12 改称 Criminal |
-| [[bounty-hunting]] | 赏金狩猎——Wanted/Warrant 与 KWS 扫描、RES 四档/NAV/CNB（CNB 生成星系：低治安/海盗势力、非仅无政府；1,000 ls 内导航面板可见）、击杀判定与赏金凭证、典型赏金数值、Massacre/CZ 叠加、误伤与恶名 |
+| [[bounty-hunting]] | 赏金狩猎——Wanted/Warrant 与 KWS 扫描（KWS 已于 4.5.0.0 移除，下文相关段落为旧版记录）、RES 四档/NAV/CNB（CNB 生成星系：低治安/海盗势力、非仅无政府；1,000 ls 内导航面板可见）、击杀判定与赏金凭证、典型赏金数值、Massacre/CZ 叠加、误伤与恶名 |
 | [[pvp]] | PvP 与约架——Open 随机遭遇 vs 双方约定的切磋；社区约架常见规则（禁 Drag / 奶光、配装与场地约定），规则仅对约架双方有效 |
 | [[signal-sources]] | 信号源——System Signal Source 与 USS 类型（Degraded/Encoded/Combat Aftermath/HGE/Convoy/Distress/Weapons Fire/NHSS）、Deep Space/Shipping Lane/SOI 刷新、HGE 材料表与刷法、固定/事件信号、**未注册通讯信标（UCB）加密音频与社区解谜（Formidine Rift / Conflux / Sol-Achenar-Gateway 数字信标）** |
 | [[materials-trading]] | 材料交易——三类 Material Trader 与经济/治安/人口条件、G1–G5 存储上限、同类别/跨类别兑换率（1:3 / 1:6 / 6:1）、类别表、刷材料与兑换策略 |
@@ -91,9 +91,9 @@ date: 2026-11-22
 | 页面 | 摘要 |
 |------|------|
 | [[lore]] | 世界观与历史——Elite 系列前传、守护者与 Thargoid 远古史（Monolith Network / Constructs / 守护者灭绝）、三大超级大国、第一次与第二次 Thargoid 战争（3111–3151、3303–3310）、The Club 与 Project Dynasty、Salvation/Azimuth 与 Project Seraph、Colonia 建国（Jaques 误跳 / 八月大迁徙 / Colonia Bridge）、战后重建（3311–3312）、关键人物、术语与 FTL 世代 |
-| [[version-history]] | 版本与更新历史——Live 4.0 / Legacy 3.8 / Horizons / Odyssey 分支差异；2014–2026 更新时间线（1.0→4.4.2.1）；2024–2026 新船与载具首发表；当前 4.4.2.1、2026-12 Law & Disorder 预告；ARX 抢先、主机版与回坑常见问题 |
+| [[version-history]] | 版本与更新历史——Live 4.0 / Legacy 3.8 / Horizons / Odyssey 分支差异；2014–2026 更新时间线（1.0→4.5.0.0）；2024–2026 新船与载具首发表（含 2026-12-09 Copperhead）；当前 4.5.0.0 执法与秩序；ARX 抢先、主机版与回坑常见问题 |
 | [[development]] | 开发与主要制作人——Frontier Developments、David Braben（前总监，2022-08 卸任）/ Piers Jackson（现任总监）/ Gauthier Verquerre（制作人）；COBRA 引擎、Kickstarter 众筹（£1.58m）、离线模式取消、各平台发行日期与 Horizons/Odyssey 资料片背景 |
-| [[upcoming]] | 近期前瞻——Law & Disorder（2026-12-09）UCB/五档犯罪/Record Cleaner/船体恶名度/Criminal 星系/海盗走私/新模块/Copperhead/ARX 商店，及已实装的 Anaconda Mk II 与旧船再平衡 |
+| [[upcoming]] | 前瞻归档（已实装）——Law & Disorder（2026-12-09 4.5.0.0）UCB/六档犯罪/Record Cleaner/船体恶名度/Criminal 星系/海盗走私/新模块/Copperhead/ARX 商店，及 Anaconda Mk II 与旧船再平衡；实装口径以 [[version-history]]、[[ships]]、[[modules]] 为准 |
 
 ## 概念页（策略与模式）
 

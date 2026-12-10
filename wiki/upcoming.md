@@ -5,7 +5,7 @@ type: entity
 
 # 近期前瞻 (Upcoming Previews)
 
-> 本页整理 Frontier 官方 Dev Log 中**尚未实装或刚公布**的内容。**日期与细节可能变动**，以更新当天游戏内与官方公告为准；当前版本机制见 [[version-history]] 与各实体页。
+> 本页整理 Frontier 官方 Dev Log 的发布前瞻，作为历史记录保留。**Law & Disorder 相关内容已于 2026-12-09 随 4.5.0.0 实装**：Copperhead 规格见 [[ships]]，新模块见 [[modules]]，现行犯罪机制见 [[crime-and-punishment]]；版本记录见 [[version-history]]。
 
 ## 执法与秩序（Law & Disorder）（免费更新，2026-12-09）
 
@@ -69,9 +69,11 @@ type: entity
 
 | 内容 | 说明 |
 |------|------|
-| **Scanner Scrambler** | 被扫描时争取额外反应时间的新模块 |
-| **FSD Destabiliser** | 单发武器：发射小物体在目标附近制造质量锁，阻止快速逃逸；目标可击毁弹体解除效果（PvP 拦截/海盗用） |
-| **Copperhead** | Faulcon DeLacy 走私船，随 执法与秩序 于 **2026-12-09** 上线；隐蔽引擎/散热口、大型 Ship Kit 改变轮廓；另有**两个专属货物保护模块**（细节待官方公布） |
+| **Scanner Scrambler**（扫描扰频器） | 功能挂点，**全船可用**；被动延长被动扫描与货舱扫描耗时，为规避扫描争取时间；预构 Stellar / Galactic 已装 |
+| **FSD Destabiliser**（FSD 失稳器） | **水雷发射器**（小 / 中 / 大型武器槽），全船可用；布设后在周围制造质量锁，阻止目标快速逃离；弹体可被击毁解除（PvP 拦截 / 海盗用）。官方前瞻曾称「单发武器」，实装为水雷 |
+| **Manifest Scan Neutraliser**（货舱清单扫描中和器） | 功能挂点，**Copperhead 专属**；需提前触发，使扫描完成时对方看到空货舱 |
+| **Emissions Sink Stabiliser**（热排放稳定器） | 可选内部（2 级），**Copperhead 专属**；静默飞行时护盾不再关闭（约 50% 上限），代价是电容与速度下降 |
+| **Copperhead**（铜头蛇） | Faulcon DeLacy 中型走私船，**已随 4.5.0.0 于 2026-12-09 实装**（ARX 抢先）；中停机坪、默认 88 t 货舱、C7 配电、2 大型 + 4 中型武器槽、4 功能挂点；完整规格见 [[ships]] |
 
 ### 视觉与商店
 
@@ -94,3 +96,4 @@ type: entity
 ## 来源
 
 - Frontier Dev Log：2026-09-24（执法与秩序 首次细节）、2026-10-14（犯罪系统、Anaconda Mk II 规格、旧船再平衡、Found Adrift）、2026-11-26（Copperhead、执法与秩序 视觉、新模块、ARX 商店），抓取于 2026-11-27。
+- [4.5.0.0 更新说明](https://www.elitedangerous.com/news/updates/4-5-0-0)（2026-12-09，实装口径优先于前瞻）、[Copperhead ARX 抢先公告](https://www.elitedangerous.com/news/copperhead-available-now-arx-early-access)、[官方前瞻 / 设计访谈](https://www.elitedangerous.com/news/sneak-first-look-faulcon-delacys-copperhead)（2026-12-04）、[官方商店页规格](https://www.elitedangerous.com/store/ships/copperhead)。

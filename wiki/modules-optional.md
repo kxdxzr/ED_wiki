@@ -735,6 +735,10 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Supercruise Assist | 1 | E | 9,120 | 0.30 |
 | Advanced Docking Computer | 1 | E | 13,510 | 0.45 |
 
+## 4.5.0.0 新增可选内部（Law & Disorder）
+
+- **热排放稳定器（Emissions Sink Stabiliser）**：2 级，Copperhead 专属。静默飞行时护盾不再关闭（约 50% 上限），但降低武器 / 系统电容容量与回充、极速与 Boost。完整新模块清单见 [[modules]]。
+
 ## 机制补充
 
 以下为 Fandom ED Wiki 对应模块页的使用机制（2026-11-12 抓取），补充表格之外的行为差异。

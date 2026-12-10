@@ -1,7 +1,7 @@
 ---
 tags: [entity, history, updates]
 type: entity
-date: 2026-11-22
+date: 2026-12-10
 ---
 
 # 版本与更新历史 (Version History)
@@ -93,7 +93,7 @@ date: 2026-11-22
 | 2026-09-03 | 4.4.1.1 | Rhino 热修 | 钻机单次采集数 9→12；BT Easy 难度等调整（详见 [[operations]]） |
 | 2026-10-20 | 4.4.2.0 | Anaconda Mk II | Anaconda Mk II；旧船再平衡（Asp Scout、Federal Dropship、Imperial Clipper、Type-6、Type-7、Viper Mk IV、Sidewinder、Eagle、Caspian、Mandalay 的槽位/跳跃/护盾/机动）；切割工具追踪改进 |
 | 2026-10-23 | 4.4.2.1 | Anaconda Mk II Update 2 | 修复补丁；截至 2026-11-22 的当前版本 |
-| 2026-12（计划） | 待公布 | 执法与秩序（Law & Disorder） | 犯罪与惩罚、海盗/走私、赏金与权威响应重做 |
+| 2026-12-09 | 4.5.0.0 | 执法与秩序（Law & Disorder） | 犯罪/惩罚/海盗/走私重做、六档犯罪、UCB、Record Cleaner、Criminal 星系、Copperhead 与 4 个新模块；KWS / Interstellar Factors 移除、ATR 更名 Omnipol |
 
 ## 2024–2026 新船与载具
 
@@ -112,13 +112,14 @@ date: 2026-11-22
 | Nomad | 舰载小艇 (SLV) | 2026-06-30（ARX）/ 2026-11-05（信用币） | 可着陆小船；Mk II Biological Scanner、固定 Pulse Laser；无 FSD |
 | Rhino | SRV | 2026-09-02（ARX）/ 2026-12-03（信用币，Fandom 记载；官方公告待核） | 自 Scorpion 以来首辆新 SRV；地表采矿；60,387 Cr |
 | Anaconda Mk II | 大型多用途 | 2026-10-20（ARX） | SCO 兼容；舰船平衡；截至 2026-11-28 仍 ARX 独占 |
+| Copperhead | 中型走私 / 货运 | 2026-12-09（ARX） | Faulcon DeLacy；默认 88 t 货舱、C7 配电、2 大型 + 4 中型武器槽、两专属模块；中停机坪 |
 
-> ARX 抢先期通常约 **3–4 个月或更长**（Nomad 约 4 个月），之后开放信用币购买；Lynx Highliner 例外，直接信用币发售。信用币开售一般以官方 Galnet “enters full production” 公告为准；Rhino 于 2026-12-03 开放信用币购买（Fandom 记载 + 2026-12-04 玩家实测，官方 Galnet 公告待核），Anaconda Mk II 截至 2026-11-28 仍只有 ARX。
+> ARX 抢先期通常约 **3–4 个月或更长**（Nomad 约 4 个月），之后开放信用币购买；Lynx Highliner 例外，直接信用币发售。信用币开售一般以官方 Galnet “enters full production” 公告为准；Rhino 于 2026-12-03 开放信用币购买（Fandom 记载 + 2026-12-04 玩家实测，官方 Galnet 公告待核），Anaconda Mk II 截至 2026-11-28 仍只有 ARX；Copperhead 于 2026-12-09 起 ARX 抢先，官方称之后进入常规船厂。
 
-## 当前状态（2026-11-22）
+## 当前状态（2026-12-10）
 
-- **最新版本**：4.4.2.1（2026-10-23）。4.4 线主题是 **Operations**——1–4 人多阶段 PvE 副本，入口在任意有市场的站点，详见 [[operations]]。
-- **下一次主要更新**：**执法与秩序**（**2026-12-09**，版本号待公布）。重做犯罪与惩罚、海盗/走私、罚款/赏金、权威响应与犯罪状态；前瞻细节（UCB、五档犯罪、记录清理（Record Cleaner）、船体恶名度、Criminal 星系、新模块与 Copperhead）见 [[upcoming]]；相关页 [[crime-and-punishment]]、[[anarchy-factions]]。
+- **最新版本**：**4.5.0.0（2026-12-09，执法与秩序 / Law & Disorder）**。主题是犯罪、惩罚、海盗与走私重做：六档犯罪、UCB、Record Cleaner、Criminal 星系、船体恶名度、Copperhead 与 4 个新模块；KWS 与 Interstellar Factors 已移除，ATR 更名为 Omnipol。详见 [[crime-and-punishment]]、[[upcoming]]。
+- **下一次主要更新**：待 Frontier 公布。4.5.0.0 的发布前瞻归档见 [[upcoming]]；相关页 [[crime-and-punishment]]、[[anarchy-factions]]。
 - **银河状态（3312）**：8 艘 Titan 全部被毁；Spire 全部休眠；Maelstrom 腐蚀云已消散；HIP 22460 于 3311-01-16 被 AXI/XSF 清除。Titan 墓地、Spire 与 Guardian 遗迹坐标见 [[alien-sites]]。
 - **殖民**：Trailblazers 后玩家已建立约 8 万个新星系（动态数字，来源为 2026-11 社区报道，非实时计数）；机制与规划见 [[colonization]]、[[colonization-planning]]。
 - **新玩家**：购买 Live 4.0 + Odyssey；主机版只能停留在 Legacy 3.8。入门路线见 [[new-player-guide]]。

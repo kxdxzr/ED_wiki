@@ -178,6 +178,7 @@ type: entity
 | **Lynx Highliner**        | 中型客运               | 中     | SCO优化、3个固定客舱位、最大142T货舱；Standard 预构舰 0 ARX 可免费起步 |
 | **Anaconda Mk II**        | 大型旗舰               | 大     | SCO优化、战机库、208T默认货舱、1341装甲，可装 Mining Volley Repeater（大型矿船首选） |
 | **Nomad**                 | 舰载探索小艇（SLV）    | 无     | 无 FSD、单座、可着陆且有内部空间；Mk II Biological Scanner 飞行中扫描并标绿未采样生物；详见下方 |
+| **Copperhead**            | 走私 / 高风险货运     | 中     | Faulcon DeLacy 中型隐身走私船；2 大型 + 4 中型武器槽、4 功能挂点、两专属模块；详见下方 |
 
 ### Nomad（舰载探索小艇 / SLV）
 
@@ -197,6 +198,40 @@ type: entity
 **与 SLF / 小型着陆船的区别**：SLF 为母船远程投影操控、不能着陆、无内部；小型着陆船能落地但占地大、需找平地且有 FSD；Nomad 是驾驶员**物理坐在舱内**、可几乎任意地点着陆、有内部、无 FSD、无原材料采集能力。
 
 > 来源：[Frontier 官方 Nomad ARX Early Access 公告](https://elitedangerous.com/news/nomad-available-now-arx-early-access)、[4.4.0.0 更新说明](https://elitedangerous.com/news/updates/4-4-0-0)、[商店页规格](https://www.elitedangerous.com/store/ships/nomad)、[June Dev Log](https://elitedangerous.com/news/elite-dangerous-june-dev-log-2026)、[Fandom Nomad](https://elite-dangerous.fandom.com/wiki/Nomad)（信用币开售日期、无原材料采集）、[INARA 实测日志](https://inara.cz/elite/logbook/99320/)（扫描器标绿）。信用币开售日期为社区口径，官方更新说明未单列。
+
+### Copperhead（铜头蛇，走私 / 高风险货运）
+
+> **Copperhead** 是 Faulcon DeLacy 制造的**中型（Medium 停机坪）走私运输船**，2026-12-09 随 **4.5.0.0 执法与秩序（Law & Disorder）** 上线，先以 **ARX 抢先体验**发售，官方称之后会进入常规船厂。定位是「把高价值 / 违禁货物低调送出敌对星系」：引擎与散热口藏在装甲板下以降低热信号，加速极快，可在安保扫描完成前冲进停靠口；配有两个专属模块分别用于静默飞行保盾与伪造货舱清单。它**不是大宗货船**（默认 88 t 货舱），**不兼容舰载机库 / SRV**，支持 **SCO 超巡过充**；主机 Legacy 无此船。
+
+**官方规格**（[Frontier 商店页](https://www.elitedangerous.com/store/ships/copperhead)）：
+
+| 项目 | 数值 | 项目 | 数值 |
+|------|------|------|------|
+| 极速 | 277 m/s | Boost | 420 m/s |
+| 机动 | 3 / 10 | 质量 | 280 t |
+| 护盾 | 281 | 装甲 | 387 |
+| 跳跃（满载 / 空载） | 12.13 / 14.67 LY | 默认货舱 | 88 t |
+| 停机坪 | 中 | 多乘员座位 | +2（共 3 人） |
+| 尺寸（长 × 宽 × 高） | 96.25 × 66.20 × 20.30 m | 战机库 | 无 |
+
+**槽位**（官方 4.5.0.0 更新说明）：
+
+- **核心内部**：动力装置 6、推进器 6、FSD 5、生命维持 4、能量分配器 **7**、传感器 6、燃料罐 5。
+- **可选内部**：1 级 ×1、2 级 ×1、3 级 ×0、4 级 ×2、5 级 ×4（其中 1 个货舱位）、6 级 ×2（其中 1 个货舱位）；**兼容 Mk II 货架**（官方前瞻标注 Cargo Compatible）。
+- **武器槽**：2 个大型（3 级，机身上方）+ 4 个中型（2 级，两具在机尾、两具在机腹下方），共 6 个；**功能挂点 4 个**。武器槽与功能挂点数量来自官方前瞻与媒体试驾，官方更新说明未逐项列出。
+
+**专属与配套模块**（详见 [[modules]]）：
+
+| 模块 | 类型 | 归属 | 作用 |
+|------|------|------|------|
+| 货舱清单扫描中和器（Manifest Scan Neutraliser） | 功能挂点 | Copperhead **专属** | 提前触发，在对方货舱扫描**完成时**生效，令扫描方看到空货舱 |
+| 热排放稳定器（Emissions Sink Stabiliser） | 可选内部（2 级） | Copperhead **专属** | 静默飞行时护盾不再关闭（约 50% 上限），代价是武器 / 系统电容容量与回充、极速与 Boost 下降 |
+| 扫描扰频器（Scanner Scrambler） | 功能挂点 | 全船可用 | 被动延长被动扫描与货舱扫描耗时，为规避扫描争取时间 |
+| FSD 失稳器（Frame Shift Drive Destabiliser） | 水雷发射器（小 / 中 / 大型武器槽） | 全船可用 | 布设后在周围制造质量锁，阻止目标快速逃离；弹体可被击毁解除 |
+
+**ARX 预构版本**：Standard **16,520**（裸船 + 船厂解锁 + 车主会徽章）/ Stellar **33,000**（高配走私配置 + Night-Runner Red 涂装 + Industrial Ship Kit + 上述模块）/ Galactic **60,000**（Stellar 全部 + Thermal Purple Holo-Kit + Dagger Ship Kit + 6 款涂装）。另有内部套件包（Cargo / Data / Pharmaceutical，各 17,500 ARX）与 Dagger Pack（16,800 ARX）等外观包。预构舰可在任意船厂部署，被毁可免费重新部署（加装模块需另付信用币）。
+
+> 来源：[4.5.0.0 更新说明](https://www.elitedangerous.com/news/updates/4-5-0-0)、[官方商店页](https://www.elitedangerous.com/store/ships/copperhead)、[Copperhead ARX 抢先公告](https://www.elitedangerous.com/news/copperhead-available-now-arx-early-access)、[官方前瞻 / 设计访谈](https://www.elitedangerous.com/news/sneak-first-look-faulcon-delacys-copperhead)（2026-12-04）。规格为商店页 stock 数值，不含工程改造。
 
 ## 完整飞船属性参考
 

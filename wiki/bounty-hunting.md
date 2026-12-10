@@ -20,6 +20,8 @@ type: entity
 | Frame Shift Wake Scanner | 扫描高能量尾流，目标跳走时可追踪；只对高价值目标值得追 |
 | Profile Analyser（步行） | 扫描步行目标，显示其犯罪记录；不能扫飞船 |
 
+> **4.5.0.0（2026-12-09）变更**：Kill Warrant Scanner（KWS）已从游戏中移除，持有模块按价值退还信用币。本页下文涉及 KWS 的段落为旧版本机制记录；现行赏金与犯罪规则见 [[crime-and-punishment]]。
+
 要点：
 
 - **先扫再打**。目标未显示 `Wanted` 就开火，会给自己招来赏金。

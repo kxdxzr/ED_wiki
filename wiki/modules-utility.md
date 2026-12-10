@@ -27,7 +27,9 @@ type: entity
 | Shield Booster | 0 | B | 122,000 | 3.0 | 1.00 | 16.0% |
 | Shield Booster | 0 | A | 281,000 | 3.5 | 1.20 | 20.0% |
 
-## 赏金扫描仪（Kill Warrant Scanner，ukws）— 5 个变体
+## 赏金扫描仪（Kill Warrant Scanner，ukws）— 5 个变体（4.5.0.0 已移除）
+
+> **4.5.0.0（2026-12-09）起 Kill Warrant Scanner 已从游戏中移除**，持有模块按价值退还信用币（在 Squadron bank 中的退至银行）。下表为 EDSY 2026-10-21 的历史数据，仅供参考；现行赏金规则见 [[bounty-hunting]]、[[crime-and-punishment]]。
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 扫描距离 (m) | 扫描时间 (s) | 最大角度 (°) |
 |------|------|------|------|------|------|------|------|------|
@@ -101,6 +103,12 @@ type: entity
 | Enhanced Xeno Scanner | 0 | C | 745,950 | 1.3 | 0.80 | 2,000 | 10.0 | — | — | — |
 | Pulse Wave Xeno Scanner | 0 | C | 850,000 | 3.0 | 1.00 | 1,000 | 10.0 | — | — | — |
 | Shutdown Field Neutraliser | 0 | F | 63,000 | 1.3 | 0.20 | — | — | 3,000 | 1.0 | 0.25 |
+
+## 4.5.0.0 新增功能挂点（Law & Disorder）
+
+- **扫描扰频器（Scanner Scrambler）**：全船可用，被动延长被动扫描与货舱扫描耗时。
+- **货舱清单扫描中和器（Manifest Scan Neutraliser）**：Copperhead 专属，提前触发后让完成的货舱扫描显示空舱。
+- **Kill Warrant Scanner（赏金扫描仪）已于 4.5.0.0 移除**，下方 KWS 表为历史数据；完整新模块清单见 [[modules]]。
 
 ## 机制补充
 
