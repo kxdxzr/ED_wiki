@@ -360,6 +360,16 @@
   "ablativeLightweight": null
  },
  {
+  "name": "Copperhead",
+  "fdname": "MediumSmuggler01",
+  "lightweight": 0,
+  "reinforced": 29299890,
+  "military": 65924760,
+  "mirrored": 155802170,
+  "reactive": 172649610,
+  "ablativeLightweight": null
+ },
+ {
   "name": "Corsair",
   "fdname": "Corsair",
   "lightweight": 0,

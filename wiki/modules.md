@@ -124,7 +124,7 @@ type: entity
 
 ## 4.5.0.0 新增模块（Law & Disorder，2026-12-09）
 
-> 官方前瞻口径为 **4 个新模块**（走私 / 海盗向）；另在更新说明中单列 **2 个 Merc Gear 新模块**，两者分开列出。这些模块**不在 EDSY 2026-10-21 快照内**，故不并入上方按类型统计的模块表；效果以官方更新说明与游戏内 outfitting 为准。另：**Kill Warrant Scanner（赏金扫描仪）已在该版本移除**，持有模块按价值退还信用币（在 Squadron bank 中的退至银行）；`modules-utility.md` 中的 KWS 表仅为历史数据。同版本 **Experimental Weapon Stabiliser** 的模块分类改为 Experimental。
+> 官方前瞻口径为 **4 个新模块**（走私 / 海盗向）；另在更新说明中单列 **2 个 Merc Gear 新模块**，两者分开列出。**4 个新模块已进入 EDSY 2026-12-06 快照**（下方补 EDSY 数值），但不在本地 2026-10-21 快照内，故不并入上方按类型统计的模块表；Merc Gear 两件 EDSY 尚未收录。另：**Kill Warrant Scanner（赏金扫描仪）已在该版本移除**，持有模块按价值退还信用币（在 Squadron bank 中的退至银行）；`modules-utility.md` 中的 KWS 表仅为历史数据。同版本 **Experimental Weapon Stabiliser** 的模块分类改为 Experimental。
 
 ### 四个新模块（走私 / 海盗向）
 
@@ -134,6 +134,17 @@ type: entity
 | 热排放稳定器 | Emissions Sink Stabiliser | 可选内部（2 级） | **Copperhead 专属** | 静默飞行时护盾不再关闭（约 50% 上限）；代价是武器 / 系统电容容量与回充、极速与 Boost 下降 |
 | 扫描扰频器 | Scanner Scrambler | 功能挂点 | 全船可用 | 被动延长被动扫描与货舱扫描耗时，为规避扫描争取时间 |
 | FSD 失稳器 | Frame Shift Drive Destabiliser | 水雷发射器（小 / 中 / 大型武器槽） | 全船可用 | 布设后在周围制造质量锁，阻止目标快速逃离；弹体可被击毁解除效果 |
+
+**EDSY 2026-12-06 数值**（`eddb.js`，stock、未工程改造；`reserved:19` = Copperhead 专属）：
+
+| 模块 | EDSY ID | 价格 (Cr) | 级别 / 评级 | 质量 (t) | 功耗 (MW) | 关键字段 |
+|------|---------|----------:|-------------|---------:|----------:|----------|
+| Manifest Scan Neutraliser | 58053 | 1,041,480 | 0 / E | 3.00 | 0.40 | `ecmpwr` 10、`ecmdur` 3.0 s、`ecmheat` 50、`ecmcool` 5；`reserved:{19:1}` |
+| Emissions Sink Stabiliser | 13261 | 1,345,300 | 2 / F | 0.00 | 0.90 | `srshield` 50、`srspeed` 75、武器 / 系统电容容量与回充均 50；`reserved:{19:1}` |
+| Scanner Scrambler | 58064 | 824,070 | 0 / F | 0.50 | 0.20 | EDSY 尚未给出扫描耗时倍率字段，效果以官方说明为准 |
+| FSD Destabiliser Mine Launcher | 80192 / 80292 / 80392 | 1,849,790 / 3,768,230 / 6,256,140 | 1 / 2 / 3，I | 4.00 | 0.40 | 固定（`F`）水雷发射器，弹匣 + 备弹 1+1，重装 6.6 s，`aoerng` 25 m |
+
+> EDSY 的 `srshield` 50 / `srspeed` 75 说明静默飞行时护盾上限约 **50%**、极速约 **75%**；与官方商店页「half-strength shields」一致。
 
 ### 另增的两个 Merc Gear 模块
 

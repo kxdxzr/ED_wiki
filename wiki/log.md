@@ -5,6 +5,23 @@ type: log
 
 # 操作日志
 
+## [2026-12-10] copperhead-edsy | 把 EDSY 的 Copperhead 数值并入属性表与原始库
+
+**操作类型**：用户指出「edsy 应该更新了 copperhead」。
+
+**核实**：下载 EDSY `eddb.js`（线上 `Last-Modified: 2026-12-06`）确认已收录 Copperhead：`id:19`、`fdname:'MediumSmuggler01'`、`retail:73,249,729`、`slots.hardpoint:[3,3,2,2,2,2]`、`utility:4`、核心 C6/C6/C5/C4/C7/C6/C5、可选内部 10 槽，并安装 SCO FSD。EDSY 同时也已收录 4 个新模块（Merc Gear 两件尚未收录）。按 `taleden/EDSY` 的 `getMassCurveMultiplier` / `getJumpDistance` / 护盾与装甲公式逐项重算，并用 Krait Mk II、Python Mk II、Anaconda Mk II 三艘对照验证：速度、助推、护盾、装甲、默认货舱、最远跳跃与现有表**逐项一致**（机动评分因新旧快照 raw 值微差有 ±1 浮动；Krait 的 FSD 数值在 12-06 快照略有变化）。
+
+**修改**：
+- `raw/ship/`：新增 `Copperhead.json`，`_index.json` / `_by_class.json` / `_by_size.json` / `_bulkheads.json` 同步补 19 号船（保持原缩进与排序）；README 从 49 艘改为 50 艘并标明 Copperhead 取 2026-12-06 快照。
+- `wiki/ships.md`：属性表在 Lynx Highliner 与 Corsair 之间插入 Copperhead 行——价格 73,249,729、+2 多人、中停机坪、277/410 m/s、机动 68、护盾 281、装甲 387、质量 280 t、货舱 88/342、跳跃 14.7/12.1、SCO；SCO 优化船清单 11→12 艘；数据来源注说明 49 艘为 2026-10-21 快照、Copperhead 为 2026-12-06 快照；Copperhead 官方规格表补「商店 Boost 420 为标称值、EDSY stock 计算 410」的差异说明与最大货舱 342 t 口径（标准货架 294 t + 5 级 / 6 级 Mk II 兼容位 48 / 96 t）。
+- `wiki/modules.md`：4 个新模块补 EDSY 2026-12-06 数值表——Manifest Scan Neutraliser（58053，1,041,480 Cr，0/E，3 t，0.40 MW，`ecmdur` 3 s）、Emissions Sink Stabiliser（13261，1,345,300 Cr，2/F，0.90 MW，`srshield` 50 / `srspeed` 75、电容与回充 50）、Scanner Scrambler（58064，824,070 Cr，0/F，0.50 t，0.20 MW）、FSD Destabiliser Mine Launcher（80192/80292/80392，1/2/3 级，1.85M/3.77M/6.26M Cr，固定水雷，1+1 弹药，6.6 s 重装，25 m 范围）；`reserved:{19:1}` 佐证两模块 Copperhead 专属。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：Copperhead 词条补 EDSY stock 数值与 342 t 最大货舱。
+- `wiki/index.md`：ships / modules 摘要改为 50 艘、12 艘 SCO、含 EDSY 新模块数值。
+
+**未改动**：其余 49 艘数值仍取 2026-10-21 快照；Merc Gear 两模块 EDSY 未收录，保留官方更新说明口径；`upcoming.md` 历史记录。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-10] copperhead-release | 入库 Copperhead 实装数据与 4.5.0.0 新模块
 
 **操作类型**：用户说明「铜头蛇已经出了，看看有没有数据可以入库的」。

@@ -1,12 +1,12 @@
 # /raw/ship/ — Elite Dangerous Ship Database
 
-**Source**: EDSY (edsy.org) eddb.js — last modified 2026-10-21
+**Source**: EDSY (edsy.org) eddb.js — 49 ships last modified 2026-10-21; Copperhead added from the 2026-12-06 snapshot
 **Extraction date**: 2026-11-07
-**Total ships**: 49 (16 Small + 21 Medium + 12 Large)
+**Total ships**: 50 (16 Small + 22 Medium + 12 Large)
 
 ## File Structure
 
-- `_index.json` — All 49 ships with complete stats (sorted by class then cost)
+- `_index.json` — All 50 ships with complete stats (sorted by class then cost)
 - `_by_class.json` — Ships grouped by landing pad size (keys: 1/2/3)
 - `_by_size.json` — Legacy alias of `_by_class.json` (same grouping, kept for compatibility)
 - `{ShipName}.json` — Individual ship files with full data (including stock loadout)
@@ -51,13 +51,13 @@
 
 ## 装甲价格
 
-- `_bulkheads.json` — 49 艘船的五种 Bulkheads 价格（Lightweight / Reinforced / Military / Mirrored / Reactive），提取自 EDSY `eddb.js`（Last-Modified 2026-11-11）。
+- `_bulkheads.json` — 50 艘船的五种 Bulkheads（Copperhead 取 2026-12-06 快照） 价格（Lightweight / Reinforced / Military / Mirrored / Reactive），提取自 EDSY `eddb.js`（Last-Modified 2026-11-11）。
 - 装甲与船体绑定，同一型号在不同船上价格不同；`lightweight` 为随船默认（0 Cr），其余为整件购入价。
 - Anaconda Mk II 与 Caspian Explorer 使用 Mk II Ablative 系列，`reinforced`/`military`/`mirrored`/`reactive` 取该系列对应等级；`ablativeLightweight` 为付费的 Mk II Ablative Lightweight Alloy。
 
 ## Fandom 描述性补充
 
-- `_fandom_supplement.json` — 49 艘船的制造商、生产年份、尺寸、座位数、资料片要求、SCO 优化、游戏内描述等描述性字段。
+- `_fandom_supplement.json` — 原 49 艘船的制造商（Copperhead 暂无补充）、生产年份、尺寸、座位数、资料片要求、SCO 优化、游戏内描述等描述性字段。
 - `FANDOM-SUPPLEMENT.md` — 字段说明、覆盖缺口和权威性规则。
 - Fandom 的速度、护盾、装甲、质量、跳跃、货舱等数值**不导入**；这些字段以本目录的 EDSY 数据为准。
-- `seats` 与 EDSY `crew`、`landingPad` 与 EDSY `class` 已对照，本次 49 艘无冲突。
+- `seats` 与 EDSY `crew`、`landingPad` 与 EDSY `class` 已对照，原 49 艘无冲突；Copperhead 无 Fandom 补充。
