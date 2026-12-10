@@ -108,6 +108,18 @@
     "eddbid": 1195
   },
   {
+    "id": 540,
+    "mtype": "icr",
+    "cost": 190000,
+    "name": "Mk II Cargo Rack (Cap: 48)",
+    "class": 5,
+    "rating": "D",
+    "cargocap": 48,
+    "fdid": 129055284,
+    "fdname": "Int_LargeCargoRack_Size5_Class1",
+    "eddbid": null
+  },
+  {
     "id": 651,
     "mtype": "icr",
     "cost": 0,

@@ -3583,6 +3583,27 @@
       "eddbid": 1523
     },
     {
+      "id": 80192,
+      "mtype": "hm",
+      "cost": 1849790,
+      "name": "FSD Destabiliser Mine Launcher",
+      "mount": "F",
+      "class": 1,
+      "rating": "I",
+      "mass": 4,
+      "integ": 51,
+      "pwrdraw": 0.4,
+      "boottime": 0,
+      "rot": 1,
+      "bstint": 1,
+      "ammoclip": 1,
+      "ammomax": 1,
+      "rldtime": 6.6,
+      "aoerng": 25,
+      "fdid": 129051858,
+      "fdname": "Hpt_FSDDestabiliserMineLauncher_Fixed_Small"
+    },
+    {
       "id": 80290,
       "mtype": "hm",
       "cost": 294080,
@@ -3614,6 +3635,50 @@
       "fdid": 128049501,
       "fdname": "Hpt_MineLauncher_Fixed_Medium",
       "eddbid": 881
+    },
+    {
+      "id": 80292,
+      "mtype": "hm",
+      "cost": 3768230,
+      "namekey": 80192,
+      "name": "FSD Destabiliser Mine Launcher",
+      "mount": "F",
+      "class": 2,
+      "rating": "I",
+      "mass": 4,
+      "integ": 51,
+      "pwrdraw": 0.4,
+      "boottime": 0,
+      "rot": 1,
+      "bstint": 1,
+      "ammoclip": 1,
+      "ammomax": 2,
+      "rldtime": 6.6,
+      "aoerng": 25,
+      "fdid": 129051857,
+      "fdname": "Hpt_FSDDestabiliserMineLauncher_Fixed_Medium"
+    },
+    {
+      "id": 80392,
+      "mtype": "hm",
+      "cost": 6256140,
+      "namekey": 80192,
+      "name": "FSD Destabiliser Mine Launcher",
+      "mount": "F",
+      "class": 3,
+      "rating": "I",
+      "mass": 4,
+      "integ": 51,
+      "pwrdraw": 0.4,
+      "boottime": 0,
+      "rot": 1,
+      "bstint": 1,
+      "ammoclip": 1,
+      "ammomax": 4,
+      "rldtime": 6.6,
+      "aoerng": 25,
+      "fdid": 129051859,
+      "fdname": "Hpt_FSDDestabiliserMineLauncher_Fixed_Large"
     }
   ],
   "hmtl": [
@@ -6038,6 +6103,41 @@
       "fdid": 128771884,
       "fdname": "Hpt_AntiUnknownShutdown_Tiny",
       "eddbid": 1622
+    },
+    {
+      "id": 58053,
+      "mtype": "uex",
+      "cost": 1041480,
+      "name": "Manifest Scan Neutraliser",
+      "class": 0,
+      "rating": "E",
+      "mass": 3,
+      "integ": 70,
+      "pwrdraw": 0.4,
+      "boottime": 0,
+      "ecmpwr": 10,
+      "ecmdur": 3,
+      "ecmheat": 50,
+      "ecmcool": 5,
+      "reserved": {
+        "19": 1
+      },
+      "fdid": 129051855,
+      "fdname": "Hpt_ManifestScanNeutraliser"
+    },
+    {
+      "id": 58064,
+      "mtype": "uex",
+      "cost": 824070,
+      "name": "Scanner Scrambler",
+      "class": 0,
+      "rating": "F",
+      "mass": 0.5,
+      "integ": 20,
+      "pwrdraw": 0.2,
+      "boottime": 0,
+      "fdid": 129051856,
+      "fdname": "Hpt_ScanJammer"
     }
   ],
   "uhsl": [
@@ -13855,6 +13955,18 @@
       "eddbid": 1195
     },
     {
+      "id": 540,
+      "mtype": "icr",
+      "cost": 190000,
+      "name": "Mk II Cargo Rack (Cap: 48)",
+      "class": 5,
+      "rating": "D",
+      "cargocap": 48,
+      "fdid": 129055284,
+      "fdname": "Int_LargeCargoRack_Size5_Class1",
+      "eddbid": null
+    },
+    {
       "id": 651,
       "mtype": "icr",
       "cost": 0,
@@ -14458,6 +14570,29 @@
     }
   ],
   "iex": [
+    {
+      "id": 13261,
+      "mtype": "iex",
+      "cost": 1345300,
+      "name": "Emissions Sink Stabiliser",
+      "class": 2,
+      "rating": "F",
+      "mass": 0,
+      "integ": 20,
+      "pwrdraw": 0.9,
+      "limit": "iex",
+      "srspeed": 75,
+      "srshield": 50,
+      "srwepcap": 50,
+      "srwepchg": 50,
+      "srsyscap": 50,
+      "srsyschg": 50,
+      "reserved": {
+        "19": 1
+      },
+      "fdid": 129055283,
+      "fdname": "Int_SilentRunning_MkII_Size2_Class3"
+    },
     {
       "id": 13360,
       "mtype": "iex",

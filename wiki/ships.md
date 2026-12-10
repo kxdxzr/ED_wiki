@@ -304,7 +304,7 @@ type: entity
 
 > Fandom 描述性补充：`raw/ship/_fandom_supplement.json` 收录 49 艘船的制造商、生产年份、尺寸、座位数、SCO 优化和游戏内描述；Fandom 的速度/护盾/跳跃/货舱数值不导入，仍以本表 EDSY 数据为准。详见 `raw/ship/FANDOM-SUPPLEMENT.md`。
 
-> 模块与槽位：完整的 965 个模块变体（核心/可选/功能/武器）见 [[modules]]；本表只列飞船层面的默认配置与理论最大货舱。
+> 模块与槽位：完整的 958 个模块变体（核心/可选/功能/武器）见 [[modules]]；本表只列飞船层面的默认配置与理论最大货舱。
 
 ## 满魔改竞速极速（参考）
 
@@ -378,7 +378,7 @@ type: entity
 - [[trade-optimization]] — 航母使用与运输效率
 - [[bgs-manipulation]] — 不同飞船在BGS中的运用
 - [[engineering]] — 飞船模块改造与完整材料清单
-- [[modules]] — 965 个模块变体的完整目录（核心/可选/功能/武器）
+- [[modules]] — 958 个模块变体的完整目录（核心/可选/功能/武器）
 - [[commodities-and-materials]] — 商品与材料目录（含飞船描述性补充索引）
 - [[population]] — 人口规模决定运输需求
 - [[security]] — 高/低治安星系海盗风险

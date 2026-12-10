@@ -689,7 +689,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 ## 相关页面
 
 - [[ships]] — 飞船配置推荐（所有数据基于"完全改造"状态）
-- [[modules]] — 965 个模块变体的 stock 基础数值（改造前）
+- [[modules]] — 958 个模块变体的 stock 基础数值（改造前）
 - [[engineering-blueprints]] — 87 条工程蓝图 G1-G5 数值与材料（EDSY）
 - [[engineering-experimental]] — 86 条实验效果与材料（EDSY）
 - [[ship-operations]] — FSD改造对跳跃距离和操作效率的影响

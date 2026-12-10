@@ -93,5 +93,40 @@
     "fdid": 128771884,
     "fdname": "Hpt_AntiUnknownShutdown_Tiny",
     "eddbid": 1622
+  },
+  {
+    "id": 58053,
+    "mtype": "uex",
+    "cost": 1041480,
+    "name": "Manifest Scan Neutraliser",
+    "class": 0,
+    "rating": "E",
+    "mass": 3,
+    "integ": 70,
+    "pwrdraw": 0.4,
+    "boottime": 0,
+    "ecmpwr": 10,
+    "ecmdur": 3,
+    "ecmheat": 50,
+    "ecmcool": 5,
+    "reserved": {
+      "19": 1
+    },
+    "fdid": 129051855,
+    "fdname": "Hpt_ManifestScanNeutraliser"
+  },
+  {
+    "id": 58064,
+    "mtype": "uex",
+    "cost": 824070,
+    "name": "Scanner Scrambler",
+    "class": 0,
+    "rating": "F",
+    "mass": 0.5,
+    "integ": 20,
+    "pwrdraw": 0.2,
+    "boottime": 0,
+    "fdid": 129051856,
+    "fdname": "Hpt_ScanJammer"
   }
 ]

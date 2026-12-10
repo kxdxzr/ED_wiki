@@ -288,7 +288,7 @@ type: entity
 
 ## 模块评级系统 (Module Class & Rating)
 
-模块有两个维度：**Class（数字=尺寸）** 和 **Rating（字母=品质）**。全部 965 个模块变体的具体数值见 [[modules]]。
+模块有两个维度：**Class（数字=尺寸）** 和 **Rating（字母=品质）**。全部 958 个模块变体的具体数值见 [[modules]]。
 
 ### Rating 品质速查
 

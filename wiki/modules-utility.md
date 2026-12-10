@@ -11,7 +11,7 @@ type: entity
 
 功能挂载安装在飞船独立的 Utility 槽位，提供护盾增强、扫描、干扰、点防御炮塔、散热与异形对抗等辅助能力，不占用内部槽位。
 
-本页共收录 **35 个变体 / 10 个类型**。数值为 EDSY stock 数据，工程改造后数值请用 EDSY 配船器计算。
+本页共收录 **37 个变体 / 10 个类型**。数值为 EDSY stock 数据，工程改造后数值请用 EDSY 配船器计算。
 
 > **使用场景**：脉冲波分析仪（Pulse Wave Analyser）只能**在常规空间、分析模式**下使用；赏金扫描仪（Kill Warrant Scanner）、货舱扫描仪（Manifest Scanner）与异形扫描仪（Xeno Scanner）系列也只能**在常规空间**对目标使用。尾流扫描仪（Frame Shift Wake Scanner）在**常规空间与超巡**都能用，刷 Encoded 材料通常在超巡中扫描尾流。
 
@@ -94,7 +94,7 @@ type: entity
 | Heat Sink Launcher | 0 | I | 3,500 | 1.3 | 0.20 | 2.00 | 10 | 100 | 2 |
 | Caustic Sink Launcher | 0 | I | 50,000 | 1.7 | 0.60 | 2.00 | — | — | 5 |
 
-## 异形扫描仪 / 中和器（Xeno Scanner / Neutraliser，uex）— 5 个变体
+## 异形扫描仪 / 中和器 / 扫描扰频器（Xeno Scanner / Neutraliser / Scanner Scrambler，uex）— 7 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 扫描距离 (m) | 扫描时间 (s) | 屏障范围 | 屏障持续 (s) | 屏障强度 |
 |------|------|------|------|------|------|------|------|------|------|------|

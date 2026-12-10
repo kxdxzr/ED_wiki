@@ -11,7 +11,7 @@ type: entity
 
 可选内部模块占用内部槽位，用于护盾、货舱、燃料、维修、无人机、客舱、车库与机库等。内部槽位数量与级别因船体而异，是配装时最主要的取舍空间。
 
-本页共收录 **477 个变体 / 27 个类型**。数值为 EDSY stock 数据，工程改造后数值请用 EDSY 配船器计算；DSS 段另附常规工程与预改 V1/Merc 的对照。
+本页共收录 **465 个变体 / 27 个类型**。数值为 EDSY stock 数据，工程改造后数值请用 EDSY 配船器计算；DSS 段另附常规工程与预改 V1/Merc 的对照。
 
 > **使用场景**：燃料勺、FSD 拦截器与 DSS 只能**在超巡中使用**；无人机（limpet）只能在**常规空间**发射，无法在超巡中部署。DSS 还需处于**分析模式**，并减速到低/最低超巡速度后才能发射探针。
 
@@ -433,7 +433,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Frame Shift Drive Interdictor | 4 | B | 7,112,450 | 16.0 | 0.49 | 15.0 | 50 |
 | Frame Shift Drive Interdictor | 4 | A | 21,337,340 | 10.0 | 0.57 | 16.0 | 50 |
 
-## 实验武器稳定器（Experimental Weapon Stabiliser，iex）— 2 个变体
+## 实验武器稳定器 / 热排放稳定器（Experimental Weapon Stabiliser / Emissions Sink Stabiliser，iex）— 3 个变体
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 稳定上限 |
 |------|------|------|------|------|------|------|

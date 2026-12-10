@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-10] raw-module-unify | 新模块正式入库并统一计数
+
+**操作类型**：用户要求把 EDSY 新模块数据「统一」进原始库（此前只写在 wiki 层，`raw/module/` 仍为 2026-10-21 快照，与已更新 Copperhead 的 `raw/ship/` 口径不一致）。
+
+**核实**：从 EDSY 2026-12-06 `eddb.js` 提取 **7 个新变体**的完整字段（按 `(mtype,id)` 定位、只取非 null 字段）：`hm` 80192 / 80292 / 80392（FSD Destabiliser Mine Launcher，1/2/3 级，`ammomax` 1/2/4、`aoerng` 25）、`icr` 540（Mk II Cargo Rack Cap: 48，190,000 Cr，`reserved` 63/18/19）、`iex` 13261（Emissions Sink Stabiliser，`srshield` 50 / `srspeed` 75，电容与回充 50，`reserved` 19）、`uex` 58053（Manifest Scan Neutraliser，`ecmdur` 3，`reserved` 19）、58064（Scanner Scrambler）。`reserved` 按本地库惯例存为字符串键。排除项沿用上次口径：3 个 Discovery Scanner 在 `/* removed */` 块内、Cap: 4 防腐货舱 `hidden:1 never released`、`Limpet Control` `hidden:1 // bug?`。
+
+**修改**：
+- `raw/module/`：`hm.json` 3→6、`icr.json` 16→17、`iex.json` 2→3、`uex.json` 5→7；`_index.json` / `_by_type.json` 951→**958**（按原分类顺序插入，不重排既有条目）；README 来源行标注 12-06 快照、总数 958、四类/各类型计数同步。
+- `wiki/modules.md` 及四个分类页：计数同步为 **958 变体 / 68 类型**（核心 294 / 可选 465 / 功能 37 / 武器 162）——顺带修正历史遗留的 965（2025-12-02 隐藏模块清理后 raw 实为 951，wiki 一直未同步）；各页小节标题补新模块名；4.5.0.0 段改为「已并入 raw/module 与分类表」。
+- `wiki/index.md`、`engineering.md`、`ship-operations.md`、`ships.md`：所有 965 引用改为 958，并注明新增 7 变体来源。
+
+**未改动**：`raw/module/isbs.json` 的 3 个 legacy 扫描仪仍不计入总数；Merc Gear 两件 EDSY 未收录；`wiki/log.md` 历史条目中的 965 保留。
+
+**验证**：`_index.json` == `_by_type.json`，7 个新 ID 在单类文件与两个聚合文件中均存在，无 `hidden` 标记；`python audit/check_wiki.py` 0 errors。本地提交不推送。
+
 ## [2026-12-10] edsy-new-modules | 核对 EDSY 更新后的新增模组
 
 **操作类型**：用户问「edsy 更新以后，有没有新模组」。

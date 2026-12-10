@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-本页是本地 EDSY 模块数据库的 wiki 目录，覆盖 **965 个模块变体 / 68 个模块类型**（含标准、Guardian、AX、势力专属、预工程与 Mk II 变体）。模块数值来自 EDSY `eddb.js`（Last-Modified 2026-10-21，提取日期 2026-11-07），是**未工程改造的 stock 数值**；工程改造后的数值请用 EDSY 配船器计算。各分类页末尾的“机制补充”另汇总了 Fandom 的武器/模块使用机制，数值仍以 EDSY 表为准。
+本页是本地 EDSY 模块数据库的 wiki 目录，覆盖 **958 个模块变体 / 68 个模块类型**（含标准、Guardian、AX、势力专属、预工程与 Mk II 变体）。模块数值来自 EDSY `eddb.js`（主体 Last-Modified 2026-10-21，提取日期 2026-11-07；**7 个新变体取 2026-12-06 快照**），是**未工程改造的 stock 数值**；工程改造后的数值请用 EDSY 配船器计算。各分类页末尾的“机制补充”另汇总了 Fandom 的武器/模块使用机制，数值仍以 EDSY 表为准。
 
 [[modules]] · [[modules-core]] · [[modules-optional]] · [[modules-weapons]] · [[modules-utility]]
 
@@ -16,12 +16,12 @@ type: entity
 | 分类 | 页面 | 类型数 | 变体数 |
 |------|------|-------:|-------:|
 | 核心内部模块 (Core Internals) | [[modules-core]] | 10 | 294 |
-| 可选内部模块 (Optional Internals) | [[modules-optional]] | 27 | 477 |
-| 功能挂载 (Utility Mounts) | [[modules-utility]] | 10 | 35 |
-| 武器槽 (Hardpoints) | [[modules-weapons]] | 21 | 159 |
-| **合计** | — | **68** | **965** |
+| 可选内部模块 (Optional Internals) | [[modules-optional]] | 27 | 465 |
+| 功能挂载 (Utility Mounts) | [[modules-utility]] | 10 | 37 |
+| 武器槽 (Hardpoints) | [[modules-weapons]] | 21 | 162 |
+| **合计** | — | **68** | **958** |
 
-> `raw/module/isbs.json` 另存 3 个已内置化的 Discovery Scanner 旧变体，不计入上表的 965/68；它们保留用于历史配船解析。
+> `raw/module/isbs.json` 另存 3 个已内置化的 Discovery Scanner 旧变体，不计入上表的 958/68；它们保留用于历史配船解析。
 
 ## 类型索引
 
@@ -124,7 +124,7 @@ type: entity
 
 ## 4.5.0.0 新增模块（Law & Disorder，2026-12-09）
 
-> 官方前瞻口径为 **4 个新模块**（走私 / 海盗向）；另在更新说明中单列 **2 个 Merc Gear 新模块**，两者分开列出。**4 个新模块已进入 EDSY 2026-12-06 快照**（下方补 EDSY 数值），但不在本地 2026-10-21 快照内，故不并入上方按类型统计的模块表；Merc Gear 两件 EDSY 尚未收录。另：**Kill Warrant Scanner（赏金扫描仪）已在该版本移除**，持有模块按价值退还信用币（在 Squadron bank 中的退至银行）；`modules-utility.md` 中的 KWS 表仅为历史数据。同版本 **Experimental Weapon Stabiliser** 的模块分类改为 Experimental。
+> 官方前瞻口径为 **4 个新模块**（走私 / 海盗向）；另在更新说明中单列 **2 个 Merc Gear 新模块**，两者分开列出。**4 个新模块及 Mk II 5D 货架已并入本地 `raw/module/` 库与上方分类表**（取 EDSY 2026-12-06 快照；下方列其数值）；Merc Gear 两件 EDSY 尚未收录，仅保留官方更新说明口径。另：**Kill Warrant Scanner（赏金扫描仪）已在该版本移除**，持有模块按价值退还信用币（在 Squadron bank 中的退至银行）；`modules-utility.md` 中的 KWS 表仅为历史数据。同版本 **Experimental Weapon Stabiliser** 的模块分类改为 Experimental。
 
 ### 四个新模块（走私 / 海盗向）
 

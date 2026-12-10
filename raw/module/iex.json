@@ -1,5 +1,28 @@
 [
   {
+    "id": 13261,
+    "mtype": "iex",
+    "cost": 1345300,
+    "name": "Emissions Sink Stabiliser",
+    "class": 2,
+    "rating": "F",
+    "mass": 0,
+    "integ": 20,
+    "pwrdraw": 0.9,
+    "limit": "iex",
+    "srspeed": 75,
+    "srshield": 50,
+    "srwepcap": 50,
+    "srwepchg": 50,
+    "srsyscap": 50,
+    "srsyschg": 50,
+    "reserved": {
+      "19": 1
+    },
+    "fdid": 129055283,
+    "fdname": "Int_SilentRunning_MkII_Size2_Class3"
+  },
+  {
     "id": 13360,
     "mtype": "iex",
     "cost": 2000000,
