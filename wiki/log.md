@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-10] aoe-unit-fix | FSD 失稳器 AoE 口径修正为 25 km 半径
+
+**操作类型**：用户问「area of effect 是直径还是半径」。
+
+**核实**：EDSY `eddb.js` 属性表对 `aoerng` 的定义为 `abbr:'AOE', name:'Area of Effect', unit:'KM', desc:'Range of the effect'`——单位是 **KM**，且字段按「距离布设点的效果范围」解释，即**半径**而非直径。官方 4.5.0.0 说明只写「在布设水雷周围制造质量锁」，未给直径口径，因此没有把 25 当直径的依据。前次提交把 `aoerng: 25` 写成「25 m 范围」属单位错误。
+
+**修改**：`wiki/modules.md` 的 EDSY 数值表改为「25（EDSY 单位 KM，Range of the effect，距布设点 25 km 半径，非直径；官方未给直径口径）」，并在表下加 AoE 口径说明。`raw/module/hm.json` 的 `aoerng: 25` 为 EDSY 原始数值，不含单位，未改动。
+
+**未改动**：`wiki/log.md` 历史条目中的旧写法（历史不改写）；Merc Gear 与模块计数。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-10] raw-module-unify | 新模块正式入库并统一计数
 
 **操作类型**：用户要求把 EDSY 新模块数据「统一」进原始库（此前只写在 wiki 层，`raw/module/` 仍为 2026-10-21 快照，与已更新 Copperhead 的 `raw/ship/` 口径不一致）。

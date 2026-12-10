@@ -142,9 +142,11 @@ type: entity
 | Manifest Scan Neutraliser | 58053 | 1,041,480 | 0 / E | 3.00 | 0.40 | `ecmpwr` 10、`ecmdur` 3.0 s、`ecmheat` 50、`ecmcool` 5；`reserved:{19:1}` |
 | Emissions Sink Stabiliser | 13261 | 1,345,300 | 2 / F | 0.00 | 0.90 | `srshield` 50、`srspeed` 75、武器 / 系统电容容量与回充均 50；`reserved:{19:1}` |
 | Scanner Scrambler | 58064 | 824,070 | 0 / F | 0.50 | 0.20 | EDSY 尚未给出扫描耗时倍率字段，效果以官方说明为准 |
-| FSD Destabiliser Mine Launcher | 80192 / 80292 / 80392 | 1,849,790 / 3,768,230 / 6,256,140 | 1 / 2 / 3，I | 4.00 | 0.40 | 固定（`F`）水雷发射器，弹匣 + 备弹 1+1，重装 6.6 s，`aoerng` 25 m |
+| FSD Destabiliser Mine Launcher | 80192 / 80292 / 80392 | 1,849,790 / 3,768,230 / 6,256,140 | 1 / 2 / 3，I | 4.00 | 0.40 | 固定（`F`）水雷发射器，弹匣 + 备弹 1+1，重装 6.6 s；`aoerng` 25（EDSY 单位 **KM**，描述为 "Range of the effect"，即距布设点 **25 km 半径**，非直径；官方说明未给直径口径） |
 
 > EDSY 的 `srshield` 50 / `srspeed` 75 说明静默飞行时护盾上限约 **50%**、极速约 **75%**；与官方商店页「half-strength shields」一致。
+>
+> **AoE 口径**：EDSY `aoerng` 属性表标注 `unit: KM`、`desc: Range of the effect`，因此 FSD 失稳器的 25 是 **25 km 效果半径**，不是直径，也不是 25 m。
 >
 > 同一份 2026-12-06 快照还新增 **5D Mk II Cargo Rack（Cap: 48，190,000 Cr）**（`reserved:{63:1,18:1,19:1}` = Panther Clipper Mk II / Anaconda Mk II / Copperhead），已并入上方 Mk II 索引；这不属于 Law & Disorder 的 4 个新模块。Merc Gear 两件 EDSY 尚未收录。
 
