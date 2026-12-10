@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-10] sco-disambiguation | 修正「SCO 优化 = 子船船坞优化」错译
+
+**操作类型**：bot 回答 Copperhead 时写「支持 SCO（子船船坞优化）」，用户追问「这个船坞优化是什么意思」。全库检索确认**从未出现「子船船坞」一词，也未把 SCO 与机库关联**，属 bot 侧生成错误；同时发现检索层本身也有缺口。
+
+**核实**：SCO = Supercruise Overcharge（超巡过充），「SCO 优化船」指船体为 SCO 调校，降低油耗 / 发热、改善操控与加减速；Vessel Hangar / Vessel Bay（子船船坞 / 舰载机库）用于搭载 Nomad 等 SLV，两者无关。Copperhead 商店页 `Fighter Bay? No`、EDSY 槽位无机库。另查 `abbreviations.md` / `glossary-zh-en.md` 的「SCO优化飞船」词条严重过期：中文侧仅列 7 艘（漏 Kestrel / Lynx / Caspian / Copperhead），英文侧仍列**无 FSD 的 Nomad**（日志曾明确移除），`fsd-technology.md` / `ship-operations.md` / `ships.md` 也还写 11 艘。
+
+**修改**：
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：SCO 优化飞船词条改为 **12 艘**完整名单（不含 Nomad，含 Copperhead），并补排除说明——**「SCO 优化」= 超巡过充性能调校，与子船船坞 / Vessel Hangar 完全无关，Copperhead 无机库**。
+- `wiki/ships.md`：SCO 优化船段落补 Copperhead 并加同样的排除说明；Copperhead 小节改写「不兼容舰载机库 / SRV（即没有子船船坞）」并明确 SCO 含义。
+- `wiki/fsd-technology.md`、`wiki/ship-operations.md`：11 艘 → 12 艘（含 Copperhead），补 SCO ≠ 子船船坞说明。
+- `wiki/index.md`：`ships` 摘要检索词补「SCO=超巡过充优化，与子船船坞 / Vessel Hangar 无关」。
+
+**未改动**：Vessel Hangar / 舰载机库词条与 Nomad 部署机制；Copperhead 规格数值。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-10] copperhead-edsy | 把 EDSY 的 Copperhead 数值并入属性表与原始库
 
 **操作类型**：用户指出「edsy 应该更新了 copperhead」。

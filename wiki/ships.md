@@ -101,7 +101,7 @@ type: entity
 | Mandalay      | 87.7 ly          | 最长跳跃     |
 | Anaconda      | 80.6 ly          | 最快但机动差 |
 
-> 所有推荐配置均使用**SCO引擎**（超巡过充）。SCO FSD 的跳跃距离比旧 FSD ~8%更远，但**超充能功能有显著代价**：极端油耗（非优化船 1,800-3,700 t/h）、极端发热、老船失控晃动。SCO 优化船（Python Mk II、Type-8、Mandalay、Cobra Mk V、Corsair、Type-11 Prospector、Lynx Highliner、Caspian Explorer、Panther Clipper Mk II、Anaconda Mk II、Kestrel Mk II）大幅减少这些缺点。日常不激活超充能时则为净正面升级。
+> 所有推荐配置均使用**SCO引擎**（超巡过充）。SCO FSD 的跳跃距离比旧 FSD ~8%更远，但**超充能功能有显著代价**：极端油耗（非优化船 1,800-3,700 t/h）、极端发热、老船失控晃动。SCO 优化船（Python Mk II、Type-8、Mandalay、Cobra Mk V、Corsair、Type-11 Prospector、Lynx Highliner、Caspian Explorer、Panther Clipper Mk II、Anaconda Mk II、Kestrel Mk II、Copperhead）大幅减少这些缺点。**SCO 优化 ≠ 子船船坞 / Vessel Hangar 优化**——后者是搭载 Nomad 等舰载小艇（SLV）的机库，与超巡过充无关。日常不激活超充能时则为净正面升级。
 
 ## "超速制动"技巧
 
@@ -201,7 +201,7 @@ type: entity
 
 ### Copperhead（铜头蛇，走私 / 高风险货运）
 
-> **Copperhead** 是 Faulcon DeLacy 制造的**中型（Medium 停机坪）走私运输船**，2026-12-09 随 **4.5.0.0 执法与秩序（Law & Disorder）** 上线，先以 **ARX 抢先体验**发售，官方称之后会进入常规船厂。定位是「把高价值 / 违禁货物低调送出敌对星系」：引擎与散热口藏在装甲板下以降低热信号，加速极快，可在安保扫描完成前冲进停靠口；配有两个专属模块分别用于静默飞行保盾与伪造货舱清单。它**不是大宗货船**（默认 88 t 货舱），**不兼容舰载机库 / SRV**，支持 **SCO 超巡过充**；主机 Legacy 无此船。
+> **Copperhead** 是 Faulcon DeLacy 制造的**中型（Medium 停机坪）走私运输船**，2026-12-09 随 **4.5.0.0 执法与秩序（Law & Disorder）** 上线，先以 **ARX 抢先体验**发售，官方称之后会进入常规船厂。定位是「把高价值 / 违禁货物低调送出敌对星系」：引擎与散热口藏在装甲板下以降低热信号，加速极快，可在安保扫描完成前冲进停靠口；配有两个专属模块分别用于静默飞行保盾与伪造货舱清单。它**不是大宗货船**（默认 88 t 货舱），**不兼容舰载机库 / SRV（即没有子船船坞）**，支持 **SCO 超巡过充（Supercruise Overcharge）**——这里的「SCO 优化」指超巡过充时的发热 / 油耗 / 操控优化，**与子船船坞（Vessel Hangar）无关**；主机 Legacy 无此船。
 
 **官方规格**（[Frontier 商店页](https://www.elitedangerous.com/store/ships/copperhead)）：
 
