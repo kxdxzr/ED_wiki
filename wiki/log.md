@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-10] edsy-new-modules | 核对 EDSY 更新后的新增模组
+
+**操作类型**：用户问「edsy 更新以后，有没有新模组」。
+
+**核实**：逐项比对 EDSY 线上 `eddb.js`（2026-12-06）与本地 `raw/module/_index.json`（2026-10-21）。按 `(mtype, name, class, rating)` 对比，**真正新增 5 项**：4.5.0.0 的 4 个新模块（Manifest Scan Neutraliser 58053、Emissions Sink Stabiliser 13261、Scanner Scrambler 58064、FSD Destabiliser Mine Launcher 80192/80292/80392——前次提交已入 `modules.md`），以及 **5D Mk II Cargo Rack (Cap: 48)（id 540，190,000 Cr，`reserved:{63:1,18:1,19:1}` = Panther Clipper Mk II / Anaconda Mk II / Copperhead）**。排除项：3 个 Discovery Scanner 在 `/* removed, now built-in */` 注释块内；Anti-Corrosion Cargo Rack (Cap: 4) 标 `hidden:1 / never released`；`Limpet Control`（26191）标 `hidden:1 // bug?`。**Merc Gear 两件（Rapid Plasma Accelerator、Super Low Emissions Powerplant）EDSY 尚未收录**，仍按官方更新说明口径。
+
+**修改**：
+- `wiki/modules-optional.md`：货架表新增 5D Mk II Cargo Rack（Cap: 48，190,000 Cr），变体数 17→18。
+- `wiki/modules.md`：Mk II 索引补 5D 货架、容量序列改为 48/96/192/384 t、兼容船补 Copperhead、型号数 28→29（35 条记录）；4.5.0.0 新增模块段补一句说明该货架同属 12-06 快照但不是 Law & Disorder 四新模块之一。
+- `wiki/index.md`：`modules` 摘要同步 29 个 Mk II 型号。
+
+**未改动**：`raw/module/` 本地快照（2026-10-21）保持原样，5D 货架以 12-06 快照补注在 wiki；Merc Gear 两件模块。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-10] sco-disambiguation | 修正「SCO 优化 = 子船船坞优化」错译
 
 **操作类型**：bot 回答 Copperhead 时写「支持 SCO（子船船坞优化）」，用户追问「这个船坞优化是什么意思」。全库检索确认**从未出现「子船船坞」一词，也未把 SCO 与机库关联**，属 bot 侧生成错误；同时发现检索层本身也有缺口。

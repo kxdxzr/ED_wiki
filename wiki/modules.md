@@ -98,7 +98,7 @@ type: entity
 
 ## Mk II 变体索引
 
-> EDSY 2026-10-21 中含 **28 个 Mk II 型号**（34 条记录；Mk II Large PVH 与 Mk II Vessel Hangar 各有零价/付费两条重复记录）。它们分散在核心、可选与武器页，本表按类型汇总。**Mk II 不一定是纯升级**：部分只是更轻、更省电，部分绑定特定飞船的专用槽位。
+> EDSY 2026-10-21 中含 **28 个 Mk II 型号**（34 条记录；Mk II Large PVH 与 Mk II Vessel Hangar 各有零价/付费两条重复记录）；**2026-12-06 快照另增 5D Mk II Cargo Rack（Cap: 48，190,000 Cr）**，合计 29 个型号 / 35 条记录。它们分散在核心、可选与武器页，本表按类型汇总。**Mk II 不一定是纯升级**：部分只是更轻、更省电，部分绑定特定飞船的专用槽位。
 
 | 分类 | Mk II 模块 | 级别/评级 | 关键差异 | 兼容/专属（EDSY reserved） | 详情 |
 |------|-----------|----------|----------|---------------------------|------|
@@ -106,7 +106,7 @@ type: entity
 | 核心 / 推进器 | **Mk II Gravity Optimised Thrusters** | 7A | opt mass 2,160 t；Caspian Explorer 专用 | Caspian Explorer | [[modules-core]] |
 | 核心 / FSD | **Mk II Supercharge Optimised FSD (SCO)** | 8A | opt mass 4,670 t；SCO；Caspian Explorer 专用 | Caspian Explorer | [[modules-core]] |
 | 核心 / 装甲 | **Mk II Ablative 装甲（5 种）** | 1C / 1B / 1A | 抗性与同级标准装甲相同，但允许更陡、更快的大气进入 | Anaconda Mk II、Caspian Explorer | [[modules-core]] |
-| 可选 / 货架 | **Mk II Cargo Rack** | 6D / 7D / 8D | 比同级标准货架 +50% 容量：96 / 192 / 384 t | Anaconda Mk II、Panther Clipper Mk II | [[modules-optional]] |
+| 可选 / 货架 | **Mk II Cargo Rack** | **5D** / 6D / 7D / 8D | 比同级标准货架 +50% 容量：48 / 96 / 192 / 384 t（`reserved` 均为 63 / 18 / 19） | Panther Clipper Mk II、Anaconda Mk II、Copperhead | [[modules-optional]] |
 | 可选 / 客舱 | **Mk II Economy / Business Passenger Cabin** | Economy 2D–6D；Business 3C–6C | 容量高于同级标准客舱（多数 +50%）；无 First/Luxury | Lynx Highliner | [[modules-optional]] |
 | 可选 / 无人机 | **Mk II Mining Multi-Limpet Controller** | 5A | 14 架无人机；采集速度更快 | Type-11 Prospector | [[modules-optional]] |
 | 可选 / 行星车库 | **Mk II Large Planetary Vehicle Hangar** | 2F / 4F / 6F | 比标准 Large PVH 更轻、更省电；可载 Rhino | Anaconda Mk II、Type-11 Prospector、Caspian Explorer、Panther Clipper Mk II | [[modules-optional]] |
@@ -145,6 +145,8 @@ type: entity
 | FSD Destabiliser Mine Launcher | 80192 / 80292 / 80392 | 1,849,790 / 3,768,230 / 6,256,140 | 1 / 2 / 3，I | 4.00 | 0.40 | 固定（`F`）水雷发射器，弹匣 + 备弹 1+1，重装 6.6 s，`aoerng` 25 m |
 
 > EDSY 的 `srshield` 50 / `srspeed` 75 说明静默飞行时护盾上限约 **50%**、极速约 **75%**；与官方商店页「half-strength shields」一致。
+>
+> 同一份 2026-12-06 快照还新增 **5D Mk II Cargo Rack（Cap: 48，190,000 Cr）**（`reserved:{63:1,18:1,19:1}` = Panther Clipper Mk II / Anaconda Mk II / Copperhead），已并入上方 Mk II 索引；这不属于 Law & Disorder 的 4 个新模块。Merc Gear 两件 EDSY 尚未收录。
 
 ### 另增的两个 Merc Gear 模块
 

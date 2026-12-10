@@ -350,7 +350,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 **结论**：DSS 装 1 个即可，优先 **V1（最终 40）**；没有 V1 时自改 G5（+50% → 30）；Merc 版没有额外收益。DSS 也是外星生物学找生物信号蓝区的前提，见 [[exobiology]]。
 
-## 货架（Cargo Rack，icr）— 17 个变体
+## 货架（Cargo Rack，icr）— 18 个变体
 
 ### 耐腐蚀货舱 / 抗腐蚀货架
 
@@ -368,6 +368,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 | Anti-Corrosion Cargo Rack (Cap: 16) | 4 | E | 94,330 | 16 |
 | Anti-Corrosion Cargo Rack (Cap: 32) | 5 | E | 0 | 32 |
 | Cargo Rack (Cap: 32) | 5 | E | 111,570 | 32 |
+| Mk II Cargo Rack (Cap: 48) | 5 | D | 190,000 | 48 |
 | Anti-Corrosion Cargo Rack (Cap: 64) | 6 | E | 0 | 64 |
 | Cargo Rack (Cap: 64) | 6 | E | 362,590 | 64 |
 | Mk II Cargo Rack (Cap: 96) | 6 | D | 587,400 | 96 |
