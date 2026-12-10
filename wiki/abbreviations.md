@@ -1487,7 +1487,7 @@ date: 2026-11-11
 | --- | --- | --- | --- |
 | 武器槽 | Hardpoint | 飞船外部安装**武器及部分工具**（采矿激光、Kill Warrant Scanner、Data Link Scanner 等）的挂点，分小型 / 中型 / 大型 / 巨型（Class 1–4），挂载方式为固定（Fixed）/ 万向（Gimballed）/ 炮塔（Turret）。**本库统一译作「武器槽」**，旧写法「武器挂点 / 武器挂载 / 硬点」为同义旧译。与 **功能挂点（Utility Slot / Utility Mount）** 不同——散热片、ECM、护盾电池等装在功能挂点，不占武器槽；按 `U` 展开 / 收起武器槽。见 [[modules-weapons]]、[[modules]]、[[ship-operations]]。 | Ship hardpoint: an external slot for weapons and some tools (mining lasers, KWS, Data Link Scanner), Class 1–4 with Fixed / Gimballed / Turret mounts. This wiki standardises on the Chinese term 武器槽 (weapon slot); 武器挂点 / 武器挂载 / 硬点 are legacy synonyms. Distinct from Utility Slots/Mounts (heat sinks, ECM, shield cell banks); press U to deploy/retract hardpoints. See modules-weapons.md. |
 
-### 49. 2026-12-10 补充（4.5.0.0 新船与新模块）
+### 49. 2026-12-10 补充（4.5.0.0 新船、4 个新模块与 2 个 Merc Gear 模块）
 
 | 中文 | 英文 | 中文释义 | 英文释义 |
 | --- | --- | --- | --- |

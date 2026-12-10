@@ -15,7 +15,7 @@ type: log
 - `wiki/ships.md`：新飞船表加 Copperhead 行；新增「Copperhead（铜头蛇，走私 / 高风险货运）」小节——官方规格表、核心/可选槽位、武器槽与功能挂点、专属与配套模块表、ARX 三档预构包与外观包、来源链接。
 - `wiki/version-history.md`：时间线把「2026-12（计划）」替换为 **2026-12-09 / 4.5.0.0** 实装行；新船表加 Copperhead；ARX 抢先说明补一句；「当前状态」更新到 4.5.0.0（2026-12-10），含 KWS / Interstellar Factors 移除与 ATR 更名 Omnipol。
 - `wiki/upcoming.md`：标注 Law & Disorder 前瞻**已实装**并保留为历史记录；新模块表按实装口径改写（Scanner Scrambler、FSD 失稳器改为水雷发射器、补两个专属模块、Copperhead 规格）；来源补 4.5.0.0 与官方公告。
-- `wiki/modules.md`：新增「4.5.0.0 新增模块」表（6 个模块，含中文译名、分类、归属、效果）与 KWS 移除、Experimental Weapon Stabiliser 分类变更说明；`modules-utility.md` / `modules-optional.md` / `modules-weapons.md` / `modules-core.md` 各加一小节指向总表。
+- `wiki/modules.md`：新增「4.5.0.0 新增模块」表——官方口径 **4 个新模块**（货舱清单扫描中和器 / 热排放稳定器 / 扫描扰频器 / FSD 失稳器），另单列 **2 个 Merc Gear 模块**（急速等离子加速器 / 超低排放发电装置），含中文译名、分类、归属、效果；并有 KWS 移除、Experimental Weapon Stabiliser 分类变更说明；`modules-utility.md` / `modules-optional.md` / `modules-weapons.md` / `modules-core.md` 各加一小节指向总表。
 - `wiki/modules-utility.md`：KWS 小节标题标注「4.5.0.0 已移除」并加说明；`wiki/bounty-hunting.md` 目标识别表后加 KWS 移除提示（下文段落保留为旧版记录）。
 - `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：升级 Copperhead 词条为实装规格；新增 §49 双向词条（Copperhead、货舱清单扫描中和器、热排放稳定器、扫描扰频器、FSD 失稳器、急速等离子加速器、超低排放发电装置）。
 - `wiki/index.md`：`ships`、`modules`、`version-history`、`upcoming`、`bounty-hunting` 摘要补 4.5.0.0 / Copperhead / 新模块 / KWS 移除检索词；页面 date 更新为 2026-12-10。

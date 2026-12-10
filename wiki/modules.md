@@ -124,7 +124,9 @@ type: entity
 
 ## 4.5.0.0 新增模块（Law & Disorder，2026-12-09）
 
-> 以下模块随 4.5.0.0 加入，**不在 EDSY 2026-10-21 快照内**，故不并入上方按类型统计的模块表；效果以官方更新说明与游戏内 outfitting 为准。另：**Kill Warrant Scanner（赏金扫描仪）已在该版本移除**，持有模块按价值退还信用币（在 Squadron bank 中的退至银行）；`modules-utility.md` 中的 KWS 表仅为历史数据。同版本 **Experimental Weapon Stabiliser** 的模块分类改为 Experimental。
+> 官方前瞻口径为 **4 个新模块**（走私 / 海盗向）；另在更新说明中单列 **2 个 Merc Gear 新模块**，两者分开列出。这些模块**不在 EDSY 2026-10-21 快照内**，故不并入上方按类型统计的模块表；效果以官方更新说明与游戏内 outfitting 为准。另：**Kill Warrant Scanner（赏金扫描仪）已在该版本移除**，持有模块按价值退还信用币（在 Squadron bank 中的退至银行）；`modules-utility.md` 中的 KWS 表仅为历史数据。同版本 **Experimental Weapon Stabiliser** 的模块分类改为 Experimental。
+
+### 四个新模块（走私 / 海盗向）
 
 | 中文名 | 英文名 | 分类 | 归属 | 效果 |
 |--------|--------|------|------|------|
@@ -132,8 +134,13 @@ type: entity
 | 热排放稳定器 | Emissions Sink Stabiliser | 可选内部（2 级） | **Copperhead 专属** | 静默飞行时护盾不再关闭（约 50% 上限）；代价是武器 / 系统电容容量与回充、极速与 Boost 下降 |
 | 扫描扰频器 | Scanner Scrambler | 功能挂点 | 全船可用 | 被动延长被动扫描与货舱扫描耗时，为规避扫描争取时间 |
 | FSD 失稳器 | Frame Shift Drive Destabiliser | 水雷发射器（小 / 中 / 大型武器槽） | 全船可用 | 布设后在周围制造质量锁，阻止目标快速逃离；弹体可被击毁解除效果 |
-| 急速等离子加速器 | Rapid Plasma Accelerator | 大型武器槽 | Merc Gear 新模块 | 增加弹丸飞行时间与射速，整体更易命中目标 |
-| 超低排放发电装置 | Super Low Emissions Powerplant | 核心内部 | Merc Gear 新模块 | 「低排放」发电装置的替代版本，显著提升热效率 |
+
+### 另增的两个 Merc Gear 模块
+
+| 中文名 | 英文名 | 分类 | 效果 |
+|--------|--------|------|------|
+| 急速等离子加速器 | Rapid Plasma Accelerator | 大型武器槽 | 增加弹丸飞行时间与射速，整体更易命中目标 |
+| 超低排放发电装置 | Super Low Emissions Powerplant | 核心内部 | 「低排放」发电装置的替代版本，显著提升热效率 |
 
 ## 如何读表
 
