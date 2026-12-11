@@ -143,6 +143,8 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 
 ## 材料获取
 
+> **3312 年口径**：Guardian 材料（含 Guardian Technology Component）**未绝版**，仍按下列方式从 Guardian Structures 的 Destructible Panel 稳定获取。网传「守护者材料已绝版」是把 Thargoid Titan/Maelstrom 专属材料的绝版清单（见 [[materials]]「3312 年后已绝版或极难获取」）误套到 Guardian；Guardian 遗迹不受 Thargoid 战争影响。
+
 - **地点**：Guardian 遗迹分两类——**Ancient Ruins**（古代遗迹群，多处分布于 Bubble 以远 600–1500 ly 的球状区域）与 **Guardian Structure**（守护者建筑，结构化遗迹）。星系图无内置搜索，推荐用 Canonn/EDSM/Spansh 查具体坐标（见 [[tools-and-resources]]）。
 - **柱碑数据（Pattern Alpha–Epsilon Obelisk Data）**：在遗迹内用 SRV 对准柱碑（Obelisk），**消耗对应的 Ancient 物品**（Urn/Totem/Orb/Tablet/Casket/Relic 等，遗迹现场可拾取的商品类残骸）激活后下载对应 Pattern 数据；同一柱碑组同一 Pattern 只能领一次，需在多个柱碑组间轮换。
 - **蓝图碎片**：Module/Weapon/Vessel Blueprint Fragment 从遗迹的特定柱碑组激活获得（Very Rare 材料）。

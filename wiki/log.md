@@ -5,6 +5,26 @@ type: log
 
 # 操作日志
 
+## [2026-12-11] guardian-materials-scope | 澄清 3312 绝版清单不含 Guardian 材料
+
+**操作类型**：用户指出一条答复的第 2 点「3312 年后 Titan/Maelstrom 版本中守护者材料已绝版，需靠旧存或活动获取」不对。
+
+**核实**：`wiki/materials.md` 原本已正确把两类分开——「Guardian（仍可刷）」节明确 Guardian Technology Component 来源为 Guardian Structures 的 Destructible Panel、用途为技术经纪人解锁 Guardian FSD Booster；「3312 年后已绝版或极难获取」表**只列 Thargoid Titan/Maelstrom 专属材料**（Heat Exposure Specimen、Phasing Membrane Residue、Hardened Surface Fragments、Massive Energy Surge Analytics、Caustic Crystal、Caustic Shard），不含任何 Guardian 材料。`alien-sites.md` 也写明守护者遗迹不受 Thargoid 战争影响、Sentinel 仍在巡逻。错误来自检索层摘要把「Guardian/Thargoid 材料专节」与「Titan/Maelstrom 绝版说明」并列，易被误读为 Guardian 也绝版。
+
+**修改**：在 `materials.md` 绝版小节的标题与表前加「范围澄清」，显式声明该表只含 Thargoid Titan/Maelstrom 专属材料、Guardian 材料（含 Technology Component）仍可稳定刷取；`index.md` 的 `materials` 摘要改为「Guardian（仍可刷）/Thargoid 材料专节；3312 年绝版仅限 Titan/Maelstrom 专属材料，不含 Guardian 材料」；`guardian-technology.md` 的「材料获取」节开头加 3312 年口径说明，点明网传「守护者材料绝版」是误套 Thargoid 绝版清单。**未改动**任何材料数据、来源或用途——wiki 事实本就正确，本次只加强检索口径。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
+## [2026-12-11] ept-alias | Enhanced Performance Thrusters 中文别称「竞速推」
+
+**操作类型**：用户口述「Enhanced Performance Thrusters 也可以叫竞速推」，属术语别称补充。
+
+**核实**：`wiki/ships.md`、`modules-core.md` 已用简称 EPT 描述该工程师专属推进器变体（仅 2A/3A，更高最优质量、更高功耗与价格）；术语表只在「推进器 / Thrusters」行释义里提到该变体，没有「竞速推」独立词条，检索不到该中文别称。
+
+**修改**：按 CLAUDE.md「新增中文术语必须同步术语表」要求，在 `raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 的「推进器」行后各新增独立词条「竞速推 | Enhanced Performance Thrusters (EPT)」，标明为别称（用户口径）、工程师专属、仅 2/3 级 A 级；并在 `modules-core.md` 与 `ships.md` 的 EPT 说明处补「中文俗称竞速推」。`raw/module/` 英文原名不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-10] destab-engineering | 记录 FSD 失稳器魔改的社区测试与 EDSY 冲突
 
 **操作类型**：用户指出 EDSY 里 FSD Destabiliser Mine Launcher 看似可享地雷魔改，但「社区测试是不行」。

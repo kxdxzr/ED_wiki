@@ -230,7 +230,9 @@ date: 2026-11-22
 | Thargoid Residue / Material Composition / Structural Data | Encoded | Thargoid Surface Site 的 Uplink Device | 目前无已知用途 |
 | Thargoid Wake Data | Encoded | Thargoid Interceptor 高能量尾流扫描 | 目前无已知用途 |
 
-### 3312 年后已绝版或极难获取
+### 3312 年后已绝版或极难获取（仅 Thargoid Titan/Maelstrom，不含 Guardian 材料）
+
+> **范围澄清**：本表只列 **Thargoid Titan/Maelstrom 专属材料**。Guardian 遗迹不受 Thargoid 战争影响，Guardian 材料（含 Guardian Technology Component）**仍可从 Destructible Panel / Sentinel 稳定刷取**，不属于绝版清单；详见上节「Guardian（仍可刷）」与 [[guardian-technology]]。
 
 | 材料 | 原来源 | 说明 |
 |------|--------|------|
