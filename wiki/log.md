@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-11] obelisk-data-fix | 修正方尖碑编码材料获取方式：扫描发光柱碑，无需 Ancient 文物
+
+**操作类型**：用户问「方尖碑编码材料的获取方式」，并提到记得有一篇相关攻略。
+
+**核实**：Fandom `Ancient Ruins`、Frontier 论坛《A guide: Guardian Pattern Obelisk Data》《Fastest way to get Guardian "Pattern" data?》、社区《Gathering Obelisk Pattern Data》一致确认——Pattern Obelisk Data 只需在 **Ancient Ruins** 扫描**发光的活跃柱碑**（Data Link Scanner），**不需要 Ancient 文物**；Urn/Totem/Orb/Tablet/Casket/Relic 只用于 Ram Tah「解读远古遗迹」的 101 条剧情数据解密。掉落为 RNG（Alpha/Beta/Gamma 常见，Delta/Epsilon 稀有），柱碑扫描后失效但**重登（relog）即重置**，可原地反复刷；远古遗迹无 Sentinel。`alien-sites.md`、`engineering.md`、`materials.md` 的对应说法均正确。
+
+**发现的检索层错误**：`guardian-technology.md`「材料获取」原写「**消耗对应的 Ancient 物品**激活后下载对应 Pattern 数据；同一柱碑组同一 Pattern 只能领一次，需在多个柱碑组间轮换」——把 Ram Tah 剧情解密机制误套到 Pattern 材料掉落，且「需轮换柱碑组」与可原地 relog 刷取冲突，正好会误导本次这类提问。
+
+**修改**：将该条目改写为「扫描发光活跃柱碑 + Data Link Scanner、无需 Ancient 文物（文物只用于 Ram Tah 任务）、Alpha/Beta/Gamma 常见 Delta/Epsilon 稀有、Solo 下紧贴柱碑扫一次即 relog 原地反复刷、遗迹无 Sentinel」。其它页面与数据不动。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-11] ept-purchase-scope | 修正 EPT 获取口径：仅特定工程师工坊出售，非工程师飞船限定
 
 **操作类型**：用户指出一条 EPT 描述里的「且仅限工程师飞船使用」不对，正确是「只有在特定工程师的工坊可以购买」。
