@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-11] ept-purchase-scope | 修正 EPT 获取口径：仅特定工程师工坊出售，非工程师飞船限定
+
+**操作类型**：用户指出一条 EPT 描述里的「且仅限工程师飞船使用」不对，正确是「只有在特定工程师的工坊可以购买」。
+
+**核实**：Fandom `Enhanced Performance Thrusters` 页写明 EPT 是 `*offered exclusively at Engineer Workshops*`，并列出 **5 处购买点**（Farseer Inc./Deciat、Abel Laboratory/Maia、Long Sight Base/Khun、Cinder Dock/Shenve、The Brig/Luchtaine，各有访问条件）；同时说明只有 2A/3A 两个等级，受益的是低总质量的小型船（2025-04-29 起槽位上限匹配的船为 Viper Mk III、Sidewinder Mk I、Imperial Courier、Imperial Eagle、Eagle）——即「买得到」的前提是**槽位尺寸匹配**，不是「工程师专用船」。EDSM/EDSY 数值（2A 1,610,080 Cr / 3A 5,103,950 Cr、最优质量 60/90 t、功耗 4/5 MW）与本地 `modules-core.md` 表一致。用户口径与 Fandom 一致。
+
+**根因**：`modules-core.md` 原本已写「只在工程师工坊出售」，但 `raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 的「推进器」及「竞速推」行写作「工程师专属变体 / engineer-exclusive variant」，被误读为「仅限工程师飞船使用」。
+
+**修改**：两个术语文件的两行均改为「仅在特定工程师工坊出售，不是仅限工程师飞船使用，凡能装 2/3 级推进器的船都可购买安装」（中英对照同步）；`modules-core.md` 的 EPT 说明补 5 处工程师工坊名并显式否定「仅限工程师飞船」；`ships.md` 的 EPT 定义处加同口径备注。**未改动** `raw/module/ct.json` 的数值/英文名、`modules-core.md` 推进器属性表与 `ships.md` 竞速表。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-11] guardian-materials-scope | 澄清 3312 绝版清单不含 Guardian 材料
 
 **操作类型**：用户指出一条答复的第 2 点「3312 年后 Titan/Maelstrom 版本中守护者材料已绝版，需靠旧存或活动获取」不对。

@@ -366,7 +366,7 @@ type: entity
 
 > † 配置质量已低于该推进器工程后的最优质量下限，速度达到倍率上限——继续减重不会更快。表中 34 艘属于这种情况；中型以上船只要正常配置的总质量仍低于下限，极速就会接近表中值。例如 **Corsair** 装 7A G5 Dirty + Drag 时下限约 **945 t**，所以总质量低于 945 t 的正常配置也能跑到约 **600 m/s** 助推（和常见的「Corsair 600+」说法一致）。小型船（尤其用 EPT 的）对质量更敏感，正常战斗配置会明显低于表中值。
 
-> EPT = Enhanced Performance Thrusters（中文俗称「竞速推」），只有 2A/3A，能装 2/3 级推进器的小船才可用。Kestrel Mk II 的专用 5A Mk II Agile Boost Thrusters 极速与标准 5A 相同，但助推时的横向/纵向机动更强，本表按标准 5A 计算。
+> EPT = Enhanced Performance Thrusters（中文俗称「竞速推」），只有 2A/3A，能装 2/3 级推进器的小船才可用；**仅在特定工程师工坊出售**（有各自访问条件，并非「仅限工程师飞船使用」，任何能装 2/3 级推进器的船都可买装）。Kestrel Mk II 的专用 5A Mk II Agile Boost Thrusters 极速与标准 5A 相同，但助推时的横向/纵向机动更强，本表按标准 5A 计算。
 
 > 数据来源：`raw/ship` + `raw/module` 的 EDSY 本地快照（2026-10-21；线上 eddb.js 已至 2026-11-21），按 EDSY 质量曲线公式计算；原厂速度已用同一公式校验，与上方 stock 表一致。实际游戏/EDSY 会因取整与具体配装略有差异。
 
