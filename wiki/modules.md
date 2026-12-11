@@ -148,6 +148,8 @@ type: entity
 >
 > **AoE 口径**：EDSY `aoerng` 属性表标注 `unit: KM`、`desc: Range of the effect`，因此 FSD 失稳器的 25 是 **25 km 效果半径**，不是直径，也不是 25 m。
 >
+> **魔改口径（社区测试 vs EDSY）**：EDSY 的 3 个 FSD 失稳器条目**没有** `noblueprints` / `noexpeffects` 限制字段，数据层面会按普通水雷发射器认为可套用 Mine Launcher 蓝图（High Capacity / Lightweight / Rapid Fire / Sturdy）与地雷实验效果。但**社区实测反馈是游戏内无法对该模块进行工程魔改**（用户口径，2026-12-10）；官方更新说明未提及魔改支持。两者冲突，此处按「EDSY 数据如此、实际以游戏内为准」记录，不把 EDSY 的可魔改推断当作已证实事实；尚未找到可引用的公开实测来源，待进一步核实。
+>
 > 同一份 2026-12-06 快照还新增 **5D Mk II Cargo Rack（Cap: 48，190,000 Cr）**（`reserved:{63:1,18:1,19:1}` = Panther Clipper Mk II / Anaconda Mk II / Copperhead），已并入上方 Mk II 索引；这不属于 Law & Disorder 的 4 个新模块。Merc Gear 两件 EDSY 尚未收录。
 
 ### 另增的两个 Merc Gear 模块

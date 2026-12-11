@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-10] destab-engineering | 记录 FSD 失稳器魔改的社区测试与 EDSY 冲突
+
+**操作类型**：用户指出 EDSY 里 FSD Destabiliser Mine Launcher 看似可享地雷魔改，但「社区测试是不行」。
+
+**核实**：EDSY 2026-12-06 的 3 个 FSD 失稳器条目（80192/80292/80392）确实**没有** `noblueprints` / `noexpeffects` 字段，数据层面会按普通水雷发射器认为可套用 Mine Launcher 蓝图与地雷实验效果；但这是 EDSY 缺失限制字段带来的推断，不是官方声明。官方 4.5.0.0 更新说明只写「布设后在周围制造质量锁」，未提魔改支持。公开搜索未找到明确写「不能魔改」的可引用实测来源；找到的一条社区实测（YouTube《Law & Disorder: How it Works》）讨论的是**效果本身不稳定**——有时按宣传生效，有时只约 16× 质量锁（尤其空间站附近）——与魔改无关，未混用。因此本条按**用户/社区口径**记录，并显式标注「EDSY 数据如此、实际以游戏内为准、官方未确认、待可引用来源核实」。
+
+**修改**：`wiki/modules.md` 的 EDSY 数值表下新增「魔改口径（社区测试 vs EDSY）」说明；`wiki/modules-weapons.md` 的 FSD 失稳器机制条注明社区实测不能魔改；`wiki/index.md` 的 `modules` 摘要加该检索词。
+
+**未改动**：`raw/module/hm.json` 的 EDSY 原始记录（无限制字段即如实保留）；工程蓝图/实验效果表中普通水雷发射器的可魔改清单；官方前瞻归档。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-10] aoe-unit-fix | FSD 失稳器 AoE 口径修正为 25 km 半径
 
 **操作类型**：用户问「area of effect 是直径还是半径」。

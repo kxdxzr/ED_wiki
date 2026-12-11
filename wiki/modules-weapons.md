@@ -285,7 +285,7 @@ type: entity
 
 ## 4.5.0.0 新增武器槽模块（Law & Disorder）
 
-- **FSD 失稳器（Frame Shift Drive Destabiliser）**：水雷发射器，小 / 中 / 大型武器槽，全船可用；布设后在周围制造质量锁，阻止目标快速逃离，弹体可被击毁解除。
+- **FSD 失稳器（Frame Shift Drive Destabiliser）**：水雷发射器，小 / 中 / 大型武器槽，全船可用；布设后在周围制造质量锁（EDSY `aoerng` 25 km 半径），阻止目标快速逃离，弹体可被击毁解除。**魔改**：EDSY 无 `noblueprints` 限制、看似可套用水雷发射器蓝图，但社区实测反馈游戏内**不能魔改**（用户口径，未获官方确认；见 [[modules]]）。
 - **急速等离子加速器（Rapid Plasma Accelerator）**：大型武器槽，Merc Gear 新模块；增加弹丸飞行时间与射速，更易命中。完整新模块清单见 [[modules]]。
 
 ## 机制补充
