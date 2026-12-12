@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] npc-wage-range | NPC 船员分成改为 2%–16%，明确取决于雇佣起点与升级
+
+**操作类型**：用户指出 NPC 分成应为 2%–16%，并确认「从 Harmless 训练到 Elite 是 10%」。
+
+**核实**：Fandom `Pilot` 页的雇佣表为 Harmless 2% / Mostly Harmless 4% / Novice 6% / Competent 9% / Expert 12%；每升 1 级抽成 +1%，战斗等级共 9 级（Harmless→Elite）。因此 Harmless 起步练到 Elite 是 2%+8=**10%**，Expert 起步（12%）练到 Elite 是 12%+4=**16%**——上轮审计脚本写的「2%–12%，Expert→Elite 15%」是错的。Fandom 另注明同一等级第 1 名船员抽成低于第 2 名。
+
+**修改**：`wiki/ship-operations.md` 服务表的 Crew Lounge 行改为「分成约 **2%–16%**（取决于雇佣起点等级与后续升级：Harmless 起步练到 Elite 10%；直接雇 Expert 练到 Elite 16%）」；NPC Crew 节补 10% / 16% 的算法与「抽成取决于雇佣时等级与是否随你升级、同级第 1 名低于第 2 名」的条件说明。雇佣费表（15,000–150,000 Cr / 2%–12%）与 3 个 Expert 共 36% 的说法本就正确，未改动。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] wiki-audit-full | 全库潜在错误检查（第一批修复）
 
 **操作类型**：用户要求「开始检查整个 wiki 的潜在错误」。

@@ -244,7 +244,7 @@ type: entity
 | **Search & Rescue**         | 停机坪菜单                    | 上交逃生舱/黑匣子/打捞品——获取Cr报酬                                 |
 | **Administrative Contact / Record Cleaner** | 停机坪菜单 / Criminal 星系（Record Cleaner） | 4.5.0.0 起罚款/赏金可在**任意** Administrative Contact 缴纳或上交；Tier 4/5 与船体恶名度需 **Record Cleaner**。旧版星际代理人（25%手续费）已移除 |
 | **Passenger Lounge**        | 停机坪菜单                    | 接取客运任务——需安装客舱模块                                       |
-| **Crew Lounge**             | 停机坪菜单                    | 雇佣NPC飞行员（SLF驾驶员）。分成约 **2%–12%**（Harmless 自行练至 Elite 10%；直接雇 Expert 起最高 15%） |
+| **Crew Lounge**             | 停机坪菜单                    | 雇佣NPC飞行员（SLF驾驶员）。分成约 **2%–16%**（取决于雇佣起点等级与后续升级：Harmless 起步练到 Elite 为 10%；直接雇 Expert 练到 Elite 为 16%） |
 | **Livery**                  | 停机坪菜单                    | 自订飞船涂装/饰品/武器颜色——消耗ARX                                 |
 | **Pioneer Supplies**        | 大厅                       | 购买/升级套装、手持武器和消耗品。预改造装备每周四刷新                           |
 | **Vista Genomics**          | 大厅                       | 出售外星生物学基因样本数据                                         |
@@ -507,7 +507,8 @@ type: entity
 | Competent       | 90,000   | 9%  |
 | Expert          | 150,000  | 12% |
 
-- **从 Harmless 自己练更省**：每升 1 级抽成 +1%，练到 Expert 只抽 6%、Elite 10%。直接雇 Expert 再练到 Elite 会到 **15%**。
+- **从 Harmless 自己练更省**：每升 1 级抽成 +1%，Harmless 起步练到 Expert 抽 6%、Elite 10%；直接雇 Expert（起步 12%）再练到 Elite 会到 **16%**。
+- **条件说明**：抽成取决于**雇佣时的战斗等级**与**之后是否随你作战升级**（政体等级 Harmless→Elite 共 9 级，每升 1 级 +1%）；同一等级的第 1 名船员抽成低于第 2 名（Fandom `Pilot`）。
 - **不上岗也抽成**：所有已雇NPC船员按各自比例从你的**全部收入**中抽成，无论是否 Active。雇 3 个 Expert 会长期损失 36%，通常只保留 1 人。
 - **战斗经验**：NPC 参与击杀会分走部分 Combat 经验，但不影响贸易/探索经验。
 - **母船被毁**：NPC 不会永久死亡；可在保险/重生界面支付 **2 万–225 万 Cr**（按等级）重新聘回，放弃则失去该NPC船员。
