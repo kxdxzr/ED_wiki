@@ -119,7 +119,7 @@ type: entity
 | 箔条发射器 (Chaff) | Ammo Capacity（弹药容量） |
 | 散热片发射器 (Heat Sink) | Ammo Capacity（弹药容量）；也可用预改版本 |
 | 点防御炮塔 (Point Defence) | Ammo Capacity（弹药容量） |
-| 其他 Utility（ECM、KWS、Manifest、Wake Scanner） | 暂无推荐口径 |
+| 其他 Utility（ECM、Manifest、Wake Scanner；KWS 已于 4.5.0.0 移除） | 暂无推荐口径 |
 
 > **散热片预改版本（用户口径，2026-11-10）**：Heat Sink 也有预改版本可选（天狼星科技商 Sirius Tech Broker），弹药量比自行改造多一发。
 
@@ -550,7 +550,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | I | `raw/engineering-manifest-1-core-internal.md` | Power Plant / Thrusters / FSD / Life Support / Power Distributor / Sensors |
 | II | `raw/engineering-manifest-2-optional-internal.md` | Shield Gen / SCB / Shield Booster / Armour / HRP / MRP / AFMU / Fuel Scoop / Refinery / DSS / Limpets |
 | III | `raw/engineering-manifest-3-weapons.md` | 全11类飞船武器 + 实验效果速查（旧存档，MC 段数值已被 EDSY 更正） |
-| IV | `raw/engineering-manifest-4-utilities.md` | 功能模块 (KWS/Chaff/ECM等) + Odyssey基础 |
+| IV | `raw/engineering-manifest-4-utilities.md` | 功能模块 (旧版含 KWS，4.5.0.0 已移除 / Chaff / ECM 等) + Odyssey基础 |
 | V | `raw/engineering-manifest-5-odyssey.md` | Odyssey 地面工程完整（13位工程师+材料+升级） |
 
 ## 守护者模块解锁 (Guardian Technology)

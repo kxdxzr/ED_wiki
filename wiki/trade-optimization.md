@@ -136,10 +136,12 @@ Lynx Highliner（0 Cr Standard 预构舰，142T）→ Type-6 Transporter（首�
 
 ### "跟隨警察"策略
 
+> ⚠️ **4.5.0.0 现行修正**：KWS 与 Interstellar Factors 均已移除；下方第 4 步、装备表 KWS 行与赏金兑现段已就地标注现行口径，其余步骤仍适用。
+
 1. 去 Low/High RES → 在雷達上找**綠色警察飛船**
 2. **锁定警察正在攻击的目标**
 3. **等待基础扫描确认 "WANTED"**——看到这个词之前绝不先开火（开火=自己变通缉犯）
-4. 用**赏金扫描仪（Kill Warrant Scanner，KWS）**扫描揭露目标在**其他星系的赏金**——常让赏金翻倍
+4. **4.5.0.0 现行**：被动扫描即显示 UCB 与赏金总额，击毁即发放赏金，无需扫描器。（旧版存档：用赏金扫描仪 Kill Warrant Scanner / KWS 扫描揭露目标在其他星系的赏金，常让赏金翻倍；KWS 已移除）
 5. 开火——只需命中几发。警察击杀后只要你在 **~15-30秒内有命中** 就拿到全额赏金
 6. 让警察承受伤害——保持安全距离
 
@@ -149,12 +151,12 @@ Lynx Highliner（0 Cr Standard 预构舰，142T）→ Type-6 Transporter（首�
 |------|------|
 | Gimballed Beam Laser | 消盾——新手最容易命中 |
 | Gimballed Multi-Cannon | 打船体——盾消后切换 |
-| **Kill Warrant Scanner** | 揭露跨星系赏金——单次扫描让收益翻倍 |
+| ~~Kill Warrant Scanner~~ | **4.5.0.0 已移除**（旧版：揭露跨星系赏金——单次扫描让收益翻倍）；现行被动扫描即显示赏金总额 |
 | Shield Generator | 生存 |
 
 ### 赏金兑现
 
-去 Space Station → Contacts → **Authority Contact** 上交赏金券。KWS 扫出的**其他星系**赏金可以飞到那个派系的站点兑现，或在 **星际代理人（Interstellar Factors）**（低治安星系站点）以 25% 手续费异地兑现。
+去 Space Station → Contacts → **Authority Contact** 上交赏金券。**4.5.0.0 现行**：赏金可在**任意 Administrative Contact** 上交，无签发地加成；**星际代理人（Interstellar Factors）已移除**。（旧版存档：KWS 扫出的其他星系赏金可飞到签发派系站点兑现，或在 Interstellar Factors 以 25% 手续费异地兑现。）
 
 > ⚠️ 赏金券在飞船被毁时**全部丢失**。频繁回站兑现。永远不要飞支付不起 Rebuy 的船。
 

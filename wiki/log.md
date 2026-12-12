@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] kws-residual-cleanup | 清理正文页 KWS / 星际代理人现在时残留
+
+**操作类型**：用户要求「继续纠错」。全库检索 `Kill Warrant Scanner|KWS` 共 77 处，逐处判断后清理未标注版本、仍在教玩家用已移除模块的条目。
+
+**核实**：4.5.0.0 已移除 KWS 与 Interstellar Factors，被动扫描即显示 UCB 与赏金总额、击毁即发放，赏金可在任意 Administrative Contact 上交、无签发地加成。原 `trade-optimization.md` 无任何版本标记，「跟隨警察」第 4 步、装备表与赏金兑现段仍写「用 KWS 扫描让赏金翻倍」「在 IF 以 25% 手续费异地兑现」——是最容易被检索答错的页面；`bgs-manipulation.md` 战斗桶策略、`engineering.md` Utility 推荐表与资料索引行同样把 KWS 当现行模块。已标注版本的 `modules*.md`、`bounty-hunting.md`、`ship-operations.md`、`upcoming.md`、`version-history.md`、`index.md`、`anarchy-factions.md` 与 `abbreviations.md:69` 不动；`source-*.md` 为原始资料摘要、保留原文。`crime-and-punishment.md` 虽有整节旧版存档横幅，仍在三处 KWS 行就地补「已移除/旧版」以免被单独检索引用。
+
+**修改**：`trade-optimization.md` 加 4.5.0.0 现行修正提示并就地改写三步（删除 KWS 扫描、装备表 KWS 划掉、兑现改任意 Administrative Contact + IF 已移除）；`bgs-manipulation.md` 战斗桶策略改为现行口径 + 旧版 BGS 上交地点影响存档；`engineering.md` 两处 KWS 标注已移除；`crime-and-punishment.md` 三处补旧版标记；两个术语文件的「赏金扫描仪」「武器槽」词条同步补移除说明。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] cg-tier-exponential | 修正 5 档 CG 为逐档翻倍（非均匀）
 
 **操作类型**：用户指出「我记得 5 档的难度不是均匀的」。
