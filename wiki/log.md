@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] cg-progress-tier | 补「进度百分比 → 第几档」的大致节奏，纠正上一条答偏
+
+**操作类型**：用户澄清「我说的是进度对应多少 tier 不是 top」——上一条 `cg-tier-clarify` 答成了个人百分位档，答偏了。
+
+**核实**：全服 Tier 门槛由 Frontier 逐 CG 设定，**面板进度百分比与 Tier 序号不是同一把尺**：百分比 = 总贡献 ÷ 最终目标（常是远超末档的 stretch goal），Tier 看是否跨过各档自身数值门槛。INARA 实测 Core Dynamics Combat Initiative 到 Tier 5/7 时仅 16.78%（目标 10 万亿），Lhou Mans 紧急撤离 Tier 6/7 时 96.64%。Frontier 论坛 Ian Doncaster 记录档位间隔有的「evenly spaced」（建站类，每档难度相同）、有的「increasingly far apart」（小奖励易、大奖励难）、竞争型「asymmetrically spaced」。社区粗节奏：5 档均匀 ≈ 20/40/60/80/100%，5 档前松后紧 ≈ 5–10/15–25/30–60/50–90/100%，7–10 档约 10% 起逐档拉大；Tier 1 通常算达标，未到 Tier 1 全员无奖。
+
+**修改**：`community-goals.md`「① 全服完成档位」扩写：明确百分比与 Tier 不同尺、加 INARA 极端实例、补「均匀 / 前松后紧」节奏表与 Tier 1 达标说明，注明以 INARA 各档实际数值与游戏内档位表为准、勿用总进度÷档数硬算；顺手修「（ participation bracket）」多余空格为「（Participation Bracket）」。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] cg-tier-clarify | 区分 CG 全服 Tier 与个人百分位档，补门槛参考
 
 **操作类型**：用户问「CG 一般各个 tier 是多少百分比进度」。
