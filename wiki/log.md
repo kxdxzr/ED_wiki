@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] cg-tier-exponential | 修正 5 档 CG 为逐档翻倍（非均匀）
+
+**操作类型**：用户指出「我记得 5 档的难度不是均匀的」。
+
+**核实**：Frontier 论坛《Regarding CG Tiers》玩家总结传统 5 档 CG「Tier 1→2 是 X，2→3 是 2X，以此类推」=逐档翻倍；另一帖明确「Relatively evenly-spaced when they're fairly confident about the participation levels; exponentially spaced for the more novel ones」。Colonia Bridge 三期（Alcor 贸易）实测 T1≈935 万 / T2≈1875 万 / T3≈3750 万 / T4≈7500 万 / T5≈1.5 亿，即 T1:T2:T3:T4:T5≈1:2:4:8:16（占末档 6.25/12.5/25/50/100%），末档仅占最终目标 10 亿的 15%。均匀间隔是例外（建站 CG、Witch Head AX CG 等参与量可预估时）。上一条 `cg-progress-tier` 把「均匀 20/40/60/80/100%」列为常见排法之一，权重写反了。
+
+**修改**：`community-goals.md` 节奏表重写——以「指数式/逐档翻倍」为 5 档常见排法并补 Colonia Bridge 实测数值与论坛口径；「均匀间隔」降为例外并注明适用条件；新增「刻意不对称」行；强调表中比例是占末档目标、与 INARA 显示的占最终目标百分比不可直接换算。Tier 1 达标、档位表查询等既有口径保留。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] cg-progress-tier | 补「进度百分比 → 第几档」的大致节奏，纠正上一条答偏
 
 **操作类型**：用户澄清「我说的是进度对应多少 tier 不是 top」——上一条 `cg-tier-clarify` 答成了个人百分位档，答偏了。
