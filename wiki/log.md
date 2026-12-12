@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] ops-labels-order | Operations 模式补游戏内英文原文，行动按上线顺序排列
+
+**操作类型**：用户指出 Operations「缺了新模式」，进一步说明是模式的英文原文缺失、且顺序不按游戏原顺序。
+
+**核实**：官方 4.4.0.0 与 Fandom/mistflux `Operations` 页（2026-11-29 修订）确认：模式只有 **Mercenary Operations** 与 **Powerplay Operations** 两种，大厅第三个选项 **Join a squad** 是匹配入口而非模式；行动共 8 种，按上线顺序为首发 6 种（Tactical Takedown、Firestorm Rescue、Reclamation Point、Biohazard Takedown、Rapid Response、Terminal Prosecution）+ Under Siege（4.4.1.0，2026-09-02）+ Found Adrift（4.4.2.0，2026-10-20）。原 wiki 表格按英文字母序排（BT/FR/FA/RR/RP/TT/TP/US），与上线顺序不符；模式表只写简称 Mercenary / Powerplay，缺游戏内完整选项名。
+
+**修改**：`wiki/operations.md`——模式表改为 `Mercenary Operations（雇佣兵行动）` / `Powerplay Operations（势力行动）`，并注明大厅三选项顺序与 Join a squad 非模式；8 行行动表按上线顺序 TT→FR→RP→BT→RR→TP→US→FA 重排，表前说明写明上线日期与顺序；下方「各行动流程与装备」8 个小节同步按同一顺序重排。行动数量、名称、缩写、数值与流程内容均未改动。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] bgs-guide-priority | BGS 内容统一以 ED-BGS 指南为准
 
 **操作类型**：用户明确「BGS 的内容以 BGS 指南为准」。这推翻了 2026-07-23 审计对扩张税与人口公式的两次改写决策。
