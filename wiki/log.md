@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] guardian-source-dedupe | 合并守护者材料重复来源表述
+
+**操作类型**：用户指出「守护者编码材料的来源是相同的，看起来有点重复」。
+
+**核实**：`wiki/materials.md` 主 Encoded 表中 5 行 Pattern Alpha–Epsilon 的来源都是同一句「Ancient Ruins、Guardian Structure」，2 行 Module/Weapon Blueprint Fragment 来源也是同一句；下方「Guardian（仍可刷）」节又把这两类来源原样重述一遍，形成三层重复。
+
+**修改**：主表 5 行 Pattern 来源改为「Guardian 方尖碑（来源见下方 Guardian 表）」，Module/Weapon 蓝图改为「Guardian Data Terminal（来源见下方 Guardian 表）」，Vessel 蓝图注明需 Ancient Key；「Guardian（仍可刷）」节改为按**获取方式**分组的 4 行表——方尖碑（5 种 Pattern）、Ancient Data Terminal（3 种蓝图碎片）、可破坏面板（Power Cell / Conduit / Technology Component）、击毁 Sentinel（Weapon Parts / Wreckage Components），同一种来源的材料列在一起，不再逐条重复，并指向 [[guardian-technology]] 的流程与 [[alien-sites]] 的坐标。材料类别、用途、3312 年状态与绝版说明均未改动；`raw/materials/` 不改。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] ops-labels-order | Operations 模式补游戏内英文原文，行动按上线顺序排列
 
 **操作类型**：用户指出 Operations「缺了新模式」，进一步说明是模式的英文原文缺失、且顺序不按游戏原顺序。
