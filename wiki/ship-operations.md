@@ -242,9 +242,9 @@ type: entity
 | **Universal Cartographics** | 停机坪菜单                    | 出售探索扫描数据。25%手续费在航母上                                   |
 | **Authority Contact**       | 停机坪菜单                    | 上交赏金券(Bounty Voucher)和战斗债券(Combat Bond)、领取PowerPlay薪资 |
 | **Search & Rescue**         | 停机坪菜单                    | 上交逃生舱/黑匣子/打捞品——获取Cr报酬                                 |
-| **Interstellar Factors**    | 停机坪菜单 (低治安星系)            | 异地支付罚款/赏金（**25%手续费**）。可兑现跨星系赏金券。**恶名度>0不可用**          |
+| **Administrative Contact / Record Cleaner** | 停机坪菜单 / Criminal 星系（Record Cleaner） | 4.5.0.0 起罚款/赏金可在**任意** Administrative Contact 缴纳或上交；Tier 4/5 与船体恶名度需 **Record Cleaner**。旧版星际代理人（25%手续费）已移除 |
 | **Passenger Lounge**        | 停机坪菜单                    | 接取客运任务——需安装客舱模块                                       |
-| **Crew Lounge**             | 停机坪菜单                    | 雇佣NPC飞行员（SLF驾驶员）。分成从2%到10%不等                          |
+| **Crew Lounge**             | 停机坪菜单                    | 雇佣NPC飞行员（SLF驾驶员）。分成约 **2%–12%**（Harmless 自行练至 Elite 10%；直接雇 Expert 起最高 15%） |
 | **Livery**                  | 停机坪菜单                    | 自订飞船涂装/饰品/武器颜色——消耗ARX                                 |
 | **Pioneer Supplies**        | 大厅                       | 购买/升级套装、手持武器和消耗品。预改造装备每周四刷新                           |
 | **Vista Genomics**          | 大厅                       | 出售外星生物学基因样本数据                                         |
@@ -252,7 +252,7 @@ type: entity
 | **Frontline Solutions**     | 大厅                       | 预订前往地面冲突区域的穿梭机战斗                                      |
 | **Bartender**               | 大厅 (含航母)                 | 买卖/交换Odyssey材料（化学/电路/技术类）                             |
 
-> 被通缉时进入站点会强制**Anonymous Mode**——除Interstellar Factors、Security Contact、Black Market外所有服务封锁。
+> **4.5.0.0 现行**：站方会先识别指挥官再决定响应——被通缉者进站会被拒绝停靠；旧版强制 **Anonymous Mode**（仅 IF / Security Contact / 黑市可用）已移除。
 
 ## 涂装与外观（Livery）
 
@@ -281,7 +281,7 @@ type: entity
 | **Shutdown Field Neutraliser (SFN)** | 防御/AX | 对抗Interceptor EMP停机脉冲。**按住**直到脉冲波过。有效范围Odyssey~3km      |
 | **Thargoid Pulse Neutraliser**       | 防御/AX | 对抗Titan巨型脉冲波（非Interceptor SFN——两者不同）                    |
 | **腐蚀吸收器（Caustic Sink）**          | 防御/AX | 吸收Thargoid腐蚀伤害。Maelstrom/Titan战必需。Ammo Capacity=7发/个    |
-| **Kill Warrant Scanner (KWS)**       | 扫描    | 揭露目标跨星系赏金——让赏金翻倍。G5 Fast Scan=~2.5秒扫描。需Combat Mode+武器槽展开 |
+| **Kill Warrant Scanner (KWS)**       | 扫描    | **4.5.0.0 已移除**（旧版：揭露跨星系赏金，G5 Fast Scan ~2.5 s）。现行被动扫描即显示 UCB 与赏金总额 |
 | **Frame Shift Wake Scanner**         | 扫描    | 扫描高/低能量尾流获取Datamined Wake Exceptions(编码数据)。Famine星系产出更高 |
 | **Manifest Scanner**                 | 扫描    | 扫描目标货舱内容物——PvP/海盗活动用                                    |
 | **Pulse Wave Analyser**              | 采矿    | 核心爆破标配——识别发光含核心小行星                                      |
@@ -368,7 +368,7 @@ type: entity
 
 | 模式               | HUD 颜色 | 可用工具                                             |
 | ---------------- | ------ | ------------------------------------------------ |
-| **Combat（战斗）**   | 橙/红色   | 武器、Kill Warrant Scanner、Data Link Scanner、武器槽挂载工具 |
+| **Combat（战斗）**   | 橙/红色   | 武器、Data Link Scanner、武器槽挂载工具（KWS 已于 4.5.0.0 移除） |
 | **Analysis（分析）** | 蓝色     | Discovery Scanner、FSS、DSS、Composition Scanner    |
 
 > ⚠️ Data Link Scanner 需要 **Combat Mode** + 武器槽展开；DSS/FSS 需要 **Analysis Mode**。提示 "Wrong cockpit mode" 时按 `M` 切换。
@@ -388,7 +388,7 @@ type: entity
 | 火力组 | Primary (1) | Secondary (2) | 用途                            |
 | --- | ----------- | ------------- | ----------------------------- |
 | A   | 激光(热能)      | 多管机炮(动能)       | 先消盾后打船体                       |
-| B   | 激光          | KWS           | 扫描同时开火（配合Fast Scan工程后扫描仅2.5秒） |
+| B   | 激光          | ~~KWS~~（4.5.0.0 已移除） | 旧版扫描同时开火；现行改用其它扫描器 |
 | C   | 全武器         | —             | 全力输出                          |
 
 **采矿配置**:
@@ -419,7 +419,7 @@ type: entity
 | ------------------------------ | -------- | --- | ------------------------------------------------------------ |
 | **Data Link Scanner**          | Combat   | 需展开 | 扫描数据点/信标/巨型飞船。**按住**扳机激活上下文命令                                |
 | **Composition Scanner**        | Analysis | 需展开 | 扫描有机/无机物体。CODEX 百科更新                                         |
-| **Kill Warrant Scanner (KWS)** | Combat   | 需展开 | 揭露目标的**跨星系赏金**。G5 Fast Scan 工程后仅需~2.5秒                       |
+| **Kill Warrant Scanner (KWS)** | Combat   | — | **4.5.0.0 已移除**；旧版揭露跨星系赏金，G5 Fast Scan ~2.5 s                       |
 | **Frame Shift Wake Scanner**   | Combat   | 需展开 | 扫描高/低能量尾流获取**编码数据**(Datamined Wake Exceptions)。Famine 星系产出更高 |
 | **Manifest Scanner**           | Combat   | 需展开 | 扫描目标货舱内容物（PvP/海盗活动）                                          |
 
@@ -491,7 +491,7 @@ type: entity
 | 职位                      | 控制                                                                             |
 | ----------------------- | ------------------------------------------------------------------------------ |
 | **Helm（船主）**            | 飞行、Fixed/Gimballed 武器、配电、导航、合成、模块开关、NPC 舰载机                                    |
-| **Gunner（炮手）**          | 全部 Turret 武器（第三人称 360° 视角）、传感器、KWS/扫描仪、导弹任意方向发射、2 个自定义快捷火力槽；同一时间只能有 1 名 Gunner |
+| **Gunner（炮手）**          | 全部 Turret 武器（第三人称 360° 视角）、传感器、扫描仪（KWS 已于 4.5.0.0 移除）、导弹任意方向发射、2 个自定义快捷火力槽；同一时间只能有 1 名 Gunner |
 | **Fighter Con（舰载机驾驶员）** | 驾驶 1 架 SLF；即使 Helm 已放出 NPC 驾驶的 SLF，仍可再放 1 架——**最多 2 架 SLF 同时在外**               |
 
 ### NPC Crew（NPC船员）

@@ -118,7 +118,7 @@ type: entity
 - **Mk II Vessel Bay**（游戏内/补丁说明）= **Mk II Vessel Hangar**（EDSY 与 wiki 表）
 - **Mk II Mining Repeater**（补丁/社区）= **Mining Volley Repeater**（EDSY 与 wiki 表）
 - **Operations Multi Limpet Controller**（Fandom）= **Operations Limpet Controller**（EDSY 与 wiki 表）
-- **Mk II Discovery / Biological Scanner**：Nomad 舰载机（SLV）的机体内置扫描仪，不是独立可选模块，因此不在本表；Nomad 本身属于 Ship-Launched Vessel，不在 49 艘飞船的属性表内
+- **Mk II Discovery / Biological Scanner**：Nomad 舰载机（SLV）的机体内置扫描仪，不是独立可选模块，因此不在本表；Nomad 本身属于 Ship-Launched Vessel，不在 50 艘飞船的属性表内
 
 > 兼容/专属列来自 EDSY 的 `reserved` 字段，表示该模块只能装入对应飞船的专用槽位；不表示这些飞船只能装这一种模块。
 
@@ -180,7 +180,7 @@ type: entity
 
 ## 相关页面
 
-- [[ships]] — 49 艘飞船的属性与槽位
+- [[ships]] — 50 艘飞船的属性与槽位
 - [[engineering]] — 模块工程改造、实验效果与材料
 - [[ship-operations]] — 飞船操作与配装基础
 - [[mining]] — 采矿激光、无人机控制器与精炼机

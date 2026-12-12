@@ -115,7 +115,7 @@ date: 2026-11-20
 | Uraninite | Minerals | 2,957 | — | 激 | 激 | — | — |
 | Void Opals | Minerals | 135,214 | ★ | — | — | — | 核 |
 
-> **口径提醒**：环带表来自 Fandom `Miner`（2026-11-20 抓取，原表更新不频繁），与商品库 `producer` 字段对个别商品的口径可能不同（例如 Diamond 在商品库标为 Surface Mining only，环带表未列）。实际矿床以游戏内 DSS / 勘探无人机读数为准。Alexandrite 的 Rocky 环同时标有核心与激光，属于原表数据，遇到时以勘探结果确认。
+> **口径提醒**：环带表来自 Fandom `Miner`（2026-11-20 抓取，原表更新不频繁），与商品库 `producer` 字段对个别商品的口径可能不同（例如 Diamond 在商品库标为 Surface Mining only，环带表未列）。实际矿床以游戏内 DSS / 勘探无人机读数为准。Alexandrite 的 Rocky 环在本表只标「核」（核心爆破），不是「核+激」；原表更新不频繁，遇到时以勘探结果确认。
 
 ## 地表热点矿物表
 

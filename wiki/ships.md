@@ -60,7 +60,7 @@ type: entity
 | Dolphin        | 53.2 ly          | 极低热量（16%），优秀走私船 |
 | Cobra Mk V     | 43.5 ly          | 紧凑中型武器平台            |
 | Asp X Explorer | 54.4 ly          | 经典探索/通勤船             |
-| Python         | 42.5 ly          | 中型停机坪，272T货舱        |
+| Python         | 42.5 ly          | 中型停机坪，294T货舱        |
 
 ### 贸易船
 
@@ -182,7 +182,7 @@ type: entity
 
 ### Nomad（舰载探索小艇 / SLV）
 
-> Nomad 是 Faulcon DeLacy 制造的**第一艘 Ship-Launched Vessel（SLV）**，也是游戏中**第一艘有可进入内部空间的小型载具**。2026-06-30 随 Operations 更新以 ARX 抢先体验推出，**2026-11-05 起可用信用币在游戏内购买**。它不在下方 49 艘属性表内（无 FSD），定位是**低空地表探索与外星生物采样辅助**——不是战斗 SLF，也不能完全替代 SRV。部署机制见 [[ship-operations]]，机库规则见 [[modules-optional#舰载机库（Vessel Hangar，ifh）— 12 个变体]]，采样流程见 [[exobiology]]。
+> Nomad 是 Faulcon DeLacy 制造的**第一艘 Ship-Launched Vessel（SLV）**，也是游戏中**第一艘有可进入内部空间的小型载具**。2026-06-30 随 Operations 更新以 ARX 抢先体验推出，**2026-11-05 起可用信用币在游戏内购买**。它不在下方 50 艘属性表内（无 FSD），定位是**低空地表探索与外星生物采样辅助**——不是战斗 SLF，也不能完全替代 SRV。部署机制见 [[ship-operations]]，机库规则见 [[modules-optional#舰载机库（Vessel Hangar，ifh）— 12 个变体]]，采样流程见 [[exobiology]]。
 
 **官方规格**（[Frontier 商店页](https://www.elitedangerous.com/store/ships/nomad)）：极速 **255 m/s**、Boost **302 m/s**、机动 **8/10**、护盾 **60**、装甲 **81**、质量 **20 t**、尺寸 **14.51 × 11.06 × 4.38 m**（长×宽×高）；**无 FSD（跳跃 0 LY）**、无多乘员座位、无停机坪要求。ARX 预构包 Standard **16,520** / Stellar **33,000** / Galactic **60,000**，购买附赠 Mk I + Mk II 机库模块（Mk II 更轻）。
 
@@ -240,6 +240,7 @@ type: entity
 > **SCO 优化船（Odyssey 新船）**：Anaconda Mk II、Caspian Explorer、Cobra Mk V、Copperhead、Corsair、Kestrel Mk II、Lynx Highliner、Mandalay、Panther Clipper Mk II、Python Mk II、Type-8 Transporter、Type-11 Prospector。表中 FSD 列为 **SCO** 的即这 12 艘。它们在使用 SCO 时操控更稳、发热更低、油耗更低、加减速更快；其余旧船（包括 Odyssey 前的老船）也能安装 SCO FSD，但没有这些增益，发热、油耗和失控明显更严重。
 
 | 飞船 | 定位 | 价格 (Cr) | 战斗舱 | 多人 | 停机坪 | 速度 | 助推 | 机动评分 | 护盾 | 装甲 | 质量 | 货舱(默认/最大) | 跳跃(最远/满载) | FSD |
+| — | — | — | — | — | — | **EDSY stock 计算值** | **EDSY stock 计算值** | — | **EDSY stock 计算值** | **EDSY stock 计算值** | — | — | — | — |
 | --- | --- | ---: | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
 | Sidewinder | 多用途 | 32,000 | — | — | 小 | 221 | 322 | 82 | 72 | 108 | 25 | 4/16 | 8.1/7.2 | 普通 |
 | Eagle | 战斗 | 44,800 | — | — | 小 | 240 | 350 | 87 | 104 | 72 | 50 | 2/20 | 9.2/8.6 | 普通 |

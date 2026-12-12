@@ -5,6 +5,24 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] wiki-audit-full | 全库潜在错误检查（第一批修复）
+
+**操作类型**：用户要求「开始检查整个 wiki 的潜在错误」。
+
+**方法**：`audit/check_wiki.py` 只查链接/锚点/表格列数，不查事实，因此另做两层检查——(1) 计算层：脚本对账全库数字与 `raw/` 权威总数（模块 958/68、飞船 50、材料 146、商品 404=261+143、Mk II 29、Spire 45、Titan 8），并扫描 965/951/49 艘等过期标记；(2) 阅读层：6 位只读审查员按模块工程、材料经济、飞船战斗、BGS 势力、探索剧情、检索元数据六组并行审查，其中 3 位因用量上限中断，已完成 3 位的报告全部逐条核实后再改。
+
+**核实后修复（按来源）**：
+
+- **4.5.0.0 官方更新说明**（本地 `ED官网更新/2026-12.md`）：六档犯罪 Tier 0–5（非「五档」）、UCB = Unconfirmed Bounties（非 Universal Crime Bounties，且需与「未注册通讯信标」UCB 消歧）、KWS 与 Interstellar Factors 已移除、Anonymous Access 已移除、热模块不存在且恶名度归飞船、ATR 改名 Omnipol（仅 Pilots Federation 对 PFB 的响应仍称 ATR）、赏金可在任意 Administrative Contact 上交且无签发地加成、不再收 impound fee、船体恶名度仅靠中队 Crime Decay 或 Record Cleaner。落点：`upcoming.md`、`version-history.md`、两个术语文件、`abbreviations.md` 社区节、`crime-and-punishment.md`（概述改为现行口径，旧章节整体标为 4.5.0.0 前存档）、`ship-operations.md`、`anarchy-factions.md`、`bounty-hunting.md`。
+- **版本状态**：`version-history.md` 概述与分支表仍写当前 4.4.2.1，改 4.5.0.0；`upcoming.md` 正文「下一次更新」改过去时；`squadrons.md` 正文称 8 个排行榜但表缺 Operations（4.4.2.0 已修复该分类显示），补行。
+- **过期计数**：Copperhead 入库后 `modules-core.md` 装甲价格表仍 49 行且无 Copperhead（raw `_bulkheads.json` 已有 50），补 Copperhead 行（29,299,890 / 65,924,760 / 155,802,170 / 172,649,610）并注明 49 艘 2026-11-11 + Copperhead 2026-12-06；`index.md`、`modules.md`、`ships.md` 的「49 艘属性表」改 50。保留 `_fandom_supplement.json` 相关 49 艘（该文件确实 49 条）。
+- **BGS 自相矛盾**（对照 raw `ED-BGS指南.md` 与 `raw/audit20260723/`）：内战 = 同母星系且理念不同（非同政府类型）、选举 4–7 天（非 3–5）、选举胜者取得押注资产且 ±1.5%（非无损失）、冲突触发无 5% 硬阈值、CZ 胜场为每日首要指标而债券仅平局决胜、关键日 = 第 6 天（由第 8 天宣判往前 2 天）、扩张待定 3 天/活跃 5–10 天（术语文件原写 5/5–7）、系统状态持续时间注删除与表格相反的「应为 3 天」断言、Inara「快速变动者」注改为「指南有此名，若界面不同用趋势图替代」。
+- **数值**：`ships.md` Python 理论最大货舱 272T→294T（内部槽 6,6,6,5,5,4,3,3,2,1 求和，与同页属性表一致）；`ship-operations.md` NPC 分成 2–10%→约 2–12%/最高 15%；`anti-xeno.md` Basilisk 才是最快（~530 m/s），Medusa/Hydra 约 450；`mining.md` Alexandrite Rocky 环注「核+激」→「核」（与表一致）；`ships.md` 属性表新增行标明表内为 EDSY stock 计算值而非商店标称。
+
+**未改（有历史决策或版本冲突，待用户定夺）**：`bgs.md` 的扩张税 3.2%/日与人口 4.2×是 2026-07-23 审计后的显式修正（见本日志该条），不按旧指南回退；PP「战争锁定数据端口」跨版本说法冲突，暂不改写；`bgs-manipulation.md` 两套重复扫描流程、Sirius 预改造扫描器 4/5 发分歧、Inara 功能名现行界面差异，均待进一步核实。
+
+**验证**：`python audit/check_wiki.py` 四批后各为 0 errors。本地提交不推送。
+
 ## [2026-12-11] obelisk-data-fix | 修正方尖碑编码材料获取方式：扫描发光柱碑，无需 Ancient 文物
 
 **操作类型**：用户问「方尖碑编码材料的获取方式」，并提到记得有一篇相关攻略。

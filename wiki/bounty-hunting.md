@@ -20,7 +20,7 @@ type: entity
 | Frame Shift Wake Scanner | 扫描高能量尾流，目标跳走时可追踪；只对高价值目标值得追 |
 | Profile Analyser（步行） | 扫描步行目标，显示其犯罪记录；不能扫飞船 |
 
-> **4.5.0.0（2026-12-09）变更**：Kill Warrant Scanner（KWS）已从游戏中移除，持有模块按价值退还信用币。本页下文涉及 KWS 的段落为旧版本机制记录；现行赏金与犯罪规则见 [[crime-and-punishment]]。
+> **4.5.0.0（2026-12-09）变更（现行口径）**：Kill Warrant Scanner（KWS）已从游戏中移除，持有模块按价值退还信用币；**被动扫描即显示周围飞船的 UCB 与赏金总额，击毁即发放赏金（无论是否扫描）**。赏金可在**任意 Administrative Contact** 上交，不再有签发地加成；星际代理人（IF）已移除。本页下文涉及 KWS / IF 的段落为**旧版机制存档**；现行赏金与犯罪规则见 [[crime-and-punishment]]。
 
 要点：
 
@@ -81,14 +81,14 @@ type: entity
 
 ## 赏金券与兑现
 
-- 击毁 Wanted 飞船后获得 **赏金券**，可在**签发派系的站点** Security Contact 兑现。
-- 也可在 **星际代理人（Interstellar Factors）** 兑现，但扣 **25%** 手续费。
+- **4.5.0.0 现行**：击毁飞船后赏金**直接发放**，并在**任意 Administrative Contact**（空间站 / 舰队航母）上交；不受签发派系是否在场限制，**无签发地加成**。
+- 旧版（存档）：获得赏金券，在签发派系站点 Security Contact 兑现，或走星际代理人（IF，25% 手续费，**已移除**）。
 - 凭证在飞船被击毁时**永久丢失**；打完一波先回站兑现，不要带着一大叠券去冒险。
-- 兑现会提升与签发派系的声望，并影响该星系 BGS（治安滑块上升）。
+- **4.5.0.0 起**：在目标星系上交赏金**不再有 BGS 治安加成**（旧版说法已不适用）。
 
 ### 典型赏金区间
 
-> 以下为 Fandom 赏金券 页的参考值（2020-11-30 平衡后整体提高 4–10 倍）。实际值随船型、战斗等级、KWS 额外辖区赏金浮动，页面本身也标注可能过时。
+> 以下为 Fandom 赏金券 页的旧版参考值（2020-11-30 平衡后整体提高 4–10 倍）。**4.5.0.0 起 KWS 已移除**，赏金按犯罪记录与船型结算；数值随船型、战斗等级浮动，页面本身也标注可能过时。
 
 | 目标船型 | 参考赏金 (Cr) |
 |----------|---------------|
@@ -102,23 +102,23 @@ type: entity
 | Imperial Clipper、Federal Dropship/Gunship/Assault Ship、Python、Alliance Chieftain/Challenger/Crusader | 20,000 – 130,000 |
 | Anaconda、Fer-de-Lance、Federal Corvette、Type-10 Defender | 50,000 – 300,000 |
 
-KWS 可以显著提高总额：Anaconda/Fer-de-Lance 有时能到 40–50 万 Cr，极少数高价值目标可超过 60–70 万 Cr。
+旧版（存档）KWS 可显著提高总额；4.5.0.0 起赏金按全部犯罪记录总额计算，参考区间仍以船型为主。
 
 ## 收益优化
 
-1. **装 KWS**：多扫一个辖区就多一份赏金，尤其在外系通缉目标多的区域。
+1. **扫描（旧版装 KWS 已移除）**：4.5.0.0 起被动扫描即显示 UCB 与赏金总额，击毁即发放；无需扫描器。
 2. **选 High/HazRES**：大船比例高，单杀收益远高于普通 RES；但要有对应火力。
 3. **组队**：队友互相摸目标，击杀后各自拿券；多人还能提高刷新数量（Open/Private 下 RES 刷新受在场指挥官数量影响）。
 4. **叠加 Massacre 任务**：在 CZ 或 RES 刷指定派系，同时完成屠杀任务；注意 [[missions]] 里“多个 Massacre 任务击杀优先计入最早接受的任务”的规则，接任务前先规划。找任务源/目标星系用 **EDTools PvE** 或 **I.N.T.R.A.**，追踪任务进度用 **OD Elite Tracker**（见 [[tools-and-resources#战斗与任务工具]]）。
 5. **叠加社区目标**：赏金类 CG 往往按兑现额计贡献；先看 CG 要求再决定猎场。
-6. **顺路做 BGS**：在目标星系兑现赏金，可推高控制派系影响力与治安；如果不想帮控制派系，去别处兑现或走 IF。
+6. **顺路做 BGS（旧版）**：4.5.0.0 起赏金在任意 Administrative Contact 上交，无签发地 BGS 加成，IF 已移除。
 
 ## 飞船与配置
 
 | 部位 | 推荐 |
 |------|------|
 | 核心 | 足够大的 Power Distributor、A 级 Thrusters、A 级 Sensors（远距离发现目标） |
-| 功能 | KWS 必备；Frame Shift Interdictor 用于主动拉人；Frame Shift Wake Scanner 可选 |
+| 功能 | KWS 已于 4.5.0.0 移除；被动扫描即显示 UCB 与赏金总额；Frame Shift Interdictor 用于主动拉人；Frame Shift Wake Scanner 可选 |
 | 防御 | 护盾 + Shield Booster；装甲船可带 HRP/MRP |
 | 武器 | 激光削盾 + Multi-Cannon 打船体；大船可上 Plasma Accelerator/Rail Gun |
 | 移动 | SCO FSD 用于快速转场；Fuel Scoop 视路线而定 |
@@ -128,15 +128,15 @@ KWS 可以显著提高总额：Anaconda/Fer-de-Lance 有时能到 40–50 万 Cr
 ## 风险与误伤
 
 - **误伤安保**：流弹、炮塔、AI 队友都可能打到安保。少量误伤有容忍度，但打残/击毁安保会立刻招来赏金。立即停火，确认是否变 Wanted。
-- **已变 Wanted**：离开该派系辖区，恶名归零后找 IF 清赏金；不要开着热船回该派系港口（见 [[crime-and-punishment]]）。
-- **恶名度**：击毁清白船 +1；被通缉后击毁追捕你的赏金猎人也会 +1。恶名高会招 ATR。
+- **已变 Wanted**：4.5.0.0 起赏金可在任意 Administrative Contact 上交，船体恶名度找 Record Cleaner（IF 已移除）；不要开恶名船回该派系港口（见 [[crime-and-punishment]]）。
+- **恶名度**：击毁清白船 +1；被通缉后击毁追捕你的赏金猎人也会 +1。恶名高会招 Omnipol；**ATR** 一名现仅指 Pilots' Federation 对 PFB 的响应。
 - **目标跳走**：不要盲目追进未知星系；高价值目标才值得用尾流扫描仪追。
 - **队友误伤**：Team/Wing 内互相打到也会触发法律判定；开火前确认射线。
 
 ## 相关页面
 
 - [[crime-and-punishment]] — 罚款/赏金/热船/恶名度/拘留中心
-- [[security]] — 治安等级、ATR、治安滑块
+- [[security]] — 治安等级、Omnipol、治安滑块
 - [[conflict-zones]] — 战斗债券、CZ、Massacre 叠加
 - [[missions]] — 暗杀、屠杀、任务目标信号源
 - [[anarchy-factions]] — 无政府星系与 KWS 狩猎

@@ -8,7 +8,7 @@ date: 2026-12-10
 
 ## 概述
 
-本页记录《Elite Dangerous》从 2014 年 1.0 到 2026 年 4.4.2.1 的版本线，重点回答：当前玩的是哪个分支、某艘船或某个机制是什么时候加入的、主机版为什么停在 3.8、以及 2026 年底还有什么更新。世界观年表见 [[lore]]，具体玩法见各系统页。
+本页记录《Elite Dangerous》从 2014 年 1.0 到 2026 年 4.5.0.0 的版本线，重点回答：当前玩的是哪个分支、某艘船或某个机制是什么时候加入的、主机版为什么停在 3.8、以及 2026 年底还有什么更新。世界观年表见 [[lore]]，具体玩法见各系统页。
 
 > **资料口径**：版本号与日期以 Frontier 官方更新说明为主，Fandom `Content update history` 与 SteamDB 补丁记录为辅；抓取日期 2026-11-22。只列主要内容更新，不含热修复与纯数值微调。Fandom 个别日期与官方相差一天（如 Ascendancy 记 2024-10-22、Trailblazers 记 2025-02-27），本页以官方日期为准。
 
@@ -16,7 +16,7 @@ date: 2026-12-10
 
 | 分支 | 当前版本 | 平台 | 状态 |
 |------|----------|------|------|
-| **Live 4.0** | 4.4.2.1（2026-10-23） | PC（Live 客户端） | 当前开发线；Odyssey 解锁步行，新舰船、Operations、殖民、Live 银河 |
+| **Live 4.0** | 4.5.0.0（2026-12-09） | PC（Live 客户端） | 当前开发线；Odyssey 解锁步行，新舰船、Operations、殖民、Live 银河 |
 | **Legacy 3.8** | 3.8 | PS4 / Xbox / 未迁移 PC | 2022-11-29 起冻结；无新内容，银河状态与 Live 独立 |
 | **Horizons 2.x** | 2.4 | 旧版 | 2015 行星着陆扩展；2020-10-27 起免费并入本体 |
 | **Odyssey（资料片）** | 4.0 | PC | 2021-05-19 发售；主机版 2022-03-10 取消 |
@@ -92,7 +92,7 @@ date: 2026-12-10
 | 2026-09-02 | 4.4.1.0 | Rhino | Rhino SRV；地表采矿；13 种新矿物商品 |
 | 2026-09-03 | 4.4.1.1 | Rhino 热修 | 钻机单次采集数 9→12；BT Easy 难度等调整（详见 [[operations]]） |
 | 2026-10-20 | 4.4.2.0 | Anaconda Mk II | Anaconda Mk II；旧船再平衡（Asp Scout、Federal Dropship、Imperial Clipper、Type-6、Type-7、Viper Mk IV、Sidewinder、Eagle、Caspian、Mandalay 的槽位/跳跃/护盾/机动）；切割工具追踪改进 |
-| 2026-10-23 | 4.4.2.1 | Anaconda Mk II Update 2 | 修复补丁；截至 2026-11-22 的当前版本 |
+| 2026-10-23 | 4.4.2.1 | Anaconda Mk II Update 2 | 修复补丁；2026-11-22 抓取时的当前版本，现已由 4.5.0.0 取代 |
 | 2026-12-09 | 4.5.0.0 | 执法与秩序（Law & Disorder） | 犯罪/惩罚/海盗/走私重做、六档犯罪、UCB、Record Cleaner、Criminal 星系、Copperhead 与 4 个新模块；KWS / Interstellar Factors 移除、ATR 更名 Omnipol |
 
 ## 2024–2026 新船与载具

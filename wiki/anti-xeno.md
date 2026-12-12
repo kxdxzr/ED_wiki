@@ -21,8 +21,10 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 |------|------|------|---------|---------|---------|------|
 | **Cyclops** | 低 | 4 | 32 Thargons | ~1分45秒 | ~450 m/s | 🟢 入门 |
 | **Basilisk** | 中 | 5 | 64 Thargons | ~3分钟 | ~530 m/s | 🟡 |
-| **Medusa** | 高 | 6 | 96 Thargons | ~4分钟 | 快 | 🟠 |
-| **Hydra** | 致命 | 8 | 128 Thargons | ~5分钟 | 最快 | 🔴 |
+| **Medusa** | 高 | 6 | 96 Thargons | ~4分钟 | ~450 m/s | 🟠 |
+| **Hydra** | 致命 | 8 | 128 Thargons | ~5分钟 | ~450 m/s（最难但非最快） | 🔴 |
+
+> **速度口径**：Basilisk 才是速度最快（~530 m/s）；Medusa 与 Hydra 约 450 m/s。Hydra 难在 8 心、128 虫群与护盾衰减，不在速度。
 
 > **从 Cyclops 开始**——它几乎是"教练机"。不要在没有大量经验的情况下 solo Hydra。
 

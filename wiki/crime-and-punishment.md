@@ -7,9 +7,9 @@ type: entity
 
 ## 概述
 
-犯罪与惩罚是 Elite Dangerous 对“违法行为”的整套法律反馈：轻罪记**罚款（Fine）**，重罪记**赏金（Bounty）**，同时累积**恶名度（Notoriety）**。被通缉的飞船会变成**热船（Hot Ship）**，服务受限、转卖贬值；被安保、ATR 或其他玩家击毁后会被送进**拘留中心（Detention Centre）**，强制结清罚款/赏金并支付 rebuy。恶名归零后，才可以用**星际代理人（Interstellar Factors）**远程洗白。
+犯罪与惩罚是 Elite Dangerous 对“违法行为”的整套法律反馈：轻罪记**罚款（Fine）**，重罪记**赏金（Bounty）**。**4.5.0.0（2026-12-09）现行口径**：犯事先生成 **UCB（Unconfirmed Bounty，未确认赏金）**，经权威扫描确认后转为犯罪，按 **六档犯罪（Tier 0 Clean / 1 Fines / 2 Low / 3 Medium / 4 High / 5 Extreme）** 响应；**恶名度（Notoriety）记在飞船上**（不是玩家），被动扫描即可显示 UCB 与赏金总额，击毁即发放赏金；赏金可在**任意 Administrative Contact** 上交，Tier 4/5 与船体恶名度需 **Record Cleaner** 清除；**星际代理人（Interstellar Factors）已移除**，常规太空执法 **ATR 已改名 Omnipol**（仅 Pilots' Federation 对 PFB 的响应仍称 ATR）。被安保/Omnipol 或玩家击毁后送**拘留中心（Detention Centre）**，结清罚款/赏金并支付 rebuy，但**不再收扣押费（impound fee）**。
 
-> **版本提示**：Frontier 已宣布 **执法与秩序（Law & Disorder）** 更新（2026-12）将重构犯罪系统：恶名度从玩家身上移除并改为与舰船关联，星际代理人将被移除，有人居住的无政府星系改称 **Criminal**，**Anarchy** 标签保留给无权威响应的无人星系。以下为当前版本（2026-11）机制，更新后以游戏内为准；完整前瞻见 [[upcoming]]。
+> **版本提示**：**执法与秩序（Law & Disorder）已于 2026-12-09 随 4.5.0.0 实装**——六档犯罪 Tier 0–5、UCB、恶名度与飞船关联、船体可清洗、**星际代理人已移除**、常规 ATR 改名 **Omnipol**、有人无政府星系改称 **Criminal**（无人星系保留 Anarchy）。上方「概述」为现行口径；**下方「罚款与赏金 / 扫描与执法 / 热船与热模块 / 恶名度 / 拘留中心 / 星际代理人 / 无政府空间 / 实务清单」除另行标注外，均为 4.5.0.0 前的旧版机制存档**，检索现行规则请以上方概述与 [[upcoming]]、[[version-history]] 为准。
 
 本页与 [[security]]（星系治安、ATR、BGS 治安滑块）互补：[[security]] 讲“星系怎么执法”，本页讲“玩家犯法后会发生什么”。
 
@@ -58,7 +58,7 @@ type: entity
 - **步行扫描**：NPC 用 **Profile Analyser** 扫描步行玩家，可发现其犯罪记录与违禁品；该工具不能扫飞船。
 - **KWS 也能扫出步行赏金**： Crime & Punishment 页明确 KWS 可显示“挂在玩家名下、涉及飞船或步行”的罚款/赏金。
 
-## 热船与热模块 (Hot Ships and Modules)
+## 热船与热模块 (Hot Ships and Modules) — 4.5.0.0 前旧版存档
 
 赏金生效时，犯事飞船及**当时安装在船上的所有模块**都会被标记为 **Hot**：
 
@@ -81,7 +81,7 @@ type: entity
 
 ## 恶名度 (Notoriety)
 
-恶名度衡量玩家**近期**的犯罪活跃度，范围 **0–10**。它挂在玩家身上，不随换船消失。
+恶名度衡量**近期**犯罪活跃度，范围 **0–10**。**4.5.0.0 起它挂在飞船上（Ship Notoriety）**，换船即脱离；飞船与模块可 sold/transfer，热模块不再存在（旧版说法见下文存档）。
 
 ### 增加恶名度的行为
 
@@ -111,14 +111,13 @@ type: entity
 ### 恶名度的后果
 
 - 恶名度 > 0 时，**不能**在 Security Contact 自首结案，**不能**使用星际代理人支付赏金。
-- 恶名度越高，越容易招来 **ATR 先进战术反应部队（Advanced Tactical Response）**。ATR 使用工程化 Burst Laser（Reverberating Cascade）和 Prismatic Shield，能瞬间打瘫护盾；见到 ATR 的正确反应是立即 **High Wake** 离开，不要 Low Wake。
-- ATR 在**无政府星系不会出现**；地面定居点实例中也不会出现（见 [[security]]）。
+- 恶名度越高，越容易招来 **Omnipol**（4.5.0.0 起常规太空执法的现名；旧称 ATR）。它使用工程化 Burst Laser（Reverberating Cascade）和 Prismatic Shield，能瞬间打瘫护盾；正确反应是立即 **High Wake** 离开。
+- **ATR** 一名在 4.5.0.0 后只用于 **Pilots' Federation 对 PFB（Pilots Federation Bounty）的响应**；地面定居点不会出 Omnipol/ATR（见 [[security]]）。
 
 ### 降低恶名度
 
-- 唯一方式：**等待**。每 **2 小时在线游戏时间** 降 1 点，停靠空间站也计时；退出游戏暂停，重新登录继续。
-- 中队特权 **恶名度衰减（Notoriety decay）** 可把速度翻倍到 **2 点/小时**，并缓慢削减罚款/赏金。
-- 恶名归零后，有玩家反馈需要**重登游戏**刷新状态，IF 才会重新接受业务；这是社区经验，不是官方保证。
+- **现行（4.5.0.0）**：船体恶名度**仅在中队激活 Crime Decay 特权时随游戏时间下降**，否则只能由 **Record Cleaner** 付费清除（费用随恶名值上升）。
+- 旧版「每 2 小时在线降 1 点」的自动衰减已不适用（旧版存档说法）。
 
 ## 惩罚：拘留中心 (拘留中心)
 
@@ -134,12 +133,12 @@ type: entity
 2. 强制支付**该辖区**累积的罚款/赏金；如果飞船被击毁，还要支付 rebuy。
 3. 其他辖区的赏金不会自动清空，仍挂在船上。
 4. 如果付不起：只能宣布**破产**，强制选择 Sidewinder，失去原船与配置。
-5. 所有仍有未清赏金的飞船会被**扣押（Impounded）**，每艘都要支付 **Release Fee** 才能取回；包括仓库里的船，以及步行前最后使用的船。
+5. 旧版：未清赏金的飞船会被**扣押（Impounded）**并逐艘付 **Release Fee**；**4.5.0.0 起不再收扣押费**，结清犯罪债务后当前飞船即可放行。
 6. 拘留中心内部是**单人/私有空间**，直到启动 FSD 离开，其他玩家无法在门口堵人。
 
 > 自首只清当前派系的赏金并遣送；IF 不遣送但收 25% 手续费。两者都需要恶名度为 0（自首在恶名 > 0 时也不可用）。
 
-## 星际代理人 (Interstellar Factors)
+## 星际代理人 (Interstellar Factors) — 4.5.0.0 已移除（旧版存档）
 
 IF 是可以远程处理**任意派系**罚款/赏金的服务：
 
@@ -155,9 +154,8 @@ IF 同时也是兑现**赏金券（Bounty Voucher）**和**战斗债券**的备�
 
 如果星系控制派系是 **Anarchy** 政府：
 
-- 任何犯罪都**没有罚款、没有赏金、不掉派系声望**。
-- 没有**系统执法舰（System Authority Vessel）**，也没有 ATR。
-- 飞船基础扫描不会显示 `Wanted`；要查其他星系赏金必须用 KWS。
+- **4.5.0.0 现行**：有人居住的无政府星系已改称 **Criminal**——由 Criminal 派系控制，会像普通派系一样签发罚款/赏金并部署 Enforcers；**Anarchy** 标签只保留给无权威响应的无人星系（那里才「什么都行」）。
+- 旧版（存档）：没有任何罚款/赏金、没有 System Authority Vessel、没有 ATR；基础扫描不显示 `Wanted`，查外系赏金必须用 KWS（已移除）。
 - 无人星系也按 Anarchy 处理。
 
 因此无政府星系是海盗、刷战斗等级、突袭定居点拿材料的理想场所。详见 [[anarchy-factions]]。
@@ -166,17 +164,17 @@ IF 同时也是兑现**赏金券（Bounty Voucher）**和**战斗债券**的备�
 
 ## 实务清单
 
-1. **误伤安保**：立即停火，确认是否已变 Wanted；罚款就地找 Security Contact，赏金等恶名归零后找 IF。
+1. **误伤安保**：立即停火；现行罚款/赏金可在任意 Administrative Contact 缴纳/上交，船体恶名度找 Record Cleaner。
 2. **被通缉**：不要再把热船开进签发派系的港口；换干净船行动。
 3. **清模块**：Outfitting 里逐个清洗，费用为模块 rebuy 的 5%；先清模块再清船，避免装回去又变热。
-4. **清船**：恶名归零后去低治安星系找 IF；注意 Odyssey 的“签发派系在本地有存在”限制。
+4. **清船**：4.5.0.0 起在 **Record Cleaner**（部分中/高治安 Criminal 星系）付费清除船体恶名度，旧版 IF 已移除。
 5. **消恶名**：挂机 20 小时（10 点）或去深空做外星生物学；有中队特权可减半。见 [[exobiology]]。
 6. **出狱**：拘留中心通常在偏远星系，出狱前确认有油勺（Fuel Scoop）。
-7. **自首 vs IF**：想省 25% 且不介意被遣送就自首；想保留位置、快速清案就 IF。
+7. **现行清偿**：Tier 1–2 找 Administrative Contact；Tier 3 需投案入狱；Tier 4–5 找 Record Cleaner。旧版「自首 vs IF」已不适用。
 
 ## 相关页面
 
-- [[security]] — 星系治安、ATR、治安滑块
+- [[security]] — 星系治安、Omnipol、治安滑块
 - [[anarchy-factions]] — 无政府星系与派系
 - [[bounty-hunting]] — 赏金猎人视角：扫描、猎场、赏金券
 - [[powerplay]] — 势力赏金与 Powerplay 犯罪
