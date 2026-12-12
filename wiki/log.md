@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] titan-pirates | 所有 Titan 墓地都刷海盗，Sol 只是无八角
+
+**操作类型**：用户指出「所有的泰坦都会刷海盗吧」。
+
+**核实**：社区实测（r/EliteDangerous 多处）一致——「there are pirates in all the dead Titan sites, and worse in all the sites but Sol」「**all** titans also have pirates which will try to steal your cargo」；Cocijo/Sol「does not get any thargoid spawns but does get the Pirates」。上一条我写「Sol 是唯一可安静打捞的墓地」是错的：Sol 只是没有八角，海盗仍在。
+
+**修改**：`alien-sites.md` Titan Graveyard 总表防御列改为「海盗（8 处全部）；八角仅除 Sol 的 Cocijo 外的 7 处」，墓地节「并非都安全」改为「威胁口径」，明确所有墓地都刷海盗且会抢货，Sol 只是唯一无八角处、并非无敌人；`anti-xeno.md` Titan 找点提示同步补海盗口径。星图标记、Titan 摧毁日期与产出材料不改。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] titan-graveyard-spawns | 补泰坦星图标记，修正墓地八角刷新（Sol 例外）
 
 **操作类型**：用户先后指出「八角泰坦，星图上有一个红黑圆圈标识」「除了 sol 以外的泰坦都会刷八角」。

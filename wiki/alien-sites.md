@@ -21,7 +21,7 @@ date: 2026-11-20
 | **Thargoid Surface Site** | Thargoid | 行星地表，200+ 处 | 仍可进入 | Thargoid 数据、材料、Meta-Alloys；Thargoid Device | Scavenger（不主动攻击） |
 | **Thargoid Barnacle** | Thargoid | 行星地表，Pleiades/Witch Head/California/Coalsack | 多数已枯竭 | Meta-Alloys、材料 | 无（部分有 Skimmer/海盗） |
 | **Thargoid Spire** | Thargoid | 薄氨大气行星，45 处 | **全部休眠** | Thargoid 生物样本、材料 | 无（战后） |
-| **Titan Graveyard** | Thargoid | 8 个前 Maelstrom 星系（星图红黑圆圈标记） | 腐蚀云已散 | 组织样本、G5 材料、Meta-Alloys | **Sol 的 Cocijo 除外，其余 7 处仍刷八角** |
+| **Titan Graveyard** | Thargoid | 8 个前 Maelstrom 星系（星图红黑圆圈标记） | 腐蚀云已散 | 组织样本、G5 材料、Meta-Alloys | **海盗（8 处全部）；八角仅除 Sol 的 Cocijo 外的 7 处** |
 | **远古遗迹（Ancient Ruins）** | 守护者（Guardian） | 行星地表，Synuefe/IC 2391 等 | 仍可探索 | 柱碑数据、6 类远古文物 | **无防卫无人机** |
 | **小型守护者建筑（Small Guardian Structure）** | 守护者 | 行星地表，600–1,100 ly | 仍可探索 | 模块/武器蓝图片段、Ram Tah 日志 | 最多 6 架防卫无人机 |
 | **大型守护者建筑（Large Guardian Structure）** | 守护者 | 行星地表，由航标指路 | 仍可探索 | 舰载机蓝图片段 | 最多 12 架防卫无人机 |
@@ -113,7 +113,7 @@ date: 2026-11-20
 
 > **星图识别**：战时 Maelstrom / Titan 星系在银河星图上有醒目的**红黑色圆圈（圆锯状 Titan 图标）**标记——早期为 Maelstrom 图标，Update 15.02（4.0.15.02）起改为 Titan 图标（AXI Wiki 称 *sawblade-like icon*），并可用星图的 **Thargoid War** 叠加层高亮。社区至今仍以该红黑标记定位前 Maelstrom 星系；进入星系后 Titan 本体通常出现在导航面板，有时需 FSS 才能发现。
 
-> ⚠️ **并非都安全**：**除 Sol 的 Cocijo 残骸外，其余 7 处 Titan 墓地仍会刷 Scout / Cyclops / Basilisk / Medusa 等八角**（社区实测，各墓地都有）。**Sol 是唯一例外**——官方 GalNet 记载最后一艘 Titan 被毁后「No Thargoid ships remain in Sol」，其残骸周围没有八角，是唯一可安静打捞的墓地（但进入 Sol 需联邦许可）。
+> ⚠️ **威胁口径**：**所有 8 处 Titan 墓地都刷海盗**，海盗会试图抢走你的货物（社区实测）。**八角则只有除 Sol 的 Cocijo 外的 7 处仍会刷** Scout / Cyclops / Basilisk / Medusa；**Sol 是唯一没有八角的墓地**——官方 GalNet 记载最后一艘 Titan 被毁后「No Thargoid ships remain in Sol」，但「没有八角」不等于安全：那里仍有海盗（且进 Sol 需联邦许可）。
 
 - 商品：Titan Deep/Partial Tissue Sample、Caustic Tissue Sample、Bone Fragments、Organ Sample、Cyst Specimen、Meta-Alloys、Thargoid Bio-Storage Capsule、Thargoid Sensor、Thargoid Heart、Thargoid Scythe Tissue Sample、**Titan Drive Component（G5）**。
 - 材料：Caustic Shard、Thargoid Carapace、Wreckage Components、Thargoid Organic Circuitry 等。
