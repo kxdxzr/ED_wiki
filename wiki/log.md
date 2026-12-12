@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] guardian-same-source | 明确 5 种 Pattern 来源相同、随机刷新
+
+**操作类型**：用户指出「应该是需要明确说来源相同随机刷新」。
+
+**核实**：5 种 Pattern Obelisk Data 都来自同一类来源（Ancient Ruins / Guardian Structure 的发光柱碑，SRV 扫描一次随机产出其中一种），重登后柱碑重置并重新随机；不存在每种 Pattern 各自的独立来源。概率偏倚只是同一来源的随机结果。
+
+**修改**：`wiki/materials.md` Guardian 表前加「来源相同、随机刷新」说明，显式声明 5 种 Pattern 共用来源、不是各有独立来源、relog 后重新随机，概率差异不代表来源不同；`wiki/guardian-technology.md` 柱碑数据条目改为「5 种 Pattern 共用同一来源……重登后柱碑刷新并重新随机；不存在各 Pattern 的独立来源」。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] guardian-drop-rates | 记录 Pattern 编码材料的掉落概率差异
 
 **操作类型**：用户问「这个不同材料的概率差别有吗」（承接上一条 Guardian 材料来源合并）。

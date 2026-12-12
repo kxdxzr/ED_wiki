@@ -210,6 +210,8 @@ date: 2026-11-22
 
 Guardian 材料按**获取方式**只有 4 类来源，同一种来源产出的材料列在一起，不再逐条重复；上方主表「来源」列用简写指向本表。具体扫描/激活流程见 [[guardian-technology]]，坐标见 [[alien-sites]]。
 
+> **来源相同、随机刷新**：5 种 Pattern **共用同一个来源**——扫描发光柱碑时随机产出其中一种，**不是各有独立来源**；重登（relog）后柱碑刷新、重新随机。下方概率差异只是同一来源随机结果的偏倚，不代表来源不同。
+
 | 获取方式（来源） | 材料 | 用途 |
 |------|------|------|
 | **Ancient Ruins / Guardian Structure 的方尖碑**：用 SRV 扫描发光柱碑 | Pattern Alpha / Beta / Gamma / Delta / Epsilon Obelisk Data（Encoded） | 科技代理商解锁 Guardian 模块 / 战斗机 |
