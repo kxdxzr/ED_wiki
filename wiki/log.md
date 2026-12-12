@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] guardian-drop-rates | 记录 Pattern 编码材料的掉落概率差异
+
+**操作类型**：用户问「这个不同材料的概率差别有吗」（承接上一条 Guardian 材料来源合并）。
+
+**核实**：社区资料一致指出 5 种 Pattern 不是等概率——Dallicort《Gathering Obelisk Pattern Data》写「前三种 common，后两种 super rare」，需要 20 Alpha / 34 Beta / 16 Gamma / 24 Delta / **114 Epsilon**；r/eliteoutfitters 一份 63 次扫描记录给出 Beta 34.4% / Alpha 24.0% / Gamma 20.8% / Epsilon 11.5% / Delta 9.4%，约 52% 单次扫描给 2 份；Frontier 论坛另有玩家认为同一柱碑接近纯 RNG，且个别柱碑/站点几乎只出某种 Pattern。Frontier 未公布官方权重。
+
+**修改**：`wiki/materials.md` Guardian 表后新增「Pattern 掉落概率差异（社区实测，非官方权重）」说明；`wiki/guardian-technology.md`「材料获取」的柱碑数据条目补同一口径（原只写「Alpha/Beta/Gamma 较常见、Delta/Epsilon 稀有（纯 RNG）」，现补样本数据与站点偏向，去掉绝对化的「纯 RNG」）。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] guardian-source-dedupe | 合并守护者材料重复来源表述
 
 **操作类型**：用户指出「守护者编码材料的来源是相同的，看起来有点重复」。

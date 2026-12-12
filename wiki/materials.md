@@ -217,6 +217,8 @@ Guardian 材料按**获取方式**只有 4 类来源，同一种来源产出的�
 | **Guardian Structure 的可破坏面板（Destructible Panel）** | Guardian Power Cell、Power Conduit、Technology Component（Manufactured） | 科技代理商；部分 `*Munitions` 弹药合成 |
 | **击毁 Guardian Sentinel** | Sentinel Weapon Parts、Wreckage Components（Manufactured） | 科技代理商；部分 `*Munitions` 弹药合成 |
 
+> **Pattern 掉落概率差异（社区实测，非官方权重）**：5 种 Pattern **不是等概率**——**Alpha / Beta / Gamma 常见，Delta / Epsilon 明显更少**（Epsilon 通常最难）。一份 63 次扫描的玩家记录为 Beta 34.4% / Alpha 24.0% / Gamma 20.8% / Epsilon 11.5% / Delta 9.4%，且约 52% 的单次扫描给 2 份；样本量小，仅供参考。也有玩家认为同一柱碑接近纯 RNG，且**具体柱碑/站点会明显偏向某种 Pattern**（个别点位几乎只出 Epsilon）。Frontier 未公布权重，实际以扫描结果为准；详细刷法见 [[guardian-technology]]。
+
 > **Tech Broker ≠ 合成**：Guardian 模块/武器本体、Enzyme Missile Rack 等是在 **技术经纪人（Technology Broker）** 用材料解锁，不是飞船合成。原表“合成”标签沿自 Fandom，实际只有 `Guardian * Munitions`、`AX * Munitions` 等属于弹药合成。Thargoid Pulse Neutraliser 自 2024-02-29 起已取消解锁材料，`Propulsion Elements` 的该用途仅具历史意义。
 
 ### Thargoid（AX 战斗 / 地面站点）
