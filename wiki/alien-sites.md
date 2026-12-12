@@ -119,6 +119,19 @@ date: 2026-11-20
 - 材料：Caustic Shard、Thargoid Carapace、Wreckage Components、Thargoid Organic Circuitry 等。
 - 部分材料（Hardened Surface Fragments、Phasing Membrane Residue、Heat Exposure Specimen、Corrosive Mechanisms）来自活体 Titan 或 Maelstrom 的特定结构，墓地不产出。
 
+#### 材料与物品怎么收（3312 墓地口径）
+
+> 方法来自 AXI Wiki `Maelstrom`、Fandom 商品页与社区实测；腐蚀云与反守护者场已散，战时「潜入云内打腐蚀发生器」那套不再适用。完整 TDC 兑换流程见 [[fsd-technology]]，研究型无人机控制器见 [[modules-utility]]，磨蚀激光见 [[modules-weapons]]。
+
+| 目标 | 获取方式 | 注意 |
+|------|----------|------|
+| **Titan Drive Component（TDC）** | Titan 残骸周围**漂浮的可打捞物**，用 **Collector Limpet（收集无人机）** 收取；沿残骸外围约 6–8 km 巡逻并看传感器白点 | **腐蚀性货物**，货舱中周期性腐蚀；必须装**抗腐蚀货架（Corrosion Resistant Cargo Rack）**，并带腐蚀吸收器；用于兑换预改造 SCO FSD（见 [[fsd-technology]]） |
+| **Titan 组织样本**（Titan / Deep / Partial / Maw 系列 Tissue Sample） | 用 **Research Limpet（研究型无人机）** 从 Titan 表面**吸附点**提取；先装 **脉冲波异形扫描仪（Pulse Wave Xeno Scanner）** 定位吸附点（绑定火力组，脉冲距离短、需多按），每处提取 1–2 次后消失，约 **5 分钟**重生 | 高品质（Deep / Maw Deep）更难由普通研究无人机取得 |
+| **Titan 表面矿物材料** | 用 **磨蚀激光（Abrasion Blaster）** 打 Titan 表面**黑 / 绿 / 橙色 blemish 斑点**，每发约 2–3 个；普通采矿激光也行但慢 | 斑点颜色对应不同材料、位置固定（AXI Wiki） |
+| **其它打捞品**（Bone Fragments、Organ Sample、Cyst Specimen、Meta-Alloys、Thargoid Bio-Storage Capsule / Sensor / Heart / Scythe Tissue Sample 等） | 残骸周围的漂浮物或可破坏碎片：用 Collector Limpet 收取，或打碎后收集 | 部分为腐蚀性货物，同样需要抗腐蚀货架 |
+| **Caustic Shard / Crystal、Corrosive Mechanisms** | 战时从 Maelstrom 腐蚀云内的 **Caustic Generator（腐蚀发生器）** 打掉获得 | **3312 墓地腐蚀云已散，不再产出**——见 [[materials]] 的绝版说明 |
+
+> **配置建议**：抗腐蚀货架 + 腐蚀吸收器 + Collector Limpet + Research Limpet Controller + 脉冲波异形扫描仪 + 磨蚀激光。墓地 8 处都有海盗、除 Sol 外 7 处还有八角（见上文威胁口径），TDC 掉落率在残骸刚开放时较高、之后回落到稳定值（社区实测）。
 | Titan | 星系 | 摧毁日期 | 备注 |
 |-------|------|----------|------|
 | **Taranis** | Hyades Sector FB-N b7-6 | 3310-03-02 | 首艘被毁 |

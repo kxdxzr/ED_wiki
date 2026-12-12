@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] titan-collection-guide | 补泰坦墓地材料与物品收集方法
+
+**操作类型**：用户指出「泰坦附近的材料和物品收集方法好像没有」。
+
+**核实**：原 `alien-sites.md` 只列出墓地能出什么，没有怎么收；方法散在 `fsd-technology.md`（TDC 打捞 + 抗腐蚀货架）、`modules-utility.md`（脉冲波异形扫描仪定位 Titan limpet 采样点）、AXI Wiki `Maelstrom`（表面 blemish 用 Abrasion Blaster、研究吸附点约 5 分钟重生）与社区实测（沿残骸 6–8 km 巡逻看白点、TDC 掉落率初期高后回落）。战时「潜入腐蚀云打 Caustic Generator」在 3312 墓地（云已散）不适用，需标明。
+
+**修改**：`alien-sites.md` 泰坦墓地节新增「材料与物品怎么收（3312 墓地口径）」表——TDC（Collector Limpet + 抗腐蚀货架）、Titan 组织样本（Research Limpet + 脉冲波异形扫描仪定位、5 分钟重生）、表面材料（磨蚀激光打黑/绿/橙 blemish）、其它打捞品（Collector Limpet / 打碎片）、Caustic 类（战时、墓地不再产出），并附配置建议与海盗/八角威胁提示；链接指向 [[fsd-technology]]、[[modules-utility]]、[[modules-weapons]]、[[materials]]。商品/材料清单、Titan 表与既有口径不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] agf-current-status | 泰坦墓地已无反守护者场，瓜装备可正常使用
 
 **操作类型**：用户问「泰坦现在对瓜装备还有没有影响」（瓜装备 = Guardian 装备，见缩写表「瓜族科技」）。
