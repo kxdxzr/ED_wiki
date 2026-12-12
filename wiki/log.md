@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] titan-graveyard-spawns | 补泰坦星图标记，修正墓地八角刷新（Sol 例外）
+
+**操作类型**：用户先后指出「八角泰坦，星图上有一个红黑圆圈标识」「除了 sol 以外的泰坦都会刷八角」。
+
+**核实**：官方更新说明 4.0.15.02：「The galaxy map icon for the Maelstrom systems has been updated to that of a 'Titan' icon」；AXI Wiki 称进入星系后 Titan 以 *sawblade-like icon* 出现在导航面板；社区以星图红黑标记定位前 Maelstrom 星系。刷新方面：社区实测「All Titan graveyards, except Cocijo in Sol, will spawn Scouts, Cyclops, Basilisk and Medusa」；官方 GalNet《Titan Cocijo Destroyed, Sol Liberated》写明「No Thargoid ships remain in Sol」。原 `alien-sites.md` 把 Titan Graveyard 的防御写成「无（战后）」「可以安全接近」，是错的——除 Sol 外其余 7 处仍会刷八角。
+
+**修改**：`alien-sites.md` 站点总表 Titan Graveyard 行的防御改为「Sol 的 Cocijo 除外，其余 7 处仍刷八角」，并注明星图标记；泰坦墓地节加「星图识别」（红黑圆圈／圆锯状 Titan 图标、4.0.15.02 改图标、Thargoid War 叠加层）与「并非都安全」说明（7 处刷八角、Sol 唯一例外需联邦许可）；`galaxy-map.md` 的 Display Options 后补 Thargoid 标记说明；`anti-xeno.md` Titan 轰炸节加找点与刷新提示。8 艘 Titan 的摧毁日期、产出材料与历史战法内容不改。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] guardian-same-source | 明确 5 种 Pattern 来源相同、随机刷新
 
 **操作类型**：用户指出「应该是需要明确说来源相同随机刷新」。

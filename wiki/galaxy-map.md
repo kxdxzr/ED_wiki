@@ -90,6 +90,8 @@ type: entity
 
 > 具体开关随版本增删；以游戏内 Display Options 为准。
 
+> **Thargoid 标记**：第二次 Thargoid 战争期间，星图左侧另有 **Thargoid War** 叠加层，用于高亮受影响星系；Maelstrom / Titan 星系以**红黑色圆圈（圆锯状 Titan 图标）**标出（4.0.15.02 起由旧 Maelstrom 图标改为 Titan 图标）。战后这些标记主要用于定位前 Maelstrom 星系（Titan 墓地）；各墓地的八角刷新情况见 [[alien-sites]]。
+
 ---
 
 ## 路线规划 (Route Plotting)

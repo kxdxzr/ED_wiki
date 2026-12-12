@@ -168,6 +168,8 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 ## Titan 轰炸
 
+> 找点：前 Maelstrom 星系（Titan 墓地）在银河星图上以**红黑色圆圈／圆锯状 Titan 图标**标出。**除 Sol 的 Cocijo 外，其余墓地仍会刷 Scout / Cyclops / Basilisk / Medusa**；Sol 是唯一无八角的墓地。以下战法为历史参考——8 艘 Titan 已于 3310-12 全部摧毁。详见 [[alien-sites]]。
+
 ### 核心循环
 
 1. **穿越 Maelstrom**——全程 Boost + 腐蚀吸收器吸收腐蚀 + 八角脉冲中和器（Thargoid Pulse Neutraliser）对抗脉冲波
