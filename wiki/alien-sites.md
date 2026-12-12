@@ -109,7 +109,7 @@ date: 2026-11-20
 
 ### 泰坦墓地（Titan Graveyard）
 
-8 艘 Titan 全部被摧毁，残骸留在原 Maelstrom 星系。**腐蚀云已经散去**，残骸周围漂浮或可破坏获得：
+8 艘 Titan 全部被摧毁，残骸留在原 Maelstrom 星系。**腐蚀云已经散去，反守护者场也不再生效**——守护者（瓜）装备在墓地可正常使用，AGZR 工程不再是必需（仅遭遇 Thargoid Hunter 时可能仍有用）。残骸周围漂浮或可破坏获得：
 
 > **星图识别**：战时 Maelstrom / Titan 星系在银河星图上有醒目的**红黑色圆圈（圆锯状 Titan 图标）**标记——早期为 Maelstrom 图标，Update 15.02（4.0.15.02）起改为 Titan 图标（AXI Wiki 称 *sawblade-like icon*），并可用星图的 **Thargoid War** 叠加层高亮。社区至今仍以该红黑标记定位前 Maelstrom 星系；进入星系后 Titan 本体通常出现在导航面板，有时需 FSS 才能发现。
 

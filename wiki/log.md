@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-12] agf-current-status | 泰坦墓地已无反守护者场，瓜装备可正常使用
+
+**操作类型**：用户问「泰坦现在对瓜装备还有没有影响」（瓜装备 = Guardian 装备，见缩写表「瓜族科技」）。
+
+**核实**：社区实测（r/EliteDangerous「It's scavenging time!」等）——dead Titan 墓地「The Anti Guardian Field is no longer active. All guardian weapons are viable here」、AGZR 工程不再需要；另一条指出「Anti-guardian fields may still exist if you happen upon a Hunter」，即 **Thargoid Hunter** 仍可能带 AGF。8 艘 Titan 已于 3310-12 全部摧毁、腐蚀云已散。原 wiki 虽在 `guardian-technology.md` 有 3312 状态注，但 `anti-xeno.md` 与术语表三处 Guardian 装备条目仍以现在时写「Titan 反守护者场会摧毁守护者模块」，检索时会被答成「现在仍有影响」。
+
+**修改**：`guardian-technology.md` 的 3312 状态注改为明确「墓地无 AGF、瓜装备可正常使用、AGZR 属历史配置，唯一残留情形是 Thargoid Hunter」；`anti-xeno.md` 警告拆成「现状（3312）」与「战时机制（历史参考）」；`alien-sites.md` 泰坦墓地节补「反守护者场不再生效」；两个术语文件的三条 Guardian 装备行加「战时」限定，并新增「反守护者场 (Anti-Guardian Field, AGF)」词条，注明现状与 Hunter 例外。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] titan-pirates | 所有 Titan 墓地都刷海盗，Sol 只是无八角
 
 **操作类型**：用户指出「所有的泰坦都会刷海盗吧」。
