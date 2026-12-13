@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-13] axcz-current-status | 修 AXCZ 现行区域，移除 Incursion 旧说法
+
+**操作类型**：用户接着 NHSS 问「axcz 呢」。核查发现全库两处 AXCZ 刷新口径仍是战时旧说法。
+
+**核实**：`signal-sources.md:84` 与 `conflict-zones.md:154` 均写「仅出现在 Incursion（入侵）状态星系」，但 `abbreviations.md:517` 与 `system-states.md:163` 已明确入侵是**从未实装 / 已弃用**的状态；第二次八角战争 3310-12 结束后战争状态与 Maelstrom 均已消失。AXI Wiki《Finding Thargoids》（2025-02）与 NEWP AX Combat（2026-11）一致：**当前唯一已知有 AXCZ 的区域是加州星云**（HIP 18390 周围约 100 ly），并列出可用星系与具体波次位置：BA-A e6 天体 4 附近 1 High + 1 Medium（Medium 约 450 km 高度）、HR-W d1-28 天体 3 附近（约 260 ls）2 High + 1 Medium（另一侧约 1.38 Mm 的第二个 High 无场景不刷怪）、JH-V c2-12 天体 6 附近（约 45 ls）1 Medium。
+
+**修改**：`signal-sources.md` AXCZ 行改为「加州星云，旧 Incursion 说法已过时」；`conflict-zones.md` AX 冲突区节重写——加 3312 现状横幅、三个可用星系表（含不可用 High 的提示）、保留连续波次与 [[anti-xeno]] 链接并补 [[signal-sources]]；`anti-xeno.md` 在 NHSS 找点提示后加 AXCZ 找点提示。旧版 Incursion 说法作为「已过时」保留在横幅中，不删除。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-13] nhss-spawn-regions | 补 NHSS 固定刷新星系/区域与静态信号源区分
 
 **操作类型**：用户指出「nhss 我记得有一些星系会固定有」。

@@ -151,9 +151,16 @@ AX 相关单位详见 [[anti-xeno]]。
 
 ## AX 冲突区 (AX Conflict Zone)
 
-- 仅出现在 **Incursion（入侵）** 状态的星系；威胁等级未标注
+> ⚠️ **3312 现状**：第二次 Thargoid 战争已于 3310-12 结束，旧版「只在 **Incursion（入侵）** 状态星系出现」的说法**已过时**（入侵是未实装 / 已弃用的状态，见 [[system-states]]）。当前**唯一已知有 AXCZ 的区域是加州星云**（HIP 18390 周围约 100 ly；AXI Wiki 2025-02、NEWP 2026-11）。
+
+| 星系 | AXCZ 内容 | 备注 |
+|------|-----------|------|
+| California Sector **BA-A e6** | 天体 4 附近 1× High + 1× Medium | Medium 在约 450 km 高度（轨道巡航内），两处均可用 |
+| California Sector **HR-W d1-28** | 天体 3 附近（距主星约 260 ls）2× High + 1× Medium | 另一侧约 1.38 Mm 的第二个 High **无场景、不刷怪**，勿用 |
+| California Sector **JH-V c2-12** | 天体 6 附近（约 45 ls）1× Medium | 可用 |
+
 - 敌方为连续波次的 Thargoid Interceptor + Scout，末波包含 Hydra；场上有少量协助的飞行员联合会（Pilots Federation）飞船
-- Beyond 3.3 加入；战术与配装详见 [[anti-xeno]]
+- Beyond 3.3 加入；战术与配装详见 [[anti-xeno]]，找点见 [[signal-sources]]
 
 ## 与 BGS 的关系
 

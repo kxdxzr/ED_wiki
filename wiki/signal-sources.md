@@ -81,7 +81,7 @@ NHSS 属于 USS，但**不是全银河均匀随机**——它集中在八角势�
 | Notable Stellar Phenomena | 持久 | 独特有机/无机天体；可扫 Codex |
 | Experimental Habitat | 持久 | 人造 NSP 变体；内部实体不能扫 Codex |
 | Conflict Zone | 事件 | War/Civil War 战场；战斗债券（见 [[conflict-zones]]） |
-| AX Conflict Zone | 事件 | Incursion 星系；Thargoid 连续波次 |
+| AX Conflict Zone | 事件 | **加州星云（当前唯一已知 AXCZ 区域）**；Thargoid 连续波次。旧版「Incursion 入侵星系」说法已过时（入侵为废弃状态） |
 | Convoy Beacon | 事件 | 被拦截/攻击的贸易船队 |
 | Crime Sweep | Powerplay | Arissa Lavigny-Duval 扩张专属冲突区 |
 | Military Strike | Powerplay | Zachary Hudson / Denton Patreus 扩张专属冲突区 |
