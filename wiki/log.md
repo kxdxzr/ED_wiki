@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-13] nhss-spawn-regions | 补 NHSS 固定刷新星系/区域与静态信号源区分
+
+**操作类型**：用户指出「nhss 我记得有一些星系会固定有」。
+
+**核实**：原 `signal-sources.md` 只写 USS 按人口/交通随机刷新，把 NHSS 列为普通 USS 子类，没写其**区域性固定刷新点**。Fandom《Non-Human Signal Source》：NHSS 主要集中在 Pleiades / Witch Head / Coalsack，其次 California，以及有 Thargoid Surface Sites 或历史八角事件的星系（如 Deciat）；AXI Wiki《Finding Thargoids》《NHSS》：Merope 约 175 ly、Coalsack 约 60 ly、Witch Head 约 75 ly、California 约 100 ly，**Asterope 始终有大量 NHSS**，Sterope II 适合 Hydra，The Zoo 因殖民几乎无 NHSS（旧攻略过时）；单个 NHSS 动态存在约 30 分钟，不是永久坐标。AXI《Static Signal Sources》：HR 1185 永久遇险呼叫、Deciat / Gree 受损巨舰是真正静态 POI，可反复刷拦截机、重登刷新——与 NHSS 不同。带 Salvage 图标的 NHSS 是保证单体拦截机实例。
+
+**修改**：`signal-sources.md`「刷新规则」后新增「NHSS 的刷新区域」表（四个星云范围与推荐星系、Deciat、The Zoo 过时说明），并明确「稳定高概率刷新点 ≠ 永久坐标」以及静态遇险呼叫/巨舰的区别；`anti-xeno.md` 战斗循环 Phase 1 前加「去哪找 NHSS」提示，链接 [[signal-sources]]。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-13] modified-guardian-weapons | 修「预改造守护者武器」获取描述不准确
 
 **操作类型**：`修订建议记事本-ec7bc5a4d1410ca2.md` 新增 12-13 13:20 条目，机器人回答「预改造守护者武器在有 Guardian 类型科技经纪商的空间站获取……其中 Modified Shard Cannon 需要 Mbooni 许可」被评「这个描述不太准确」。

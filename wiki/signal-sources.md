@@ -32,6 +32,21 @@ USS 可出现在有人空间任何位置，偶尔也出现在无人星系；人�
 
 > 扫描星系的 **Nav Beacon** 可以“催生”信号源：如果当前没有 HGE，扫描导航信标有时会让它出现。
 
+### NHSS（非人类信号源）的刷新区域
+
+NHSS 属于 USS，但**不是全银河均匀随机**——它集中在八角势力范围与历史事件发生过的星系（Fandom《Non-Human Signal Source》、AXI Wiki、NEWP 2026-11）：
+
+| 区域 / 星系 | 口径 |
+|------|------|
+| **Pleiades（昴星团）** | Merope 周围约 **175 ly**；AXI 推荐 **Asterope、Sterope II、Merope**。**Asterope 始终有大量 NHSS**，多在主星与空间站周围；Sterope II 适合打 Hydra |
+| **Coalsack（煤袋星云）** | Musca Dark Region PJ-P B6-1 周围约 **60 ly**；推荐 Musca Dark Region HM-V c2-17，高威胁 NHSS 密度高（附近无站，需航母） |
+| **Witch Head（女巫头星云）** | Witch Head Sector IR-W C1-9 周围约 **75 ly**；Odyssey 有性能问题报告 |
+| **California（加州星云）** | HIP 18390 周围约 **100 ly**；目前唯一已知 AXCZ 区域 |
+| **Deciat 等** | 有八角地面遗迹、或历史上发生过重大八角事件的星系也会刷 NHSS |
+| **The Zoo（Pleiades Sector MI-S b4-0）** | 过去以「保证刷单体 Hydra」闻名；殖民后成为 AXI / XSF 总部，**现在几乎没有 NHSS**（旧攻略已过时） |
+
+> **「固定」要分清两种**：① 上述星系/区域是**稳定高概率刷新点**，但单个 NHSS 本身是动态的，出现后约 **30 分钟**内消失，不是永久钉在某个坐标；② **真正静态**的是永久遇险呼叫 / 受损巨舰（如 **HR 1185** 的永久 Distress Call、Deciat、Gree 的巨舰），可反复刷出拦截机、重登刷新——那是静态 POI，不是 NHSS。另外带 **Salvage（残骸罐）图标**的 NHSS 是「保证单体拦截机」实例（Threat 5–8），同样不是固定坐标。详见 [[anti-xeno]]。
+
 ## USS 类型
 
 | 名称 | 类型 | 威胁 | 内容与用途 |

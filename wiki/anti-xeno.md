@@ -120,6 +120,9 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 ## 完整战斗循环
 
 ### Phase 1 — 开场
+
+> **去哪找 NHSS**：不是全银河随机——昴星团（Merope 约 175 ly，推荐 Asterope / Sterope II / Merope，Asterope 稳定大量刷新）、煤袋（Musca Dark Region PJ-P B6-1 约 60 ly）、女巫头（约 75 ly）、加州星云（HIP 18390 约 100 ly）。带 Salvage 图标的是保证单体拦截机实例；HR 1185 永久遇险呼叫等属静态 POI，不是 NHSS。详见 [[signal-sources]]。
+
 1. 进入**非人类信号源（Non-Human Signal Source，NHSS）**
 2. 拦截机靠近至 ~1.5km → 发射 Heatsink → 开始冷环
 3. Gauss 开火直至**第一枚心跳 exert**（花瓣发光变红/Hydra冒烟）→ 射击发光花瓣 = 心跳
