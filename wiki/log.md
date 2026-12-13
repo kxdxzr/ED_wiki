@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-13] modified-guardian-weapons | 修「预改造守护者武器」获取描述不准确
+
+**操作类型**：`修订建议记事本-ec7bc5a4d1410ca2.md` 新增 12-13 13:20 条目，机器人回答「预改造守护者武器在有 Guardian 类型科技经纪商的空间站获取……其中 Modified Shard Cannon 需要 Mbooni 许可」被评「这个描述不太准确」。
+
+**核实**：机器人照抄 `guardian-technology.md:52`，但该行本身有两处不准。Fandom《Technology Broker》《Guardian Shard Cannon》、INARA 科技经纪商表与 AXI Wiki 一致：**三种 Modified 武器（Gauss / Plasma / Shard，各 C1/C2）只在 Mbooni 的 Prospect's Deep（Mbooni 3 a）那一个 Guardian 经纪人处出售，全部需要 Mbooni 许可**（与 Azimuth Biotech Allied 后在 LHS 1163 的 Glorious Prospect 接许可任务）；不是任意有 Guardian 经纪人的空间站都能换。普通 Guardian 模块/武器才是永久解锁、可 Cr 续买；Modified 按次兑换、每次只给一件。wiki 的 `permits.md:67` 本已写对（Mbooni 提供三种），但 `guardian-technology.md:52` 写成「只有 Shard Cannon 需要许可」。
+
+**修改**：`guardian-technology.md` 第 10 行加例外提示、第 52 行改为「唯一出售点 Mbooni Prospect's Deep + 三种全部需许可 + 按次兑换 + 非任意 Guardian 经纪人」并列出 Fandom/INARA/AXI 来源；`anti-xeno.md` 两种 Modified 武器行补 Mbooni 许可（含 Plasma Charger）；两个术语文件的 MGPC / MGSC / Modified Gauss Cannon 词条同步（中文与英文列）。按次兑换、C1/C2 范围、社区评价等原有口径不变。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-13] remove-typo-notes | 笔误直接纠正，不留「笔误」说明
 
 **操作类型**：用户指出「不要写笔误了，笔误就纠正」「type6 一直都是中型」。

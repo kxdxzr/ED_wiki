@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-守护者技术是人类基于已灭绝文明 **Guardians** 遗迹逆向研发的装备线，通过**守护者技术经纪人（Guardian Technology Broker）**解锁：在拥有科技经纪商（Tech Broker）服务的空间站找到 Guardian 类型的经纪人，一次性交齐所需材料后**永久解锁**，之后可在任何有同类型经纪人的空间站用信用点正常购买（每个经纪人物品独立解锁）。
+守护者技术是人类基于已灭绝文明 **Guardians** 遗迹逆向研发的装备线，通过**守护者技术经纪人（Guardian Technology Broker）**解锁：在拥有科技经纪商（Tech Broker）服务的空间站找到 Guardian 类型的经纪人，一次性交齐所需材料后**永久解锁**，之后可在任何有同类型经纪人的空间站用信用点正常购买（每个经纪人物品独立解锁）。**例外**：预改造（Modified）武器只在 Mbooni 的 Prospect's Deep 出售、按次兑换且需要 Mbooni 许可（见下文）。
 
 三类蓝图碎片对应三条产品线（均为材料，见 [[materials]]）：
 
@@ -49,7 +49,7 @@ type: entity
 | XG8 Javelin 战斗机 | Vessel 蓝图×1、Power Cell×25、Pattern Epsilon×26、Wreckage Components×18、Technology Component×25 |
 | XG9 Lance 战斗机 | Vessel 蓝图×1、Power Cell×25、Pattern Epsilon×26、Sentinel Weapon Parts×18、Technology Component×25 |
 
-**预改造（Modified）变体为按次购买**（交一次材料得一件，不永久解锁）：Modified Gauss Cannon C1/C2、Modified Plasma Charger C1/C2、Modified Shard Cannon C1/C2。其中 Modified Shard Cannon 需要 Mbooni 许可（详见 [[anti-xeno]] AX 武器节的社区评价：Modified Gauss 为全变体高效心跳狙击首选、Modified Shard Cannon 为 Cyclops 杀手）。
+**预改造（Modified）变体为按次购买**（交一次材料得一件、放进本地舾装存储，不永久解锁；要第二件需再交材料）：Modified Gauss Cannon C1/C2、Modified Plasma Charger C1/C2、Modified Shard Cannon C1/C2。**三种 Modified 武器只在 Mbooni 的 Prospect's Deep（Mbooni 3 a）那一个 Guardian 科技经纪人处出售，因此全部需要 Mbooni 许可**（与 Azimuth Biotech 达到 Allied 后在 LHS 1163 的 Glorious Prospect 接许可任务，见 [[permits]]）；**不是「任意有 Guardian 经纪人的空间站都能换」**——普通 Guardian 模块与武器才是永久解锁、可在同类经纪人处用 Cr 续买。来源：Fandom《Technology Broker》《Guardian Shard Cannon》、INARA、AXI Wiki。社区评价见 [[anti-xeno]]：Modified Gauss 为高效心跳狙击首选、Modified Shard Cannon 为 Cyclops 杀手。
 
 ## 模块数值
 
