@@ -39,7 +39,7 @@ NHSS 属于 USS，但**不是全银河均匀随机**——它集中在八角势�
 | 区域 / 星系 | 口径 |
 |------|------|
 | **Pleiades（昴星团）** | Merope 周围约 **175 ly**；AXI 推荐 **Asterope、Sterope II、Merope**。**Asterope 始终有大量 NHSS**，多在主星与空间站周围；Sterope II 适合打 Hydra |
-| **Coalsack（煤袋星云）** | Musca Dark Region PJ-P B6-1 周围约 **60 ly**；推荐 Musca Dark Region HM-V c2-17，高威胁 NHSS 密度高（附近无站，需航母） |
+| **Coalsack（煤袋星云）** | Musca Dark Region PJ-P B6-1 周围约 **60 ly**；推荐 Musca Dark Region HM-V c2-17，高威胁 NHSS 密度高。**附近星系内/邻近没有空间站**，实际做法是把**舰队航母（Fleet Carrier）开过去当前进基地**，用于维修、补给弹药与 limpet、重整装备和存货；**这不是进入门槛**，普通船也能去，只是补给不便。材料商人在约 30 ly 内 |
 | **Witch Head（女巫头星云）** | Witch Head Sector IR-W C1-9 周围约 **75 ly**；Odyssey 有性能问题报告 |
 | **California（加州星云）** | HIP 18390 周围约 **100 ly**；目前唯一已知 AXCZ 区域 |
 | **Deciat 等** | 有八角地面遗迹、或历史上发生过重大八角事件的星系也会刷 NHSS |

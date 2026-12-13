@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-13] coalsack-carrier-wording | 澄清煤袋「需航母」不是进入门槛
+
+**操作类型**：用户问「需航母是什么意思」。原 `signal-sources.md` 煤袋行写「附近无站，需航母」，「需」字易被检索层答成硬门槛。
+
+**核实**：AXI Wiki《Finding Thargoids》原话为 "No station in-system or nearby, but contains high spawn density of higher-threat NHSSes if you have a Fleet Carrier to operate out of"，并且 "and also has material traders within approximately ~30 LY's"。即附近没有空间站，航母是**便利的前进基地**（维修、补给弹药与 limpet、重整装备、存货），不是进入限制；普通船也能去，只是补给不便。
+
+**修改**：煤袋行改为「附近星系内/邻近没有空间站，实际做法是把舰队航母开过去当前进基地……这不是进入门槛，普通船也能去，只是补给不便；材料商人在约 30 ly 内」。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-13] axcz-current-status | 修 AXCZ 现行区域，移除 Incursion 旧说法
 
 **操作类型**：用户接着 NHSS 问「axcz 呢」。核查发现全库两处 AXCZ 刷新口径仍是战时旧说法。
