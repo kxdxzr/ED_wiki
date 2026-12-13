@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-13] materials-economy-audit | 处理材料/经济审计组 7 条发现
+
+**操作类型**：材料/经济审计组回报后逐条核实修改；过时说法保留并标注。
+
+**核实与修改**：
+- `trade-optimization.md:19`、`ships.md:37` Type-6 Transporter 停机坪由「小型」改**中型**（`raw/ship/_by_class.json` class=2、`ships.md:261` 属性表、官方商店页 MED 三证一致），旧写法标为误写保留。
+- `economy-types.md:54` 地球化「主要商品：土地改良系统」写反——Land Enrichment Systems 由 **High Tech 生产、Terraforming / Agricultural 消费**（`raw/commodities/_index.json`、`commodities.md:369`）；改为氢燃料/生物废料，土地改良系统移入消耗，并把旧说法标「已过时」。
+- `materials.md` 绝版表补 **Corrosive Mechanisms**（`alien-sites.md:120,132` 明确墓地不产出），主表来源列加 † 绝版注；「每类总上限 1000」的处置改为「Encoded/Data 上限 500，Raw/Manufactured 总量 1000 之说待核实」，不再笼统判为 2.4 旧说。
+- `commodities.md` 三处硬错字：Osmium 中文「钱」→**锇**；Painite 化学式 `CaZrAl₉O₉` → `CaZrAl₉O₁₅`；Mollusc Fluid 中文误抄「脑组织样本」→**流体样本**。全库复查这三处无残留。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-13] outdated-notes | 补高概率旧说法的「已过时」标记
 
 **操作类型**：延续「过时信息保留」原则，把更广泛的 BGS / 犯罪旧说法也补成可被检索到的「旧说法已过时」。

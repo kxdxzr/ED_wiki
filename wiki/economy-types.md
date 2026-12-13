@@ -51,8 +51,9 @@ type: entity
 - **强链最佳天体**: 氨世界、水世界、类地行星
 
 ### 8. 地球化 (Terraforming)
-- **主要商品**: 土地改良系统
-- **消耗**: 聚合物、半导体、超导体
+- **主要商品**: 氢燃料、生物废料（基本无高价值产出，以高需求消费为主）
+- **消耗**: 土地改良系统（Land Enrichment Systems，由 **High Tech** 生产）、聚合物、半导体、超导体
+- **旧说法（已过时）**：把土地改良系统当作地球化「主要商品」是把 High Tech 的产出误当成 Terraforming 产出；以 [[commodities]] 与 `raw/commodities` 的 producer / consumer 字段为准。
 - **来源**: 生物兴趣点修正值
 
 ### 9. 服务 (Service)

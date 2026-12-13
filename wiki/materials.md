@@ -39,7 +39,7 @@ date: 2026-11-22
 | Very Rare（G5） | 0 | 14 | 9 | 23 | 100 |
 | **合计** | **28** | **71** | **47** | **146** | — |
 
-> 原始材料没有 G5（Very Rare），所以 Raw 的 28 种只分布在 G1–G4。旧资料称 Raw / Manufactured / Encoded 三大类各自总上限 1000，但该说法源自 2.4 时代（2017–18），当前来源只列**单材料上限**，总上限待核实；单级上限见上表；跨级兑换率与 Material Trader 规则见 [[materials-trading]]。
+> 原始材料没有 G5（Very Rare），所以 Raw 的 28 种只分布在 G1–G4。**每材料单类上限见上表**。关于「每类总上限」：旧资料称 Raw / Manufactured / Encoded 三大类**各 1000**，此说法不准确——**Encoded / Data 存储上限为 500**（Fandom 现行口径），Raw / Manufactured 的类别总量上限社区有 1000 之说但 Frontier 未在补丁中明确，待核实；不要简单当成「2.4 时代旧说法」一概而论。跨级兑换率与 Material Trader 规则见 [[materials-trading]]。
 
 ## 原始（Raw）— 28 种
 
@@ -108,7 +108,7 @@ date: 2026-11-22
 | Bio-Mechanical Conduits | Standard | 合成：AX Explosive Munitions、Enzyme Missile Munitions | Thargoid ship salvage：Interceptor / Scout † | Bio-mechanical power conduits removed from Thargoid ships and other technology. These conduits appear to allow for the distribution of huge amounts of energy and seem to have the ability to self repair to a certain extent. Further analysis is required, but these items might be used to enhance human technology. |
 | Chemical Distillery | Standard | 工程：Charge Enhanced Power Distributor、Increased Range Frame Shift Drive | Ship Salvage (Transport ships)、Signal Sources (High Security Systems)、Abandoned Settlement Salvage | Component found in ships: frequently used by haulage vessels. Destroyed haulage vessels can be scavenged from the aftermath of combat in shipping lanes. Known to be salvaged from signal sources in high security systems. Chemical distillery allows the isolation of a chemical from another chemical. |
 | Conductive Ceramics | Standard | 工程：Clean Thrusters、Focused Weapon、Lightweight Armour、Lightweight Hull Reinforcement Package、Lightweight Module、Lightweight Sensors、Lightweight Weapon、Overcharged Power Plant、Overcharged Weapon、Reinforced Shield Generator、Resistance Augmented Shield Booster | Ship salvage (transport ships)、Signal sources (Anarchy systems)、Abandoned Settlement Salvage | Component found in ships: frequently used by haulage vessels. Destroyed haulage vessels can be scavenged from the aftermath of combat in shipping lanes. Known to be salvaged from signal sources in anarchy systems. Conductive Ceramics allow electrical circuits to be constructed within ceramics. |
-| Corrosive Mechanisms | Standard | 合成：腐蚀吸收器（Caustic Sink） | Dropped by destroyed Thargoid Caustic Generators | Components recovered from the debris of a destroyed caustic generator. They are reactive to heat sources in close proximity. |
+| Corrosive Mechanisms | Standard | 合成：腐蚀吸收器（Caustic Sink） | Dropped by destroyed Thargoid Caustic Generators（†3312 后绝版，腐蚀云已散，见下方绝版表） | Components recovered from the debris of a destroyed caustic generator. They are reactive to heat sources in close proximity. |
 | Electrochemical Arrays | Standard | 工程：Engine Focused Power Distributor、Faster Boot Sequence Frame Shift Drive、Heavy Duty Shield Booster、Long Range Detailed Surface Scanner、Long Range Scanner、Long Range Sensors、Overcharged Weapon、Short Range Weapon、System Focused Power Distributor | Ship salvage (Military and Authority ships)、Signal Sources (Anarchy systems)、Mission Reward (data delivery)、Abandoned Settlement Salvage | Component found in ships: frequently used by military and authority vessels. Known to be salvaged from signal sources in anarchy systems. Electrochemical arrays are used for very small scale detection in microfluids. |
 | Focus Crystals | Standard | 工程：Blast Resistant Shield Booster、Fast Scan Detailed Surface Scanner、Fast Scan Scanner、Focused Weapon、Guardian Frame Shift Drive Booster、Kinetic Resistant Shield Booster、Kinetic Resistant Shield Generator、Long Range Weapon、Resistance Augmented Shield Booster、Thermal Resistant Shield Booster、Thermal Resistant Shield Generator | Ship salvage (Combat ships)、Signal sources (High security systems)、Mission reward、Abandoned Settlement Salvage | Component found in ships: frequently used by combat oriented vessels. Known to be salvaged from signal sources in high security systems. Focus crystals are used to direct and concentrate directed energy systems - typically lasers. |
 | Guardian Sentinel Weapon Parts | Standard | 合成：Guardian Gauss Cannon、Guardian Gauss Cannon Munitions、Guardian Plasma Charger、Guardian Plasma Charger Munitions、Guardian Shard Cannon、Guardian Shard Cannon Munitions、XG9 Lance | Destroyed Guardian Sentinels（Ancient Ruins / Guardian Structures） † | These are weapon components from a Guardian Sentinel. In their current state they are inoperable, but may be useful for research and development. |
@@ -246,6 +246,7 @@ Guardian 材料按**获取方式**只有 4 类来源，同一种来源产出的�
 | Massive Energy Surge Analytics | Maelstrom 核心能量涌 | Maelstrom 腐蚀云已消散 |
 | Caustic Crystal | Maelstrom | 同上；以历史库存/墓地残留为主 |
 | Caustic Shard | Maelstrom、Glaive | Maelstrom 来源已断；Glaive 仍可能出现 |
+| Corrosive Mechanisms | Maelstrom 腐蚀云内的 Caustic Generator | 腐蚀云已散，墓地不产出（见 [[alien-sites]]） |
 
 > 这些材料不要当作可稳定刷取的目标；需要时先查库存/交易，并确认当前版本在 Titan Graveyard 是否仍有掉落。3312 年银河状态见 [[alien-sites]]。
 

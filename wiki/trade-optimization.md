@@ -16,7 +16,7 @@ type: concept
 按价格从低到高，也是实际的升级顺序：
 
 1. **Lynx Highliner**（0 Cr 预构舰，142T）— 官方 Standard 预构舰免费领取，中型停机坪；先用自带客舱/货舱跑任务攒启动资金，之后换 T6
-2. **Type-6 Transporter**（~1.0M，178T）— 首艘专属货船，小型停机坪，价格最低
+2. **Type-6 Transporter**（~1.0M，178T）— 首艘专属货船，**中型停机坪**，价格最低（旧资料常误写为小型；`raw/ship/_by_class.json` class=2 与 [[ships]] 属性表均为中型）
 3. **Type-7 Transporter**（~17M，502T）— 大型廉价过渡，容量跳跃平衡
 4. **Type-8 Transporter**（~38M，406T）— 中型船首选，SCO 优化
 5. **Type-9 Heavy**（~77M，790T）— 大宗廉价过渡，无军衔要求，攒够钱换 PC2
