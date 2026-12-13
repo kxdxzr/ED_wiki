@@ -264,7 +264,7 @@ mycoid 的合作开发者是 Azimuth 研究副总裁 **Dr. Caleb Wycherley**。�
 3. Thargoid 舰队“醒来”，屠杀瘫痪的人类舰队；
 4. 全星系响起电磁尖啸——**Thargoid Roar**；
 5. Salvation 的旗舰 *Bright Sentinel* 被毁，Salvation 死亡（遗体于 8 月 25 日在舰桥被发现）；
-6. HIP 22460 被 Thargoids 永久占领。
+6. HIP 22460 一度被 Thargoids 占领——**「永久占领」是旧说法、已过时**：3311-01-16 AXI/XSF 已清除该系统最后一批 Thargoid，系统已光复（见 [[alien-sites]]）。
 
 Project Seraph 唯一幸存者 **Seo Jin-ae (D-2)** 部分翻译了尖啸：**“We see them.”（我们看到他们了）**——确认这是一种呼应/求救信号。
 
@@ -309,7 +309,7 @@ Azimuth 被竞争对手 **Pharmasapian** 收购后，Wycherley 隐藏资产、�
 | Cornsar (3307-09) | Salvation 首个超级武器击退入侵——后来证明 Thargoids 是被**故意引诱**至该星系（囤积守护者文物） |
 | *Alexandria* 破坏 | Salvation 的雇佣兵破坏 Aegis 飞船的超空间引擎，约 **4,000 名船员**死亡，Aegis 随后解散 |
 | Hind Mine (3307-11) | Admiral Tanner 率 *Musashi* 攻击 Salvation 基地，被忠于 Salvation 的飞行员击败 |
-| Proteus Wave (3308-08-09) | 灾难性反弹，Salvation 死亡，HIP 22460 沦陷 |
+| Proteus Wave (3308-08-09) | 灾难性反弹，Salvation 死亡，HIP 22460 沦陷（**3311-01-16 光复**，见 [[alien-sites]]） |
 
 ### 余波 — Nemesis Protocol
 

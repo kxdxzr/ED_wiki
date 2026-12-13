@@ -188,7 +188,7 @@ Bubble 内**确实存在**间距小于 **1 ly** 的星系对。用 EDSM 以 Sol 
 | **Leesti** | Old Worlds | George Lucas 站；Leestian Evil Juice、Azure Milk | 无 |
 | **Maia** | Pleiades，距 Sol 384 ly | Obsidian Orbital；反 Thargoid 前线；Palin 教授原驻地（3305 年遭袭后迁往 Arque） | 无 |
 | **Merope** | Pleiades | 3302 年发现**第一个 Thargoid Barnacle**（Merope 5 c），Thargoid 回归的起点 | 无 |
-| **HIP 22460** | Pleiades 附近 | 3308 年 **Proteus Wave 失败**地；第二次 Thargoid 战争中最危险的空域之一 | 默认持有许可 |
+| **HIP 22460** | Pleiades 附近 | 3308 年 **Proteus Wave 失败**地，第二次 Thargoid 战争中最危险的空域之一（**3311-01-16 已由 AXI/XSF 清除，现为历史遗址**，见 [[alien-sites]]） | 默认持有许可 |
 | **Colonia** | Inner Scutum-Centaurus Arm，距 Sol 约 22,000 ly | 第二个大型人类聚居地；Jaques Station 因误跳在此搁浅后建立。**Colonia 是专有地名**（可指星系、星云或整个区域），**不是**英文 colonization（殖民）的缩写或同义词；殖民机制见 [[colonization]] | 无 |
 | **Sagittarius A\*** | Galactic Centre，距 Sol 25,900 ly | 银河中心超大质量黑洞；探索里程碑 | 无 |
 | **Beagle Point** | The Abyss，距 Sol 65,279 ly | 最著名的远航终点之一；单跳至少 **34 ly** 才能抵达 | 无 |

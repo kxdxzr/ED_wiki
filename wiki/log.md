@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-13] audit-round2 | 处理探索/模块审计组发现 + 过时信息保留原则
+
+**操作类型**：用户要求「过时信息也不要完全移除，至少在被询问时可以说是已经过时」。探索/剧情组与模块/工程组审计回报后，按此原则批量处理。
+
+**核实**：
+- 探索/剧情组 5 条：`lore.md:267/312` 写 HIP 22460「永久占领」（实际 3311-01-16 AXI/XSF 已清除）；`alien-sites.md:119` 墓地材料清单含 Caustic Shard 与同页 `:132`「墓地不再产出」矛盾；`odyssey.md:125` 把战时 Spire/Matrix 巡逻写成现状；`odyssey.md:141` ATR 旧称 +「地面屠杀安全」过时结论，且与本页 `:102/:137` Omnipol 会在定居点出动矛盾；`galaxy.md:191` HIP 22460 未标光复。
+- 模块/工程组：`modules.md` 类型索引 iex=2/uex=5/hm=3 与 raw JSON（3/7/6）及同页合计冲突；三个分类页表头称 3/7/6 个变体但数值表缺 Emissions Sink Stabiliser / Manifest Scan Neutraliser / Scanner Scrambler / 3 条 FSD Destabiliser，检索取不到新模块 stock 数值；`modules-utility.md:16,118` KWS 描述未标移除；`engineering-blueprints.md` 6 处「适用」列 KWS 未标已移除；Cargo Rack 18 vs 17（Cap:4 隐藏未发售）。
+- 旧 BGS 数值 4.2× / 每日 3.2% 在正文页已被替换但无「已过时」标记，被问到时无法回答「这是旧说法」。
+
+**修改**：
+- 过时信息一律**保留并标注**而非删除：HIP 22460 写「一度被占领，'永久'是旧说法、3311-01-16 光复」；Caustic Shard 标「旧版战时清单，非墓地稳定产出」；Spire 标「战时巡逻、3310 后休眠」；ATR/Omnipol 段保留旧说法并标「已过时」，同时纠正 Omnipol 会在定居点出动；BGS 4.2× / 3.2% 标「早期社区口径已过时」；抗性上限旧误写「所有类型合计」保留为「误写、已过时」。
+- 数值表按 raw EDSY 快照补齐：iex→3、uex→7、hm→6；`modules-optional.md` iex 表补 Emissions Sink Stabiliser 行、Cargo Rack 改 17 并给 Cap:4 加隐藏变体注；`modules-utility.md` uex 表补 Manifest Scan Neutraliser / Scanner Scrambler 两行；`modules-weapons.md` hm 表补 3 条 FSD Destabiliser；KWS 相关描述与 6 处蓝图「适用」加「4.5.0.0 已移除，历史 EDSY 数据」。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-13] resistance-cap-wording | 修术语表「抗性硬上限」中英矛盾
 
 **操作类型**：继续纠错。BGS 公式残留复查时顺带发现术语表自相矛盾。

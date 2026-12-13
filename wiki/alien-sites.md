@@ -116,7 +116,7 @@ date: 2026-11-20
 > ⚠️ **威胁口径**：**所有 8 处 Titan 墓地都刷海盗**，海盗会试图抢走你的货物（社区实测）。**八角则只有除 Sol 的 Cocijo 外的 7 处仍会刷** Scout / Cyclops / Basilisk / Medusa；**Sol 是唯一没有八角的墓地**——官方 GalNet 记载最后一艘 Titan 被毁后「No Thargoid ships remain in Sol」，但「没有八角」不等于安全：那里仍有海盗（且进 Sol 需联邦许可）。
 
 - 商品：Titan Deep/Partial Tissue Sample、Caustic Tissue Sample、Bone Fragments、Organ Sample、Cyst Specimen、Meta-Alloys、Thargoid Bio-Storage Capsule、Thargoid Sensor、Thargoid Heart、Thargoid Scythe Tissue Sample、**Titan Drive Component（G5）**。
-- 材料：Caustic Shard、Thargoid Carapace、Wreckage Components、Thargoid Organic Circuitry 等。
+- 材料：Caustic Shard（**旧版战时清单**：Maelstrom 腐蚀云来源已断，仅 Glaive 残存掉落，非墓地稳定产出）、Thargoid Carapace、Wreckage Components、Thargoid Organic Circuitry 等。
 - 部分材料（Hardened Surface Fragments、Phasing Membrane Residue、Heat Exposure Specimen、Corrosive Mechanisms）来自活体 Titan 或 Maelstrom 的特定结构，墓地不产出。
 
 #### 材料与物品怎么收（3312 墓地口径）

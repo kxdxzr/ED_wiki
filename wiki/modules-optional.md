@@ -350,7 +350,9 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 **结论**：DSS 装 1 个即可，优先 **V1（最终 40）**；没有 V1 时自改 G5（+50% → 30）；Merc 版没有额外收益。DSS 也是外星生物学找生物信号蓝区的前提，见 [[exobiology]]。
 
-## 货架（Cargo Rack，icr）— 18 个变体
+## 货架（Cargo Rack，icr）— 17 个变体
+
+> 注：下表 Anti-Corrosion Cargo Rack (Cap: 4) 为隐藏 / 未发售变体（`raw/module/README.md:7`），不计入 EDSY 现行 17 个变体；此处保留供识别旧资料。
 
 ### 耐腐蚀货舱 / 抗腐蚀货架
 
@@ -437,6 +439,7 @@ DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择�
 
 | 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功耗 (MW) | 稳定上限 |
 |------|------|------|------|------|------|------|
+| Emissions Sink Stabiliser | 2 | F | 1,345,300 | 0.00 | 0.90 | `srshield` 50 / `srspeed` 75 |
 | Experimental Weapon Stabiliser | 3 | F | 2,000,000 | 8.0 | 0.00 | 1 |
 | Experimental Weapon Stabiliser | 5 | F | 4,000,000 | 20.0 | 0.00 | 2 |
 

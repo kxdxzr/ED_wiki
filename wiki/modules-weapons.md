@@ -169,6 +169,11 @@ type: entity
 | Mine Launcher | 固定 | 1 | I | 24,260 | 2.0 | 0.40 | — | 44.00 | 44.00 | 60 | 1 | 36 | 2.0 |
 | Shock Mine Launcher | 固定 | 1 | I | 36,390 | 2.0 | 0.40 | — | 32.00 | 32.00 | 60 | 1 | 36 | 2.0 |
 | Mine Launcher | 固定 | 2 | I | 294,080 | 4.0 | 0.40 | — | 44.00 | 44.00 | 60 | 3 | 72 | 6.6 |
+| FSD Destabiliser Mine Launcher | 固定 | 1 | I | 1,849,790 | 4.0 | 0.40 | — | — | — | — | 1 | 1 | 6.6 |
+| FSD Destabiliser Mine Launcher | 固定 | 2 | I | 3,768,230 | 4.0 | 0.40 | — | — | — | — | 1 | 1 | 6.6 |
+| FSD Destabiliser Mine Launcher | 固定 | 3 | I | 6,256,140 | 4.0 | 0.40 | — | — | — | — | 1 | 1 | 6.6 |
+
+> 新增三行为 4.5.0.0 的 FSD 失稳器（EDSY ID 80192 / 80292 / 80392，`aoerng` 25 = 25 km 效果半径）；弹匣 / 备弹 1+1，固定发射，数值见 [[modules]] 专节。
 
 ## 采矿激光（Mining Laser，hmtl）— 8 个变体
 

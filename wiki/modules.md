@@ -50,7 +50,7 @@ type: entity
 | `icr` | Cargo Rack（货架） | 可选内部模块 | 17 |
 | `ir` | Refinery（精炼机） | 可选内部模块 | 20 |
 | `ifsdi` | Frame Shift Drive Interdictor（FSD 拦截器） | 可选内部模块 | 20 |
-| `iex` | Experimental Weapon Stabiliser（实验武器稳定器） | 可选内部模块 | 2 |
+| `iex` | Experimental Weapon Stabiliser（实验武器稳定器） | 可选内部模块 | 3 |
 | `iclc` | Collector Limpet Controller（收集无人机控制器） | 可选内部模块 | 20 |
 | `iplc` | Prospector Limpet Controller（勘探无人机控制器） | 可选内部模块 | 20 |
 | `irlc` | Repair Limpet Controller（维修无人机控制器） | 可选内部模块 | 20 |
@@ -65,7 +65,7 @@ type: entity
 | `ifh` | Vessel Hangar（舰载机机库） | 可选内部模块 | 12 |
 | `ifa` | Docking Computer / Supercruise Assist（停靠电脑 / 超巡辅助） | 可选内部模块 | 3 |
 | `usb` | Shield Booster（护盾增强器） | 功能挂载 | 5 |
-| `ukws` | Kill Warrant Scanner（赏金扫描仪） | 功能挂载 | 5 |
+| `ukws` | Kill Warrant Scanner（赏金扫描仪） | 功能挂载 | 5（4.5.0.0 已移除，历史数据） |
 | `ufsws` | Frame Shift Wake Scanner（FSD 尾流扫描仪） | 功能挂载 | 5 |
 | `ucs` | Manifest Scanner（货单扫描仪） | 功能挂载 | 5 |
 | `upwa` | Pulse Wave Analyser（脉冲波分析仪） | 功能挂载 | 5 |
@@ -73,7 +73,7 @@ type: entity
 | `uec` | Electronic Countermeasure（电子对抗） | 功能挂载 | 1 |
 | `upd` | Point Defence（点防御炮塔） | 功能挂载 | 1 |
 | `uhsl` | Heat Sink Launcher（散热片发射器） | 功能挂载 | 2 |
-| `uex` | Xeno Scanner / Neutraliser（异形扫描仪 / 中和器） | 功能挂载 | 5 |
+| `uex` | Xeno Scanner / Neutraliser（异形扫描仪 / 中和器） | 功能挂载 | 7 |
 | `hpl` | Pulse Laser（脉冲激光） | 武器槽 | 12 |
 | `hul` | Burst Laser（爆裂激光） | 武器槽 | 12 |
 | `hel` | Beam Laser（光束激光） | 武器槽 | 12 |
@@ -84,7 +84,7 @@ type: entity
 | `hpa` | Plasma Accelerator（等离子加速器） | 武器槽 | 5 |
 | `hmr` | Missile Rack（导弹架） | 武器槽 | 10 |
 | `htp` | Torpedo Pylon（鱼雷发射器） | 武器槽 | 3 |
-| `hm` | Mine Launcher（水雷发射器） | 武器槽 | 3 |
+| `hm` | Mine Launcher（水雷发射器） | 武器槽 | 6 |
 | `hmtl` | Mining Laser（采矿激光） | 武器槽 | 8 |
 | `hmtm` | Sub-surface Missile / Seismic Charge（次表面导弹 / 震爆炸药） | 武器槽 | 7 |
 | `hexgg` | Guardian Gauss Cannon（守护者高斯炮） | 武器槽 | 2 |
