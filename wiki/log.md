@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-13] security-if-atr-residual | 修正治安页星际代理人 / ATR 现在时残留
+
+**操作类型**：继续纠错；在 KWS 残留清理后扫 `Interstellar Factors|Anonymous Access|ATR`，发现 `security.md` 整页无版本标记、仍把已移除机制当现行讲，比 KWS 更易被检索答错。
+
+**核实**：4.5.0.0 移除星际代理人与 Anonymous Access，罚款/赏金可在任意 Administrative Contact 处理（Tier 4/5 与船体恶名度需 Record Cleaner）；常规太空执法 ATR 改名 Omnipol，ATR 仅指 Pilots' Federation 对 PFB 的响应；恶名度记在飞船上、可用中队 Crime Decay 或 Record Cleaner 清除，不再是「每 2 小时 -1」自然衰减。另 `security.md` 安全值表写后续设施 **-10%**，与术语表及 4.2.2.0 重平衡口径 **-20%** 冲突（raw/ED-BGS指南.md 旧值已过时）。`colonization.md` 仍有「如何让星际代理人出现在我的空间站」问答。
+
+**修改**：`security.md` 概述加 4.5.0.0 现行修正横幅，逐处把低治安特点、安全值影响、罚款支付、恶名度 / ATR 段、BGS 策略、殖民考量中的星际代理人/ATR/自然衰减改为「已移除 / 旧版存档」并补现行替代方式；安全值表后续设施改 -20%；ATR 节标题补「/ 现行 Omnipol」。`colonization.md` 安全值影响与问答同步标注已移除。两个术语文件同步改「安全值」「ATR」词条；`abbreviations.md` 速查表 ATR 补改名说明；`index.md` 两条摘要标明现行/存档分界。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-12] kws-residual-cleanup | 清理正文页 KWS / 星际代理人现在时残留
 
 **操作类型**：用户要求「继续纠错」。全库检索 `Kill Warrant Scanner|KWS` 共 77 处，逐处判断后清理未标注版本、仍在教玩家用已移除模块的条目。
