@@ -7,7 +7,7 @@ type: entity
 
 ## 概述
 
-犯罪与惩罚是 Elite Dangerous 对“违法行为”的整套法律反馈：轻罪记**罚款（Fine）**，重罪记**赏金（Bounty）**。**4.5.0.0（2026-12-09）现行口径**：犯事先生成 **UCB（Unconfirmed Bounty，未确认赏金）**，经权威扫描确认后转为犯罪，按 **六档犯罪（Tier 0 Clean / 1 Fines / 2 Low / 3 Medium / 4 High / 5 Extreme）** 响应；**恶名度（Notoriety）记在飞船上**（不是玩家），被动扫描即可显示 UCB 与赏金总额，击毁即发放赏金；赏金可在**任意 Administrative Contact** 上交，Tier 4/5 与船体恶名度需 **Record Cleaner** 清除；**星际代理人（Interstellar Factors）已移除**，常规太空执法 **ATR 已改名 Omnipol**（仅 Pilots' Federation 对 PFB 的响应仍称 ATR）。被安保/Omnipol 或玩家击毁后送**拘留中心（Detention Centre）**，结清罚款/赏金并支付 rebuy，但**不再收扣押费（impound fee）**。
+犯罪与惩罚是 Elite Dangerous 对“违法行为”的整套法律反馈：轻罪记**罚款（Fine）**，重罪记**赏金（Bounty）**。**4.5.0.0（2026-12-09）现行口径**：犯事先生成 **UCB（Unconfirmed Bounty，未确认赏金）**，经权威扫描确认后转为犯罪，按 **六档犯罪（Tier 0 Clean / 1 Fines / 2 Low / 3 Medium / 4 High / 5 Extreme）** 响应（旧版为**五档**，4.5.0.0 起改为六档；旧攻略的「五档」说法已过时）；**恶名度（Notoriety）记在飞船上**（不是玩家），被动扫描即可显示 UCB 与赏金总额，击毁即发放赏金；赏金可在**任意 Administrative Contact** 上交，Tier 4/5 与船体恶名度需 **Record Cleaner** 清除；**星际代理人（Interstellar Factors）已移除**，常规太空执法 **ATR 已改名 Omnipol**（仅 Pilots' Federation 对 PFB 的响应仍称 ATR）。被安保/Omnipol 或玩家击毁后送**拘留中心（Detention Centre）**，结清罚款/赏金并支付 rebuy，但**不再收扣押费（impound fee）**。
 
 > **版本提示**：**执法与秩序（Law & Disorder）已于 2026-12-09 随 4.5.0.0 实装**——六档犯罪 Tier 0–5、UCB、恶名度与飞船关联、船体可清洗、**星际代理人已移除**、常规 ATR 改名 **Omnipol**、有人无政府星系改称 **Criminal**（无人星系保留 Anarchy）。上方「概述」为现行口径；**下方「罚款与赏金 / 扫描与执法 / 热船与热模块 / 恶名度 / 拘留中心 / 星际代理人 / 无政府空间 / 实务清单」除另行标注外，均为 4.5.0.0 前的旧版机制存档**，检索现行规则请以上方概述与 [[upcoming]]、[[version-history]] 为准。
 
