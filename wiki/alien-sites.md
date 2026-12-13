@@ -116,12 +116,12 @@ date: 2026-11-20
 > ⚠️ **威胁口径**：**所有 8 处 Titan 墓地都刷海盗**，海盗会试图抢走你的货物（社区实测）。**八角则只有除 Sol 的 Cocijo 外的 7 处仍会刷** Scout / Cyclops / Basilisk / Medusa；**Sol 是唯一没有八角的墓地**——官方 GalNet 记载最后一艘 Titan 被毁后「No Thargoid ships remain in Sol」，但「没有八角」不等于安全：那里仍有海盗（且进 Sol 需联邦许可）。
 
 - 商品：Titan Deep/Partial Tissue Sample、Caustic Tissue Sample、Bone Fragments、Organ Sample、Cyst Specimen、Meta-Alloys、Thargoid Bio-Storage Capsule、Thargoid Sensor、Thargoid Heart、Thargoid Scythe Tissue Sample、**Titan Drive Component（G5）**。
-- 材料：Caustic Shard（**旧版战时清单**：Maelstrom 腐蚀云来源已断，仅 Glaive 残存掉落，非墓地稳定产出）、Thargoid Carapace、Wreckage Components、Thargoid Organic Circuitry 等。
-- 部分材料（Hardened Surface Fragments、Phasing Membrane Residue、Heat Exposure Specimen、Corrosive Mechanisms）来自活体 Titan 或 Maelstrom 的特定结构，墓地不产出。
+- 材料：Caustic Shard、Caustic Crystal、Corrosive Mechanisms（墓地打掉 Caustic Generator 获得）、Thargoid Carapace、Wreckage Components、Thargoid Organic Circuitry 等。
+- 部分材料（Hardened Surface Fragments、Phasing Membrane Residue、Heat Exposure Specimen）来自**活体 Titan 表面**的特定结构，墓地不产出；**注意：Corrosive Mechanisms / Caustic Shard / Caustic Crystal 不同——墓地的 Caustic Generator 与残骸仍会产出**（见下表）。
 
 #### 材料与物品怎么收（3312 墓地口径）
 
-> 方法来自 AXI Wiki `Maelstrom`、Fandom 商品页与社区实测；腐蚀云与反守护者场已散，战时「潜入云内打腐蚀发生器」那套不再适用。完整 TDC 兑换流程见 [[fsd-technology]]，研究型无人机控制器见 [[modules-utility]]，磨蚀激光见 [[modules-weapons]]。
+> 方法来自 AXI Wiki `Maelstrom`、Fandom / INARA / XSF 的 Titan 墓地页与社区实测；腐蚀云与反守护者场已散，**但墓地内仍有 Caustic Generator，打掉它仍可获得 Corrosive Mechanisms / Propulsion Elements**——旧攻略中「必须潜入活体 Maelstrom 云内」那套才不再适用。完整 TDC 兑换流程见 [[fsd-technology]]，研究型无人机控制器见 [[modules-utility]]，磨蚀激光见 [[modules-weapons]]。
 
 | 目标 | 获取方式 | 注意 |
 |------|----------|------|
@@ -129,7 +129,8 @@ date: 2026-11-20
 | **Titan 组织样本**（Titan / Deep / Partial / Maw 系列 Tissue Sample） | 用 **Research Limpet（研究型无人机）** 从 Titan 表面**吸附点**提取；先装 **脉冲波异形扫描仪（Pulse Wave Xeno Scanner）** 定位吸附点（绑定火力组，脉冲距离短、需多按），每处提取 1–2 次后消失，约 **5 分钟**重生 | 高品质（Deep / Maw Deep）更难由普通研究无人机取得 |
 | **Titan 表面矿物材料** | 用 **磨蚀激光（Abrasion Blaster）** 打 Titan 表面**黑 / 绿 / 橙色 blemish 斑点**，每发约 2–3 个；普通采矿激光也行但慢 | 斑点颜色对应不同材料、位置固定（AXI Wiki） |
 | **其它打捞品**（Bone Fragments、Organ Sample、Cyst Specimen、Meta-Alloys、Thargoid Bio-Storage Capsule / Sensor / Heart / Scythe Tissue Sample 等） | 残骸周围的漂浮物或可破坏碎片：用 Collector Limpet 收取，或打碎后收集 | 部分为腐蚀性货物，同样需要抗腐蚀货架 |
-| **Caustic Shard / Crystal、Corrosive Mechanisms** | 战时从 Maelstrom 腐蚀云内的 **Caustic Generator（腐蚀发生器）** 打掉获得 | **3312 墓地腐蚀云已散，不再产出**——见 [[materials]] 的绝版说明 |
+| **Caustic Shard / Crystal** | Titan 墓地残骸周围**漂浮物**，用 Collector Limpet 收取 | 腐蚀云散去后**墓地仍可拾取**，但老墓地掉率下降（社区实测） |
+| **Corrosive Mechanisms** | 打掉墓地里的 **Caustic Generator（腐蚀发生器）** 后拾取掉落（可用 Collector Limpet） | 战时需潜入活体 Maelstrom 云；**墓地同样有发生器且仍会产出**，是 Caustic Sink 弹药的主要来源（Fandom / INARA / XSF） |
 
 > **配置建议**：抗腐蚀货架 + 腐蚀吸收器 + Collector Limpet + Research Limpet Controller + 脉冲波异形扫描仪 + 磨蚀激光。墓地 8 处都有海盗、除 Sol 外 7 处还有八角（见上文威胁口径），TDC 掉落率在残骸刚开放时较高、之后回落到稳定值（社区实测）。
 | Titan | 星系 | 摧毁日期 | 备注 |

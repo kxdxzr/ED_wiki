@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-13] corrosive-mechanisms-revert | 更正 Corrosive Mechanisms 墓地可得性
+
+**操作类型**：用户指出「Corrosive Mechanisms 我怎么记得泰坦尸体有」——撤回上一条 `materials-economy-audit` 中依据 `alien-sites.md:120,132` 把它列为「墓地不产出 / 绝版」的修改。
+
+**核实**：用户记忆正确，旧 wiki 依据本身是错的。Fandom《Thargoid Titan》墓地材料节明确「**G3 Corrosive Mechanisms come from destroying the Caustic Generators**」，且「The caustic clouds at old Titan graveyards have dissipated」——腐蚀云散去不等于发生器消失；INARA 组件页来源同列 **Thargoid Caustic Generator** 与 **Thargoid Titan debris field**，并把 Corrosive Mechanisms 列在 Titan debris field 掉落表；XSF《Scavenging at Titan Graveyards》把它与 Caustic Shard 并列为「found only at graveyards and (formerly) in the caustic cloud of live Titans」，是 Caustic Sink 弹药主要来源；Frontier 论坛墓地拾荒清单一致。同理 Caustic Shard / Crystal 在墓地仍可拾取（掉率下降）。真正只出自活体 Titan 的是 Hardened Surface Fragments / Phasing Membrane Residue / Heat Exposure Specimen 三种表面磨料。
+
+**修改**：`alien-sites.md` 材料清单恢复 Caustic Shard / Crystal / Corrosive Mechanisms，明确墓地 Caustic Generator 仍产出；「墓地不产出」只保留给三种表面磨料；收集表把 Caustic 类拆成两行（漂浮拾取 / 打发生器）；方法说明改为「旧攻略中必须潜入活体 Maelstrom 云那套才不适用」。`materials.md` 主表去掉错误 † 绝版注、绝版表移除 Corrosive Mechanisms 并留「曾被误列，已更正」说明，Caustic Crystal / Shard 的绝版表行与主表行都补「墓地仍可拾取但稀少」。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-13] materials-economy-audit | 处理材料/经济审计组 7 条发现
 
 **操作类型**：材料/经济审计组回报后逐条核实修改；过时说法保留并标注。
