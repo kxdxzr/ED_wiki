@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-13] resistance-cap-wording | 修术语表「抗性硬上限」中英矛盾
+
+**操作类型**：继续纠错。BGS 公式残留复查时顺带发现术语表自相矛盾。
+
+**核实**：`raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 各有两条重复的「抗性硬上限 / Resistance Cap」词条；其中一条中文写「最大值锁定为 75%（所有类型合计）」，同一行英文却写 "hard-capped at 75% per damage type (thermal/kinetic/explosive/caustic capped separately, **not as a combined total**)"，中英直接冲突；另一条中文只有笼统 75%。`raw/update logs/Patch4.3.0.1.md` 官方原文为 "Engineering resistance capped at 75%"（未展开是否合计）。按 Damage Resistance 的游戏机制与词条英文的明确限定，统一为**每种伤害类型分别封顶 75%、不是合计**。
+
+**修改**：两个术语文件的两条中文释义统一改为「每种伤害类型分别硬上限 75%（热能/动能/爆炸/腐蚀各自计算，不是合计）」，笼统的英文行补上同样的 per-damage-type 限定；`engineering.md` 4.3.0.1 提示同步补「每种伤害类型分别封顶、不是把抗性加起来」。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-13] security-if-atr-residual | 修正治安页星际代理人 / ATR 现在时残留
 
 **操作类型**：继续纠错；在 KWS 残留清理后扫 `Interstellar Factors|Anonymous Access|ATR`，发现 `security.md` 整页无版本标记、仍把已移除机制当现行讲，比 KWS 更易被检索答错。
