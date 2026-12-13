@@ -247,7 +247,6 @@ Guardian 材料按**获取方式**只有 4 类来源，同一种来源产出的�
 | Caustic Crystal | Maelstrom、Titan 墓地残骸 | 活体 Maelstrom 已不可进入；墓地仍可拾取但稀少（老墓地掉率下降） |
 | Caustic Shard | Maelstrom、Glaive、Titan 墓地 | 墓地仍可拾取；Glaive 也会掉落 |
 
-> **更正**：Corrosive Mechanisms 曾被本表误列为「墓地不产出 / 绝版」——实际上 **Titan 墓地的 Caustic Generator 仍会掉落它**（Fandom《Thargoid Titan》墓地材料节、INARA 组件页把 Caustic Generator 与 Titan debris field 同列、XSF 墓地打捞指南），已从绝版表移除。
 
 > 表中的表面磨料类（Hardened Surface Fragments / Phasing Membrane Residue / Heat Exposure Specimen）确实**只能从活体 Titan 获取**，已绝版；Caustic Crystal / Shard 在墓地仍可拾取但稀少，不要当作稳定刷取目标。3312 年银河状态见 [[alien-sites]]。
 

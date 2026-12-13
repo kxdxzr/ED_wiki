@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-13] remove-typo-notes | 笔误直接纠正，不留「笔误」说明
+
+**操作类型**：用户指出「不要写笔误了，笔误就纠正」「type6 一直都是中型」。
+
+**修改**：Type-6 停机坪三处（`trade-optimization.md:19`、`ships.md:37,70`）只保留「中型停机坪」正确值，删去本轮加的「本库笔误 / 旧资料误写」说明；`engineering.md` 删去「旧词条曾写所有类型合计 75%，系误写」注；`materials.md` 删去「Corrosive Mechanisms 曾被误列」注（事实已在 `corrosive-mechanisms-revert` 条目记录）。全库其余 `笔误 / 误列` 均为**外部来源**（EDSY `iss_lrd` +1、Fandom 物种型数）或 `log.md` 历史条目与社区原文存档，不属本轮添加，保留。注意：本次删除的是「我们自己写错」的说明，与「过时信息保留并标注」原则不冲突——后者针对游戏机制的旧口径。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-13] corrosive-mechanisms-revert | 更正 Corrosive Mechanisms 墓地可得性
 
 **操作类型**：用户指出「Corrosive Mechanisms 我怎么记得泰坦尸体有」——撤回上一条 `materials-economy-audit` 中依据 `alien-sites.md:120,132` 把它列为「墓地不产出 / 绝版」的修改。
