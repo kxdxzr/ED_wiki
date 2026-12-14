@@ -298,6 +298,20 @@ type: entity
 > **CMDRs Toolbox（含 FCC）已关停**，其链接不再可用。真实周账单以游戏内 Codex（Commander → Stats → Fleet Carriers）为准；详见 [[fleet-carriers]]「航母计算工具」。
 
 
+## 数据库链接（问「数据库链接」时看这里）
+
+| 数据库 | 链接 | 用途 |
+|:---|:---|:---|
+| **EDSM**（Elite Dangerous Star Map） | https://www.edsm.net/ | 星系 / 天体坐标数据库（约 1 亿星系、4.8 亿天体）、路线规划、远征日志、REST API |
+| **Inara** | https://inara.cz/elite/ | 综合数据库——星系、站点、商品、贸易路线、工程师与材料、中队 |
+| **Spansh** | https://spansh.co.uk/ | 星系 / 站点 / 商品数据库 + 贸易、殖民、中子星、航母路线规划 |
+| **EDAstro** | https://edastro.com/ | 约 2.08 亿星系数据库、探索热力图、Galactic Records、GEC POI 目录、公开 API |
+| **Canonn Research** | https://canonn.science/ | Thargoid / Guardian / 外星生物研究数据库 |
+| **EliteBGS** | https://elitebgs.app/ | BGS 派系 / 星系影响力曲线与 v5 API |
+| **EDCD FDevIDs** | https://github.com/EDCD/FDevIDs | 游戏内物品 / 模块 / 飞船的数字身份对照（不是站点库存） |
+
+> **与「工具仓库链接」区分**：Elite Dangerous Filter 的 GitHub（https://github.com/kxdxzr/Elite_dangerous_Filter）是**本库维护者开发的筛选工具源码仓库**，不是数据库。问「数据库链接」时应答上面的 EDSM / Inara / Spansh / EDAstro / Canonn / EliteBGS，不要答工具仓库。
+
 ## 常用网页与参考站点
 
 | 站点 | 内容 |

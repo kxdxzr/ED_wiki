@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-14] database-links | 新增「数据库链接」小节，区分工具仓库
+
+**操作类型**：`修订建议记事本-7d73dad5223c15cc.md` 新增 12-13 13:38 条目——用户问「数据库的链接」，机器人答成 Elite Dangerous Filter 的 GitHub 仓库链接，评注「问的是数据库的链接」。
+
+**核实**：`tools-and-resources.md` 中 EDFilter 的 GitHub 链接在第 54 行（本库维护者开发的筛选工具源码仓库），检索时被当成「资料库说明里的链接」返回；而真正的数据库链接散在第 305–311 行的「常用网页与参考站点」表（EDSM / Inara / Spansh / EDAstro / Canonn 等）与 EliteBGS、EDCD FDevIDs 条目，没有以「数据库链接」为名的集中入口，检索难以命中。
+
+**修改**：`tools-and-resources.md` 在「常用网页与参考站点」前新增「数据库链接（问「数据库链接」时看这里）」表——EDSM / Inara / Spansh / EDAstro / Canonn / EliteBGS / EDCD FDevIDs 的网址与用途，并明确 EDFilter GitHub 是工具源码仓库、不是数据库；`index.md` 的 tools-and-resources 摘要补「数据库链接……与工具 GitHub 仓库区分」检索词。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-13] coalsack-carrier-wording | 澄清煤袋「需航母」不是进入门槛
 
 **操作类型**：用户问「需航母是什么意思」。原 `signal-sources.md` 煤袋行写「附近无站，需航母」，「需」字易被检索层答成硬门槛。
