@@ -25,7 +25,7 @@ date: 2026-11-12
 
 | 实验效果 | 效果 | 属性修正 | 材料 | 适用武器 |
 |----------|------|----------|------|----------|
-| Auto Loader（自动装填） | 射击时持续自动补弹（约每 2 个射击间隔补 1 发），无需手动换弹 | — | 4× Mechanical Equipment、3× Mechanical Components、3× High Density Composites | 加农炮、多管机炮；AX 多管机炮为预改造变体 |
+| Auto Loader（自动装填） | 射击时持续自动补弹（约每 **1.5**（加农炮）/ **1.6**（多管机炮）个射击间隔补 1 发，社区实测近似；旧说「每 2 个」已过时），无需手动换弹 | — | 4× Mechanical Equipment、3× Mechanical Components、3× High Density Composites | 加农炮、多管机炮；AX 多管机炮为预改造变体 |
 | Concordant Sequence（协同序列） | 命中 Wing 友军护盾时，短时间内大幅提高其护盾恢复速率（约 5 秒）；只对已激活护盾有效；热负荷 +50% | Thermal Load（热负荷） +50% | 5× Focus Crystals、3× Modified Embedded Firmware、1× Zirconium | 光束激光、爆裂激光、脉冲激光 |
 | Corrosive Shell（腐蚀弹） | 命中船体后 5 秒内，目标船体硬度 -20、受到的所有船体伤害 +25%；不叠加；弹药上限 -20% | Ammo Maximum（最大弹药量） -20% | 5× Chemical Storage Units、4× Precipitated Alloys、3× Arsenic | 破片炮、多管机炮 |
 | Dazzle Shell（眩目弹） | 命中后暂时降低目标传感器灵敏度：雷达显示更难读、锁定分辨率下降，远距离时可能脱离对方传感器 | — | 5× Mechanical Scrap、4× Manganese、5× Hybrid Capacitors | 破片炮、等离子加速器 |
@@ -101,7 +101,7 @@ EDSY 的文字说明通常只有一句，上表已把可确认的触发条件、
 - **Concordant Sequence / Regeneration Sequence（协同序列/再生序列）**：只对 Wing 友军生效，不能治疗自己。Concordant Sequence 在约 5 秒内大幅提高友军护盾恢复速率，只对已激活护盾有效，不能加速破盾恢复；Regeneration Sequence 把光束伤害转为友军护盾恢复。
 - **Screening Shell（掩护弹）**：装填时间减半，并让破片炮能有效拦截导弹、鱼雷和 Hatch Breaker 等来袭弹药。
 - **Smart Rounds（智能弹）**：弹药在命中未锁定目标前自毁，只伤害当前锁定目标，避免误伤。
-- **Auto Loader（自动装填）**：射击过程中持续自动补弹，约每 2 个射击间隔补 1 发，长时间交火无需停火换弹。
+- **Auto Loader（自动装填）**：射击过程中持续自动补弹，约每 **1.5（加农炮）/ 1.6（多管机炮）** 个射击间隔补 1 发，长时间交火无需停火换弹。这是社区实测的近似值（Fandom 只说「补弹速度几乎跟上射速」）；旧资料「约每 2 个射击间隔补 1 发」已过时，不要按它硬算。来源：Frontier Forums《[Research] Auto Loader Mechanics》（taleden，2022）、Fandom《Auto Loader》。
 
 #### Plasma Slug（油弹）油耗
 

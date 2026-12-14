@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-14] boardflip-autoloader | 修任务板切模式刷新与 Auto Loader 补弹间隔
+
+**操作类型**：承接本轮「类似错误」排查留下的两条高优先级候选，用户确认「修」。
+
+**核实与修改**：
+1. **任务板刷新**（`factions.md` 通用提示）：原文「任务面板约每10分钟刷新（:10, :20, :30...），Open↔Solo 切换可强制刷新」。NEWP《Missions》（2026-11）与 Frontier Forums 多帖确认：现在任务板约每 10 分钟**部分替换**（不整板全刷），起始分钟每天会变，不一定卡在 :10/:20/:30；**切 Open↔Solo 强制刷新（board flipping）已失效**，唯一例外是海军晋升任务每次开板都会变。已改为现行口径，并把旧机制标注「已过时，不再有效」。
+2. **Auto Loader**（`engineering-experimental.md` 表与详解两处）：原文「约每 2 个射击间隔补 1 发」。Frontier Forums taleden《[Research] Auto Loader Mechanics》（2022）实测 AutoLoadInterval ≈ 射击间隔 ×1.5（加农炮）/ ×1.6（多管机炮），且随武器类型变化；Fandom 只说「补弹速度几乎跟上射速」，没有「每 2 个」固定值。已改为实测近似值，旧说法按过时规则保留标注、不删。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-14] station-services-uc-vista | 按官方 3.3 修寰宇制图/Vista/船员休息室启用条件
 
 **操作类型**：用户反问机器人答复「寰宇制图：T2 需强链，T3 始终激活；Vista、船员休息室在 T2/T3 均始终激活」——「我记得寰宇制图是需要特定设施吧」。该答复出自 `facilities.md` 表 B，经官方 Update 3.3 核对：UC 部分基本对（但条件写窄了），**Vista 部分错**（T2 并非始终激活）。
