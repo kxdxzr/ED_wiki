@@ -64,7 +64,7 @@ type: entity
 | Sirius | Sirius Corporation | Luyten's Star 的 Spirit of Laelaps | Sirius 总部；工程师 Marco Qwent | 8.59 |
 | van Maanen's Star | Sublime Order of van Maanen's Star | Epsilon Eridani 的 Shadows Endurant | — | 13.91 |
 | Luyten 347-14 | Luyten 347-14 Prison Colony | Narenses 的 Warden's Oath | — | 18.56 |
-| Mbooni | Azimuth Biotech | LHS 1163 的 Hunziker Terminal；或参与 Salvation 行动 | Prospect's Deep 科技代理商提供改良 Gauss/Plasma/Shard | 51.61 |
+| Mbooni | Azimuth Biotech | **先把与 Azimuth Biotech（原 Taurus Mining Ventures）的声望刷到 Allied**，再到 **LHS 1163** 接许可任务（来源分别指向 **Hunziker Terminal** 与 **Glorious Prospect 巨舰**，都在 LHS 1163；早期也可通过参与 Salvation 行动获得） | Prospect's Deep 科技代理商提供改良 Gauss/Plasma/Shard（全部需此许可，见 [[guardian-technology]]） | 51.61 |
 | Crom | Crom Silver Boys | 69 G. Carinae 的 The Silver Cove | Chorel Survey 稀有商品 Crom Silver Fesh | 56.46 |
 | Pi Mensae | Pi Mensae Brotherhood | LP 91-140 的 Shephard of the Mighty | — | 59.72 |
 | Terra Mater | Brotherhood of Terra Mater | Hecate 的 Daunting Hammer | Gr8minds 稀有商品 Terra Mater Blood Bores | 69.73 |

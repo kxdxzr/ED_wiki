@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-14] revision-batch | 处理三条新修订：自动扫描 / Mbooni 许可 / REP vs INF
+
+**操作类型**：`修订建议记事本-ec7bc5a4d1410ca2.md` 新增三条（12-13 13:51 / 14:43 / 16:21）。
+
+**核实与修改**：
+1. **自动扫描**（13:51「需要检查这个自动扫描是否属实」）：Fandom《Encoded Materials》明确「Target any ship (either in Supercruise or sub-light) and centre it in your field of view. Your ship will scan it automatically, and sometimes you will receive data」——**自动扫描属实，不需要按键或额外模块**；广角传感器只是扩大可扫描角度（G5 +200% 扫描角、-20% 距离/+50% 功耗），不改变掉落。但「每 3–5 个 NPC 掉一次」无权威来源，掉落随机且随目标类型（运输/战斗/军舰）而异。`engineering.md` 改为先确认自动属实、再说明广角作用与掉率随机，快速刷数据仍优先 Jameson 坠机点/尾流扫描。
+2. **Mbooni 许可**（14:43「需要查证以及修改」）：wiki `permits.md` 原只写「LHS 1163 Hunziker Terminal；或参与 Salvation 行动」，漏了**与 Azimuth Biotech（原 Taurus）达到 Allied**这个前置。AXI Wiki / Fandom Mbooni 页要求 Allied 后从 LHS 1163 的 **Glorious Prospect 巨舰**接许可任务，Fandom Permits/Independent 与社区列表则指向同星系的 **Hunziker Terminal**；Salvation 行动是早期历史途径。已补全 Allied 前置与两处地点说明，并指向 [[guardian-technology]]（三种 Modified 武器都要此许可）。
+3. **REP vs INF**（16:21「需要补充」）：`factions.md` 原有声望/影响力两节，但没有明确「刷派系声望看 REP、不是 INF」。补一段：REP 属指挥官个人、决定任务/奖励与同盟许可；INF 属派系在某星系的权势、用于 BGS 操控；任务结算选 REP++ 涨个人声望、INF++ 涨该派系该星系影响力，并交叉链接 [[permits]]、[[influence-management]]、[[bgs-manipulation]]。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-14] database-links | 新增「数据库链接」小节，区分工具仓库
 
 **操作类型**：`修订建议记事本-7d73dad5223c15cc.md` 新增 12-13 13:38 条目——用户问「数据库的链接」，机器人答成 Elite Dangerous Filter 的 GitHub 仓库链接，评注「问的是数据库的链接」。
