@@ -751,9 +751,9 @@ type: entity
 
 ### 什么是 Hyperdiction
 
-Thargoid Interceptor 在超空间跳跃中强行将你的飞船拉出。拉出后释放**停机脉冲(Shutdown Field)**——禁用所有系统→扫描你→(可能)离开。
+Thargoid Interceptor 在超空间跳跃中强行将你的飞船拉出，出现在距起跳星约 **5–20 kLs** 处；领队八角释放 **EMP 停机脉冲**约 30 秒。绝大多数情况需被 **Thargoid Sensor 永久标记**才触发，昴宿 / 女巫头标记后约 **20%** 拦截率；**携带 Meta-Alloys 不会提高概率**。完整触发条件、统计与识别方法见 [[hyperdiction]]。
 
-> 第二次Thargoid战争期间（HIP 22460 之后），入侵区域的 Thargoids**无论你做什么都会攻击**。
+> ⚠️ 旧口径「第二次战争期间入侵区域 Thargoids 无论你做什么都会攻击」「多发生在 Maelstrom 泰坦周边」已过时（3310-12 战争结束、Titan 全毁）；现行区域半径见 [[signal-sources]]。
 
 ### 生存装备
 
@@ -772,7 +772,7 @@ Thargoid Interceptor 在超空间跳跃中强行将你的飞船拉出。拉出�
 4. **超空间至另一个星系**——不受质量锁定。不要超巡
 5. 如需携带Thargoid物品——**立即丢弃**，否则Interceptor转为敌对
 
-> 不战斗也能生存。核心=速度+2 ECM+2 Heatsink+FA OFF 漂移+超空间。完整反异形战斗指南参见 [[anti-xeno]]。
+> 不战斗也能生存。核心=速度+2 ECM+2 Heatsink+FA OFF 漂移+超空间。完整机制见 [[hyperdiction]]，战斗指南见 [[anti-xeno]]。
 
 - [[ships]] — 飞船型号与配置推荐
 - [[galaxy-map]] — 星系图标签页、书签与路线规划

@@ -19,12 +19,12 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 | 变体 | 威胁 | 心数 | 虫群规模 | 护盾衰减 | 最高速度 | 难度 |
 |------|------|------|---------|---------|---------|------|
-| **Cyclops** | 低 | 4 | 32 Thargons | ~1分45秒 | ~450 m/s | 🟢 入门 |
-| **Basilisk** | 中 | 5 | 64 Thargons | ~3分钟 | ~530 m/s | 🟡 |
-| **Medusa** | 高 | 6 | 96 Thargons | ~4分钟 | ~450 m/s | 🟠 |
-| **Hydra** | 致命 | 8 | 128 Thargons | ~5分钟 | ~450 m/s（最难但非最快） | 🔴 |
+| **Cyclops** | 低 | 4 | 32 Thargons | ~1:38 | ~450 m/s | 🟢 入门 |
+| **Basilisk** | 中 | 5 | 64 Thargons | ~2:51 | ~530 m/s | 🟡 |
+| **Medusa** | 高 | 6 | 96 Thargons | ~4:05 | ~450 m/s | 🟠 |
+| **Hydra** | 致命 | 8 | 128 Thargons | ~5:19 | ~450 m/s（最难但非最快） | 🔴 |
 
-> **速度口径**：Basilisk 才是速度最快（~530 m/s）；Medusa 与 Hydra 约 450 m/s。Hydra 难在 8 心、128 虫群与护盾衰减，不在速度。
+> **速度口径**：Basilisk 才是速度最快（~530 m/s）；Medusa 与 Hydra 约 450 m/s。Hydra 难在 8 心、128 虫群与护盾衰减，不在速度。AX 船 boost 速度至少 **450 m/s**，>500 m/s 可减轻对 Basilisk 的压力（AX 手册社区口径）。护盾衰减精确秒数来自 AXI 实测（统一 25 MJ/s），详见 [[thargoid-combat-mechanics]]。
 
 > **从 Cyclops 开始**——它几乎是"教练机"。不要在没有大量经验的情况下 solo Hydra。
 
@@ -128,7 +128,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 1. 进入**非人类信号源（Non-Human Signal Source，NHSS）**
 2. 拦截机靠近至 ~1.5km → 发射 Heatsink → 开始冷环
 3. Gauss 开火直至**第一枚心跳 exert**（花瓣发光变红/Hydra冒烟）→ 射击发光花瓣 = 心跳
-4. 心跳摧毁阈值: Cyclops 3发 Gauss / Basilisk 4发 / Medusa 5发 / Hydra 12.5发
+4. 心跳摧毁阈值: Cyclops 3发 Gauss / Basilisk 4发 / Medusa 5发 / Hydra 12.5发（AXI 手册取整为 13 发）
 
 ### Phase 2 — 逃脱闪电
 1. 心跳被摧毁 → **立即切换 2-4-0 PIPS (SYS-ENG-WEP)**
@@ -154,7 +154,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 
 - 拦截机 在**倒数第二枚心跳**被摧毁后释放停机脉冲
 - 范围: ~10km (Horizons/Legacy), ~3km (Odyssey)
-- **"Energy Surge Detected"** 出现时：立即 **4 PIPS SYS** → **按住 SFN 扳机** → 保持直到脉冲波过
+- **"Energy Surge Detected"** 出现时：立即 **4 PIPS SYS** → **按住 SFN 扳机** → 保持直到脉冲波过。⚠️ 已知 Bug：EMP 可能**无预警**放出（见 [[ax-known-bugs]]）。
 - 错过时机：**切换 FA-OFF**——停机的瞬间你会继续漂移而非成为静止靶
 
 ---
@@ -164,10 +164,10 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 - 每艘 拦截机 首次交战和每次心跳摧毁后释放虫群
 - 存活的虫群 = 新虫群被"暂存"(最多暂存1批)
 - **风筝技术**：FA-OFF 倒飞，面对虫群 4-6km，Remote Flak 在准星变红时发射
-- 虫群每 25 秒进攻一轮，然后后退 5 秒（后退期间别浪费 Flak）
+- 虫群每 25 秒进攻一轮，然后后退 5 秒（后退期间别浪费 Flak）；规模 Cyclops/Basilisk/Medusa/Hydra = 32/64/96/128，队形与常态/激发态机制见 [[thargoid-combat-mechanics]]
 - **Medusa/Hydra 虫群形成环形**——瞄准偏离中心的位置
 
-> 💡 **地面站练习法**：在受攻击的行星港口作战——Thargoids 在低空**不释放虫群**。最适合练习 Cyclops 基本功。
+> 💡 **地面站练习法**：在受攻击的行星港口作战——Thargoids 在低空**不释放虫群**。最适合练习 Cyclops 基本功。⚠️ 这实为官方 acknowledged 的 Bug（issue 237），不是设计机制，见 [[ax-known-bugs]]。
 
 ---
 
@@ -232,6 +232,11 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 - [[player-groups]] — AXI 等玩家组织与 AX 社区
 - [[ships]] — 飞船配置推荐
 - [[fleet-carriers]] — 航母在前线部署中的角色
+- [[thargoid-combat-mechanics]] — 心脏 / 护盾 / 虫群 / 特殊攻击精确机制与 AXI 数值
+- [[hyperdiction]] — 超空间拦截触发与统计
+- [[ax-known-bugs]] — 已知 AX Bug 清单
+- [[ax-advanced-tactics]] — Wing / 复数八角 / 大型船 / 无盾进阶战术
+- [[source-ax-manual]] — AX 手册资料摘要与版本警示
 
 ## 来源
 

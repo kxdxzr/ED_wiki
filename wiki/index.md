@@ -75,6 +75,11 @@ date: 2026-12-10
 | [[materials]] | 飞船材料目录——146 种工程材料，按 Raw/Manufactured/Encoded 分组，含等级分布与 G1–G5 存储上限、工程/合成/SRV 用途、来源与描述；Guardian（仍可刷）/Thargoid 材料专节；3312 年绝版**仅限 Titan/Maelstrom 专属材料，不含 Guardian 材料（守护者科技组件 Technology Component 等仍可刷）**；与 Odyssey 步战材料明确区分 |
 | [[odyssey-materials]] | Odyssey 材料（步战/腿子材料）全表——200 种可存储材料（33 Assets + 44 Goods + 123 Data）+ 6 消耗品；套装/武器 G1→G5 升级数量与信用点、14 种套装 + 11 种武器改装的材料/信用点/可安装工程师、酒保 barter 值、来源容器/数据端口、按经济类型找数据、Impact Site 三档、消耗品价格、Bubble 9 + Colonia 4 工程师解锁与推荐、获取路线与刷取优先级（任务奖励常为最快途径：Power Regulator/Schematic/高价值违禁品） |
 | [[anti-xeno]] | 反异形战斗 (AX)——Thargoid Interceptor 全变体、冷环（Cold Orbiting）技术、Titan 轰炸、飞船配置、武器与装备完整指南 |
+| [[source-ax-manual]] | AX 手册资料摘要——4 分册 37 个 docx/xlsx 归档、A/B/C 入库决策、版本警示（Incursion/AXCZ 过时、Merope 100 ly→175 ly、赏金内部冲突、4.3.0.1/4.5.0.0）与图片表格缺口 |
+| [[thargoid-combat-mechanics]] | 八角战斗机制与 AXI 实测数据——拦截机数值表、心脏暴露 20%／45 秒、护盾 25 MJ/s 与应激盾、四种特殊攻击顺序、虫群队形与常态/激发态、Scout 四变体、遭遇激怒与召唤、腐蚀抗性测试结论、高斯弹药消耗（社区实测非官方） |
+| [[hyperdiction]] | Thargoid 超空间拦截——Thargoid Sensor 永久标记约 20% 触发率、昴宿/女巫头区域、13 种拦截组合统计、座舱晃动识别、生存流程摘要 |
+| [[ax-known-bugs]] | 已知 AX Bug 清单——无敌心脏、EMP 无预警、隐形虫群等仍待处理条目与 Issue Tracker 链接；历史/已修复条目标注，非 AX 条目剔除 |
+| [[ax-advanced-tactics]] | AX 进阶战术——Wing 主威胁与 30–35 秒安全窗口、复数八角投喂与击杀优先级、大型船闪电撞击/低热重启、无盾中船进攻窗口、挂点收束、腐蚀飞弹阻滞、秒杀八角、避坑船只 |
 | [[fleet-carriers]] | 舰队航母 (Drake-Class)——购买/服务/燃料/运营/退役完整指南、服务卸载全额退安装费（不含已付维护费）/暂停不退款、**航母计算器**（NEWP/Wanderer/PTN，维护费/氚耗/购买成本；CMDRs Toolbox 已关停）。16停机坪、500ly跳跃、25,000t货舱的移动空间站 |
 | [[fsd-technology]] | 超光速引擎技术——FSD 世代演进史（世代飞船→早期超空间引擎→Faraway/Quirium→Type 2b→FSD→SCO FSD）、双模式（超空间/超巡）、跳跃距离加成、SCO过充（**SCO FSD 不能降级安装：必须匹配槽位满级尺寸，低一级报 Incompatible Slot，这是不激活过充时相对普通 FSD 的唯一劣势；降级使用通常不必要，仅极致减重的特化配装才考虑**）、跳跃距离实验效果 Mass Manager（质量管理器）与 Deep Charge（深度充能，小尺寸 FSD 可选）、V1 预改造 SCO FSD（Pre-Engineered SCO FSD）的获取材料、Titan Drive Component 与「**自带两种 G5 改造但不自带实验效果，需自找工程师加 Mass Manager**」 |
 | [[unlockables]] | 解锁/兑换装备总表——人类科技经纪商装备（区分**永久解锁**与**按次兑换**：预改造 SCO FSD、预改 DSS、Modified Mining Laser 等是兑换、每次只给 1 个模块进本地存储，不是一次性解锁；耐腐蚀货架/Enzyme/Shock Cannon 等才是永久解锁；Sirius AX 导弹架、Azimuth 强化 AX 多管机炮、Bobblehead、耐腐蚀货架、预改 DSS、Enzyme/Modified Mining/Engineered Seeker、Sirius 散热片、Meta Alloy HRP、预改造 SCO FSD、Shock Cannon 等）及材料；守护者/Powerplay/军衔/CG/红币等其它解锁渠道索引 |

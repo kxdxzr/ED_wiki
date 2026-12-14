@@ -162,6 +162,10 @@ AX 相关单位详见 [[anti-xeno]]。
 - 敌方为连续波次的 Thargoid Interceptor + Scout，末波包含 Hydra；场上有少量协助的飞行员联合会（Pilots Federation）飞船
 - Beyond 3.3 加入；战术与配装详见 [[anti-xeno]]，找点见 [[signal-sources]]
 
+**AXCZ 作战流程（AX 手册社区口径）**：第一波 **10–20 只 Scout**（多为 Marauder，特殊变种 Regenerator 绿雾无气泡盾、Berserker 红雾、Inciter 白粉闪电优先击杀），清完得 **100,000 Cr** 战争券；第二波 2 只八角 + Scout，清完 **5,000,000 Cr**；末波 Hydra **60,000,000 Cr** + 完成奖励 **10,000,000 Cr**。推荐带清洗无人机与 ≥4 级货舱、SFN、足够合成材料；详见 [[ax-advanced-tactics]]。
+
+> ⚠️ 手册中「AXCZ 出现时星系进入 Incursion 状态、去 AXI Discord #defense-targets 看列表」是**旧版机制**（Incursion 已废弃）；现行 AXCZ 仅在上表加州星云区域。常见流程 Bug（无限 Scout、多重进度条、NPC 变敌对）见 [[ax-known-bugs]]。
+
 ## 与 BGS 的关系
 
 - 太空/地面 CZ 都计入 **战争 / 内战** 的每日胜负判定；平局决胜因子也与 CZ 表现相关，详见 [[conflict-management]]

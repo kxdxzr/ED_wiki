@@ -45,7 +45,24 @@ NHSS 属于 USS，但**不是全银河均匀随机**——它集中在八角势�
 | **Deciat 等** | 有八角地面遗迹、或历史上发生过重大八角事件的星系也会刷 NHSS |
 | **The Zoo（Pleiades Sector MI-S b4-0）** | 过去以「保证刷单体 Hydra」闻名；殖民后成为 AXI / XSF 总部，**现在几乎没有 NHSS**（旧攻略已过时） |
 
-> **「固定」要分清两种**：① 上述星系/区域是**稳定高概率刷新点**，但单个 NHSS 本身是动态的，出现后约 **30 分钟**内消失，不是永久钉在某个坐标；② **真正静态**的是永久遇险呼叫 / 受损巨舰（如 **HR 1185** 的永久 Distress Call、Deciat、Gree 的巨舰），可反复刷出拦截机、重登刷新——那是静态 POI，不是 NHSS。另外带 **Salvage（残骸罐）图标**的 NHSS 是「保证单体拦截机」实例（Threat 5–8），同样不是固定坐标。详见 [[anti-xeno]]。
+> **「固定」要分清两种**：① 上述星系/区域是**稳定高概率刷新点**，但单个 NHSS 本身是动态的，出现后约 **30 分钟**内消失，不是永久钉在某个坐标；② **真正静态**的是永久遇险呼叫 / 受损巨舰，可反复刷出拦截机、重登刷新——那是静态 POI，不是 NHSS。另外带 **Salvage（残骸罐）图标**的 NHSS 是「保证单体拦截机」实例（Threat 5–8），同样不是固定坐标。详见 [[anti-xeno]]、[[thargoid-combat-mechanics]]。
+
+**已知静态 Distress Call / Megaship 点位**（AX 手册 2 册，社区记录）：**HR 1185**（昴宿，常驻遇险呼叫，刷多八角 / 单 Hydra）、**Wolf 636**（两处常驻，气泡内最合适）、**Delphi**（一处）、**Kamadhenu**（受损巨舰）、**Lwalama AB 2**、**LTT 8517 A**、**Merope 3 A**；**Deciat / Gree** 的受损巨舰同上。各点位刷出的八角种类分布见 [[thargoid-combat-mechanics]]，精确频率表在手册图片中、尚未入库。
+
+### NHSS 威胁等级 → 内容物（AX 手册社区口径）
+
+| 威胁等级 | 内容 | 备注 |
+|:---|:---|:---|
+| Threat 2 | 1× Thargoid Probe | 无八角 |
+| Threat 3 | 2× Scout（小飞碟） | 无八角 |
+| Threat 4 | 4–7× Scout，或 1–2× 人类飞船 + 4–7× Scout | 一般 4× |
+| Threat 5 | 1× Cyclops 或 4–8× Scout | — |
+| Threat 6 | 1× Basilisk 或 1× Cyclops + 4× Scout | — |
+| Threat 7 | 1× Medusa 或 1× Basilisk + 4× Scout | — |
+| Threat 8 | 1× Hydra 或 1× Medusa + 4× Scout | 昴宿 T8 只出 Medusa + 4 Scout |
+| Threat 9 | 1× Hydra + 4× Scout | 单独 Hydra 旧记录仅女巫头 |
+
+> Threat 5–9 的变体区间与 wiki 现行口径吻合；**T2/T3/T4 是纯物件 / 飞碟档**。完整出现频数表在手册图片中未入库。Meta-Alloys 来自藤壶森林（Barnacle Forest），**无腐蚀性、可放普通货舱**，T5–T7 NHSS 也有小概率产出；Maia 的 Darnielle's Progress 约每 10 分钟可买 1 个。详见 [[thargoid-combat-mechanics]]、[[ax-advanced-tactics]]。
 
 ## USS 类型
 

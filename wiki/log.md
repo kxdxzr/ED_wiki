@@ -5,6 +5,24 @@ type: log
 
 # 操作日志
 
+## [2026-12-14] ax-manual-ingest | 入库 AX 手册：4 分册 37 文件，建 5 页并修订 8 页
+
+**操作类型**：用户提供 `raw/AX/`（AX 手册，4 分册 37 个 docx/xlsx），确认执行 Ingest。
+
+**步骤与结果**：
+1. **归档**：先提交 `raw/AX/` 原始文件（b154788），未改源文件。
+2. **提取**：用 python-docx / openpyxl 提取纯文本到临时目录，共 37 文件约 2.5 万词；部分 docx 主体为截图，已标注不可核实。无 OCR 工具，图片内表格未提取。
+3. **分析**：三个只读子代理分头核对「装配+战斗」「Thargoid 机制」「AXI 测试数据」，各出 A/B/C 清单。
+4. **新建 5 页**：`source-ax-manual.md`（摘要与版本警示）、`thargoid-combat-mechanics.md`（心脏/护盾/虫群/特殊攻击机制 + AXI 数值 + 高斯弹药）、`hyperdiction.md`（标记触发 20% + 13 组合统计）、`ax-known-bugs.md`（仍待处理 bug + 历史状态）、`ax-advanced-tactics.md`（Wing/复数/大型船/无盾/阻滞/避坑）。
+5. **修订 8 页**：`signal-sources.md`（NHSS 威胁→内容物表、更多静态 POI、Meta-Alloys）、`ship-operations.md`（Hyperdiction 现行口径，删「泰坦周边/始终敌对」旧说）、`anti-xeno.md`（护盾衰减精确值、Hydra 13 发注记、虫群规模、地面站 Bug 提示、新页交叉链接）、`conflict-zones.md`（AXCZ 战争券与飞碟变种、旧 Incursion 警示）、`modules-optional.md`（MRP 余率 93.6%、清洗无人机强度）、`guardian-technology.md`（GHRP/GSRP 实战定位 + 75% 上限提醒）、`raw/glossary-zh-en.md` 与 `wiki/abbreviations.md`（Hyperdiction / Scout 释义更新）。
+6. **索引**：`index.md` 补 5 条新页摘要。
+
+**版本口径把关**：手册中「AXCZ 出现时进入 Incursion 状态」「Merope 100 ly」「飞碟经验等同 Elite NPC」「两套冲突赏金」一律标过时或只作历史注记；现行以 wiki 加州星云 AXCZ、昴宿 175 ly、[[conflict-zones]] 债券表为准。所有 AXI 数据标「社区实测非官方」，并补 Patch 4.3.0.1 每类伤害 75% 上限与 4.5.0.0 KWS/IF 移除的说明。
+
+**缺口**：NHSS 频数表、13 种拦截组合频率表、Distress Call 频率表、腐蚀抗性对比表、配装截图均在图片中，当前未入库；已在摘要页登记。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-14] pending-revisions | 补修两条遗留修订：守护者科技组件中文名与 High Yield 消歧义
 
 **操作类型**：用户复查修订记事本状态后要求「修一下没有修的」。两份记事本共 13 条，11 条已有处理记录，剩两条只有修订建议、无对应日志。
