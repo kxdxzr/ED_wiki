@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-14] auto-scan-wording | 澄清「自动扫描」的准确含义
+
+**操作类型**：用户依次指出「锁定后居中不太算自动」「需要锁定怎么是无需按键」——上一条 `revision-batch` 把 Fandom 的 "Your ship will scan it automatically" 写成「自动扫描属实、无需按键」，两处措辞都不准。
+
+**核实**：Fandom《Encoded Materials》原话前提是 "Target any ship ... and centre it in your field of view"，然后才是 "Your ship will scan it automatically"。准确说法是：**锁定和对准需要玩家操作（按键）**，而**扫描动作本身在锁定后自动完成、不需要额外的扫描按键或扫描模块**。广角传感器工程只扩大扫描角度、减轻对准负担，不会自动扫描周围所有 NPC；「每 3–5 个 NPC 掉一次」也无权威来源。
+
+**修改**：`engineering.md` 被动获取句改为「**被动基础扫描**：……锁定与对准需要玩家操作，但扫描动作本身不需要额外的扫描按键或扫描模块」，并明确「不是装上广角传感器飞过去就自动扫全部 NPC」；保留掉率随机的说明。上一批 Mbooni 许可与 REP/INF 两项不受影响。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-14] revision-batch | 处理三条新修订：自动扫描 / Mbooni 许可 / REP vs INF
 
 **操作类型**：`修订建议记事本-ec7bc5a4d1410ca2.md` 新增三条（12-13 13:51 / 14:43 / 16:21）。
