@@ -5,6 +5,21 @@ type: log
 
 # 操作日志
 
+## [2026-12-14] station-services-uc-vista | 按官方 3.3 修寰宇制图/Vista/船员休息室启用条件
+
+**操作类型**：用户反问机器人答复「寰宇制图：T2 需强链，T3 始终激活；Vista、船员休息室在 T2/T3 均始终激活」——「我记得寰宇制图是需要特定设施吧」。该答复出自 `facilities.md` 表 B，经官方 Update 3.3 核对：UC 部分基本对（但条件写窄了），**Vista 部分错**（T2 并非始终激活）。
+
+**核实**：官方 https://elitedangerous.com/en-US/news/updates/4-1-2-102 的 Station Services 完整列表——
+- **寰宇制图**：Tier 3 Port、Scientific Outpost、Research Bio Settlement 始终激活；Tier 1/2 Port 需 ① 与 Satellite / Comms / Relay Installation 强链，**或** ② 星系内有 Scientific Installation / Exploration Hub（**不需强链**）。
+- **Vista 基因学**：Tier 3 Port 始终激活；Tier 1 Planet Port / Tier 2 Port 需 ① 与 Satellite / Comms / Relay 强链，**或** ② 星系内有 Medical Installation / Scientific Hub（不需强链）。
+- **船员休息室**：T2/T3 Port、Criminal/Civilian Outpost、T1 Civilian Planet Port 始终激活；其他 T1 Port 需星系内有 Bar Installation。
+
+**修改**：`facilities.md` 表 B 重写 T2 港口、T1 行星港口与前哨站三列；原表把 T2/T1 行星港口的 Vista 写成「始终激活」是错的，改为二选一条件；UC 原写「与科学设施/探索枢纽强链」不准确（官方只要Built in system，不需强链），改为分列两种条件；T1 平民行星港口船员休息室由「需酒吧」改「始终激活」；科研聚居地补英文 Research Bio Settlement。表后新增三段「寰宇制图到底要不要特定设施 / Vista 条件 / 船员休息室」检索摘要，直接给出「T3 不需要、T1/T2 需要」的口径。
+
+**修改**：`index.md` 的 `[[facilities]]` 摘要补「寰宇制图/Vista 是否需要特定设施」检索词。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-14] station-stat-bonuses | 修殖民属性加成过时值，补港口类型差异与检索词
 
 **操作类型**：用户问「不同空间站的属性加成有么，bot 找不到」。查证发现两层问题：内容层有一张**整列过时**的表，检索层 `index.md` 没有对应关键词。
