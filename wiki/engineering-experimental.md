@@ -74,7 +74,10 @@ EDSY 的文字说明通常只有一句，上表已把可确认的触发条件、
 
 - **Scramble Spectrum（扰乱光谱）**：只有命中**船体**才会触发，命中护盾无效。每次命中按概率使目标**随机一个模块**故障，故障表现等同于该模块耐久低于 50%：武器可能停火或走火，推进器、FSD、发电机等可能失效或输出下降。故障约持续 10 秒；一旦触发，目标在 10 秒内免疫再次触发，因此不能同时故障多个模块，也不能靠多门炮叠加。多门 Scramble Spectrum 只会提高免疫结束后的触发频率；连发间隔 +11.1% 是安装代价。
 - **High Yield Shell / Penetrator Munitions / Penetrator Payload / Super Penetrator**：这四者的共同点是打击内部模块，但方式不同。High Yield Shell 让加农炮弹在命中船体时同时损伤弹道上的多个模块；Penetrator Munitions 让导弹穿透船体；Penetrator Payload 让鱼雷必定穿透并损伤多个模块；Super Penetrator 让磁轨弹沿弹道损伤所有经过的模块。它们主要针对船体和内部模块，命中护盾时不会触发内部模块伤害。
+
 - **Corrosive Shell（腐蚀弹）**：只在命中船体时生效，每次命中刷新 5 秒持续时间；期间目标船体硬度约 -20、所有来源的船体伤害 +25%。效果不叠加，一艘船装一门即可；弹药上限 -20%。
+
+> **High Yield 名称消歧义**：① 震波装药发射器（Seismic Charge Launcher）的 "high-yield warhead" 烈性弹头描述，用于炸开裂隙小行星采深部核心矿；② 武器实验效果 **High Yield Shell（高爆弹）**，加农炮弹命中船体时损伤弹道上的多个模块；③ Merc 模块 High-Yield Enzyme Missile Rack。**不是星系名，也不是 HGE 信号检索词**——查 HGE 需给参考星系与材料。术语对照见 [[abbreviations]]、[[mining]]。
 
 ### 护盾与护盾电池
 

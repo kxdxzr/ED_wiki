@@ -72,7 +72,7 @@ date: 2026-12-10
 | [[commodities-and-materials]] | 商品与材料总览——404 种商品（261 标准 + 143 稀有）、146 种工程材料；含类型/等级/用途/来源与 BGS/贸易/工程交叉索引 |
 | [[commodities]] | 标准商品目录——261 种标准商品，按 15 个类型分组，含 GAP（银河平均价，非实时价）、生产/消费经济、英文原文与游戏内中文描述；高价值矿 GAP：Alexandrite 217,277 / Monazite 200,975 / Musgravite 198,613 / Grandidierite 197,292 / Void Opals 135,214 Cr |
 | [[rare-commodities]] | 稀有商品目录——143 种稀有商品，含中文译名、已知销售点、GAP 与英文背景描述；附 Soontill Relics 刷功勋货源说明 |
-| [[materials]] | 飞船材料目录——146 种工程材料，按 Raw/Manufactured/Encoded 分组，含等级分布与 G1–G5 存储上限、工程/合成/SRV 用途、来源与描述；Guardian（仍可刷）/Thargoid 材料专节；3312 年绝版**仅限 Titan/Maelstrom 专属材料，不含 Guardian 材料（Technology Component 等仍可刷）**；与 Odyssey 步战材料明确区分 |
+| [[materials]] | 飞船材料目录——146 种工程材料，按 Raw/Manufactured/Encoded 分组，含等级分布与 G1–G5 存储上限、工程/合成/SRV 用途、来源与描述；Guardian（仍可刷）/Thargoid 材料专节；3312 年绝版**仅限 Titan/Maelstrom 专属材料，不含 Guardian 材料（守护者科技组件 Technology Component 等仍可刷）**；与 Odyssey 步战材料明确区分 |
 | [[odyssey-materials]] | Odyssey 材料（步战/腿子材料）全表——200 种可存储材料（33 Assets + 44 Goods + 123 Data）+ 6 消耗品；套装/武器 G1→G5 升级数量与信用点、14 种套装 + 11 种武器改装的材料/信用点/可安装工程师、酒保 barter 值、来源容器/数据端口、按经济类型找数据、Impact Site 三档、消耗品价格、Bubble 9 + Colonia 4 工程师解锁与推荐、获取路线与刷取优先级（任务奖励常为最快途径：Power Regulator/Schematic/高价值违禁品） |
 | [[anti-xeno]] | 反异形战斗 (AX)——Thargoid Interceptor 全变体、冷环（Cold Orbiting）技术、Titan 轰炸、飞船配置、武器与装备完整指南 |
 | [[fleet-carriers]] | 舰队航母 (Drake-Class)——购买/服务/燃料/运营/退役完整指南、服务卸载全额退安装费（不含已付维护费）/暂停不退款、**航母计算器**（NEWP/Wanderer/PTN，维护费/氚耗/购买成本；CMDRs Toolbox 已关停）。16停机坪、500ly跳跃、25,000t货舱的移动空间站 |

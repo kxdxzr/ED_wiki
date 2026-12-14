@@ -21,7 +21,7 @@ type: entity
 
 ## 解锁材料总表
 
-> 来源：Fandom Technology Broker 页（2026-11-11 抓取）。所有材料必须一次性同时交付，不能分期。Guardian 专属材料（Power Cell / Power Conduit / Wreckage Components / Sentinel Weapon Parts / Technology Component / 蓝图碎片 / Pattern X Obelisk Data）的获取见下文"材料获取"。
+> 来源：Fandom Technology Broker 页（2026-11-11 抓取）。所有材料必须一次性同时交付，不能分期。Guardian 专属材料（Power Cell / Power Conduit / Wreckage Components / Sentinel Weapon Parts / Technology Component（守护者科技组件） / 蓝图碎片 / Pattern X Obelisk Data）的获取见下文"材料获取"。
 
 | 物品 | 所需材料 |
 |------|----------|

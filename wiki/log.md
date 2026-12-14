@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-14] pending-revisions | 补修两条遗留修订：守护者科技组件中文名与 High Yield 消歧义
+
+**操作类型**：用户复查修订记事本状态后要求「修一下没有修的」。两份记事本共 13 条，11 条已有处理记录，剩两条只有修订建议、无对应日志。
+
+**核实与修改**：
+1. **「守护者科技组件」缺失对应中文**（`修订建议记事本-7d73dad5223c15cc.md`，2026-12-11 01:34）：`guardian-technology.md`、`materials.md`、`engineering.md` 正文只用英文 Guardian Technology Component，术语表只有上位词「守护者材料」，无独立中文条。`raw/glossary-zh-en.md` 与 `wiki/abbreviations.md` 的守护者节新增「守护者科技组件 / Guardian Technology Component」——Standard 级制造材料、守护者建筑可破坏面板产出、科技经纪人解锁用、未绝版；三页首次出现处补「（守护者科技组件）」中文标注；`index.md` materials 摘要补中文检索词。
+2. **high yield「内容缺失」**（`修订建议记事本-ec7bc5a4d1410ca2.md`，2026-12-11 01:29）：原答复把 high yield 解释为震波装药发射器弹头，但术语表无该词、易被当成星系或 HGE 检索词。两个术语表在「震波装药发射器」后新增「高威力装药 / High Yield」消歧义条：① 震波装药 high-yield warhead；② 武器实验效果 High Yield Shell（高爆弹）；③ Merc 模块 High-Yield Enzyme Missile Rack；并明确**不是星系名、不是 HGE 检索词**。`engineering-experimental.md` 的 High Yield Shell 详解段末补同一口径注记，指向 [[abbreviations]]、[[mining]]。
+
+**结果**：修订记事本 13 条现已全部有对应处理（含 1 条核实后判定「资料库本就正确、无需改」）。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-14] boardflip-autoloader | 修任务板切模式刷新与 Auto Loader 补弹间隔
 
 **操作类型**：承接本轮「类似错误」排查留下的两条高优先级候选，用户确认「修」。

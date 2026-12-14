@@ -567,7 +567,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 |------|------|------|
 | Guardian Module Blueprint Fragment | 1 | 守护者建筑数据终端 |
 | Guardian Power Cell | 21 | 守护者建筑的可破坏面板 |
-| Guardian Technology Component | 21 | 同上 |
+| Guardian Technology Component（守护者科技组件） | 21 | 同上 |
 | Focus Crystals | 24 | Dav's Hope / 任务奖励 / 材料交易商向下兑换 |
 | HN Shock Mounts | 8 | 空间站商品市场购买 |
 
