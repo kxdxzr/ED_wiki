@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-14] rhino-reverse | 更正「能装 SLF 机库不代表能装 Rhino 机库」
+
+**操作类型**：用户指出 wiki 的反向断言错误。原口径（2026-12-04 `rhino-slfcable` 引入）写「反过来，能装 SLF 机库不等于能装 Rhino 机库：只有 Frontier 列出的兼容舰与槽位等级可以」，并在 `ship-operations.md` 同一句里同时写了「EDSY 的 Large PVH 与 Vessel Hangar 的 reserved 船表完全一致、印证此限制」，自相矛盾。
+
+**核实**：逐项比对 `raw/module/ipvh.json` 与 `raw/module/ifh.json` 的全部 Hangar 变体——`Large Planetary Vehicle Hangar`（C2/C4/C6）与 `Vessel Hangar`（C5/C6/C7）的 `reserved` 船表**完全相同**，均为 14 个船 ID（6/10/14/18/27/34/35/36/38/47/52/61/62/63）；`Mk II Large PVH` 与 `Mk II Vessel Hangar` 也同为 4 个（18/38/47/63）。因此**反向成立：能装 Vessel Hangar 的船也能装 Large PVH**。真实差异只是槽位等级（C5–C7 vs C2/C4/C6），槽位不足时二者不能同时装。
+
+**修改**：`wiki/abbreviations.md`（速查节与全表中英释义）、`raw/glossary-zh-en.md`、`wiki/mining.md`、`wiki/ship-operations.md` 共 5 处改为反向成立的口径，并注明槽位差异。历史日志条目（2026-12-04/05）按「日志不改写」规则保留，本条为更正记录。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-14] ax-manual-ingest | 入库 AX 手册：4 分册 37 文件，建 5 页并修订 8 页
 
 **操作类型**：用户提供 `raw/AX/`（AX 手册，4 分册 37 个 docx/xlsx），确认执行 Ingest。
