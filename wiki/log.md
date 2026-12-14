@@ -5,6 +5,20 @@ type: log
 
 # 操作日志
 
+## [2026-12-14] station-stat-bonuses | 修殖民属性加成过时值，补港口类型差异与检索词
+
+**操作类型**：用户问「不同空间站的属性加成有么，bot 找不到」。查证发现两层问题：内容层有一张**整列过时**的表，检索层 `index.md` 没有对应关键词。
+
+**核实**：官方 `raw/update logs/Patch4.2.2.0.md` §Colonisation 明确 2025-11-11 重平衡并**追溯适用**——初始主港口 Development **+20%** / Security **+40%** / Standard of Living **+40%** / Tech **+20%** / Wealth **+40%**；后续设施 Development **−60%** / Security **−20%** / Standard of Living **−52%** / Tech **−66%** / Wealth **−70%**。而 `colonization.md` 旧表写的是主港口发展 +40%、后续 −10%/−10%/−20%/−25%/−25%，是 4.2.2.0 前的 beta 值（`glossary-zh-en.md` 与 `abbreviations.md` 只改对了安全值 −20%，其余仍停在旧值）。关于**不同主港口类型**：Steam 社区帖《Colonization: Primary Port Choices & Costs》（spam，2025-02 开服首日样本）称前哨站变体（Commercial/Industrial/Criminal/Civilian/Scientific/Military）各给不同加成、星港不专精但 Orbis/Ocellus 强于 Coriolis；原作者与跟帖都说明数值因星系而异、样本不准，不能当固定值。
+
+**修改**：
+1. `colonization.md` 章节标题改为「星系统计数据与空间站属性加成（主港口 / 后续设施）」（无入站锚点依赖，已查）。
+2. 表改为 4.2.2.0 官方现行值，并保留一栏「旧值（已过时，4.2.2.0 前 beta）」供机器人回答「旧攻略是 X，现行是 Y」；注明这是星系级「主港口 vs 后续设施」加成、幸福度不在表内。
+3. 六项属性表后新增「不同主港口类型的属性加成差异（社区观察，无固定值）」：前哨站变体专精、星港不专精但 Orbis/Ocellus 更强、社区具体数值仅作参考不可引用、稳定差异在成本/停机坪/人口/CP 链，并交叉链接 [[facilities]]、[[population]]、[[strong-weak-links]]。
+4. `index.md` 的 `[[colonization]]` 摘要补「星系统计数据 / 空间站属性加成 / V 形标记 / 4.2.2.0 现行值与旧 beta 值 / 不同主港口类型属性差异」检索词，解决 bot 定位不到的问题。
+
+**备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
+
 ## [2026-12-14] auto-scan-wording | 澄清「自动扫描」的准确含义
 
 **操作类型**：用户依次指出「锁定后居中不太算自动」「需要锁定怎么是无需按键」——上一条 `revision-batch` 把 Fandom 的 "Your ship will scan it automatically" 写成「自动扫描属实、无需按键」，两处措辞都不准。
