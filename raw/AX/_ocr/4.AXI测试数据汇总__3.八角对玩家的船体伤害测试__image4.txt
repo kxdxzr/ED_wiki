@@ -1,0 +1,29 @@
+# raw/AX\4.AXI测试数据汇总\3.八角对玩家的船体伤害测试.docx :: word/media/image4.png
+BasiIiskMainCannonDamageResuItsvsMamba
+Target:MambawithLWAIIoy | 414
+ShOt# | %HullReduction%Delta
+0 | 100%
+1 | 98% | 2%
+2 | 96%
+3 | 94%
+4 | 92%
+5 | 90% | 2%
+6 | 87% | 3%
+7 | 85%
+8 | 84%
+Ave.DamagepershOt | 828
+FuIlVoIIey | 16% | 6624
+Shot# | %HullReduction%Delta
+0 | 100%
+1 | 98%
+2 | 96%
+3 | 93% | 3%
+4 | 91% | 2%
+5 | 88% | 3%
+6 | 86%
+7 | 84%
+8 | 82% | 2%
+Ave.DamagepershOt | 9.315
+FuIIVoIIey | 18% | 74.52
+error | 1863
+averageOfthetWOtests | 70.38

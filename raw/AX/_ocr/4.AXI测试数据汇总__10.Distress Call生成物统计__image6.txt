@@ -1,0 +1,9 @@
+# raw/AX\4.AXI测试数据汇总\10.Distress Call生成物统计.docx :: word/media/image6.png
+lnterceptorSpotSpawnRates
+Spot | Spot | Spot | Spot
+Cyclops | 1 | 2 | 3 | Basilisk | 1 | 2 | 3 | Medusa | 1 | 2 | 3 | Hydra | 1 | 2 | 3
+92 | 10 | 0 | 62 | 49 | 14 | 0 | 42 | 25 | 4 | 1 | 0 | 12
+ChanceofSpawninSpot
+Cyclops | Spot | Basilisk | Spot | Medusa | Spot | Hydra | Spot
+1 | 2 | 3 | 1 | 2 | 3 | 1 | 2 | 3 | 1 | 2 | 3
+Chance: | 89.13% | 10.87% | 0 | Chance： | 79.03% | 22.58% | 0.00% | Chance： | 59.52% | 30.95% | 9.52% | Chance： | 7.69% | 0.00% | 92.31%

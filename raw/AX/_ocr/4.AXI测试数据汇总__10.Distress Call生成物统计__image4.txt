@@ -1,0 +1,11 @@
+# raw/AX\4.AXI测试数据汇总\10.Distress Call生成物统计.docx :: word/media/image4.png
+Hydra+Cyclops | 0.63% | 5
+Hydra+Basilisk | 0.25% | 2
+Hydra+Medusa | 0℃0% | 0
+Hydra+Hydra | 0.13% | 1
+Medusa+Cycl0ps | 238%
+Medusa+Basilisk | 0.63% | 5
+Medusa+Medusa | 0.50% | 4
+Basilisk+Cyclops | 2.13% | 17
+Basilisk+Basilisk | 075% | 6
+Cyclops+Cylops | 1.13% | 9

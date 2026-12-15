@@ -23,13 +23,28 @@ Hyperdiction 指玩家在**两个不同星系间进行超空间跳跃**时被一
 
 ## 拦截规模统计
 
-社区研究（CMDR Maligno，539 例）共观测到 **13 种**拦截队组合：
+社区研究（CMDR Maligno，**539 例**）共观测到 **13 种**拦截队组合，完整频率表（AX 手册 2 册 2/10 号文原表）：
 
-- 仅 1–2 只 Cyclops 的组合最常见；含 Hydra 的极罕见——539 例中仅 **31 例**含 Hydra，其中 **8 例 Hydra + 3 Basilisk**、**7 例 Hydra + 2 Medusa**。
-- 单 Hydra（不带其它八角）约占含 Hydra 案例的 **50%**，比带队 Hydra 更常见；另有约 25% + 25% 分别为 3 Basilisk / 2 Medusa 护航。
-- Medusa 带队也有 3 Cyclops / 2 Basilisk 等变体；**未观测到双 Hydra 或双 Medusa**（不代表不存在，只是极罕见）。
+| # | 组合 | 次数 | 概率 |
+|:--|:--|--:|--:|
+| 1 | Cyclops ×1 | 134 | 24.9% |
+| 2 | Cyclops ×2 | 85 | 15.8% |
+| 3 | Cyclops ×3 | 56 | 10.4% |
+| 4 | Basilisk ×1 | 51 | 9.5% |
+| 5 | Cyclops ×1 + Basilisk ×1 | 31 | 5.6% |
+| 6 | Cyclops ×2 + Basilisk ×1 | 31 | 5.6% |
+| 7 | Basilisk ×2 | 29 | 5.4% |
+| 8 | Medusa ×1 | 51 | 9.5% |
+| 9 | Cyclops ×3 + Medusa ×1 | 23 | 4.3% |
+| 10 | Basilisk ×2 + Medusa ×1 | 17 | 3.2% |
+| 11 | Hydra ×1 | 16 | 3.0% |
+| 12 | Basilisk ×3 + Hydra ×1 | 8 | 1.5% |
+| 13 | Medusa ×2 + Hydra ×1 | 7 | 1.3% |
 
-> ⚠️ 完整 13 种组合的**频率表在手册图片中**，当前文本只保留上述文字结论；精确频率待补图/OCR。
+- 仅 1–2 只 Cyclops 最常见（合计约 **40.7%**）；含 Hydra 的极罕见——539 例中仅 **31 例**含 Hydra，其中 **8 例 Hydra + 3 Basilisk**、**7 例 Hydra + 2 Medusa**。
+- 单 Hydra（不带其它八角）约占含 Hydra 案例的 **52%**，比带队 Hydra 更常见。
+- **未观测到双 Hydra 或双 Medusa**（不代表不存在，只是极罕见）。
+- ⚠️ 这是**抽样统计，不是刷怪规则**：表内概率只反映该调查期内的分布；4.5.0.0 后 Interceptor 的出现已不依赖 Incursion 状态，不要把它当成「刷 Hydra 的概率就是 3%」来推算。
 
 ## 生存流程（摘要）
 

@@ -1,0 +1,6 @@
+# raw/AX\4.AXI测试数据汇总\10.Distress Call生成物统计.docx :: word/media/image3.png
+Single|ntSpawnRateDouble《ntSpawnRatePrivateM0deSpawn | SOIOM0deSpawn
+Rate | Rate
+31.29% | 8.89% | 40.89% | 40.16%
+CyclopsSpawnRate | BasiIiskSpawnRate | MedusaSpawnRate | HydraSpawnRate
+21.90% | 14.27% | 10.14% | 3.75%

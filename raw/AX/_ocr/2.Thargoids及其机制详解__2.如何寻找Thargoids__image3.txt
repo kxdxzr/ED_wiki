@@ -1,0 +1,32 @@
+# raw/AX\2.Thargoids及其机制详解\2.如何寻找Thargoids.docx :: word/media/image3.png
+PIeiadesNebuIaNHSSSpawnRates
+NHSS3 | NHSS4 | NHSS5 | NHSS6 | NHSS7 | NHSS8 | NHSS9
+TotalResults | 30 | 100 | 120 | 202 | 100 | 30 | 30
+lnstanceTotals
+Scouts（ | 7） | 30 | 12 | 4 | 0 | 0 | 0
+ScoutSwarm（12+） | 0 | 8 | 6 | 89 | 0 | 0 | 0
+Scouts+lnterceptor | 0 | 0 | 0 | 33 | 39 | 30 | 30
+Scouts+NPC | 0 | 73 | 0 | 0 | 0 | 0 | 0
+S0lnterceptor | 0 | 0 | 59 | 33 | 0 | 0
+S0lnterceptor+Probe | 0 | 0 | 2 | 3 | 7 | 0 | 0
+S0lnterceptor+Sensor | 0 | 0 | 8 | 3 | 12 | 0 | 0
+Empty | 0 | 0 | 17 | 7 | 6 | 0 | 0
+Empty+Sensor | 0 | 0 | 1 | 4 | 2 | 0 | 0
+Empty+Probe | 0 | 0 | 2 | 0 | 1 | 0 | 0
+Empty+Probe+Sensor | 0 | 0 | 0 | 0 | 0 | 0 | 0
+lnstance%
+Scouts（ | 7） | 100.0% | 19.0% | 10.0% | 2.0% | 0.0% | 0.0% | 0.0%
+ScoutSwarm（12+） | 0.0% | &0% | 5.0% | .1% | 0.0% | 0.0% | 0.0%
+Scouts+lnterceptor | 0.0% | 0.0% | 0.0% | 16.3% | 39.0% | 100.0% | 100.0%
+Scouts+NPC | 0.0% | 73.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0%
+S | 0lnterceptor | 0.0% | 0.0% | 60.0% | 29.2% | 33.0% | 0.0% | 0.0%
+S | 0lnterceptor+Probe | 0.0% | 0.0% | 17% | 1.5% | 7.0% | 0.0% | 0.0%
+S | 0lnterceptor+Sensor | 0.0% | 0.0% | 67% | 1.5% | 12.0% | 0.0% | 0.0%
+Empty | 0.0% | 0.0% | 14.2% | 3.5% | 6.0% | 0.0% | 0.0%
+Empty+Sensor | 0.0% | 0.0% | 0.8% | 2.0% | 2.0% | 0.0% | 0.0%
+Empty+Probe | 0.0% | 0.0% | 17% | 0.0% | 1.0% | 0.0% | 0.0%
+Empty+Probe+Sensor | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0%
+TotalScoutlnstances | 0 | 62.4% | 39.0%
+T0taIlnterceptorlnstances | 0.0% | 0.0% | 6&3% | 4&5% | 91.0% | 100.0% | 100.0%
+TotalProbelnstances | 0.0% | 0.0% | 3.3% | 1.5% | 8.0% | 0.0% | 0.0%
+TotalSensorlnstances | 0.0% | 0.0% | 7.5% | 3.5% | 14.0% | 0.0% | 0.0%

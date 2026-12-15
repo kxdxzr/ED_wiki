@@ -5,6 +5,32 @@ type: log
 
 # 操作日志
 
+## [2026-12-15] ax-manual-ocr | 装 OCR 提取 AX 手册图片表，补齐 4 张统计表
+
+**操作类型**：部署本地 OCR 流程，把 AX 手册里只以截图存在的统计表转成可核对的数字，并按页入库。
+
+**工具**：`pip install winocr`（Windows 自带 OCR 引擎，无需外部二进制与模型下载）+ 新增 `audit/ocr_docx.py`。批量跑 32 个 docx 内 73 张图片（约 37 MPx），78 个 txt 落在 `raw/AX/_ocr/`，首行记录来源 docx 与图片名。
+
+```
+python audit/ocr_docx.py raw/AX --batch --mode table --scale 2 --out raw/AX/_ocr
+```
+
+**OCR 的两个坑（脚本已内置处理 / 已写入 `source-ax-manual`）**：
+- **小数点丢失**：小字号下 `19.0%` 被读成 `190`。放大 2× 能找回小数点（94 个），但会引入幻觉列，所以数字**一律回看原图**核对。
+- **表头用图标**：13 种拦截组合表的 C/B/M/H 是八角飞船图标，OCR 只得到孤立数字行，配对关系必须看图。
+
+**入库内容（4 张表，全部逐格对图核对）**：
+- `hyperdiction.md`：13 种拦截队组合完整频率表（Maligno，539 例；Cyclops×1 24.9% → Medusa×2+Hydra×1 1.3%），替换原「频率表在图片中，待 OCR」的占位提示。
+- `signal-sources.md`：① 昴宿 NHSS 内容物频数表（T3–T9，样本 30/100/120/202/100/30/30；T8/T9 100% 出「Scouts + Interceptor」、T4 73% 是「Scouts + NPC」）；② 新增「遇险呼叫抽样：HR 1185」小节（Avasa Siuu / Maligno，约 800 次重登）：单只八角三点位分布（Cyclops 82/10/0、Basilisk 49/14/0、Medusa 25/13/4、Hydra 1/0/12）+ 10 种双八角组合概率（Medusa+Cyclops 2.38% 最高，Hydra+Medusa 0.00% 是样本没抽到）。
+- `thargoid-combat-mechanics.md`：Hydra 主炮逐波衰减（Courier，0% vs 22.6% 腐蚀抗性，8 波 755.76 vs 627.12 伤害，反推抗性 20.51%）。
+- `source-ax-manual.md`：「文本缺口」改写为「图片表格提取状态」，列出 4 张表的可读性与去向，配装截图仍不可用。
+
+**术语同步**：`abbreviations.md` / `glossary-zh-en.md` 新增 **遇险呼叫（Distress Call）**、**腐蚀抗性（Caustic Resistance）** 两条；遇险呼叫行特别注明与「遇险信标 Distress Beacon」不是同一类信号。
+
+**口径提示**：4 张表都是**社区抽样快照**，不是生成规则；抽样期在 Incursion/Infestation 尚存的时代，页面内已逐处加⚠️说明，不作为当前版本的概率推算依据。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-15] stale-emphasis-sweep | 修正过时的「绝对化」断言：Omnipol 地面出动、Titan 场、恶名衰减
 
 **操作类型**：全库扫描 **关键 / ⚠️ / 唯一 / 绝对 / 永远 / 务必** 等强调性断言，核对是否与 4.5.0.0（2026-12-09）和 3312 现状矛盾。

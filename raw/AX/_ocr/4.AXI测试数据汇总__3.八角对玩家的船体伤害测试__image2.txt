@@ -1,0 +1,27 @@
+# raw/AX\4.AXI测试数据汇总\3.八角对玩家的船体伤害测试.docx :: word/media/image2.png
+BasiIiskMainCannonDamageResultsvsStockEagle
+Target:StockEagle
+ShOt# | %HullReduction%Delta
+0 | 100%
+1 | 88% | 12%
+2 | 86%
+3 | 83% | 3%
+4 | 72% | 11%
+5 | 60% | 12%
+6 | 48% | 12%
+7 | 36% | 12%
+8 | 24% | 12%
+AveDamagepershOt
+FullVoIIey | 76% | 54,72
+ShOt# | %HullReduction%Delta
+0 | 100%
+1 | 88% | 12%
+2 | 76% | 12%
+3 | 65% | 11%
+4 | 53% | 12%
+5 | 41% | 12%
+6 | 28% | 13%
+7 | 17% | 11%
+8 | 13%
+AveDamagepershOt
+FullVoIIey | 96% | 69.12

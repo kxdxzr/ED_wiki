@@ -47,7 +47,42 @@ NHSS 属于 USS，但**不是全银河均匀随机**——它集中在八角势�
 
 > **「固定」要分清两种**：① 上述星系/区域是**稳定高概率刷新点**，但单个 NHSS 本身是动态的，出现后约 **30 分钟**内消失，不是永久钉在某个坐标；② **真正静态**的是永久遇险呼叫 / 受损巨舰，可反复刷出拦截机、重登刷新——那是静态 POI，不是 NHSS。另外带 **Salvage（残骸罐）图标**的 NHSS 是「保证单体拦截机」实例（Threat 5–8），同样不是固定坐标。详见 [[anti-xeno]]、[[thargoid-combat-mechanics]]。
 
-**已知静态 Distress Call / Megaship 点位**（AX 手册 2 册，社区记录）：**HR 1185**（昴宿，常驻遇险呼叫，刷多八角 / 单 Hydra）、**Wolf 636**（两处常驻，气泡内最合适）、**Delphi**（一处）、**Kamadhenu**（受损巨舰）、**Lwalama AB 2**、**LTT 8517 A**、**Merope 3 A**；**Deciat / Gree** 的受损巨舰同上。各点位刷出的八角种类分布见 [[thargoid-combat-mechanics]]，精确频率表在手册图片中、尚未入库。
+**已知静态 Distress Call / Megaship 点位**（AX 手册 2 册，社区记录）：**HR 1185**（昴宿，常驻遇险呼叫，刷多八角 / 单 Hydra）、**Wolf 636**（两处常驻，气泡内最合适）、**Delphi**（一处）、**Kamadhenu**（受损巨舰）、**Lwalama AB 2**、**LTT 8517 A**、**Merope 3 A**；**Deciat / Gree** 的受损巨舰同上。各点位刷出的八角种类分布见下节。
+
+### 遇险呼叫抽样：HR 1185（社区统计）
+
+CMDR Avasa Siuu 与 CMDR Maligno 在 **HR 1185** 的常驻遇险呼叫重登约 **800 次**，统计该点三个出生点位刷出的八角（AX 手册 4 册 10 号文）：
+
+| 八角 | 1 号点 | 2 号点 | 3 号点 | 合计 | 各点占比 |
+|:--|--:|--:|--:|--:|:--|
+| Cyclops | 82 | 10 | 0 | 92 | 89.13% / 10.87% / 0 |
+| Basilisk | 49 | 14 | 0 | 62 | 79.03% / 22.58% / 0 |
+| Medusa | 25 | 13 | 4 | 42 | 59.52% / 30.95% / 9.52% |
+| Hydra | 1 | 0 | 12 | 13 | 7.69% / 0 / 92.31% |
+
+**双八角组合**（占全部 800 次重登的比例）：
+
+| 组合 | 概率 | 例数 |
+|:--|--:|--:|
+| Medusa + Cyclops | 2.38% | 19 |
+| Basilisk + Cyclops | 2.13% | 17 |
+| Cyclops + Cyclops | 1.13% | 9 |
+| Basilisk + Basilisk | 0.75% | 6 |
+| Hydra + Cyclops | 0.63% | 5 |
+| Medusa + Basilisk | 0.63% | 5 |
+| Medusa + Medusa | 0.50% | 4 |
+| Hydra + Basilisk | 0.25% | 2 |
+| Hydra + Hydra | 0.13% | 1 |
+| Hydra + Medusa | 0.00% | 0 |
+
+结论（原作者口径）：
+
+- 八角每升高一级，出现频率下降约 **5–6%**；不考虑拼凑 instance 时，约 **40%** 的重登至少能看到一只八角。
+- **低级八角（Cyclops / Basilisk）只在 1、2 号点位**，**高级八角（Medusa / Hydra）集中在 2、3 号点位**；2 号点位以低级为主，3 号点位高级占比更高。
+- **PG / Solo / Open 的生成率没有差别**（未测 Open，但 PG 与 Solo 一致，作者认为可外推）。
+- `Hydra + Medusa` 记为 0.00% 是**样本没抽到**，不是真为 0——有玩家报告刷出过。
+
+> ⚠️ 该抽样针对 **HR 1185 这一处** 2020 年代初的遇险呼叫，点位编号与生成率不保证在其他遇险呼叫或当前版本复现。
 
 ### NHSS 威胁等级 → 内容物（AX 手册社区口径）
 
@@ -62,7 +97,34 @@ NHSS 属于 USS，但**不是全银河均匀随机**——它集中在八角势�
 | Threat 8 | 1× Hydra 或 1× Medusa + 4× Scout | 昴宿 T8 只出 Medusa + 4 Scout |
 | Threat 9 | 1× Hydra + 4× Scout | 单独 Hydra 旧记录仅女巫头 |
 
-> Threat 5–9 的变体区间与 wiki 现行口径吻合；**T2/T3/T4 是纯物件 / 飞碟档**。完整出现频数表在手册图片中未入库。Meta-Alloys 来自藤壶森林（Barnacle Forest），**无腐蚀性、可放普通货舱**，T5–T7 NHSS 也有小概率产出；Maia 的 Darnielle's Progress 约每 10 分钟可买 1 个。详见 [[thargoid-combat-mechanics]]、[[ax-advanced-tactics]]。
+> Threat 5–9 的变体区间与 wiki 现行口径吻合；**T2/T3/T4 是纯物件 / 飞碟档**。Meta-Alloys 来自藤壶森林（Barnacle Forest），**无腐蚀性、可放普通货舱**，T5–T7 NHSS 也有小概率产出；Maia 的 Darnielle's Progress 约每 10 分钟可买 1 个。详见 [[thargoid-combat-mechanics]]、[[ax-advanced-tactics]]。
+
+#### 内容物频数（昴宿抽样，社区统计）
+
+AXI 社区在**昴宿**按威胁等级抽样统计各内容物的出现率（AX 手册 2 册 2 号文）。样本：T3 30 / T4 100 / T5 120 / T6 202 / T7 100 / T8 30 / T9 30 例。
+
+| 内容物 | T3 | T4 | T5 | T6 | T7 | T8 | T9 |
+|:--|--:|--:|--:|--:|--:|--:|--:|
+| Scouts（4–7） | 100.0% | 19.0% | 10.0% | 2.0% | 0 | 0 | 0 |
+| Scout Swarm（12+） | 0 | 8.0% | 5.0% | 44.1% | 0 | 0 | 0 |
+| Scouts + Interceptor | 0 | 0 | 0 | 16.3% | 39.0% | 100.0% | 100.0% |
+| Scouts + NPC | 0 | 73.0% | 0 | 0 | 0 | 0 | 0 |
+| Solo Interceptor | 0 | 0 | 60.0% | 29.2% | 33.0% | 0 | 0 |
+| Solo Interceptor + Probe | 0 | 0 | 1.7% | 1.5% | 7.0% | 0 | 0 |
+| Solo Interceptor + Sensor | 0 | 0 | 6.7% | 1.5% | 12.0% | 0 | 0 |
+| Empty | 0 | 0 | 14.2% | 3.5% | 6.0% | 0 | 0 |
+| Empty + Sensor | 0 | 0 | 0.8% | 2.0% | 2.0% | 0 | 0 |
+| Empty + Probe | 0 | 0 | 1.7% | 0 | 1.0% | 0 | 0 |
+| Empty + Probe + Sensor | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **实例总数** | 30 | 100 | 120 | 202 | 100 | 30 | 30 |
+
+按物件汇总（有该物件的实例占比）：**拦截机** T5 68.3% / T6 48.5% / T7 91.0% / T8 100% / T9 100%；**探针** T5 3.3% / T6 1.5% / T7 8.0%；**传感器** T5 7.5% / T6 3.5% / T7 14.0%。
+
+- **T8 / T9 在昴宿 100% 出「Scouts + Interceptor」**，没有例外样本，与「昴宿 T8 = Medusa + 4 Scout、T9 = Hydra + 4 Scout」的说法一致。
+- **T4 有 73% 是「Scouts + NPC」**（人类飞船混在小飞碟里），纯飞碟只占 19%。
+- **T6 内容最杂**：44.1% 是 12+ 的大虫群，29.2% 单体拦截机，16.3% 拦截机带虫群。
+
+> ⚠️ 这是**抽样统计**，不是生成规则；同一星系不同时期分布会变，且抽样属于 Incursion/Infestation 尚存的时代，当前版本不要按比例精确推算。
 
 ## USS 类型
 
