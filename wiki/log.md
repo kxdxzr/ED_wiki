@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-15] rhino-deploy-height-fix | 更正上一版措辞：`Altitude too high` 是硬门槛，不是警告
+
+**操作类型**：用户指出 `rhino-deploy-height` 条目把两件互斥的事并列——「高于阈值提示 Altitude too high」与「Rhino 垂直投放落地」，读起来像「高了也能投，只是有提示」。
+
+**更正**：
+- `Altitude too high` 表示**部署项本身不可用**（HUD 状态，不是弹窗、也不能强投）；必须继续下降，进入阈值后 Deploy 才出现。投放动作只发生在压进阈值之后。
+- 删除「自身推进器缓冲」——该细节无来源。实际是 Rhino 从悬停母舰**垂直自由下落**到地面；推进器抬升只发生在**回收**入舱时（INARA 日志：「the Rhino then uses its thrusters to board your ship」）。
+- `mining.md`、`ship-operations.md`、`abbreviations.md`、`glossary-zh-en.md` 四处措辞统一为「部署项不可用 / HUD 显示 Altitude too high」。
+
+**备注**：`python audit/check_wiki.py` 0 errors。上一版条目按 append-only 规则保留，不改写。
+
 ## [2026-12-15] rhino-deploy-height | 核实 Rhino 投放高度：须悬停 ≤30 m，不能落地部署
 
 **操作类型**：回答「有没有人测试过犀牛的投放高度」，并把结论落到页面（此前 `mining.md` 只有一句「降到离地约 30 m 内投放」，未说明必须悬停）。

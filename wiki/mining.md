@@ -61,7 +61,7 @@ date: 2026-11-20
 ### 地表热点采矿（Rhino，4.4.1.0）
 - **前置**：Odyssey + **Rhino SRV**（Vodel，60,387 Cr）与 **Large Planetary Vehicle Hangar**（大型行星车机库；普通 PVH 装不下 Rhino；**Mk II 版只是更轻的同容量变体，仅 Ana2 / 里海 / PC2 / T11 可装**）。**注意**：该机库只能装在**具备舰载机库（SLF bay / Vessel Hangar）搭载能力**的船上（兼容舰共 14 艘，含 Anaconda Mk II，全部为 SLF-capable），但**不需要实际装备 SLF 或配 NPC 船员**；反过来也成立：EDSY 中 Large PVH 与 Vessel Hangar 的 `reserved` 船表完全一致（同为 14 艘），**能装 SLF 机库的船也能装大型 PVH**；只是槽位等级不同（Vessel Hangar C5–C7，Large PVH C2/C4/C6），槽位不足时不能同时装。
 - **找矿**：轨道上用 DSS 扫描可着陆行星，行星表面会出现新的采矿信号；在轨道巡航中选中信号，可在左侧 Contacts 面板看到该点的具体矿物与材料。
-- **部署（关键：不能落地）**：飞船必须**悬停**在离地约 **30 m 以内**才能投放，落地后反而不给部署按钮——这与 Scarab / Scorpion 的「着陆→机库滑出」流程相反。高度不够低时投放会提示 **Altitude too high**，压到阈值内才出现 Deploy。Rhino 由母舰垂直投放落地（自身推进器缓冲），随后驶入目标区开启**行星矿物扫描仪（Planetary Mineral Scanner）**，地面矿床以紫色高亮。
+- **部署（关键：不能落地）**：飞船必须**悬停**在离地约 **30 m 以内**，落地后反而没有部署选项——这与 Scarab / Scorpion 的「着陆→机库滑出」相反。**高于阈值时部署项根本不可用，HUD 只显示 `Altitude too high`**（不是弹窗、也没有「警告后仍可强投」），必须继续下降，压进阈值后 Deploy 才出现；按下后 Rhino 从悬停的母舰**垂直自由下落到地面**，既不弹射也不走机库滑轨。落地后驶入目标区开启**行星矿物扫描仪（Planetary Mineral Scanner）**，地面矿床以紫色高亮。
   - 「约 30 m」是社区实测口径（INARA 日志、ED Field Manual、Buur Pit / Mile 13 / Dynobot 演示视频一致），**Frontier 未公布精确数值**；实操中 20–30 m 都能成功投放，未见有人做出「31 m 失败 / 30 m 成功」的精确阈值测试。
   - 已知问题：**Panther Clipper Mk II** 悬停时船体贴在 0 km（车体压在地形上）而非约 30 m，对位投放困难（Frontier issue tracker #87752，社区报告）。
 - **放钻机**：把车停在矿床上方，用次要射击键（钻机舱）**按住**部署 Mining Rig；同一矿点可部署多台，但**钻机之间需保持约 75 m 间距**（社区实测，部分报告 75–100 m）才能放下——这是单一矿点往往放不满 6 台的原因。
