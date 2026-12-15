@@ -61,10 +61,12 @@ date: 2026-11-20
 ### 地表热点采矿（Rhino，4.4.1.0）
 - **前置**：Odyssey + **Rhino SRV**（Vodel，60,387 Cr）与 **Large Planetary Vehicle Hangar**（大型行星车机库；普通 PVH 装不下 Rhino；**Mk II 版只是更轻的同容量变体，仅 Ana2 / 里海 / PC2 / T11 可装**）。**注意**：该机库只能装在**具备舰载机库（SLF bay / Vessel Hangar）搭载能力**的船上（兼容舰共 14 艘，含 Anaconda Mk II，全部为 SLF-capable），但**不需要实际装备 SLF 或配 NPC 船员**；反过来也成立：EDSY 中 Large PVH 与 Vessel Hangar 的 `reserved` 船表完全一致（同为 14 艘），**能装 SLF 机库的船也能装大型 PVH**；只是槽位等级不同（Vessel Hangar C5–C7，Large PVH C2/C4/C6），槽位不足时不能同时装。
 - **找矿**：轨道上用 DSS 扫描可着陆行星，行星表面会出现新的采矿信号；在轨道巡航中选中信号，可在左侧 Contacts 面板看到该点的具体矿物与材料。
-- **部署**：飞船降到离地约 30 m 内投放 Rhino；驶入目标区后开启**行星矿物扫描仪（Planetary Mineral Scanner）**，地面矿床以紫色高亮。
+- **部署（关键：不能落地）**：飞船必须**悬停**在离地约 **30 m 以内**才能投放，落地后反而不给部署按钮——这与 Scarab / Scorpion 的「着陆→机库滑出」流程相反。高度不够低时投放会提示 **Altitude too high**，压到阈值内才出现 Deploy。Rhino 由母舰垂直投放落地（自身推进器缓冲），随后驶入目标区开启**行星矿物扫描仪（Planetary Mineral Scanner）**，地面矿床以紫色高亮。
+  - 「约 30 m」是社区实测口径（INARA 日志、ED Field Manual、Buur Pit / Mile 13 / Dynobot 演示视频一致），**Frontier 未公布精确数值**；实操中 20–30 m 都能成功投放，未见有人做出「31 m 失败 / 30 m 成功」的精确阈值测试。
+  - 已知问题：**Panther Clipper Mk II** 悬停时船体贴在 0 km（车体压在地形上）而非约 30 m，对位投放困难（Frontier issue tracker #87752，社区报告）。
 - **放钻机**：把车停在矿床上方，用次要射击键（钻机舱）**按住**部署 Mining Rig；同一矿点可部署多台，但**钻机之间需保持约 75 m 间距**（社区实测，部分报告 75–100 m）才能放下——这是单一矿点往往放不满 6 台的原因。
 - **回收**：钻机自动工作并装满内部存储（每台 12 单位）；在 Contacts 中选择钻机 → **Prepare for mineral collection**，钻机折叠后把车开到其正上方回收，矿石进入 Rhino 的机载精炼厂。
-- **转运**：Rhino 货舱 **72 t**，可召回母船后把成品转移至飞船货架。
+- **转运**：Rhino 货舱 **72 t**，可召回母船后把成品转移至飞船货架。回收/装卸**不需要悬停**：把母舰叫来（着陆或低空悬停都行），地面出现黄色登机框，把车开进框内 Board，或在面板 4 用 **Transfer** 直接转运货物，Rhino 由自身推进器抬升入舱。
 
 | Rhino / Mining Rig 数据 | 数值 |
 |------------------------|------|
@@ -321,4 +323,6 @@ date: 2026-11-20
 - [[source-ed-bgs-guide]] — BGS 指南（采矿船配置、采矿与贸易桶）
 - Fandom ED Wiki：`Miner`（环带矿床表、地表热点表、Rhino 流程，2026-11-20 抓取）、`Rhino`、`Mining Rig`、`Alexandrite`、`Painite`、`Low Temperature Diamonds`、`Void Opals` 等商品页。
 - Frontier Forums：`Rhino Surface Hotspot list`（Connor11223，2026-09-04）、钻机需相隔约 75 m 的玩家反馈（`The Rhino, and mining rigs` / `take your first look at the Rhino`）；Reddit：地表矿床约两周刷新（2026-09-19）、钻机间距约 75 m 实测（r/EliteDangerous）。
+- Rhino 投放高度：INARA 日志《4. The New Rhino and Surface Mining》（Skorpion61，2026-09-08，「hover 30 m or less, cannot land to deploy」）、ED Field Manual《Surface Mining with the Rhino》（2026-09-14 版，引 Buur Pit / Mile 13 演示）、演示视频实际投放高度 20–24 m（Dynobot《Intro To Surface Mining》提示 `Altitude too high`；Mile 13《The Rhino Is Here!》明言「30 m or less」）。**Frontier 官方 4.4.1.0 更新说明未给出该数值**，故标为社区口径。
+- Frontier Issue Tracker #87752 — Panther Clipper Mk II 悬停停留在 0 km、船体贴地而非约 30 m，导致 Rhino 对位困难（社区报告）。
 - `raw/commodities/_index.json` — 商品类型与银河均价（404 种商品）。

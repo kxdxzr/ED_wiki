@@ -691,6 +691,7 @@ type: entity
 ### 部署与控制
 
 1. 着陆行星 → 打开**下面板(Role)** → 选择 SRV → **Deploy**
+   - ⚠️ **Rhino 例外**：不能着陆后部署，必须**悬停到离地约 30 m 以内**（更高会提示 `Altitude too high`），由母舰垂直投放；详见 [[mining#地表热点采矿（Rhino，4.4.1.0）]]。
 2. 驾驶模式：**Drive Assist OFF** 可获得更好的抓地控制
 3. 回到母舰：驶入船底全息框→ "Board Ship" 蓝色指示亮起 → 下面板选择 Board Ship
 4. **撤离母舰**: 驶离母舰 >2km 后母舰自动入轨。需返回时用下面板 **Recall Ship**（勿在定居点附近使用）

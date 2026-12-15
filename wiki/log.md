@@ -5,6 +5,25 @@ type: log
 
 # 操作日志
 
+## [2026-12-15] rhino-deploy-height | 核实 Rhino 投放高度：须悬停 ≤30 m，不能落地部署
+
+**操作类型**：回答「有没有人测试过犀牛的投放高度」，并把结论落到页面（此前 `mining.md` 只有一句「降到离地约 30 m 内投放」，未说明必须悬停）。
+
+**核实**（多来源一致，均为社区口径，Frontier 未公布数值）：
+- INARA 日志《4. The New Rhino and Surface Mining》（Skorpion61，2026-09-08）：「You cannot land on a planet and deploy it. You have to hover 30 meters or less above it.」
+- ED Field Manual《Surface Mining with the Rhino》（2026-09-14）：投放靠母舰垂直落车，不用落地后的货舱滑出；「hover no more than about 30 metres」。
+- 演示视频：Mile 13《The Rhino Is Here!》「only deploy when you're 30 m or less」；Dynobot《Intro To Surface Mining》在过高时提示 **Altitude too high**，压到位后才可投放；Buur Pit 实际在约 **24 m** 投放（口述「anything between 40 and 24」）。
+- Reddit：组队投放时母舰悬停 20–30 m 可行；有回复明确指出「不能绕过」悬停要求。
+- **没有**找到「31 m 失败 / 30 m 成功」这类精确阈值测试——30 m 是观测上限，不是被逐米测出来的常量。
+- 已知问题：Frontier Issue Tracker **#87752** 记 Panther Clipper Mk II 悬停时停在 0 km、船体贴地而非约 30 m，导致 Rhino 对位投放不可靠。
+
+**修改**：
+- `mining.md` 部署条改写：**不能落地**、须悬停 ≤30 m、过高提示 `Altitude too high`、Rhino 垂直落体落地；补「约 30 m 是社区实测、无精确阈值测试」与 Panther 已知问题；回收/装卸不需悬停（母舰着陆或悬停，黄色框内 Board / 面板 4 Transfer）；来源补 INARA / EDFM / 演示视频 / issue #87752。
+- `ship-operations.md` §部署与控制：原「着陆行星 → Deploy」只对 Scarab / Scorpion 成立，补 **Rhino 例外**（悬停 ≤30 m）。
+- `abbreviations.md` / `glossary-zh-en.md` Rhino 词条补投放条件。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-15] ax-manual-ocr | 装 OCR 提取 AX 手册图片表，补齐 4 张统计表
 
 **操作类型**：部署本地 OCR 流程，把 AX 手册里只以截图存在的统计表转成可核对的数字，并按页入库。
