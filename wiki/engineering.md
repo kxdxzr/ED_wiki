@@ -608,7 +608,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 > Obelisk Data 在 Ancient Ruins（同星球的 Ancient Ruins 1 POI）或专门的 Ancient Ruins 站点获取——这些站点没有 Sentinels，可在 SRV 中安全地重登刷取。
 
-> ⚠️ **Titan 反守护者场警告**: 守护者模块（Gauss/Shard/Plasma/Guardian HRP/MRP）在 Titan 附近会被**摧毁**。Titan 战中仅使用人类 AX 武器 + 纳米鱼雷发射器（Nanite Torpedo Launcher，例外——不受反守护者场影响）。参见 [[anti-xeno]] 获取完整 AX 装备指南。
+> ⚠️ **Titan 反守护者场（历史提示，现役已不需要）**: 3310 年战争期间，活体 Titan 的 anti-Guardian field 会**摧毁** Guardian 模块（Gauss/Shard/Plasma/Guardian HRP/MRP），当时只能用人类 AX 武器 + 纳米鱼雷发射器（Nanite Torpedo Launcher，例外——不受该场影响）。**3312 年现状：8 艘 Titan 已于 3310-12 全部被毁，Titan 墓地已无该场，守护者装备可正常使用**；唯一残留情形是遭遇 **Thargoid Hunter** 时其场仍可能出现（可被 AGZR 抵抗）。详见 [[guardian-technology]]、[[anti-xeno]]。
 
 ## MercGear — Merc Coins 改造项目
 

@@ -112,7 +112,7 @@ type: entity
 
 - 恶名度 > 0 时，**不能**在 Security Contact 自首结案，**不能**使用星际代理人支付赏金。
 - 恶名度越高，越容易招来 **Omnipol**（4.5.0.0 起常规太空执法的现名；旧称 ATR）。它使用工程化 Burst Laser（Reverberating Cascade）和 Prismatic Shield，能瞬间打瘫护盾；正确反应是立即 **High Wake** 离开。
-- **ATR** 一名在 4.5.0.0 后只用于 **Pilots' Federation 对 PFB（Pilots Federation Bounty）的响应**；地面定居点不会出 Omnipol/ATR（见 [[security]]）。
+- **ATR** 一名在 4.5.0.0 后只用于 **Pilots' Federation 对 PFB（Pilots Federation Bounty）的响应**。地面定居点**旧版不会**出现 Omnipol/ATR；**4.5.0.0 起高恶名度时 Omnipol 会进入定居点实例**（见 [[security]]、[[odyssey]]）。
 
 ### 降低恶名度
 
@@ -166,9 +166,9 @@ IF 同时也是兑现**赏金券（Bounty Voucher）**和**战斗债券**的备�
 
 1. **误伤安保**：立即停火；现行罚款/赏金可在任意 Administrative Contact 缴纳/上交，船体恶名度找 Record Cleaner。
 2. **被通缉**：不要再把热船开进签发派系的港口；换干净船行动。
-3. **清模块**：Outfitting 里逐个清洗，费用为模块 rebuy 的 5%；先清模块再清船，避免装回去又变热。
+3. **模块**：4.5.0.0 起热模块已不存在，模块不再单独变热；旧版「Outfitting 逐个清洗模块（费用为 rebuy 的 5%）、先清模块再清船」仅作存档。
 4. **清船**：4.5.0.0 起在 **Record Cleaner**（部分中/高治安 Criminal 星系）付费清除船体恶名度，旧版 IF 已移除。
-5. **消恶名**：挂机 20 小时（10 点）或去深空做外星生物学；有中队特权可减半。见 [[exobiology]]。
+5. **消恶名**：现行靠中队 **Crime Decay** 特权随时间下降，或用 **Record Cleaner** 付费清除；旧版「挂机 2 小时/点（10 点 = 20 小时）、有中队特权减半」已不适用——单纯挂机不会降恶名。见 [[exobiology]]。
 6. **出狱**：拘留中心通常在偏远星系，出狱前确认有油勺（Fuel Scoop）。
 7. **现行清偿**：Tier 1–2 找 Administrative Contact；Tier 3 需投案入狱；Tier 4–5 找 Record Cleaner。旧版「自首 vs IF」已不适用。
 

@@ -138,7 +138,7 @@ type: entity
 - [[bgs]] — BGS系统
 - [[system-states]] — 星系状态（戒严、内乱等）
 - [[bgs-manipulation]] — 犯罪作为负面杠杆
-- [[odyssey]] — 地面治安（ATR不出现于定居点、地面消音武器等）
+- [[odyssey]] — 地面治安（Omnipol 在高恶名度时会进入定居点、地面消音武器等）
 - [[colonization]] — 殖民设施的安全值属性
 - [[powerplay]] — 势力玩法涉及的治安考量
 

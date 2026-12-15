@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-15] stale-emphasis-sweep | 修正过时的「绝对化」断言：Omnipol 地面出动、Titan 场、恶名衰减
+
+**操作类型**：全库扫描 **关键 / ⚠️ / 唯一 / 绝对 / 永远 / 务必** 等强调性断言，核对是否与 4.5.0.0（2026-12-09）和 3312 现状矛盾。
+
+**核实与修改**：
+- **Omnipol 会进入定居点**：4.5.0.0 起高恶名度时 Omnipol 会在定居点实例出动（`security.md:91`、`odyssey.md:141` 已按此写）。仍写旧口径的 4 处已改：`security.md` 相关页面描述、`anarchy-factions.md`、`crime-and-punishment.md`、`influence-management.md`，以及 `abbreviations.md` / `glossary-zh-en.md` 的 ATR 词条；旧说法保留为「旧版」。
+- **Titan 反守护者场**：`engineering.md` 仍以 ⚠️ 强调「守护者模块在 Titan 附近会被摧毁」，与 `guardian-technology.md`、`anti-xeno.md` 的 3312 现状矛盾。改为「历史提示 + 3312 现状（8 艘 Titan 已毁、墓地无场；仅 Thargoid Hunter 仍可能带场）」，`guardian-technology.md` 该节开头补「战时机制（历史）」。
+- **恶名度**：`abbreviations.md` / `glossary-zh-en.md` 的 Notoriety 词条仍写「每 2 小时自动衰减」，与 4.5.0.0（记在飞船、Crime Decay / Record Cleaner）矛盾；`crime-and-punishment.md` 实务清单的「挂机 20 小时」「逐个清洗热模块」同为旧口径，均已改。
+- **Thargon 低空不释放**：`abbreviations.md` / `glossary-zh-en.md` 把它写成设计机制；`anti-xeno.md` 与 `ax-known-bugs.md` 已注明是官方确认 Bug（issue 237），补注。
+
+**未改（低置信 / 待确认口径）**：
+- `modules.md:101` Mk II 型号计数「28 型号 / 34 条记录 → 29 / 35」：本地 `raw/module/_index.json` 为 29 条记录 / 18 个基础名，无法复现 34/35 口径（未发现零价重复记录），可能混入其他快照或按变体计数；数字暂不改。
+- `colonization.md:53` 「先建 T3 再建 T2 大幅节省 CP」：`raw/audit20260723/colonization-planning-audit.md` 判定原则 CONFIRMED、具体数值 UNVERIFIABLE；保留原则，未改。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-15] rare-goods-instance-reset | 补稀有商品补货机制，更正「relog 刷定居点/数据端口」
 
 **操作类型**：处理修订记事本两条新建议（2026-12-14 19:53「稀有商品刷新相关信息缺失」、2026-12-14 20:58「relog 能刷的只有任务 Impact Site 卫星」）。

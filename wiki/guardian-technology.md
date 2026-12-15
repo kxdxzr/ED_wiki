@@ -155,7 +155,7 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 
 ## Anti-Guardian Zone（泰坦系统限制）
 
-在 Thargoid 泰坦所在星系等 "Anti-Guardian Zone" 内，Guardian 系装备会被强制失效；用 **Tactical Core Chip**（击杀 Revenant/Banshee 掉落，见 [[materials]]）走 **Anti-Guardian Zone Resistance** 蓝图（G1–G5，见 [[engineering-blueprints]]）改造 Guardian 模块后可在区域内正常工作。
+**战时机制（历史）**：在 Thargoid 泰坦所在星系等 "Anti-Guardian Zone" 内，Guardian 系装备会被强制失效；用 **Tactical Core Chip**（击杀 Revenant/Banshee 掉落，见 [[materials]]）走 **Anti-Guardian Zone Resistance** 蓝图（G1–G5，见 [[engineering-blueprints]]）改造 Guardian 模块后可在区域内正常工作。**3312 年已无活体 Titan，现状见下条。**
 
 > **3312 年现状（瓜装备现在会不会被 Titan 影响）**：**不会**——8 艘 Titan 已于 3310-12 全部被毁、腐蚀云已散，Titan 墓地不再有 anti-Guardian Field，**守护者武器/模块在墓地可正常使用**，AGZR（Anti-Guardian Zone Resistance）工程目前属**历史配置**、打墓地不需要。HIP 22460 的场也已于 3311-01-16 随 AXI/XSF 清除而消失。**唯一残留情形**：社区报告称遭遇 **Thargoid Hunter** 时其 anti-Guardian field 仍可能出现（效果相同、可被 AGZR 抵抗）；若 Thargoid 日后重新建立据点，该机制会重新关键。旧版「Titan 场会摧毁守护者模块」仅适用于战争期间的活体 Titan。
 
