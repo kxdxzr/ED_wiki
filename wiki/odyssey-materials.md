@@ -38,7 +38,7 @@ Odyssey 地面工程使用一套与飞船工程**完全独立**的材料池，�
 - **资产可交换，物品/数据只能卖**：站点大厅的 Bartender（酒保）只在 Chemical / Circuit / Tech 各自类别内交换资产；物品与数据出售换信用点，不能互换。
 - **酒保按 barter 值折算**：每种 Asset 有独立的兑换值（见下表），跨级交换有损耗，向下兑换（高 value → 低 value）通常更划算。具体比例以游戏内为准。
 - **数据下载可能违法**：定居点数据端口中部分数据属于非法下载，会触发警报与武装响应；下载前先看清标记，或在低风险时段操作。
-- **材料可 relog 重置**：定居点储物柜、数据端口、Impact Site 数据点在重新登录后刷新，是社区主要刷取手段。
+- **重置实例 ≠ relog**：定居点储物柜与数据端口要在**离开实例后**（超巡离开再降回）才重新生成；在定居点内重登反而会让当前实例的容器保持空置。只有**任务目标**的 Impact Site（如回收 Memory Chip 的卫星）会在 relog 后重生，且不要拾取任务物品。
 
 套装背包基础容量：
 
@@ -537,13 +537,13 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 
 - 进入定居点后搜刮 Locker、Research Locker、Security Locker、Industrial Locker 等；高安保定居点的 Security Locker 产出更好。
 - 需要 **Maverick 套装 + Arc Cutter** 切割面板；E-Breach 可开电子锁（非法）。
-- 搜刮后重新登录（relog）可重置容器，是刷 Graphene、Weapon Component、Tungsten Carbide 等的主力方式。
+- 重置容器靠**超巡离开再降回**同一地点（不是 relog）——2021 年起在定居点内重登会让当前实例的储物柜保持空置，这是反刷机制。这是刷 Graphene、Weapon Component、Tungsten Carbide 等的主力方式。
 - 农业/研究/安保建筑是 Graphene 的高概率点；工业建筑偏向 Tech 类。
 
 ### 2. 数据端口（Data）
 
 - 用 **Profile Analyzer** 下载数据；普通数据可安全下载，非法数据（如 Spyware、Virus、部分 Powerplay 相关数据）会触发警报与武装响应。
-- 数据端口在 relog 后重置；高价值数据集中在对应经济类型：Military（战斗/情报）、High Tech（生物/基因）、Industrial（工业/势力）、Tourist（舆论/娱乐）。
+- 数据端口随定居点实例一起重置（**超巡离开再返回**，relog 无效）；高价值数据集中在对应经济类型：Military（战斗/情报）、High Tech（生物/基因）、Industrial（工业/势力）、Tourist（舆论/娱乐）。
 - 需要特定工程师解锁数据时，优先找对应经济类型的定居点，不要盲目刷。
 
 ### 3. Impact Site（撞击点）
@@ -556,13 +556,15 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 | **2** | 坠毁导航信标；可能有派系守卫，Conflict 星系更常见 | Data / Assets |
 | **3** | 坠毁卫星；5 名罪犯守卫 | 战斗 + Data / Assets |
 
-- 有多个数据点，可 relog 反复刷；是 **Manufacturing Instructions** 最稳定的来源之一。
+- 只有**任务目标**的撞击点会随 relog 重生（典型：接「从残骸回收 Memory Chip」类任务后找到的大卫星/探测器）；**不要拾取任务目标物品**，否则重登后点位不再刷新。
+- 非任务的 Impact Site / Irregular Marker 是限时实例：relog 不保证刷新（部分时期需完全退出到桌面），更可靠的是超巡离开再返回；点位与战利品会重新随机，不能保证同一坐标。
+- 每个实例的数据点只能下一次；因此 **Manufacturing Instructions** 最稳的来源是任务奖励，其次才是任务撞击点反复刷。
 - 也会出其他数据与物品；Threat 3 需要先清掉守卫。
 - 具体点位随实例变化，社区坐标只能作为“该行星有 Impact Site”的参考，不能保证每次同一位置。
 
 ### 4. 任务奖励
 
-> **很多材料的最快获取方式其实是做任务**，而不是反复 relog 刷容器/数据端口——任务会按完成次数稳定给指定物品，且不受容器随机刷新影响。典型：Power Regulator（任务奖励比坠机点更快、更可靠，坠机点开出可用调节器的概率极低）、Suit/Weapon Schematic（任务奖励常见且可靠）、Biochemical Agent / Lazarus 等高价值违禁品，以及部分 Data。接任务前先看任务板奖励，再决定要不要去刷点。
+> **很多材料的最快获取方式其实是做任务**，而不是反复重置实例刷容器/数据端口——任务会按完成次数稳定给指定物品，且不受容器随机刷新影响。典型：Power Regulator（任务奖励比坠机点更快、更可靠，坠机点开出可用调节器的概率极低）、Suit/Weapon Schematic（任务奖励常见且可靠）、Biochemical Agent / Lazarus 等高价值违禁品，以及部分 Data。接任务前先看任务板奖励，再决定要不要去刷点。
 
 - **Restore / Reactivate Power** 任务奖励 Power Regulator（定居点供电），也是 Jude Navarro 的会面任务类型。
 - 递送、采购、回收、Covert Heist/Theft 等任务奖励物品/数据；Covert 任务同时用于 Terra Velasquez 解锁。
@@ -616,5 +618,6 @@ Jude Navarro → Terra Velasquez → Oden Geiger
 - Inara Engineers 列表（2026-11-19 抓取）：核对 13 位地面工程师的基地/星系、会面/推荐条件与可提供改装，和 Fandom 交叉验证。
 - `raw/engineering-manifest-5-odyssey.md`（2026-07-23）：工程师位置、旧版材料清单与获取指南；升级数量与工程师分配已按物品页更正。
 - EDOMH（ED Odyssey Materials Helper）本地化表：消耗品中文名与分类。
-- 社区口径：酒保兑换、relog 刷取、Impact Site、Pioneer Supplies 刷新规则；具体数值以游戏内为准。
+- 社区口径：酒保兑换、实例重置、Impact Site、Pioneer Supplies 刷新规则；具体数值以游戏内为准。
+- Frontier Forums《Resetting Instances》(2026-04)、《Manufacturing Instructions》(2022-12 / 2025-04)、《data ports at impact sites no longer reset after changing instances》(2022-08)：定居点内 relog 会清空当前实例战利品、需超巡往返重置；只有任务目标 POI 可 relog 重生（2026-12-15 核对）。
 - Frontier 论坛《Everything We Know about Engineers and Materials in Odyssey》：Power Regulator 任务奖励比坠机点更快更可靠、Schematic 任务奖励常见且可靠（2026-12-07 核对）。

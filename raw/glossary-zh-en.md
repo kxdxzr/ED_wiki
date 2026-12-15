@@ -1127,3 +1127,12 @@ type: reference
 | FSD 失稳器 | Frame Shift Drive Destabiliser | 小 / 中 / 大型武器槽的**水雷发射器**，全船可用：布设后在周围制造质量锁，阻止目标快速逃离；弹体可被击毁解除效果。 | Mine launcher for small/medium/large hardpoints, available to all ships: the deployed mine imposes a mass lock in the area to stop rapid escape; the slug can be destroyed to end the effect. |
 | 急速等离子加速器 | Rapid Plasma Accelerator | Merc Gear 大型武器槽新模块：增加弹丸飞行时间与射速，整体更易命中目标。 | New Merc Gear large hardpoint module: increases projectile flight time and rate of fire, making hits easier. |
 | 超低排放发电装置 | Super Low Emissions Powerplant | Merc Gear 核心内部新模块：「低排放」发电装置的替代版本，显著提升热效率。 | New Merc Gear core internal: an alternative to the Low Emissions power plant with significantly improved heat efficiency. |
+
+## 50. 2026-12-15 补充（稀有商品配给与实例重置）
+
+| 中文 | 英文 | 中文释义 | 英文释义 |
+| --- | --- | --- | --- |
+| 稀有商品配给量 | Rare Goods Allocation | 单个指挥官在单站可购买的稀有商品上限，按商品固定（Fandom 表：Soontill Relics 80 t、Lavian Brandy 36 t、Kinago Violins 3 t），**不受其他玩家购买影响**；货舱里已有同量时不再补货。Boom 上浮（常见约 +50%），War / Bust / Lockdown 等下降或停售。 | Per-commander purchase cap for a rare commodity at its selling station, fixed per commodity (Fandom table: Soontill Relics 80 t, Lavian Brandy 36 t, Kinago Violins 3 t) and unaffected by other players' purchases; no further restock while the hold already contains that much. Raised by Boom (~+50%), lowered or suspended by war/bust/lockdown states. |
+| 稀有商品补货 | Rare Goods Restock | 每 **10 分钟**补一批，直到达到配给上限（从上次购买起算）；换模式或重登**不能**跳过间隔；卖光/交货后配给恢复可买。售价随距离上升，**200 ly 达峰**。 | Restocks one batch every 10 minutes (counted from the last purchase) up to the allocation cap; mode switching or relogging does not skip the interval; allocation becomes available again after selling/handing over. Sale price rises with distance and peaks at 200 ly. |
+| 实例重置 | Instance Reset | 让已搜刮的地面实例重新生成战利品。**定居点**要超巡离开再降回；在定居点内 relog 会让当前实例保持空置。**任务目标** Impact Site 可在 relog 后重生（不要拾取任务物品），非任务 POI 是限时实例。 | Resetting a looted ground instance so loot respawns. Settlements require leaving to supercruise and dropping back in; relogging inside a settlement leaves the current instance empty. Mission-target impact sites respawn on relog (do not take the mission item); non-mission POIs are time-limited. |
+

@@ -5,6 +5,23 @@ type: log
 
 # 操作日志
 
+## [2026-12-15] rare-goods-instance-reset | 补稀有商品补货机制，更正「relog 刷定居点/数据端口」
+
+**操作类型**：处理修订记事本两条新建议（2026-12-14 19:53「稀有商品刷新相关信息缺失」、2026-12-14 20:58「relog 能刷的只有任务 Impact Site 卫星」）。
+
+**核实**：
+- 稀有商品（Fandom《List of Rare Commodities》+ Frontier Forums《Rare Commodities Refresh》《For rare commodities, how often do stations get restocked?》+ Akiyama Rare Commodity Info）：库存**按指挥官单独计算**，每 **10 分钟**补一批直到该商品**配给上限**；Boom 上浮（常见约 +50%），War / Bust / Lockdown 等下降或停售；售价随距离上升、**200 ly 达峰**。Fandom 分配表列 Soontill Relics 上限 **80 t**。
+- Odyssey 实例重置（Frontier Forums《Resetting Instances》2026-04、《Manufacturing Instructions》2022-12 / 2025-04、《data ports at impact sites no longer reset after changing instances》2022-08）：在定居点内 relog 会清空当前实例（2021 年起反刷），要**超巡离开再降回**才重生；只有**任务目标** Impact Site 可在 relog 后重生（且不能拾取任务物品）；非任务 POI 是限时实例。
+
+**修改**：
+- `wiki/rare-commodities.md`：新增「补货与配给（现行机制）」节；Powerplay 节把「Boom 单次 400–600 t」改注为与 Fandom 80 t 配给不符、以游戏内当时库存为准。
+- `wiki/odyssey-materials.md`：规则摘要与获取路线（定居点储物柜 / 数据端口 / Impact Site）改为「实例重置 ≠ relog」，任务奖励仍列最稳来源；来源补 Frontier Forums。
+- `wiki/abbreviations.md`：「重登录」词条补定居点例外；新增 §50（稀有商品配给量 / 稀有商品补货 / 实例重置）。
+- `raw/glossary-zh-en.md`：同步新增 §50 三条术语。
+- `wiki/index.md`：`rare-commodities`、`odyssey-materials` 摘要同步。
+
+**备注**：`python audit/check_wiki.py` 0 errors。历史日志条目不改写。
+
 ## [2026-12-14] rhino-reverse | 更正「能装 SLF 机库不代表能装 Rhino 机库」
 
 **操作类型**：用户指出 wiki 的反向断言错误。原口径（2026-12-04 `rhino-slfcable` 引入）写「反过来，能装 SLF 机库不等于能装 Rhino 机库：只有 Frontier 列出的兼容舰与槽位等级可以」，并在 `ship-operations.md` 同一句里同时写了「EDSY 的 Large PVH 与 Vessel Hangar 的 reserved 船表完全一致、印证此限制」，自相矛盾。

@@ -17,6 +17,23 @@ type: entity
 >
 > 稀有商品在 Fandom 中文维基没有单独的商品页，因此**描述保留英文原文**；中文名取自中文维基「Rare Commodities」清单（截至 3311 年 8 月，140 种，本页按英文数据补足到 143 种）。
 
+## 补货与配给（现行机制）
+
+稀有商品的库存**按指挥官单独计算**：其他玩家买空不会影响你看到的数量；但**你货舱里已有的该商品数量会计入上限**。
+
+| 项目 | 规则 |
+|------|------|
+| 补货间隔 | 每 **10 分钟**补一批（从上次在该站购买起算），逐批补到该商品的**配给上限（Allocation）** |
+| 配给上限 | 每种商品固定（与站点/星系无关，只受状态修正）；已达上限且货舱里仍带着足量时，**不会再补** |
+| 重新可买 | 把货卖掉、交给工程师或丢弃后，配给恢复可买 |
+| 星系状态 | **Boom 提高**配给（常见约 +50%，个别更高）；War / Civil War / Election / Bust / Civil Unrest / Outbreak / Expansion / Retreat 会降低；**Lockdown 直接停售** |
+| 控制派系 | 出售该商品的派系失去站点控制权时，商品下架，直到它重新控制该站 |
+| 售价 | 卖得越远越贵，**在 200 ly 处达到峰值**；这也是 Powerplay 功勋要求 ≥200 ly 的原因 |
+
+- 换模式、重登（relog）**不能**跳过 10 分钟补货间隔；「在站等 10 分钟再买一批」是标准做法。
+- 单角色单站一轮最多只能拿到该商品的配给上限；工程师解锁量大于上限时（如 Kamitra Cigars 的上限低于 Hera Tani 要求的 50 t），只能分批往返。
+- Fandom 分配表样例（t）：Soontill Relics 80、Harma Silver Sea Rum 60、AZ Cancri Formula 42 54、Shan's Charis Orchid 48、Altairian Skin / Leestian Evil Juice 42、Gerasian Gueuze Beer / Nanomedicines 40、Kinago Violins 3；Boom 时按比例上浮。
+
 ## 类型统计
 
 | 类型 | 数量 |
@@ -184,7 +201,7 @@ type: entity
 
 ## 稀有商品与 Powerplay 功勋
 
-- **Soontill Relics**（Ngurii / Cheranovsky City）是社区“稀有商品刷功勋”路线的主要货源；当地控制派系处于经济繁荣（Boom）等状态时，单次供应可达 **400–600 t**。
+- **Soontill Relics**（Ngurii / Cheranovsky City）是社区“稀有商品刷功勋”路线的主要货源；Fandom 分配表列其**配给上限 80 t**（Boom 时上浮），需按 10 分钟间隔分批购买。社区帖子所称「Boom 时单次供应 400–600 t」与配给上限不符（疑为多角色/多轮累计或旧版数据），以游戏内当时库存为准。
 - 把稀有商品卖到 **200 ly 以外**、自己势力的 **Acquisition（争取）** 星系可换取 Powerplay 功勋；Reinforcement 有 −35% 基础减益（2025-07-03 起另加 −20%～+30% 滑动修正），卖到 Undermining 不加功勋。
 - 稀有商品**不能存放在舰队航母上**，否则失去功勋资格。
 - 完整路线、收益参考与飞船配置见 [[powerplay]] 的“功勋获取”小节，以及 [[guide-links#稀有商品刷功勋]]。
