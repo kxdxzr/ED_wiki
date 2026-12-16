@@ -5,6 +5,24 @@ type: log
 
 # 操作日志
 
+## [2026-12-16] cats-tool | 入库航母自动驾驶工具 CATS
+
+**操作类型**：用户要求「CATS这个软件也入库一下」。wiki 原本没有任何 CATS 条目（全页 grep 无命中），只在航母计算器里出现过 Spansh Carrier Router。
+
+**核实**：**CATS = Carrier Administration and Traversal System**（作者 mck-9061，MIT）。直接读 GitHub README（https://github.com/mck-9061/CATS ，2026-12-16）取得一手说明，未依赖搜索摘要：
+- 两块功能：**Admin**（经 Frontier 官方 API 只读拉多账号航母名称/呼号/信用点/燃料/当前位置、货舱与市场数据）与 **Traversal**（自动规划跳跃、自动跳、氚补给、到达时间估算、按实际跳跃耗时长跳校正、Discord 通知、导入 Spansh FC 路线或用 Spansh API 生成路线、检查氚量仅限个人航母）。
+- 限制与前提：**仅 Windows**（Linux 走 Proton/Wine，macOS 未测试）；**PC 账号 + Odyssey**（管理面板在 Live Horizons 可用，自动跳仅 Odyssey）；**主显示器全屏**、官方支持 1920×1080；**必须默认键位**（自定义键位/手柄/HOTAS 要先备份 binds 再重置）；手动选起点后点 Run CATS 再切回游戏。
+- 氚补给必须按 README 配 `Refuelling mode`（个人 First 8 / After 8、中队 Squadron）+ `Tritium slot`，否则补油不工作；个人航母建议 ≥200 t 货舱船、油箱加满 1,000 t。
+- README 明确：自动跳**技术上违反 Frontier TOS**，开发者不承担账号风险；纯用管理面板读 API 无风险。
+
+**修改**：
+1. `tools-and-resources.md` 新增 **「航母自动驾驶：CATS」** 小节（功能表、使用前提踩坑点、TOS 风险、与计算器的分工），并补 **CTS** 说明——EDCodex 上的 **Carrier Traversal System (CTS)**（congenial-acorn）是 CATS 的重构分支，无 GUI、直接驱动界面、支持 Linux/Proton。
+2. `fleet-carriers.md` 在「航母计算工具」后加 **「航母自动驾驶（CATS）」** 小结，说明计算器只算、CATS 才真的跳，链接到工具页锚点。
+3. `abbreviations.md` 通用术语表 + 全量术语表、`raw/glossary-zh-en.md` 新增第 51 节：CATS 词条（含 Windows/Odyssey/键位限制与 TOS 说明）。
+4. `index.md` 的 `[[fleet-carriers]]` 与 `[[tools-and-resources]]` 摘要补 CATS 检索词。
+
+**备注**：`python audit/check_wiki.py` 0 errors。未把 CATS 写成「官方工具」或「不封号」——README 只说不担责，社区也无公开封号案例。
+
 ## [2026-12-16] revision-batch-1216 | 补 KT2 / 脑树 1 km / GSRP 措辞 / PPOP 四条修订
 
 **操作类型**：`修订建议记事本-ec7bc5a4d1410ca2.md` 新增 4 条（12-15 14:49 / 15:25 / 17:58 / 23:35，均 +08:00）。其中 15:25 条引用的是一条**渲染图片**消息，记事本只存「【图片，未保存内容】」，图片在 `core/data/temp/media_image_20261215152511952_0f0f.png` 找到，内容是「炸果子」长回复，可据此定位被指的内容。

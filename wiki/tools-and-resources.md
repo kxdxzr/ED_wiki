@@ -297,6 +297,29 @@ type: entity
 
 > **CMDRs Toolbox（含 FCC）已关停**，其链接不再可用。真实周账单以游戏内 Codex（Commander → Stats → Fleet Carriers）为准；详见 [[fleet-carriers]]「航母计算工具」。
 
+## 航母自动驾驶：CATS
+
+**CATS（Carrier Administration and Traversal System）** 是社区里最常被提到的**舰队航母自动驾驶**工具——上半是「多航母管理面板」，下半是「自动规划 + 自动跳跃」的飞行计算机。作者 mck-9061，MIT 许可，GitHub https://github.com/mck-9061/CATS（release 提供安装包，管理面板与 traversal 一起装）。
+
+| 模块 | 能做什么 |
+|:---|:---|
+| **管理界面（Admin）** | 通过 Frontier 官方 API **只读**拉取多账号、多艘航母的名称、呼号、信用点、燃料、当前星系，以及货舱与市场数据 |
+| **航线执行（Traversal）** | 自动规划跳跃、**自动跳**（autojumper / flight computer，直接驱动游戏界面）、氚补给流程、到达时间估算、按实际跳跃耗时校正（应对 >15 分钟的长跳）、Discord 通知、从 Spansh 航母航线规划器导入路线或用 Spansh API 自动生成两点间路线、检查氚是否够（仅个人航母） |
+
+**使用前提（踩坑点）**：
+
+- **仅 Windows**（Linux 走 Proton/Wine 可用，macOS 未测试）；**PC 账号 + Odyssey**——管理面板在 Live Horizons 也能用，但自动跳只支持 Odyssey。
+- **游戏必须跑在主显示器全屏**；官方支持 1920×1080，其他分辨率为实验性支持（`resolutions.md` 有清单）。
+- **必须用默认键位**：自定义键位、手柄、HOTAS 都要先备份 binds，再重置成默认键盘 + 鼠标，否则自动跳会按错键。
+- 开始前：停靠在自己航母上，光标停在 **Carrier Services**、右侧内面板回到 home 标签页；填 Journal 目录与航线（每行一个星系，或直接粘 Spansh FC plotter 的 CSV / 纯文本列表）；选起点后点 **Run CATS**，再切回游戏窗口。
+- **氚补给要先在选项里配对**：按 README 选 `Refuelling mode`（个人航母 `Personal (First 8 items)` / `Personal (After 8 items)`、中队航母 `Squadron`）并填 `Tritium slot`，否则自动补油不工作；个人航母建议用 ≥200 t 货舱的船并把航母油箱加满（1,000 t）。
+- 可选开关：`Automatically plot jumps`（关掉则到点弹窗提醒你自己 plot）、`Power saving mode`（实验性，跳与跳之间关开游戏，需 Steam 版）。
+
+> ⚠️ **合规风险**：自动跳本质是自动化输入，**技术上违反 Frontier 的服务条款**。截至 2026 年没有公开的因用 CATS 封号案例，但作者明确不承担账号风险；**只有管理面板是纯读 FDev API、无风险**。
+>
+> **与计算器的分工**：NEWP / Wanderer / PTN / Spansh FC Router 只**算**（成本、氚耗、路线），CATS 负责**真的跳**并把进度推到 Discord；长距离搬航母通常是 Spansh 规划 → CATS 执行。
+
+> **分支项目 CTS**：EDCodex 上另有 **CTS（Carrier Traversal System）** https://github.com/congenial-acorn/CTS ，作者 congenial-acorn，是 CATS 的重构分支（README 明说大部分代码来自 mck-9061/CATS），无 GUI、直接驱动游戏界面、支持 Linux（Proton/Wine）；功能相近，选一个用即可，不要当成两个不同原理的工具。
 
 ## 数据库链接（问「数据库链接」时看这里）
 
@@ -351,6 +374,7 @@ type: entity
 - [[trade-optimization]] — 贸易工具与社区承包商
 - [[diplomacy]] — 外交平台列表
 - [[engineering]] — 使用Inara查询工程师需求
+- [[fleet-carriers]] — 航母成本/维护计算器与 CATS 自动驾驶的分工
 - [[source-ed-bgs-guide]] — BGS指南的参考书目附录
 - [[source-ed-colonization-guide]] — 殖民手册的链接与资源附录
 - [[source-ed-steam-beginner-guide]] — Steam 新手教学
@@ -360,3 +384,4 @@ type: entity
 - [[source-ed-bgs-guide]] — BGS 指南（"BGS必备的互联网资源与软件工具箱"章节）
 - [[source-ed-colonization-guide]] — 殖民手册（附录B链接和资源）
 - [[source-ed-steam-beginner-guide]] — Steam 新手教学（工具推荐分散在各章中）
+- CATS / CTS 仓库 — https://github.com/mck-9061/CATS （README，2026-12-16 读取）、https://github.com/congenial-acorn/CTS 与 EDCodex 条目 https://edcodex.info/?m=tools&entry=621 （CTS 说明与分叉关系）

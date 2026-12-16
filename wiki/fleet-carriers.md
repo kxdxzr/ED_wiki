@@ -112,6 +112,14 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 
 > **注意**：CMDRs Toolbox（原含 FCC 航母计算器）已发布关停公告，其工具多数早已失效，不再作为推荐。第三方计算器只是估算，实际扣费看游戏内 Codex；维护费按上次维护到现在的服务状态按比例计，卸载/暂停时机不同会影响当周账单。
 
+### 航母自动驾驶（CATS）
+
+上面这些工具只**算**，不执行。真要长距离搬航母，社区常用 **CATS（Carrier Administration and Traversal System）**：自动规划跳跃并**自动跳**，支持个人与中队航母、氚自动补给、Discord 进度通知、从 Spansh 航母航线规划器导入路线；附带的多航母管理面板通过 Frontier API 只读查看各账号航母状态。
+
+- **要求**：仅 Windows、仅 Odyssey、主显示器全屏、**默认键位**（自定义键位/HOTAS 先备份再重置），官方分辨率支持 1920×1080。
+- **风险**：自动跳属于自动化输入，**技术上违反 Frontier TOS**（目前无公开封号案例，作者不担责）；只用管理面板读 API 无风险。
+- 完整功能、补给设置步骤与 CTS 分支见 [[tools-and-resources#航母自动驾驶：CATS]]。
+
 ### Tritium 燃料
 - 油箱容量 1,000 吨；新航母自带 ~500 吨
 - 可在空间站购买（~45,000-50,000 Cr/吨）、从冰环开采、或存储在货舱中自行转移至油箱
@@ -148,6 +156,7 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 - [[colonization]] — 航母在殖民物流中的角色
 - [[engineering]] — 工程材料获取
 - [[powerplay]] — 要塞航母（Stronghold Carrier） (势力航母) 与玩家航母的区别
+- [[tools-and-resources]] — 航母计算器与 CATS 自动驾驶工具
 - [[new-player-guide]] — 新手入门
 
 ## 来源
@@ -155,3 +164,4 @@ Odyssey Update 11（2022年3月）添加了可步行进入的航母内部空间�
 - `raw/engineering-manifest-2-optional-internal.md` — 工程改造数据
 - Inara.cz 舰队航母 数据
 - PTN 舰队航母 Owner's Guide — https://pilotstradenetwork.com/
+- CATS（Carrier Administration and Traversal System）README — https://github.com/mck-9061/CATS （2026-12-16 读取：功能列表、Windows/Odyssey/全屏/默认键位限制、TOS 免责声明、氚补给设置步骤）
