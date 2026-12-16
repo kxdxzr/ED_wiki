@@ -105,9 +105,9 @@ C5 +10.5 ly 是探索配装与长距离通勤的标准答案（见 [[ships]]、[
 | 5 | E | 331,780 | 32 | 424 | 0.81 |
 | 5 | D | 995,330 | 16 | 385 | 0.88 |
 
-### 守护者护盾增强（Guardian Shield Reinforcement Package，SRP）
+### 守护者护盾强化包（Guardian Shield Reinforcement Package，GSRP / 社区简称 SRP）
 
-无质量以外的额外耗电面，纯**护盾值加成**（shieldrnf，MJ），与 Bi-Weave/普通护盾发生器叠加：
+**只有守护者版，没有人类版 SRP**——人类侧加护盾是功能挂载 Shield Booster 与 SCB，三者不是同一种模块。GSRP 装在**可选内部**槽，舾装时归在 **Hull Reinforcements** 分类下（不在 Shield Boosters）；效果是纯**固定护盾值加成**（shieldrnf，MJ），不随船体质量缩放，与护盾发生器（普通 / Bi-Weave / Prismatic）叠加；除质量与少量功耗外没有别的代价。科技经纪商**解锁一次**（材料见上表）后，即可在各守护者经纪商用信用点购买：
 
 | 等级 | 评级 | 价格 (Cr) | 质量 (t) | 护盾值 |
 |------|------|-----------|----------|--------|

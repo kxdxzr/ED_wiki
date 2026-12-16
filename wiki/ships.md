@@ -151,7 +151,7 @@ type: entity
 |:---|:---|:---|
 | Type-6 Transporter | 入门货船 | 廉价初始货船的选择。 |
 | Keelback | 武装货船 | 舰载机体验舰；建议直接选 Krait Mk II。 |
-| Krait Mk II | 多用途 / AX | 低温船，传统 AX 选择，也可用于普通战斗，有舰载机机库。 |
+| Krait Mk II | 多用途 / AX | 低温船，传统 AX 选择，也可用于普通战斗，有舰载机机库；社区简称 **KT2**。 |
 | Fer-de-Lance | 纯战斗 | PVP 的 meta 船。 |
 
 ### 大型

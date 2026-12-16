@@ -353,7 +353,10 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 **流程**:
 1. 直接按起点坐标飞到树群上方/旁边；脑树是地表实体，靠近就能看到。**Biological Signals 只存在于旧版本，现行版本只能顺着坐标找。**
-2. 用 Flak 打树冠释放 Phloem Excretion；拉高到 **500 m 以上**再放 Collector 无人机，避免无人机撞树或地形。
+2. 用 Flak 打树冠释放 Phloem Excretion；随后**垂直爬升到约 1,000 m**（社区实测 900–1,250 m 都能刷，700–800 m 也有人成功），把船摆平（俯仰、横滚都归 0°）再放 Collector 无人机，让它们垂直下落到地面材料上。
+   - **不能太低**：低于约 **600 m** 时脑树不会卸载（不 de-render），无人机容易挂在树冠/地形上直接报废。
+   - **不能太高**：收集无人机的作用距离由控制器等级与评级决定（C1C 1,000 m、C1A 1,200 m、C1B 1,400 m、C3B 1,540 m、C5B 1,820 m，EDSY 数据），超出就够不到地面上的材料。
+   - 旧攻略（4.x 早期社区点位图）写「拉高到 500 m 以上」，偏低且容易卡无人机；现行社区通行口径是 **~1 km**。俯仰不水平时无人机是斜着飞出去的，同样会撞树。
 3. 按表中的方位角飞向下一个 patch（船或 SRV 对准角度，按坐标修正）；每个点位 3–5 个 patch。
 4. 拾完退出到主菜单重进刷新；G4 每种上限 **150**，表中“整片产量”是 patch 总量，不是必刷值。
 5. 回 Bubble 后在原始材料交易商（如 Altair 的 **Solo Orbiter**）向下或跨类兑换。
@@ -713,3 +716,4 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 - `raw/engineering/edsy-engineering.json` — EDSY 工程数据的机器可读提取
 - Almanac-Core `data/ships/pre-engineered.jsonc`、`blueprint-merc-coin-costs.jsonc` — https://github.com/Elite-Dangerous-Almanac/Almanac-Core （MercGear 商店价、逐级红币成本；2026-11 数据）
 - Inara.cz Engineers — https://inara.cz/elite/engineers/ （实时数据源）
+- 脑树刷取高度（社区口径）：r/EliteDangerous《Does the Brain Tree farming method with limpets and a Flak Cannon still work?》（2025-08，约 1.2 km，低于该高度树不卸载）、《Brain Tree Farming》（悬停约 1,000 m、船体水平）、《Brain Tree Farming Still Works》（900–1,250 m），以及 Steam《Brain Tree Farming》讨论（700–800 m）；「600 m 以下树不卸载、1 km 是收集无人机上限」见同系列讨论。收集无人机作用距离取自 `raw/module/_index.json`（EDSY Collector Limpet Controller `lpactrng`）。

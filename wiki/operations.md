@@ -64,6 +64,8 @@ type: entity
 | **Powerplay Operations（势力行动）** | 小队可削弱指定势力；可选星系由队长的势力归属与当前位置决定；不能针对自己的势力；未宣誓者可以加入，但不获得 Merits（大厅选项原文 `Powerplay Operations`） |
 
 > 游戏大厅的三个选项依次为 **Join a squad**（加入小队，由匹配系统补位）、**Mercenary Operations**、**Powerplay Operations**；**Join a squad 是匹配入口，不是第三种模式**。上方两行按游戏内顺序排列（Mercenary → Powerplay）。
+>
+> **社区简写**：Powerplay Operations 常写 **PPOP** 或 **PP Op**（游戏内没有这个缩写），问「PPOP 是什么」就是本页的势力行动；Mercenary Operations 一般叫 **Merc Ops**，别与 Powerplay 混。
 
 ## 八种行动
 

@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-16] revision-batch-1216 | 补 KT2 / 脑树 1 km / GSRP 措辞 / PPOP 四条修订
+
+**操作类型**：`修订建议记事本-ec7bc5a4d1410ca2.md` 新增 4 条（12-15 14:49 / 15:25 / 17:58 / 23:35，均 +08:00）。其中 15:25 条引用的是一条**渲染图片**消息，记事本只存「【图片，未保存内容】」，图片在 `core/data/temp/media_image_20261215152511952_0f0f.png` 找到，内容是「炸果子」长回复，可据此定位被指的内容。
+
+**核实与修改**：
+1. **KT2**（14:49，原答「资料里没有对应内容」）：同一提问者 1 分钟后补发「Krait Mk II」，据此确认 **KT2 = Krait Mk II**（社区把 Mk II 读作 "two"，也写 Krait2），Krait Phantom 不用这个缩写。`abbreviations.md` 飞船表与全量术语表、`raw/glossary-zh-en.md` 的 Krait 行、`ships.md` 点评、`index.md` 缩写摘要均补 KT2。
+2. **脑树刷取高度 500 m → ~1 km**（15:25「现在好像是需要1km」）：图片第 3 步原文为「拉高到 500 m 以上再放 Collector」。社区现行口径（r/EliteDangerous 2025-04/08 多帖、Steam 讨论）是悬停 **900–1,250 m**（也有人 700–800 m 成功），并要**船体摆平、俯仰 0°**；低于约 **600 m** 脑树不卸载、无人机容易挂树，太高则超出收集无人机作用距离（EDSY：C1C 1,000 / C1A 1,200 / C1B 1,400 / C3B 1,540 / C5B 1,820 m）。`engineering.md` 流程第 2 步重写并补来源，`index.md` 工程摘要补检索词。
+3. **GSRP/SRP 措辞**（17:58「守护者相关词条的措辞需要调整」）：原词条把 SRP 写成「Shield Reinforcement Package / Guardian Shield Reinforcement，普通 SRP 增加护盾强度」，等于暗示存在人类版 SRP。实际（EDSY `isrp.json` 只有 Guardian 条目）**没有人类版 SRP**——人类侧是功能挂载 Shield Booster 与 SCB；GSRP 是**可选内部**、只有 1–5 级（1E 44 → 5D 215 MJ）、舾装归 **Hull Reinforcements** 分类（常见找不到的原因），科技经纪商**解锁一次**（Module 蓝图×1、Power Cell×17、Technology Component×20、Pattern Delta 24、Hardware Diagnostic Sensor×8）后用信用点购买。`abbreviations.md` 两处、`raw/glossary-zh-en.md`、`guardian-technology.md` 小节标题与正文、`modules-optional.md` 机制补充统一改写。
+4. **PPOP**（23:35「powerplay operation」）：用户口径 PPOP = **Powerplay Operations（势力行动）**，游戏大厅原文即 `Powerplay Operations`，社区另写 PP Op；不是官方缩写。`abbreviations.md` 通用术语表与全量术语表、`raw/glossary-zh-en.md` 势力玩法章、`operations.md` 模式表后均补，并写明 Join a squad 不是第三种模式。
+
+**备注**：`python audit/check_wiki.py` 0 errors。上一轮 AX 表一致性排查另提交为 `e311aef`。
+
 ## [2026-12-16] ax-table-consistency | 修 Hydra 波次计数，标注 NHSS 抽样表与威胁表的两处冲突
 
 **操作类型**：AX 手册 OCR 入库后的交叉核对（图片表 vs 正文表、抽样表 vs 威胁等级表）。
