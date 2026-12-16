@@ -5,6 +5,19 @@ type: log
 
 # 操作日志
 
+## [2026-12-16] ax-table-consistency | 修 Hydra 波次计数，标注 NHSS 抽样表与威胁表的两处冲突
+
+**操作类型**：AX 手册 OCR 入库后的交叉核对（图片表 vs 正文表、抽样表 vs 威胁等级表）。
+
+**核实与修改**：
+1. **Hydra 主炮逐波衰减**（`thargoid-combat-mechanics.md`，AX 手册 4 册 4 号文）：原表头写「连续 8 波命中」，但表内只有 Volley 0–7 共 8 行，其中 Volley 0 是未受伤基准，实际伤害增量只有 **7 波**；表尾「8 波总计」同步改为「7 波累计」。数值不动（755.76 / 627.12 是 7 个增量的和）。
+2. **NHSS 抽样表 vs 威胁等级表**（`signal-sources.md`）：抽样表（Pleiades T3–T9，1,000+ 次 relog）与威胁表有两处对不上，原页照录未说明，容易被答成硬规则——
+   - **T3**：威胁表是「2× Scout」，抽样表行标签却写「Scouts（4–7）」且 T3 列 100%。独立口径（Fandom / PvE 社区表）仍是 T3 = 2 只 Scout，故该行在 T3 列只表示「有 Scout」，不表示真有 4–7 只。
+   - **T5**：威胁表是「4–8× Scout」，抽样里却有 **5% 的 12+ 虫群**（另有 14.2% 空实例）。两种解释都无法从原表确认，按原文保留并标注。
+3. **`index.md`** 的 `[[mining]]` 摘要补 Rhino 投放条件（必须悬停、`Altitude too high`），避免检索层只答「30 m 投放」而漏掉「不能落地」。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-15] rhino-deploy-height-fix | 更正上一版措辞：`Altitude too high` 是硬门槛，不是警告
 
 **操作类型**：用户指出 `rhino-deploy-height` 条目把两件互斥的事并列——「高于阈值提示 Altitude too high」与「Rhino 垂直投放落地」，读起来像「高了也能投，只是有提示」。
