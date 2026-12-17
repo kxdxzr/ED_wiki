@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-17] scanner-scrambler-15s-removed | 删除未复核的 T8 +15 秒/台 说法
+
+**操作类型**：用户追问上一批中「另有 T8 约 +15 秒/台」是什么。复核后发现该说法没有可定位的测试原文，且与主流实测不一致。
+
+**核实**：可复核的社区测试是 Kzak 在 Frontier Forums「Law & Disorder Update」帖给出的 Panther Clipper 对照：0 台 10 秒、1 台 20 秒、……、6 台 70 秒，即每台 +10 秒、无递减；同帖多位玩家（basenji、Tbear7、Screemonster）也报「约 10 秒/台」。搜索到的 Type-8 相关内容只是玩家询问「冷舰 T8 会被哪些扫描影响」，不是 15 秒/台的测量。原句很可能是把不同讨论混在一起，不能作为实测数据保留。
+
+**修改**：`modules-utility.md` 表注与 4.5.0.0 小节、`abbreviations.md` Scanner Scrambler 行、`glossary-zh-en.md` 同词条均删除「T8 约 +15 秒/台」，只保留「每台约 +10 秒、线性叠加、6 台约 70 秒（社区实测，官方未公布倍率）」。上一批日志按 append-only 规则保留，不改写。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-17] revision-batch-1217 | 2026-12-16～17 修订批：扫描扰频器、关怀包、高射炮槽位、废热系数、G4 语义、主力舰译名、OP 别名
 
 **操作类型**：处理 `修订建议记事本-ec7bc5a4d1410ca2.md` 2026-12-16 12:56 至 2026-12-17 02:17 的建议，并纠正上轮回答中几处错误。
