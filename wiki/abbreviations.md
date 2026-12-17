@@ -21,7 +21,7 @@ date: 2026-11-11
 |------|----------|------|----------|
 | 魔改 | Engineering Modification | 指通过工程师（Engineers）对模块进行 G1-G5 改造并附加实验效果；也泛指工程改造后的配置。 | [[engineering]]、[[modules]] |
 | 红币 | Merc Coins | Operations 专属货币，用于兑换 MercGear 预改造装备、蓝图与地面装备改装；最多持有 9,999，每周获取软上限 1,000。 | [[operations]]、[[engineering]] |
-| Ops / 行动 | Operations | Odyssey 的 1–4 人多阶段 PvE 行动，混合步行与太空战斗；这里的 squad 是临时小队，不是 Squadron（中队）。**注意：OP 也常指 Open 开放模式，按上下文区分。** | [[operations]]、[[ship-operations]] |
+| OP / Ops / 行动 | Operation(s) | Odyssey 的 1–4 人多阶段 PvE 行动（Operations），混合步行与太空战斗；**OP = Operation（行动）**，Ops 是复数/口语写法。这里的 squad 是临时小队，不是 Squadron（中队）。**不要把它与 Open（开放模式）混用。** | [[operations]]、[[ship-operations]] |
 | PPOP / PP Op | Powerplay Operations | **势力行动**——Operations 大厅两个模式之一（另一个是 Mercenary Operations）：小队可削弱指定敌对势力，可选星系由队长势力与位置决定，不能针对自己势力，未宣誓者能加入但拿不到 Merits。大厅第三个选项 **Join a squad** 只是匹配入口，不是第三种模式。PPOP 是社区简写，游戏内叫 Powerplay Operations。 | [[operations]]、[[powerplay]] |
 | 八角 | Thargoid | 异形种族 Thargoid 的中文社区简称（也作“八角怪”）；相关战斗玩法见反异形（AX）页。 | [[anti-xeno]] |
 | 八角基地 | Thargoid Sites | 社区口语，指 Thargoid 地表遗迹（Surface Site）、藤壶（Barnacle）、尖塔（Spire）与 Titan 墓地等站点；不是与八角舰船的战斗。类型、坐标、产出与战后状态见外星站点页。 | [[alien-sites]] |
@@ -51,7 +51,7 @@ date: 2026-11-11
 | HGE | High Grade Emissions | 高等级排放信号，高等级工程材料的主要来源之一。 | [[materials]]、[[engineering]] |
 | CG | Community Goal | 社区目标，全服共同推进的限时活动，按贡献发奖励。 | [[community-goals]] |
 | CQC | Close Quarters Combat | **近距离战斗竞技场**（1.4 更新加入）——独立匹配对战，无 NPC 补位；也是飞行员联合会（Pilots Federation）六类等级之一，另有独立竞技等级 1–50 / Prestige 与 CD-43 11917 许可。 | [[ranks]]、[[permits]]、[[version-history]] |
-| OP / Open / PG / Solo | Open / Private Group / Solo | 三种游戏模式：**OP = Open（开放模式）**，所有玩家同实例，有 PvP 与被拦截风险；**PG = Private Group（私密组）**，仅受邀玩家；**Solo（单机）**，只有 NPC。**OP 也常指 Operations（行动）或 Powerplay Operations（PPOP）**，需看上下文区分；BGS 社区规范以所在团体规则为准。 | [[new-player-guide]]、[[pvp]] |
+| Open / PG / Solo | Open / Private Group / Solo | 三种游戏模式：**Open（开放模式）**，所有玩家同实例，有 PvP 与被拦截风险；**PG = Private Group（私密组）**，仅受邀玩家；**Solo（单机）**，只有 NPC。**Open 通常不缩写为 OP；OP 指 Operation（行动）。** BGS 社区规范以所在团体规则为准。 | [[new-player-guide]]、[[pvp]] |
 | NEWP | New Pilots Initiative | 新手玩家组织，带新人入门与 BGS。 | [[player-groups]]、[[new-player-guide]] |
 | PTN | Pilots Trade Network | 玩家贸易/承包组织，订单主要在其 Discord 发布。 | [[tools-and-resources]]、[[trade-optimization]] |
 | FCOC | Fleet Carrier Owners Club | 舰队航母玩家社区，包含免费航母班车（Bubble ↔ Colonia 等）及航母服务、承包交流；Discord：https://discord.gg/fcoc；Reddit：https://www.reddit.com/r/FCOC/。 | [[tools-and-resources]]、[[fleet-carriers]] |

@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-17] op-operation | 更正 OP 含义：OP = Operation，不是 Open
+
+**操作类型**：用户明确「OP = Operation」。上一批把 OP 当作 Open 的别名，方向错了。
+
+**修改**：`abbreviations.md` 通用术语行改为 `OP / Ops / 行动`，注明 **OP = Operation（行动）**、Ops 为复数/口语写法；游戏模式行恢复为 `Open / PG / Solo`，并写明 Open 通常不缩写为 OP。`raw/glossary-zh-en.md` 同步：模式词条去掉 OP=Open，另增 `OP / Ops / 行动` 词条；`index.md` 缩写摘要改为 `OP/Ops=Operations`。上一批日志按 append-only 规则保留，不改写。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-17] flak-abbrev | 武器简称表新增 Flak = Remote Release Flak Launcher
 
 **操作类型**：用户要求「Remote Release Flak 需要在简称表里加 Flak 代表这个」。
