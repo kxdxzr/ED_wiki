@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-17] log-superseded-markers | 给已推翻的两条日志结论加「勿引用」标记
+
+**操作类型**：检索层自检。`revision-batch-1217` 条目里有两句话已被同日后续提交推翻，但日志原文仍会命中检索：①「T8 约 +15 秒/台」；②「OP = Open（开放模式）」。日志按规范不重写，只在原句后追加更正指向。
+
+**修改**：`log.md` 的 `revision-batch-1217` 第 1 条追加「该句无可靠出处，已在同日 `scanner-scrambler-15s-removed` 条目删除，勿再引用」；第 7 条追加「此判断已被推翻，见同日 `op-operation` 条目：OP = Operation，不是 Open」。正文条目（`modules-utility.md`、`abbreviations.md`、`glossary-zh-en.md`）保持已修正状态，未改动。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-17] op-operation | 更正 OP 含义：OP = Operation，不是 Open
 
 **操作类型**：用户明确「OP = Operation」。上一批把 OP 当作 Open 的别名，方向错了。
@@ -36,13 +44,13 @@ type: log
 **操作类型**：处理 `修订建议记事本-ec7bc5a4d1410ca2.md` 2026-12-16 12:56 至 2026-12-17 02:17 的建议，并纠正上轮回答中几处错误。
 
 **核实与修改**：
-1. **Scanner Scrambler（12-16 12:56）**：EDSY 未给被动扫描耗时倍率，Frontier 4.5.0.0 更新说明只写「Increases scan times」。社区实测（Reddit r/EliteDangerous 2026-12-15/16 多帖，非官方）每台约 +10 秒、线性叠加，6 台时 NPC 扫描约 70 秒；另有冷舰配置 T8 玩家报告约 +15 秒/台。`modules-utility.md`（表注 + 4.5.0.0 小节）、`abbreviations.md`（4.5.0.0 补充表）、`glossary-zh-en.md` 第 49 节均补「社区实测 / 官方未公布倍率」。
+1. **Scanner Scrambler（12-16 12:56）**：EDSY 未给被动扫描耗时倍率，Frontier 4.5.0.0 更新说明只写「Increases scan times」。社区实测（Reddit r/EliteDangerous 2026-12-15/16 多帖，非官方）每台约 +10 秒、线性叠加，6 台时 NPC 扫描约 70 秒；另有冷舰配置 T8 玩家报告约 +15 秒/台（**该句无可靠出处，已在同日「scanner-scrambler-15s-removed」条目删除，勿再引用**）。`modules-utility.md`（表注 + 4.5.0.0 小节）、`abbreviations.md`（4.5.0.0 补充表）、`glossary-zh-en.md` 第 49 节均补「社区实测 / 官方未公布倍率」。
 2. **关怀包 Care Package（12-17 02:17）**：据 `raw/update logs/Patch4.2.2.0.md` 官方「Powerplay Care Packages」节：未领取 30 天过期，到期在下一次维护自动开启（开启前收件箱提醒）；溢出材料按等级转 Cr：G1 2,000 / G2 4,000 / G3 8,000 / G4 16,000 / G5 32,000；非 Odyssey 玩家不再获得 Odyssey 专属材料（同样转 Cr）；补丁前获得的包自 2025-11-20 起自动开启。`powerplay.md` 等级表后新增「关怀包」说明块，`abbreviations.md` 与 `glossary-zh-en.md` 词条补全转换表。
 3. **Remote Release Flak Launcher（12-16 13:22）**：上轮回答误称其为「远程武器挂架、不占固定武器槽」。据 Fandom 与 EDSY `hex.json`：它是 **2 级武器槽（Class 2 hardpoint，B 级）**，有固定（261,800 Cr）与炮塔（1,259,200 Cr）两种；按住扳机延迟引信、松手引爆；专打 Thargon Swarm，对普通舰船基本无效；也可炸落小行星表面 outcrop 刷原材料。修正 `anti-xeno.md` 反异形武器表、`abbreviations.md` 爆炸类武器表、`glossary-zh-en.md`。
 4. **散热效率 = 废热系数（12-16 15:49）**：`modules-core.md` 表头及 EDSY 的 Heat Efficiency 实际是发电机产生的**废热系数**，越低越好（A 0.40 最好，E 1.00 最差），不是效率百分比。`modules-core.md` 表头改「散热效率（废热系数，越低越好）」并在表后加说明块，机制补充、`abbreviations.md` / `glossary-zh-en.md` 发电机词条同步；顺带修正守护者混合发电机中文词条（原文写「更轻、散热更优但功率略低」，实际是功率高约 32%、质量高约 17%、废热系数更高 0.50 vs 0.40）。超低排放发电装置相关表述由「提升热效率」改为「降低废热系数」。
 5. **G4 语义（12-16 15:53）**：G4 = Grade 4 工程改造等级，不是 Class 4 模块尺寸；`modules-core.md` 5A 对比表注、`abbreviations.md` G1–G5 行、`glossary-zh-en.md` G1–G5 行均加醒目说明。
 6. **Capital Ship 译名（12-17）**：统一由「资本舰」改为「主力舰」，旧译保留说明。改 `operations.md` 两处、`ship-operations.md`、`abbreviations.md` 与 `glossary-zh-en.md` 词条。
-7. **OP 别名（12-17 01:40）**：`abbreviations.md` 模式行改为 `OP / Open / PG / Solo`，明确 OP = Open（开放模式），并注明 OP 也常指 Operations / Powerplay Operations；`Ops / 行动` 行与 `glossary-zh-en.md` 游戏基础章新增的模式词条同步消歧。
+7. **OP 别名（12-17 01:40）**：`abbreviations.md` 模式行改为 `OP / Open / PG / Solo`，明确 OP = Open（开放模式），并注明 OP 也常指 Operations / Powerplay Operations；`Ops / 行动` 行与 `glossary-zh-en.md` 游戏基础章新增的模式词条同步消歧。（**此判断已被推翻，见同日「op-operation」条目：OP = Operation，不是 Open**。）
 
 **未改项说明**：HGE 是信号源、掉落的 G5 制造材料不是商品，没有银河平均价（GAP 仅适用于商品）——上轮「HGE 价格无法直接给出」的答复正确，不改 wiki。Spansh 工具清单现条目已含 8 项，未写「Loot Finder」（Spansh 没有此工具），保持现状。
 
