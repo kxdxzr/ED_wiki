@@ -157,7 +157,7 @@ type: entity
 | 中文名 | 英文名 | 分类 | 效果 |
 |--------|--------|------|------|
 | 急速等离子加速器 | Rapid Plasma Accelerator | 大型武器槽 | 增加弹丸飞行时间与射速，整体更易命中目标 |
-| 超低排放发电装置 | Super Low Emissions Powerplant | 核心内部 | 「低排放」发电装置的替代版本，显著提升热效率 |
+| 超低排放发电装置 | Super Low Emissions Powerplant | 核心内部 | 「低排放」发电装置的替代版本，显著降低废热系数（提升散热表现） |
 
 ## 如何读表
 

@@ -83,7 +83,7 @@ Anti-Xeno (AX) 战斗是精英：危险中对抗 Thargoid（中文社区简称�
 | **Modified Guardian Plasma Charger** | ⭐⭐ 很好 | 预改造（同样需 Mbooni 许可）。巨大伤害。心跳狙击难度更高 |
 | **强化AX多管机炮（Enhanced AX Multi-Cannon，Gimballed）** | ⭐⭐ 入门 | 从**救援巨舰（Rescue Megaship）**用 Cr 购买。无需守护者解锁。Cyclops+侦察者足够 |
 | **Azimuth 强化AX多管机炮** | ⭐⭐ 进阶 | 预改造升级版。Basilisk+ 心跳狙击可用 |
-| **Remote Release Flak Launcher** | ⭐⭐⭐ 必备 | **唯一有效**对抗 Thargon Swarm 的武器 |
+| **Remote Release Flak Launcher** | ⭐⭐⭐ 必备 | **2 级武器槽**（Class 2 hardpoint，B 级，固定 / 炮塔；见 [[modules-weapons]]）：按住扳机延迟引信、松手引爆；**唯一有效**对抗 Thargon Swarm，对普通舰船基本无效；也可用于炸落小行星表面露头（outcrop）刷原材料 |
 | **热排放光束激光（Thermal Vent Beam Laser）** | ⭐⭐ 推荐 | Long Range + Thermal Vent。管理热量 + 削弱 拦截机 护盾 |
 
 ### 工程最低要求

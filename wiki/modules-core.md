@@ -17,7 +17,7 @@ type: entity
 
 飞船发电机（Power Plant，PP，玩家有时称发电机）和配电器（Power Distributor，PD）是不同模块。发电机故障期间功率输出暂降至额定输出的 **40%**；完整度降至 **0%** 后，未故障时通常保持额定输出的 **50%**，但仍可能发生故障，故障期间降至 **40%**；完整度 0% 且同时故障时低至 **20%**（ED PvE Combat Wiki）。这里比较的是发电机额定输出功率，不是 PD 电容容量或充能率。来源：[ED PvE Combat Wiki — Power Priorities](https://sites.google.com/view/ed-pve-combat/outfitting/power-priorities)、[Elite Dangerous Wiki — Outfitting](https://elite-dangerous.fandom.com/wiki/Outfitting)。
 
-| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功率输出 (MW) | 散热效率 |
+| 名称 | 级别 | 评级 | 价格 (Cr) | 质量 (t) | 功率输出 (MW) | 散热效率（废热系数，越低越好） |
 |------|------|------|------|------|------|------|
 | Power Plant | 2 | E | 1,980 | 2.5 | 6.40 | 1.00 |
 | Power Plant | 2 | D | 5,930 | 1.0 | 7.20 | 0.75 |
@@ -61,6 +61,8 @@ type: entity
 | Power Plant | 8 | B | 38,913,290 | 128.0 | 33.00 | 0.45 |
 | Power Plant | 8 | A | 116,739,870 | 80.0 | 36.00 | 0.40 |
 | Guardian Hybrid Power Plant | 8 | A | 140,087,850 | 93.6 | 47.50 | 0.50 |
+
+> **「散热效率」怎么读**：该列（EDSY 称 Heat Efficiency）实际是发电机产生的**废热系数**，数值越低越好（A 级 0.40 最好，E 级 1.00 最差），**不是「效率百分比」**。EDSY 的 Heat Efficiency 字段容易被误读为越高越好；发电机废热会计入飞船总热量。
 
 ## Thrusters（ct）— 39 个变体
 
@@ -434,13 +436,13 @@ type: entity
 
 ## 4.5.0.0 新增核心模块（Law & Disorder）
 
-- **超低排放发电装置（Super Low Emissions Powerplant）**：Merc Gear 新模块，「低排放」发电装置的替代版本，显著提升热效率。完整新模块清单见 [[modules]]。
+- **超低排放发电装置（Super Low Emissions Powerplant）**：Merc Gear 新模块，「低排放」发电装置的替代版本，显著降低废热系数（提升散热表现）。完整新模块清单见 [[modules]]。
 
 ## 机制补充
 
 以下为 Fandom ED Wiki 对应模块页的使用机制（2026-11-12 抓取），补充表格之外的行为差异。
 
-- **发电机**：评级决定散热效率（A 0.40 最好，E 1.00 最差），级别决定输出功率；发电机废热会计入飞船总热量。配船时可用模块优先级，在超载时自动关闭低优先级模块。**守护者混合发电机（Guardian Hybrid Power Plant）** 输出比同级人类 A 级高 32%、发热高 25%、质量高 17%，且不能做常规工程改造；需科技经纪人（Technology Broker）解锁，完整数值见 [[guardian-technology]]。
+- **发电机**：评级决定**废热系数**（表头旧称「散热效率」，EDSY 称 Heat Efficiency）——A 0.40 最好、E 1.00 最差，**数值越低废热越少，不是效率百分比**；级别决定输出功率；发电机废热会计入飞船总热量。配船时可用模块优先级，在超载时自动关闭低优先级模块。**守护者混合发电机（Guardian Hybrid Power Plant）** 输出比同级人类 A 级高 32%、废热系数更高（0.50 vs 0.40，发热高 25%）、质量高 17%，且不能做常规工程改造；需科技经纪人（Technology Broker）解锁，完整数值见 [[guardian-technology]]。
 - **Thrusters**：Optimal Mass 是发挥全部推力的质量上限；超过后速度与机动性下降。更高级别/评级提高 Optimal Mass，但质量、功耗与价格也更高。**Enhanced Performance Thrusters**（简称 EPT，中文俗称「竞速推」）**只在特定工程师工坊出售**（Fandom 列出 5 处：Deciat 的 Farseer Inc.、Maia 的 Abel Laboratory、Khun 的 Long Sight Base、Shenve 的 Cinder Dock、Luchtaine 的 The Brig；各有访问条件），并非「仅限工程师飞船使用」——凡推进器槽位为 2/3 级的船都可购买安装；显著提高小型船速度，代价是更高的功耗与价格。
 - **Frame Shift Drive**：class 决定单次跳跃的最大燃料消耗，rating 决定 Optimal Mass；两者共同决定跳跃距离。SCO 型可在超巡中短时超速，但燃料消耗与发热显著增加。
 - **生命维持系统**：评级决定座舱破损后的应急氧气时间；A 级最长、E 级最短。生命维持被击毁或座舱破裂后开始倒计时。
@@ -452,21 +454,21 @@ type: entity
 
 ### Guardian 与工程模块对比（5A）
 
-同级同评级、无实验效果为基准；工程值按 EDSY stock × 蓝图倍率计算（`raw/engineering/edsy-engineering.json`，2026-10-21）。百分比差异适用于其他级别，绝对 MW 随级别缩放；充能时间按 4 pips 标称值、空仓回满计算。
+同级同评级、无实验效果为基准；工程值按 EDSY stock × 蓝图倍率计算（`raw/engineering/edsy-engineering.json`，2026-10-21）。百分比差异适用于其他级别，绝对 MW 随级别缩放；充能时间按 4 pips 标称值、空仓回满计算。表中 **G4 / G5 指工程改造等级（Grade 4 / Grade 5），不是模块尺寸 Class 4 / Class 5（级别）**。
 
 **发电机**
 
 | 项目 | 人类 5A | G4 过充 | G5 过充 | Guardian 5A |
 |------|---------|---------|---------|-------------|
 | 发电容量 (MW) | 20.40 | 27.13 | 28.56 | 26.90 |
-| 热效率（越低越好） | 0.40 | 0.48 | 0.50 | 0.50 |
+| 废热系数 / 散热效率（越低越好） | 0.40 | 0.48 | 0.50 | 0.50 |
 | 质量 (t) | 10.0 | 10.0 | 10.0 | 11.7 |
 | 完整度 | 106 | 85 | 80 | 106 |
 | 工程 | 可 | G1–G5 | G1–G5 | 不可 |
 
-- G5 过充 + 巨兽化：29.99 MW（比 Guardian 高 11.5%），质量 11.0 t，热效率 0.50。
-- G5 过充 + 热扩散：热效率 0.45，功率仍为 28.56 MW。
-- G4/G5 过充在功率与质量上占优，热效率 G4 更好、G5 与 Guardian 持平；Guardian 只剩完整度（106 vs G5 80）和免工程两点优势。
+- G5 过充 + 巨兽化：29.99 MW（比 Guardian 高 11.5%），质量 11.0 t，废热系数 0.50。
+- G5 过充 + 热扩散：废热系数 0.45，功率仍为 28.56 MW。
+- G4/G5 过充在功率与质量上占优，废热系数 G4 更低（更好）、G5 与 Guardian 持平；Guardian 只剩完整度（106 vs G5 80）和免工程两点优势。
 
 **能量分配器**
 

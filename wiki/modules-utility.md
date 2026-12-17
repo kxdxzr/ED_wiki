@@ -106,11 +106,11 @@ type: entity
 | Manifest Scan Neutraliser | 0 | E | 1,041,480 | 3.0 | 0.40 | — | — | — | — | — |
 | Scanner Scrambler | 0 | F | 824,070 | 0.5 | 0.20 | — | — | — | — | — |
 
-> 新增两行数值来自 EDSY 2026-12-06（见 [[modules]] 专节）：Manifest Scan Neutraliser 的 `ecmpwr` 10 / `ecmdur` 3.0 s、`reserved:{19:1}`（Copperhead 专属）；Scanner Scrambler 的被动扫描耗时倍率 EDSY 未给出，效果以官方说明为准。
+> 新增两行数值来自 EDSY 2026-12-06（见 [[modules]] 专节）：Manifest Scan Neutraliser 的 `ecmpwr` 10 / `ecmdur` 3.0 s、`reserved:{19:1}`（Copperhead 专属）；Scanner Scrambler 的被动扫描耗时倍率 EDSY 未给出，Frontier 4.5.0.0 更新说明只写「Increases scan times」，未公布倍率。**社区实测（2026-12-15/16，非官方数值）**：每装一台约 +10 秒、可叠加，6 台时 NPC 扫描约 70 秒；另有冷舰配置的 T8 玩家报告约 +15 秒/台（受配置影响）。
 
 ## 4.5.0.0 新增功能挂点（Law & Disorder）
 
-- **扫描扰频器（Scanner Scrambler）**：全船可用，被动延长被动扫描与货舱扫描耗时。
+- **扫描扰频器（Scanner Scrambler）**：全船可用，被动延长被动扫描与货舱扫描耗时。社区实测每台约 +10 秒、线性叠加（6 台时 NPC 扫描约 70 秒），官方未公布倍率；另有 T8 玩家报告约 +15 秒/台。
 - **货舱清单扫描中和器（Manifest Scan Neutraliser）**：Copperhead 专属，提前触发后让完成的货舱扫描显示空舱。
 - **Kill Warrant Scanner（赏金扫描仪）已于 4.5.0.0 移除**，下方 KWS 表为历史数据；完整新模块清单见 [[modules]]。
 

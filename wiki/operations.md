@@ -31,7 +31,7 @@ type: entity
 
 ## Operation Runner（行动母舰）
 
-**Operation Runner**（中文维基译“行动奔袭者”，社区也称 Runner / Frontline Runner）是 前线解决方案 从 3312 年起建造的小型资本舰（Capital Ship）。
+**Operation Runner**（中文维基译“行动奔袭者”，社区也称 Runner / Frontline Runner）是 前线解决方案 从 3312 年起建造的小型主力舰（Capital Ship）。
 
 - **不可购买、不可驾驶**；只有 **4 个停机坪**，可停 Small / Medium / Large 飞船
 - 小队的**部署点、重生点、补给点与撤离点**；每局行动都从它开始、在它结束
@@ -188,7 +188,7 @@ type: entity
   1. 响应地面定居点的求救，先清掉空中的封锁舰队
   2. 处理定居点的反舰炮塔（摧毁或关闭）；炮塔未清时飞船只能停在远处，可改用 **SRV** 接近
   3. 清剿定居点内的步行 NPC；也可以打掉降落的 **dropship**，或用飞船导弹支援
-  4. 地面清空后返回飞船，迎战更大的威胁：一艘失控的 **资本舰（capital ship）**
+  4. 地面清空后返回飞船，迎战更大的威胁：一艘失控的 **主力舰（capital ship）**
   5. 摧毁其 **heat relay**，把它逼退
 - 装备：
   - 必需：至少 1 艘空战船
