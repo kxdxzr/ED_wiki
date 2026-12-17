@@ -5,6 +5,14 @@ type: log
 
 # 操作日志
 
+## [2026-12-17] flak-abbrev | 武器简称表新增 Flak = Remote Release Flak Launcher
+
+**操作类型**：用户要求「Remote Release Flak 需要在简称表里加 Flak 代表这个」。
+
+**修改**：`abbreviations.md` 的「武器（Weapon）」简写表新增 `Flak` 行，指向 `Remote Release Flak Launcher`（远程释放高射炮 / 远程高射炮），并保留 2 级武器槽（固定 / 炮塔）、按住扳机松手引爆、反 Thargon 虫群与炸落小行星露头等要点；全量术语表的对应行与 `raw/glossary-zh-en.md` 词条中文列同步补 `Flak /` 别名。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-17] scanner-scrambler-15s-removed | 删除未复核的 T8 +15 秒/台 说法
 
 **操作类型**：用户追问上一批中「另有 T8 约 +15 秒/台」是什么。复核后发现该说法没有可定位的测试原文，且与主流实测不一致。
