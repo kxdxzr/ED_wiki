@@ -5,6 +5,23 @@ type: log
 
 # 操作日志
 
+## [2026-12-17] weapon-abbrev-gauss-axmc-kestrel | 武器简称补录：高斯、AXMC / EAXMC、隼专武
+
+**操作类型**：用户指出三处简称缺口并给出社区口径——Guardian Gauss Cannon → **高斯**；AXMC 补录，且口语 AXMC **通常指 Enhanced AX Multi-Cannon**，基础版 AX Multi-Cannon 是它的下位替代；Enhanced AX Multi-Cannon → **EAXMC**；Mk II Plasma Shock Accelerator → **隼专武**。
+
+**核实**：
+1. **隼 = Kestrel Mk II**（`abbreviations.md` 飞船表，2026-11-11 用户口径，非 Eagle）；Mk II Plasma Shock Accelerator 为 Kestrel Mk II 专属（`modules-weapons.md` 机制段、`modules.md` Mk II 索引）。
+2. **Enhanced 确实强于基础版**：C2 固定 27.90 vs 23.64 DPS、C3 固定 42.90 vs 35.97 DPS（`modules-weapons.md` AX 多管机炮表），约 +18–19%；**万向节版本只有 Enhanced 有**，基础版只有固定/炮塔。
+3. **Guardian Gauss Cannon 有 C1/C2 两种**，原词条写「Class 2固定」不准确；穿甲 140 为全变体 AX 武器最高。
+
+**修改**：
+- `abbreviations.md` 武器简称表新增 4 行：`高斯 / Gauss`、`隼专武`、`AXMC`、`EAXMC`。AXMC 行写明「口语通常指增强版、基础版是下位替代、精确写 EAXMC」；EAXMC 行写明**固定 / 万向 / 炮塔三种挂载齐全**（基础版只有固定和炮塔），并列出三种挂载的 C2/C3 DPS（C2 27.90 / 26.40 / 12.50，C3 42.90 / 41.80 / 24.40）。
+- `abbreviations.md` 全量表与 `raw/glossary-zh-en.md` 同步四处：Gauss 改「Class 1/2」并加「高斯 / Gauss」；AX Multi-Cannon 加 AXMC 口径；Enhanced AX Multi-Cannon 加「缩写 EAXMC」；Mk II 等离子冲击加速器加「Kestrel Mk II（隼）专属、社区称隼专武」。
+- `thargoid-combat-mechanics.md` 刷侦察机推荐由「L 级炮塔 AXMC」改为「L 级炮塔 Enhanced AX Multi-Cannon（EAXMC）」，与新口径一致。
+- `index.md` 检索摘要的武器简称列表补入 高斯 / AXMC / EAXMC / 隼专武。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-17] log-superseded-markers | 给已推翻的两条日志结论加「勿引用」标记
 
 **操作类型**：检索层自检。`revision-batch-1217` 条目里有两句话已被同日后续提交推翻，但日志原文仍会命中检索：①「T8 约 +15 秒/台」；②「OP = Open（开放模式）」。日志按规范不重写，只在原句后追加更正指向。
