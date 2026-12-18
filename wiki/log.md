@@ -5,6 +5,24 @@ type: log
 
 # 操作日志
 
+## [2026-12-18] scan-remaining-unlockables | 复核其余【解锁】项是否实为兑换；修正 Caustic Sink 为 Cr 直接购买
+
+**操作类型**：回答用户「还有什么其他的可能也是兑换的吗」——逐项复核 `wiki/unlockables.md` 中仍标【解锁】的条目与其余科技经纪商装备。
+
+**线上核对（2026-12-18，Fandom `Technology_Broker` + 各模块页 + 官方公告）**：
+- **人类科技经纪商 Unlocks（永久解锁）**：Corrosion Resistant Cargo Rack、Enzyme Missile Rack、Meta Alloy HRP、Remote Release Flechette（固定/炮塔）——均为交一次材料后永久可用 Cr 购买，与表内【解锁】一致。
+- **人类科技经纪商 Purchases（按次兑换）**：Engineered DSS V1、Engineered FSD V1（5A 非 SCO）、Engineered Seeker Missile Rack V1、Modified Mining Laser——均与表内【兑换】一致。
+- **Cosmetics**：Thargoid Bobblehead 为一次解锁后 Livery 永久免费使用，属永久解锁（非兑换）。
+- **守护者 Unlocks（永久解锁）**：Guardian FSD Booster、Gauss / Plasma / Shard Cannon、HRP / MRP / SRP、Hybrid Power Plant / Distributor、XG7 / XG8 / XG9。
+- **守护者 Purchases（按次兑换）**：Modified Gauss / Plasma / Shard Cannon（C1/C2），`guardian-technology.md` 已标按次兑换。
+- **救援巨舰**：Azimuth Enhanced AX Multi-cannon（C2/C3）为按次兑换；**Caustic Sink Launcher** 与 **Thargoid Pulse Neutraliser** 自 2024-02-29 起已取消科技经纪商材料要求，改为救援巨舰用 Cr 直接购买（官方公告《Titan Combat Rewards & Changes》；Fandom 两模块页均注明）。Fandom `Technology_Broker` 的 Rescue Megaship 表仍列旧材料，属未同步的旧数据。
+- **结论**：无其他【解锁】项应改为【兑换】；唯一需改的是把 Caustic Sink 从「永久解锁」清单移出。
+
+**修改**：
+- `wiki/unlockables.md`：「永久解锁」清单删去「救援巨舰的 Caustic Sink」；第三条改为「已取消材料要求（Cr 直接购买，既非解锁也非兑换）」，同时列 Caustic Sink Launcher 与 Thargoid Pulse Neutraliser；来源补 Fandom 模块页与官方公告。
+- `wiki/log.md`：上条 `online-verify-exchange-and-heatsink` 的「未核对 Caustic Sink」备注行内追加取代标记。
+- `python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-18] online-verify-exchange-and-heatsink | 线上核对兑换分类，修正 Sirius 散热片数值与 AX 导弹架分类
 
 **操作类型**：用户要求「线上检索核对一下这些」——核对 `exchange-sirius-heat-sink`、`exchange-all-preengineered-fsds` 的兑换结论，并顺带核对相关数值。
@@ -25,7 +43,7 @@ type: log
 - `wiki/index.md:85`：unlockables 摘要重写，把 Sirius AX 导弹架移入按次兑换。
 - `python audit/check_wiki.py` 0 errors。
 
-**备注**：`wiki/unlockables.md` 的「永久解锁」清单仍保留「救援巨舰的 Caustic Sink」；本次未核对 Caustic Sink 的兑换方式，如确认也属按次兑换再改。
+**备注**：`wiki/unlockables.md` 的「永久解锁」清单仍保留「救援巨舰的 Caustic Sink」；本次未核对 Caustic Sink 的兑换方式，如确认也属按次兑换再改。（已被 `scan-remaining-unlockables` 取代：Caustic Sink 自 2024-02-29 起取消材料要求，改为救援巨舰 Cr 直接购买，既非永久解锁也非按次兑换。）
 
 ## [2026-12-18] exchange-all-preengineered-fsds | 明确所有预改造 FSD 均为按次兑换
 

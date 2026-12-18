@@ -18,10 +18,10 @@ type: entity
 
 > 下表材料数量来自 INARA Technology Broker（2026-11-26 抓取），是**解锁 / 兑换所需材料**而非库存证明；游戏内数值随版本调整时以界面为准。
 
-> **解锁 vs 兑换（别混淆，来源：Fandom `Technology Broker`）**：
-> - **永久解锁**（交一次材料，之后任意同类型经纪人处用 Cr 无限购买）：人类侧耐腐蚀货舱架、Enzyme 导弹架、Meta Alloy HRP、Remote Release Flechette、Shock Cannon 各变体；Bobblehead 一次解锁后 Livery 免费使用；守护者绝大多数模块/武器与 XG7/XG8/XG9；救援巨舰的 Caustic Sink。
+> **解锁 vs 兑换（别混淆，来源：Fandom `Technology Broker` 与各模块页）**：
+> - **永久解锁**（交一次材料，之后任意同类型经纪人处用 Cr 无限购买）：人类侧耐腐蚀货舱架、Enzyme 导弹架、Meta Alloy HRP、Remote Release Flechette、Shock Cannon 各变体；Bobblehead（Thargoid Bobblehead）一次解锁后 Livery 免费使用；守护者绝大多数模块/武器与 XG7/XG8/XG9。
 > - **按次兑换**（每交一次材料得 1 个模块进本地舾装存储，不是永久解锁）：**所有预改造 FSD**（Engineered FSD V1 非 SCO、预改造 SCO FSD V1）、Engineered DSS V1、Engineered Seeker Missile Rack V1、Modified Mining Laser、**Sirius Heat Sink Launcher**、**Sirius AX Missile Rack**；守护者 Modified Gauss / Plasma / Shard Cannon；救援巨舰的 Azimuth 强化 AX 多管机炮。
-> - **非材料兑换**：救援巨舰的 Thargoid Pulse Neutraliser 自 2024-02-29 起已取消材料要求，直接用 Cr 购买（见 [[anti-xeno]]、[[materials]]）。
+> - **已取消材料要求（Cr 直接购买，既非解锁也非兑换）**：救援巨舰的 Caustic Sink Launcher 与 Thargoid Pulse Neutraliser 自 2024-02-29 起已取消科技经纪商材料要求，可直接用 Cr 购买（官方公告《Titan Combat Rewards & Changes》；见 [[anti-xeno]]、[[materials]]）。
 
 ## 人类科技经纪商装备（解锁 / 兑换）
 
@@ -69,4 +69,6 @@ Guardian 模块、武器和 XG7/XG8/XG9 舰载机需要守护者科技经纪人�
 ## 来源
 
 - INARA Technology Broker：https://inara.cz/elite/techbroker/ （2026-11-26 抓取）
+- Fandom `Technology_Broker`（2026-10-19 修订）、`Caustic_Sink_Launcher`、`Thargoid_Pulse_Neutraliser`（2026-12-18 核对）
+- 官方公告《Titan Combat Rewards & Changes》（2024-02-29）：https://www.elitedangerous.com/news/titan-combat-rewards-changes
 - [[guardian-technology]]、[[fsd-technology]]、[[powerplay]] 的既有口径
