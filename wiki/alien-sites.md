@@ -177,7 +177,16 @@ HIP 22460 是 Pleiades 附近的无人星系，有**两处地表遗迹（Thargoi
 
 ### 小型守护者建筑（Small Guardian Structure）
 
-小型结构有数种布局，最多 **6 架守护者防卫无人机（Guardian Sentinel）** 同时巡逻。**远古数据终端（Ancient Data Terminal）** 需要 **远古遗物（Ancient Relic）** 激活，扫描核心获得：
+小型结构按布局分型，最多 **6 架守护者防卫无人机（Guardian Sentinel）** 同时巡逻。**布局决定数据终端给哪种蓝图片段**（布局名为 Canonn 社区命名，非游戏内名称）：
+
+| 布局 | 尺寸 | 数据终端产出 |
+|------|------|--------------|
+| Turtle | 小型 | **Module** 蓝图碎片 |
+| Bear / Hammerbot / Bowl | 小型 | **Weapon** 蓝图碎片（三型都产武器） |
+| Squid / Robolobster / Stickyhand | 中型 | **Vessel** 蓝图碎片（需 Ancient Key，见下节） |
+| Fistbump / Lacrosse / Crossroads | 微型 | 无数据终端，不值得降落 |
+
+**远古数据终端（Ancient Data Terminal）** 需要 **远古遗物（Ancient Relic）** 激活，扫描核心获得：
 
 - **Guardian Module Blueprint Segment**（模块）
 - **Guardian Weapon Blueprint Segment**（武器）
@@ -185,7 +194,7 @@ HIP 22460 是 Pleiades 附近的无人星系，有**两处地表遗迹（Thargoi
 
 同一玩家连续扫描同一 terminal 不会重复获得数据，**重新登录**后可再次扫描；多人可轮流激活同一站点。
 
-**模块蓝图来源（17 处，按距 Sol 排序）**：
+**模块蓝图来源（17 处，均为 Turtle 布局，按距 Sol 排序）**：
 
 | 系统 | 行星 | 距 Sol (ly) |
 |------|------|------------:|
@@ -207,15 +216,16 @@ HIP 22460 是 Pleiades 附近的无人星系，有**两处地表遗迹（Thargoi
 | Col 173 Sector SU-O d6-54 | B 2 | 1,007.92 |
 | HD 63154 | B 3 a | 1,009.80 |
 
-**武器蓝图常用站点**（社区整理，非官方固定表）：
+**武器蓝图常用站点**（社区整理，非官方固定表；武器站点只有 Bear / Hammerbot / Bowl 三种布局）：
 
-| 系统 | 行星 | 备注 |
-|------|------|------|
-| Synuefe EU-Q c21-10 | A 3 | Canonn 称 “Bear” 布局，最常用 |
-| Vela Dark Region EG-X B1-1 | A 1 | |
-| Col 173 Sector HR-M B23-3 | B 7 | |
-| Synuefe ZL-J d10-109 | E 3 | |
-| Synuefe GV-T b50-4 | B 1 | AXI 推荐；光照差，带夜视 |
+| 系统 | 行星 | 布局 | 备注 |
+|------|------|------|------|
+| Synuefe EU-Q c21-10 | A 3 | Bear | 最常用 |
+| Vela Dark Region EG-X B1-1 | A 1 | Bear | |
+| Col 173 Sector HR-M B23-3 | B 7 | Hammerbot | |
+| Synuefe ZL-J d10-109 | E 3 | Hammerbot | |
+| Synuefe GV-T b50-4 | B 1 | Bear | AXI 推荐；光照差，带夜视 |
+| Synuefe BH-J d10-68 | C 1 | Bowl | 补 Bowl 变体（坐标 -15.3128 / 53.2152；ED Utilities、Inara 日志） |
 
 > 小型结构的 terminal 只给 **Module 或 Weapon** 中的一种，取决于站点；不确定时先扫一次看获得哪种 Segment。武器解锁共需 18 个 Weapon Blueprint Fragment，模块共需 6 个 Module Blueprint Fragment。
 
@@ -245,6 +255,8 @@ HIP 22460 是 Pleiades 附近的无人星系，有**两处地表遗迹（Thargoi
 | Synuefe IL-N c23-15 | A 2 | Synuefe IL-N c23-19 | B 2 | |
 
 > Fandom 的守护者航标表共 30 组；上表取常用的 10 组。航标与建筑都是持久对象，但同一玩家重复扫描同一数据终端需要重新登录。
+
+> **大型建筑布局**：均为中型站点，布局为 Squid / Robolobster / Stickyhand 三型之一（全都产 Vessel 蓝图）。已核实的布局：Synuefe EU-Q c21-15 A 1 = Squid、IC 2391 Sector FL-X b1-7 A 3 = Squid、Synuefe EN-H d11-96 7 A = Stickyhand、Synuefe AH-J d10-20 A 3 = Stickyhand、Synuefe IL-N c23-19 B 2 = Squid（Canonn 与社区整理）。
 
 ### 守护者防卫无人机（Guardian Sentinel）战斗要点
 
@@ -288,5 +300,5 @@ HIP 22460 是 Pleiades 附近的无人星系，有**两处地表遗迹（Thargoi
 
 - Fandom ED Wiki：`Thargoid Surface Site`、`Thargoid Barnacle`、`Thargoid Barnacle Matrix`、`Thargoid Spire`、`Thargoid Titan`、`Thargoid Maelstrom`、`Ancient Ruins`、`Guardian Structure`、`Guardian Beacon`、`Guardian Module Blueprint Segment`、`Guardian Weapon Blueprint Segment`、`Guardian Vessel Blueprint Segment`、`HIP 22460`（2026-11-20 抓取）。
 - GalNet：HIP 22460 封锁与清除（3311-01-10 / 3311-01-16）；Cocijo 在 Sol 被毁（3310-12-18）。
-- Canonn Research、EDSM、Spansh：站点坐标与完整列表。
+- Canonn Research（站点布局命名与蓝图对应：Turtle = Module，Bear / Hammerbot / Bowl = Weapon，Squid / Robolobster / Stickyhand = Vessel，Fistbump / Lacrosse / Crossroads = 无终端）、EDSM、Spansh：站点坐标、布局与完整列表。
 - Frontier Forums / Reddit / AXI Wiki / wanderer-toolbox：武器蓝图站点与刷取路线（社区整理，可能随版本变化）。

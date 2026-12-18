@@ -5,6 +5,22 @@ type: log
 
 # 操作日志
 
+## [2026-12-18] guardian-layouts | 守护者建筑布局与蓝图对应（Turtle=Module，Bear/Hammerbot/Bowl=Weapon）
+
+**操作类型**：用户问「模组和武器坟存在不同变体吗」。核实后补入布局分型。
+
+**核实**（Canonn Research「Guardian Structure」页面 + Elite Cheat Sheet + ED Utilities 站点表，均为社区资料，布局名是 Canonn 命名而非游戏内名称）：
+- **Tiny**（Fistbump / Lacrosse / Crossroads）：无数据终端，别去。
+- **Small，Turtle**：Module 蓝图。
+- **Small，Bear / Hammerbot / Bowl**：Weapon 蓝图（三型都产武器）。
+- **Medium，Squid / Robolobster / Stickyhand**：Vessel 蓝图（需 Ancient Key）。
+- 蓝图类型由**布局**决定而不是地点；同一布局换星系产出不变。
+- 已核实各站点布局：Synuefe EU-Q c21-10 A 3 = Bear、Vela Dark Region EG-X B1-1 A 1 = Bear、Col 173 Sector HR-M B23-3 B 7 = Hammerbot、Synuefe ZL-J d10-109 E 3 = Hammerbot、Synuefe GV-T b50-4 B 1 = Bear、Synuefe BH-J d10-68 C 1 = Bowl；大型建筑 EU-Q c21-15 A 1 = Squid、FL-X b1-7 A 3 = Squid、EN-H d11-96 7 A = Stickyhand、AH-J d10-20 A 3 = Stickyhand、IL-N c23-19 B 2 = Squid。
+
+**修改**：`alien-sites.md`「小型守护者建筑」新增布局-蓝图对照表；模块蓝图表注「17 处均为 Turtle 布局」；武器蓝图常用站点的备注列改为**布局**列（Bear / Hammerbot，并按用户「武器坟应有 3 种」补 **Bowl** 样例 Synuefe BH-J d10-68 C 1，坐标 -15.3128 / 53.2152，来源 ED Utilities + Inara 日志）；大型建筑一节补「中型站点，Squid/Robolobster/Stickyhand，已核实 5 处」；来源行补 Canonn 布局命名。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-18] guafen-shorthand | 新增社区黑话「瓜坟」= 可刷蓝图的守护者遗迹
 
 **操作类型**：用户口径「瓜坟一般指可以刷蓝图的守护者遗迹」。
