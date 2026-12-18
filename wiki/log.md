@@ -5,6 +5,28 @@ type: log
 
 # 操作日志
 
+## [2026-12-18] online-verify-exchange-and-heatsink | 线上核对兑换分类，修正 Sirius 散热片数值与 AX 导弹架分类
+
+**操作类型**：用户要求「线上检索核对一下这些」——核对 `exchange-sirius-heat-sink`、`exchange-all-preengineered-fsds` 的兑换结论，并顺带核对相关数值。
+
+**线上核对结果（2026-12-18）**：
+- **Sirius Heat Sink Launcher = 按次兑换**：Fandom `Heatsink_Launcher` 的 Sirius 段写明「unlocking it ... immediately adds one module to local Outfitting storage ... can be unlocked repeatedly to obtain multiple copies」；Reddit 亦称 per item from broker，非蓝图解锁。
+- **所有预改造 FSD = 按次兑换**：Fandom `Frame_Shift_Drive` 的 Pre-Engineered FSD V1 段「Unlike unlocking most other Technology Broker items ... immediately places one module in local storage ... must also be unlocked repeatedly」；`Frame_Shift_Drive_(SCO)` 段「As it is not an unlock, subsequent drives will need to be purchased again」。
+- **Engineered DSS V1 亦为按次兑换**：Fandom `Detailed_Surface_Scanner` 段「must also be unlocked repeatedly in order to obtain multiple copies」。
+- **Sirius AX Missile Rack 实为按次兑换**：Fandom `AX_Missile_Rack` 写「cost to unlock a single module」；ED Field Manual 写「per-module Technology Broker material exchange」；Reddit 亦称「per item from broker, sadly not just a blueprint unlock」。上一轮把它列为【解锁】有误，本次改为【兑换】。
+- **Sirius 散热片数值修正**：总弹药 stock 3 → Sirius 5（+2；自行 G3 Ammo Capacity 为 4，+1）；装填 17.5 s（自行 15 s、stock 10 s）；质量与 stock 相同（自行改造 +100% 质量）；Ammo Capacity 蓝图最高 G3（不是 G5）；模块为 0I 功能挂载（此前写的 3C 来自 Inara，与 Fandom/EDSY/Coriolis 的 class 0 / rating I 不符）。
+
+**修改**：
+- `wiki/unlockables.md`：按次兑换清单加入 **Sirius AX Missile Rack**；该行由【解锁】改为【兑换】；Sirius Heat Sink 行改为 0I、5 发、17.5 s、质量不变。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：天狼星 AX 导弹架改为按次兑换；天狼星散热片发射器改为 0I、5 发、G3、17.5 s、质量不变。
+- `wiki/engineering.md:124`：散热片预改注补装填/质量对比。
+- `wiki/anti-xeno.md:74`：Sirius 预改造 4 发 → 5 发。
+- `wiki/modules-utility.md`：散热片总弹药 2 → 3；机制补充补 Sirius 预改数值。
+- `wiki/index.md:85`：unlockables 摘要重写，把 Sirius AX 导弹架移入按次兑换。
+- `python audit/check_wiki.py` 0 errors。
+
+**备注**：`wiki/unlockables.md` 的「永久解锁」清单仍保留「救援巨舰的 Caustic Sink」；本次未核对 Caustic Sink 的兑换方式，如确认也属按次兑换再改。
+
 ## [2026-12-18] exchange-all-preengineered-fsds | 明确所有预改造 FSD 均为按次兑换
 
 **操作类型**：用户修正——「所有的预改fsd也是」（承接 Sirius Heat Sink Launcher 为兑换的修正，确认所有预改造 FSD 均为按次兑换而非永久解锁）。
@@ -22,12 +44,12 @@ type: log
 **操作类型**：用户修正——「Sirius Heat Sink Launcher也是兑换的」，更正上一提交把它标为【解锁】的分类。
 
 **修改**：
-- `wiki/unlockables.md`：Sirius Heat Sink Launcher 行由【解锁】改为【兑换】，备注补「按次兑换的预改 3C 散热片发射器（每次交材料得 1 个模块进本地舾装存储，不是永久解锁）」；「按次兑换」分类清单加入 **Sirius Heat Sink Launcher**。
+- `wiki/unlockables.md`：Sirius Heat Sink Launcher 行由【解锁】改为【兑换】，备注补「按次兑换的预改 3C 散热片发射器（每次交材料得 1 个模块进本地舾装存储，不是永久解锁）」；「按次兑换」分类清单加入 **Sirius Heat Sink Launcher**。（已被 `online-verify-exchange-and-heatsink` 取代：模块为 0I，总弹药 5 发，装填 17.5 s。）
 - `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：「天狼星散热片发射器 / Sirius Heat Sink Launcher」由「永久解锁 / Permanently unlocked」改为「按次兑换（每次只给 1 个模块，非永久解锁）/ exchanged one at a time (not a permanent unlock)」。
 - `wiki/engineering.md:124`：散热片预改版本注补「按次兑换，每次交材料只给 1 个模块进本地舾装存储，不是一次性解锁」。
 - `wiki/log.md`：上条 `exchange-vs-unlock-wording` 中 Heat Sink Launcher 的【解锁】表述行内追加取代标记（不改原句）。
 
-**备注**：Sirius AX Missile Rack 仍按永久解锁保留（本次用户未提出其亦为兑换）。`python audit/check_wiki.py` 0 errors。
+**备注**：Sirius AX Missile Rack 仍按永久解锁保留（本次用户未提出其亦为兑换）。（已被 `online-verify-exchange-and-heatsink` 取代：Sirius AX Missile Rack 实为按次兑换。）`python audit/check_wiki.py` 0 errors。
 
 ## [2026-12-18] exchange-vs-unlock-wording | 兑换制模组从「解锁」改为「兑换」并清理残余误写
 
@@ -1120,7 +1142,7 @@ python audit/ocr_docx.py raw/AX --batch --mode table --scale 2 --out raw/AX/_ocr
 
 **修改**：
 - `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：新增 §41「2026-12-08 补充（特殊命名装备）」，双向同步 8 个词条（中英释义对应），中文译名沿用正文已有用法（天狼星 AX 导弹架、Azimuth 强化 AX 多管机炮、天狼星散热片发射器、预改详细表面扫描仪 V1、预改 FSD（非 SCO）、预改制导导弹挂架、改良守护者高斯炮、摇头娃娃）。
-- `wiki/unlockables.md`、`wiki/anti-xeno.md`：Sirius 散热片数字加基准说明——stock 2 发 → 预改 4 发，较 stock +2、较自行 G5 改造（约 3 发）+1，消除「多一发 / +2 发」的表面矛盾。
+- `wiki/unlockables.md`、`wiki/anti-xeno.md`：Sirius 散热片数字加基准说明——stock 2 发 → 预改 4 发，较 stock +2、较自行 G5 改造（约 3 发）+1，消除「多一发 / +2 发」的表面矛盾。（已被 `online-verify-exchange-and-heatsink` 取代：实际 stock 3 发 → Sirius 5 发，自行 G3 Ammo Capacity 4 发。）
 
 **未改动**：其他装备数值、机制与解锁条件。
 

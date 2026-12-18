@@ -121,7 +121,7 @@ type: entity
 | 点防御炮塔 (Point Defence) | Ammo Capacity（弹药容量） |
 | 其他 Utility（ECM、Manifest、Wake Scanner；KWS 已于 4.5.0.0 移除） | 暂无推荐口径 |
 
-> **散热片预改版本（用户口径，2026-11-10；2026-12-18 补充：按次兑换而非永久解锁）**：Heat Sink 也有预改版本可选（天狼星科技商 Sirius Tech Broker **按次兑换**，每次交材料只给 1 个模块进本地舾装存储，不是一次性解锁），弹药量比自行改造多一发。
+> **散热片预改版本（用户口径，2026-11-10；2026-12-18 补充：按次兑换而非永久解锁，数值按 Fandom/EDSY 核对）**：Heat Sink 也有预改版本可选（天狼星科技商 Sirius Tech Broker **按次兑换**，每次交材料只给 1 个模块进本地舾装存储，不是一次性解锁），弹药量比自行改造多一发（总弹药 5 vs 自行 G3 Ammo Capacity 4、stock 3）；代价是装填 17.5 s（自行 15 s、stock 10 s），但质量与 stock 相同（自行改造 +100% 质量）。
 
 ### 武器
 
