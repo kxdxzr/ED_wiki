@@ -73,7 +73,7 @@ Human Technology Broker 出售的 **Engineered Frame Shift Drive (SCO)**，即 *
 | 6A | 1 | 15 | 28 | 12 | 16 | 8 |
 | 7A | 1 | 16 | 28 | 14 | 18 | 12 |
 
-> 另有非 SCO 的 **Engineered Frame Shift Drive 5A**（Tellurium 26、Electrochemical Arrays 26、Chemical Processors 28、Datamined Wake Exceptions 18），不需要 TDC，但已被预改造 SCO FSD 全面超越。
+> 另有非 SCO 的 **Engineered Frame Shift Drive 5A**（Tellurium 26、Electrochemical Arrays 26、Chemical Processors 28、Datamined Wake Exceptions 18），不需要 TDC，但已被预改造 SCO FSD 全面超越。**它同样是人类科技经纪商按次兑换，不是一次性解锁**——每交一次材料只得到 1 个模块，要第二台需再交材料；所有预改 FSD（SCO 与非 SCO）均为按次兑换。
 
 **Titan Drive Component（TDC）** 是关键门槛：
 

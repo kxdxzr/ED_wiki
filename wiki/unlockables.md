@@ -20,7 +20,7 @@ type: entity
 
 > **解锁 vs 兑换（别混淆，来源：Fandom `Technology Broker`）**：
 > - **永久解锁**（交一次材料，之后任意同类型经纪人处用 Cr 无限购买）：人类侧耐腐蚀货舱架、Enzyme 导弹架、Meta Alloy HRP、Remote Release Flechette、Shock Cannon 各变体；Bobblehead 一次解锁后 Livery 免费使用；守护者绝大多数模块/武器与 XG7/XG8/XG9；救援巨舰的 Caustic Sink。
-> - **按次兑换**（每交一次材料得 1 个模块进本地舾装存储，不是永久解锁）：Engineered FSD V1（非 SCO）、Engineered DSS V1、Engineered Seeker Missile Rack V1、Modified Mining Laser、**预改造 SCO FSD V1**、**Sirius Heat Sink Launcher**；守护者 Modified Gauss / Plasma / Shard Cannon；救援巨舰的 Azimuth 强化 AX 多管机炮。
+> - **按次兑换**（每交一次材料得 1 个模块进本地舾装存储，不是永久解锁）：**所有预改造 FSD**（Engineered FSD V1 非 SCO、预改造 SCO FSD V1）、Engineered DSS V1、Engineered Seeker Missile Rack V1、Modified Mining Laser、**Sirius Heat Sink Launcher**；守护者 Modified Gauss / Plasma / Shard Cannon；救援巨舰的 Azimuth 强化 AX 多管机炮。
 > - **非材料兑换**：救援巨舰的 Thargoid Pulse Neutraliser 自 2024-02-29 起已取消材料要求，直接用 Cr 购买（见 [[anti-xeno]]、[[materials]]）。
 
 ## 人类科技经纪商装备（解锁 / 兑换）
@@ -33,7 +33,7 @@ type: entity
 | 【解锁】**Corrosion Resistant Cargo Rack**（4E） | 可选内部 | Meta-Alloys 16、Radiation Baffle 22、Neofabric Insulation 12、Iron 26、Chemical Manipulators 18 | 运 TDC / Thargoid 腐蚀性货物必装；[[modules-optional#耐腐蚀货舱--抗腐蚀货架]] |
 | 【兑换】**Engineered Detailed Surface Scanner V1**（1I） | 可选内部 | Mechanical Scrap 26、Germanium 22、Mechanical Components 28、Niobium 24 | 探针半径 40（普通 G5 仅 30）；[[modules-optional]] |
 | 【解锁】**Enzyme Missile Rack**（2B 固定中型） | 武器 | Radiation Baffle 6、Thargoid Energy Cell 16、Thargoid Organic Circuitry 18、Molybdenum 16、Tungsten 15 | 持续腐蚀伤害；[[modules-weapons]] |
-| 【兑换】**Engineered Frame Shift Drive**（5A，非 SCO） | 核心内部 | Tellurium 26、Electrochemical Arrays 26、Chemical Processors 28、Datamined Wake Exceptions 18 | 不需要 TDC，但已被预改造 SCO FSD 全面超越；[[fsd-technology]] |
+| 【兑换】**Engineered Frame Shift Drive**（5A，非 SCO） | 核心内部 | Tellurium 26、Electrochemical Arrays 26、Chemical Processors 28、Datamined Wake Exceptions 18 | 与 SCO 版同为按次兑换（不是永久解锁）；不需要 TDC，但已被预改造 SCO FSD 全面超越；[[fsd-technology]] |
 | 【兑换】**Engineered Frame Shift Drive (SCO) V1**（Pre-Engineered SCO FSD；2A–7A） | 核心内部 | 每级 1 个 **Titan Drive Component** + Datamined Wake Exceptions 10–16、Tellurium 14–28、Electrochemical Arrays 6–14、Chemical Processors 9–18、Propulsion Elements 4–12 | 自带两种 G5 改造（最优质量 +55%/+15%），**不自带实验效果**（Mass Manager 需自找工程师加）；逐级材料表与 TDC 获取见 [[fsd-technology]] |
 | 【兑换】**Sirius Heat Sink Launcher**（3C） | 功能挂载 | Mechanical Scrap 8、Niobium 6、Vanadium 6、Mechanical Components 5 | 按次兑换的预改 3C 散热片发射器（每次交材料得 1 个模块进本地舾装存储，不是永久解锁）；弹药量比自改版本多一发（stock 2 发 → 预改 4 发；相对自行 G5 改造约 3 发为 +1）；[[modules-utility]]、[[engineering]] |
 | 【解锁】**Meta Alloy Hull Reinforcement**（1E） | 可选内部 | Meta-Alloys 16、Reinforced Mounting Plate 12、Focus Crystals 25、Aberrant Shield Pattern Analysis 22、Configurable Components 20 | 只给 caustic 抗性；[[modules-optional]] |

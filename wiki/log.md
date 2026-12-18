@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-18] exchange-all-preengineered-fsds | 明确所有预改造 FSD 均为按次兑换
+
+**操作类型**：用户修正——「所有的预改fsd也是」（承接 Sirius Heat Sink Launcher 为兑换的修正，确认所有预改造 FSD 均为按次兑换而非永久解锁）。
+
+**核实与修改**：全库扫描所有 FSD / Frame Shift Drive / 预改 FSD 词条，未见仍写成「永久解锁」的预改 FSD；进一步把两型预改 FSD（Engineered FSD V1 非 SCO 与 Pre-Engineered SCO FSD V1）的兑换表述在全部相关页面写全：
+- `wiki/fsd-technology.md:76`：非 SCO 的 Engineered Frame Shift Drive 5A 补「同样是人类科技经纪商按次兑换，不是一次性解锁——每交一次材料只得到 1 个模块；所有预改 FSD（SCO 与非 SCO）均为按次兑换」。
+- `wiki/unlockables.md:23,36`：按次兑换分类改为「**所有预改造 FSD**（Engineered FSD V1 非 SCO、预改造 SCO FSD V1）」；5A 非 SCO 行备注补「与 SCO 版同为按次兑换（不是永久解锁）」（37 行 SCO 版本已为【兑换】）。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：「科技经纪人 / Human Tech Broker」词条按次兑换示例补「所有预改造 FSD，含 Engineered FSD V1 非 SCO 与预改造 SCO FSD V1」。
+- `wiki/index.md:85`：`unlockables` 摘要改为「**所有预改造 FSD（SCO 与非 SCO）**、预改 DSS、Modified Mining Laser 等是兑换」。
+
+**备注**：`wiki/abbreviations.md` 的「预改造 SCO FSD (V1)」「预改造 SCO FSD」「预改 FSD（非 SCO）」及 `raw/glossary-zh-en.md` 对应词条本已写「按次兑换」；`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-18] exchange-sirius-heat-sink | Sirius Heat Sink Launcher 实为按次兑换而非永久解锁
 
 **操作类型**：用户修正——「Sirius Heat Sink Launcher也是兑换的」，更正上一提交把它标为【解锁】的分类。
