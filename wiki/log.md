@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-18] trailblazer-megaship-surface-station-materials | 修正开拓者巨舰建材来源为「只能从地面站获取的材料」
+
+**操作类型**：用户修正——殖民建材运输中开拓者巨舰备有殖民所需大部分材料，应表述为「包括只能从地面站获取的材料」，不是原写的「仅限行星」。
+
+**修改**：
+- `wiki/trade-optimization.md`「建材采购 → 开拓者巨舰（最佳）」第 1 条：`含通常仅限行星的材料` → `包括通常只能从地面站获取的材料`（其余「到达和停靠极快」「缺点：附近航母泊位几乎永远被占」不变）。
+- `wiki/index.md` trade-optimization 摘要补建材采购要点（开拓者巨舰含地面站限定材料、航母泊位常被占、精炼厂先建）。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-18] guardian-pd-vs-g4-super-conduits | 守护者分配器对比补 G4 充能增强 + 超级导管 列
 
 **操作类型**：用户要求给 Guardian PD 增加与「A 级 G4 Charge Enhanced + Super Conduits」的对比。
