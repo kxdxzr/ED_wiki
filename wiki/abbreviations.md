@@ -374,7 +374,8 @@ date: 2026-11-11
 | 双编盾 | Bi-Weave Shield Generator | 双编织护盾生成器。 | [[modules-optional]] |
 | 油星 / 加油恒星 | OABFGKM | 可油勺恒星类型；口诀 "Oh, a good killer brother fuck me."。 | [[supercruise-hyperspace]]、[[celestial-bodies]] |
 | 瓜族科技 | Guardian | 守护者（Guardian）科技的戏称（G 开头发音）。 | [[guardian-technology]] |
-| 挖坟 | — | 守护者遗迹解锁流程（材料与蓝图在遗迹获取）。 | [[guardian-technology]] |
+| 瓜坟 | Guardian Structure（口语泛指） | 社区口语，「瓜」=Guardian、「坟」=遗迹。**一般指可以刷蓝图碎片的守护者遗迹/建筑**——解锁守护者武器、模块、舰载机所需的 Module / Weapon / Vessel Blueprint Fragment 都在 Guardian Structure 刷；也泛指守护者地面站点。对应动作「挖坟」。 | [[guardian-technology]]、[[alien-sites]] |
+| 挖坟 | — | 去守护者遗迹（瓜坟）刷蓝图碎片与材料的解锁流程。 | [[guardian-technology]]、[[alien-sites]] |
 | atr | ATR | 强力安保响应，社区类比 2077 的 MaxTac。 | [[security]] |
 | reverski | Reverse thrust | 倒车；PvP 中慎用。 | [[pvp]] |
 

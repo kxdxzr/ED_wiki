@@ -5,6 +5,17 @@ type: log
 
 # 操作日志
 
+## [2026-12-18] guafen-shorthand | 新增社区黑话「瓜坟」= 可刷蓝图的守护者遗迹
+
+**操作类型**：用户口径「瓜坟一般指可以刷蓝图的守护者遗迹」。
+
+**修改**：
+- `abbreviations.md`「社区黑话与工程缩写」表在瓜族科技/挖坟旁新增 `瓜坟` 行：瓜 = Guardian、坟 = 遗迹，一般指能刷蓝图碎片的守护者遗迹/建筑（Guardian Structure——Module / Weapon / Vessel Blueprint Fragment），也泛指守护者地面站点；对应动作「挖坟」。
+- `挖坟` 行改为「去守护者遗迹（瓜坟）刷蓝图碎片与材料的解锁流程」，并加 [[alien-sites]] 链接。
+- `index.md` 检索摘要的通用术语列表补「瓜坟=可刷蓝图的守护者遗迹」。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-17] weapon-abbrev-gauss-axmc-kestrel | 武器简称补录：高斯、AXMC / EAXMC、隼专武
 
 **操作类型**：用户指出三处简称缺口并给出社区口径——Guardian Gauss Cannon → **高斯**；AXMC 补录，且口语 AXMC **通常指 Enhanced AX Multi-Cannon**，基础版 AX Multi-Cannon 是它的下位替代；Enhanced AX Multi-Cannon → **EAXMC**；Mk II Plasma Shock Accelerator → **隼专武**。
