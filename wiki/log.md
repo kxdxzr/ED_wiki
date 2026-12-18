@@ -5,6 +5,25 @@ type: log
 
 # 操作日志
 
+## [2026-12-18] guardian-pp-vs-g4-thermal-spread | 守护者发电机对比补 G4 过充 + 热扩散 列
+
+**操作类型**：用户要求给 Guardian PP 增加与「A 级 G4 过充 + 热扩散」的对比。
+
+**依据**：EDSY `raw/engineering/edsy-engineering.json`（2026-10-21）——`cpp_oc` G4：发电容量 +33%、热效率 +20%、完整度 −20%；`cppx_ts`（Thermal Spread）：热效率 −10%（乘 0.9）。人类 5A stock 20.40 MW / 0.40 / 10.0 t / 106（`raw/module/cpp.json`）。
+
+**计算**：
+- G4 过充：20.40 × 1.33 = 27.13 MW；0.40 × 1.20 = 0.48；质量 10.0 t；完整度 106 × 0.80 = 85。
+- **G4 过充 + 热扩散**：27.13 MW；0.48 × 0.90 = **0.43**；质量 10.0 t；完整度 85。
+- G5 过充 + 热扩散：28.56 MW；0.50 × 0.90 = 0.45；质量 10.0 t；完整度 80。
+- 对比 Guardian 5A（26.90 MW / 0.50 / 11.7 t / 106）：G4 + 热扩散 功率 +0.9%、废热低 14%、轻 1.7 t；Guardian 仅剩完整度 106 vs 85 与免工程。
+
+**修改**：
+- `wiki/modules-core.md`「Guardian 与工程模块对比（5A）」发电机表新增 **G4 过充 + 热扩散** 列；基准说明改为「无实验效果为基准（+ 热扩散列含实验效果）」；要点补 G4+热扩散 / G5+热扩散 数值与结论（G4+热扩散已在功率/废热/质量三项压过 Guardian）。
+- 顺带修正 `wiki/abbreviations.md` 与 `raw/glossary-zh-en.md` 的「热扩散 Thermal Spread」释义：原写「将热量从船体热信号转移为模块热输出，降低被扫描概率」有误；按 EDSY 改为发电机热效率 −10%（发热更低）、推进器引擎热负荷 −10%、FSD 热负荷 −10%。
+- `wiki/index.md` modules 摘要行补发电机对比要点。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-18] guardian-layouts | 守护者建筑布局与蓝图对应（Turtle=Module，Bear/Hammerbot/Bowl=Weapon）
 
 **操作类型**：用户问「模组和武器坟存在不同变体吗」。核实后补入布局分型。
