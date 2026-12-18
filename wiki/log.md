@@ -5,6 +5,25 @@ type: log
 
 # 操作日志
 
+## [2026-12-18] guardian-pd-vs-g4-super-conduits | 守护者分配器对比补 G4 充能增强 + 超级导管 列
+
+**操作类型**：用户要求给 Guardian PD 增加与「A 级 G4 Charge Enhanced + Super Conduits」的对比。
+
+**依据**：EDSY `raw/engineering/edsy-engineering.json`（2026-10-21）——`cpd_ce` G4：WEP/ENG/SYS 充能 +36%、容量 −4%；`cpdx_sc`（Super Conduits）：充能 +4%、容量 −4%（乘算）。人类 5A stock 41.0 MJ / 4.30 MJ/s / 29.0 / 2.50 / 0.74 MW / 20 t / 106（`raw/module/cpd.json`）。
+
+**计算**（基础值 × 蓝图 × 实验效果，中间不取整）：
+- G4 充能增强：WEP 39.36 → 39.4 MJ、4.30 × 1.36 = 5.85 MJ/s；ENG/SYS 27.84 → 27.8 MJ、2.50 × 1.36 = 3.40 MJ/s；WEP 空→满 6.73 s。
+- **G4 充能增强 + 超级导管**：WEP 41 × 0.96 × 0.96 = 37.8 MJ、4.30 × 1.36 × 1.04 = 6.08 MJ/s；ENG/SYS 29 × 0.96 × 0.96 = 26.7 MJ、2.50 × 1.36 × 1.04 = 3.54 MJ/s；WEP 空→满 37.7856 / 6.08192 = 6.21 s；功耗 0.74 MW；质量/完整度 20 / 106。
+- G5 + 超级导管对照：WEP 37.4 MJ / 6.48 MJ/s；ENG/SYS 26.4 MJ / 3.77 MJ/s；WEP 空→满 5.77 s；G5 + 集群电容：WEP 42.1 MJ / 6.11 MJ/s。
+- 对比 Guardian 5A（WEP 29.0 MJ / 6.00 MJ/s、ENG/SYS 22.0 MJ / 3.30 MJ/s、WEP 空→满 4.83 s、功耗 0.96 MW、质量/完整度 21 / 99、全船功率 +4%）：G4 + 超级导管 WEP 容量 +30%（37.8 vs 29.0）、WEP 充能略高（6.08 vs 6.00）、ENG/SYS 容量 +21%（26.7 vs 22.0）、ENG/SYS 充能 +7%（3.54 vs 3.30）、功耗低 0.22 MW、完整度 106 vs 99；Guardian 只剩 +4% 全船功率、WEP 空→满更快（4.83 vs 6.21 s）和免工程。
+
+**修改**：
+- `wiki/modules-core.md`「Guardian 与工程模块对比（5A）」能量分配器表新增 **G4 充能增强 + 超级导管** 列；基准说明补「超级导管」列含实验效果；要点补 G4 + 超级导管 数据、与 Guardian 的逐项差异及结论。
+- 修正 `wiki/abbreviations.md` / `raw/glossary-zh-en.md` 的 Super Conduits 条目：原「超导线圈：提升电容与充能率」效果写反且名称与工程页不统一；主名统一为「超级导管（超导线圈 / 超充能）」，效果改为 WEP/ENG/SYS 容量 −4%、充能 +4%。能量分配器行「超充能(Super Conduits)」改「超级导管(Super Conduits)」；`wiki/engineering.md` 实验效果行同步。
+- `wiki/index.md` modules 摘要行补能量分配器对比要点。
+
+**备注**：`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-18] guardian-pp-vs-g4-thermal-spread | 守护者发电机对比补 G4 过充 + 热扩散 列
 
 **操作类型**：用户要求给 Guardian PP 增加与「A 级 G4 过充 + 热扩散」的对比。

@@ -83,7 +83,7 @@ type: entity
 
 ### 能量分配器 (Power Distributor)
 - **充能增强 (Charge Enhanced)**: 全面提升SYS/ENG/WEP充能速度
-- 实验效果: "超充能"(Super Conduits)
+- 实验效果: "超级导管"(Super Conduits；亦称超导线圈/超充能)：WEP/ENG/SYS 容量 -4%、充能 +4%
 
 ### 其他核心与装甲推荐（用户口径，2026-11-10）
 
