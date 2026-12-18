@@ -5,6 +5,18 @@ type: log
 
 # 操作日志
 
+## [2026-12-18] exchange-vs-unlock-wording | 兑换制模组从「解锁」改为「兑换」并清理残余误写
+
+**操作类型**：用户指示——「那些说是解锁实际上只是兑换的模组应该把解锁换成兑换」；全库扫描仍写成「解锁」的按次兑换装备，统一改为「兑换」。
+
+**修改**：
+- `wiki/modules-optional.md:348`：DSS 预改 V1 原写「人类 Technology Broker 解锁 / 解锁材料 / 解锁直接获得 1 个模块，可重复解锁」→ 改为「**按次兑换**（不是一次性解锁） / 兑换材料 / 每交一次材料得 1 个模块进本地舾装存储，可重复兑换」。
+- `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：「技术经纪人 / Technology Broker」词条原写「用材料解锁守护者模块、Human Tech Broker模块和预改造装备」→ 改为「用材料**永久解锁**普通模块（守护者模块、Human Tech Broker 模块等），或**按次兑换**预改造装备（每次只给 1 个模块进本地存储）」。
+- `wiki/unlockables.md`：按次兑换分类中误列已取消材料要求的 Thargoid Pulse Neutraliser → 从该列移除并新增「非材料兑换」行（自 2024-02-29 起取消材料，救援巨舰 Cr 直接购买）；Sirius AX Missile Rack、Sirius Heat Sink Launcher 两行补【解锁】标签，与表内分类一致。
+- 顺带同步：`wiki/abbreviations.md`、`raw/glossary-zh-en.md` 的「酶化导弹挂架 / Enzyme Missile Rack」中文列原误写「Powerplay解锁」（英文列已写 Human Tech Broker unlock; not a PowerPlay module）→ 改为「人类科技经纪商（Human Tech Broker）永久解锁（非 Powerplay 模块），占用实验武器槽位」。
+
+**备注**：其余按次兑换模组（预改造 SCO FSD、Engineered FSD V1 非 SCO、Engineered Seeker Missile Rack V1、Modified Mining Laser、Modified Guardian 武器、Azimuth 强化 AX 多管机炮）在 `fsd-technology.md`、`guardian-technology.md`、`abbreviations.md`、`raw/glossary-zh-en.md` 已统一为「兑换/按次兑换」，本次扫描未见其它残留。`python audit/check_wiki.py` 0 errors。
+
 ## [2026-12-18] trailblazer-megaship-surface-station-materials | 修正开拓者巨舰建材来源为「只能从地面站获取的材料」
 
 **操作类型**：用户修正——殖民建材运输中开拓者巨舰备有殖民所需大部分材料，应表述为「包括只能从地面站获取的材料」，不是原写的「仅限行星」。

@@ -345,7 +345,7 @@ AFMU 只有一条蓝图——通用 Shielded（`misc_sh`）：G5 完整性 +300%
 DSS 只有一条常规蓝图（Expanded Probe Scanning Radius），改造选择很直接：
 
 - **常规 G5（`iss_er`）**：探针半径 **+50% → 30**；逐级为 +10/+20/+30/+40/+50%（22/24/26/28/30）。同时功耗 +50%、质量 +100%，但 DSS 基础值都是 0，实际无代价。G5 常找 Lei Cheung、Hera Tani、Juri Ishmaak、Bill Turner、Lori Jameson；Felicity Farseer / Tiana Fortune 最高 G3。材料见 [[engineering-blueprints#Expanded Radius（扩大半径）]]。
-- **预改 V1（推荐）**：Engineered Detailed Surface Scanner V1，人类 Technology Broker 解锁，固定两次 G5，探针半径 **40（相对 stock +100%）**。解锁材料 24 Niobium、28 Mechanical Components、22 Germanium、26 Mechanical Scrap；解锁直接获得 1 个模块，可重复解锁。预改的两条改造不能再改，追加其它工程会顶掉第二条。
+- **预改 V1（推荐）**：Engineered Detailed Surface Scanner V1，人类 Technology Broker **按次兑换**（不是一次性解锁），固定两次 G5，探针半径 **40（相对 stock +100%）**。兑换材料 24 Niobium、28 Mechanical Components、22 Germanium、26 Mechanical Scrap；每交一次材料得 1 个模块进本地舾装存储，可重复兑换。预改的两条改造不能再改，追加其它工程会顶掉第二条。
 - **Merc Long Range（不推荐）**：4.4 MercGear，Merc Coins 购买，`iss_lrd` 仅适用于 Merc 模块；买入是基础级，要逐级升到 G5，升满探针半径同为 **40**，但更贵——**直接买 V1，不要买 Merc 版**。
 
 **结论**：DSS 装 1 个即可，优先 **V1（最终 40）**；没有 V1 时自改 G5（+50% → 30）；Merc 版没有额外收益。DSS 也是外星生物学找生物信号蓝区的前提，见 [[exobiology]]。
