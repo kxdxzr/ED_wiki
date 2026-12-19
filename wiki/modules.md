@@ -124,7 +124,7 @@ type: entity
 
 ## 4.5.0.0 新增模块（Law & Disorder，2026-12-09）
 
-> 官方前瞻口径为 **4 个新模块**（走私 / 海盗向）；另在更新说明中单列 **2 个 Merc Gear 新模块**，两者分开列出。**4 个新模块及 Mk II 5D 货架已并入本地 `raw/module/` 库与上方分类表**（取 EDSY 2026-12-06 快照；下方列其数值）；Merc Gear 两件 EDSY 尚未收录，仅保留官方更新说明口径。另：**Kill Warrant Scanner（赏金扫描仪）已在该版本移除**，持有模块按价值退还信用币（在 Squadron bank 中的退至银行）；`modules-utility.md` 中的 KWS 表仅为历史数据。同版本 **Experimental Weapon Stabiliser** 的模块分类改为 Experimental。
+> 官方前瞻口径为 **4 个新模块**（走私 / 海盗向）；另在更新说明中单列 **2 个 Merc Gear 新模块**，两者分开列出。**4 个新模块及 Mk II 5D 货架已并入本地 `raw/module/` 库与上方分类表**（取 EDSY 2026-12-06 快照；下方列其数值）；**Merc Gear 两件已由 EDSY 2026-12-10 快照收录**（蓝图 `wpn_rpl`、`cpp_he5`/`cpp_he6`，预改预设 `833200`、`415102`/`416102`，数值见下方两表与 [[engineering-blueprints]]；本地 `raw/module/` 仍为 2026-10-21 主体快照，不另计变体）。另：**Kill Warrant Scanner（赏金扫描仪）已在该版本移除**，持有模块按价值退还信用币（在 Squadron bank 中的退至银行）；`modules-utility.md` 中的 KWS 表仅为历史数据。同版本 **Experimental Weapon Stabiliser** 的模块分类改为 Experimental。
 
 ### 四个新模块（走私 / 海盗向）
 
@@ -150,7 +150,7 @@ type: entity
 >
 > **魔改口径（社区测试 vs EDSY）**：EDSY 的 3 个 FSD 失稳器条目**没有** `noblueprints` / `noexpeffects` 限制字段，数据层面会按普通水雷发射器认为可套用 Mine Launcher 蓝图（High Capacity / Lightweight / Rapid Fire / Sturdy）与地雷实验效果。但**社区实测反馈是游戏内无法对该模块进行工程魔改**（用户口径，2026-12-10）；官方更新说明未提及魔改支持。两者冲突，此处按「EDSY 数据如此、实际以游戏内为准」记录，不把 EDSY 的可魔改推断当作已证实事实；尚未找到可引用的公开实测来源，待进一步核实。
 >
-> 同一份 2026-12-06 快照还新增 **5D Mk II Cargo Rack（Cap: 48，190,000 Cr）**（`reserved:{63:1,18:1,19:1}` = Panther Clipper Mk II / Anaconda Mk II / Copperhead），已并入上方 Mk II 索引；这不属于 Law & Disorder 的 4 个新模块。Merc Gear 两件 EDSY 尚未收录。
+> 同一份 2026-12-06 快照还新增 **5D Mk II Cargo Rack（Cap: 48，190,000 Cr）**（`reserved:{63:1,18:1,19:1}` = Panther Clipper Mk II / Anaconda Mk II / Copperhead），已并入上方 Mk II 索引；这不属于 Law & Disorder 的 4 个新模块。**Merc Gear 两件已由 EDSY 2026-12-10 快照收录**（见下）。
 
 ### 另增的两个 Merc Gear 模块
 
@@ -158,6 +158,11 @@ type: entity
 |--------|--------|------|------|
 | 急速等离子加速器 | Rapid Plasma Accelerator | 大型武器槽 | 增加弹丸飞行时间与射速，整体更易命中目标 |
 | 超低排放发电装置 | Super Low Emissions Powerplant | 核心内部 | 「低排放」发电装置的替代版本，显著降低废热系数（提升散热表现） |
+
+> **EDSY 2026-12-10 快照**（HTTP Last-Modified 2026-12-10；两件均为 Merc Gear 预改造模块，红币购买、G1 起步，需对应预改造蓝图升 G2–G5）：
+> - **Rapid Plasma Accelerator**：3B 固定 Plasma Accelerator 预改（预设 `833200`；蓝图 `wpn_rpl`，`PlasmaAccelerator_Rapid`）。G5 满级：伤害 83.40→66.72（−20%）、热负荷 21.75→22.40（+3%）、弹速 875→1,388.9 m/s（+58.73%，EDSY 百分比口径）、连发间隔 3.45→2.76 s（−20%）、装填 6.0→4.8 s（−20%）；DPS 24.17 不变。蓝图 G2–G5 红币单价在 EDSY 为 `TODO: merccoin 0,?`，**模组价与逐级红币价待核实**（Almanac-Core 尚未收录）。
+> - **Super Low Emissions Powerplant**（EDSY 名 **Heat Efficient**）：5A / 6A Power Plant 预改（预设 `415102` / `416102`；蓝图 `cpp_he5` / `cpp_he6`，`PowerPlant_HeatEfficientS5C5` / `S6C5`）。G5 满级：质量 −20%（10→8 t / 20→16 t）、完整度 −18.8%（106→86.07 / 124→100.69）、功率 −11.28%（20.40→18.10 MW / 25.20→22.36 MW）、废热系数 −75%（0.40→0.10）。EDSY 蓝图红币 `0,5,8,15,20`（G2–G5 每 roll）→ 总消耗 **194 红币**；**模组价待核实**。
+> - 完整 G1–G5 数值与材料见 [[engineering-blueprints#4.5.0.0 新增 MercGear 预改造蓝图（EDSY 2026-12-10）]]、满级表见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]]、价格表见 [[engineering#MercGear — Merc Coins 改造项目]]。
 
 ## 如何读表
 

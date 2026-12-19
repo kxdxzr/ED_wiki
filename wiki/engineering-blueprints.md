@@ -8,7 +8,7 @@ date: 2026-11-09
 
 ## 概述
 
-本页是 EDSY 工程改造蓝图数据的完整整理，覆盖 **87 条蓝图**（常规、Merc、预改造专用及装饰/未实装条目）的 G1-G5 属性修正与材料。实验效果单独见 [[engineering-experimental]]；工程系统总览见 [[engineering]]。
+本页是 EDSY 工程改造蓝图数据的完整整理，覆盖 **90 条蓝图**（常规、Merc、预改造专用及装饰/未实装条目）的 G1-G5 属性修正与材料；2026-12-10 EDSY 快照新增 3 条 Merc 预改造蓝图（`wpn_rpl`、`cpp_he5`、`cpp_he6`，见下方《4.5.0.0 新增 MercGear 预改造蓝图》）。实验效果单独见 [[engineering-experimental]]；工程系统总览见 [[engineering]]。
 
 | 类别 | 数量 | 说明 |
 |------|------|------|
@@ -19,14 +19,14 @@ date: 2026-11-09
 | 常规功能模块 | 11 | 护盾增强器、弹药容量、扫描仪 |
 | 常规装甲板 | 5 | 5 种抗性/重型/轻型化 |
 | Merc 蓝图 | 6 | 需要红币（Merc Coins）；仅用于对应的 MercGear 模块 |
-| 预改造模块蓝图 | 14 | 预改造模块的 G2-G5 升级路径；MercGear 变体消耗红币 |
+| 预改造模块蓝图 | 17 | 预改造模块的 G2-G5 升级路径；MercGear 变体消耗红币（2026-12-10 新增 Rapid Plasma `wpn_rpl`、Heat Efficient C5/C6 `cpp_he5`/`cpp_he6`） |
 | 装饰性蓝图 | 4 | Decorative Green/Pink/Red/Yellow；不纳入常规表 |
 | 未实装/不完整 | 1 | Exposing Seeker；EDSY 仅有 G1 数据且无材料 |
-| **合计** | **87** | EDSY `eddb.blueprint` 全量 |
+| **合计** | **90** | EDSY 2026-12-10 快照 `eddb.blueprint` 全量（2026-10-21 为 87 条，新增 3 条） |
 
 ## 数据口径
 
-- 数据源：EDSY `eddb.js`，HTTP `Last-Modified: 2026-10-21`（抓取于 2026-11-09）。
+- 数据源：EDSY `eddb.js`。常规蓝图沿用 2026-10-21 快照（抓取于 2026-11-09）；2026-12-19 按线上 `eddb.js`（HTTP `Last-Modified: 2026-12-10`，`version 425009902`）补录新增的 `wpn_rpl`、`cpp_he5`、`cpp_he6` 三条 MercGear 预改造蓝图，其余条目未重抓。
 - 表中数值为**高 roll（最大）百分比**，相对模块 stock 基础值；实际改造有随机范围。每一级的低 roll 通常等于上一级的高 roll，G1 低 roll 由 G2 反推（多数为 0）。
 - 材料为**每次 roll** 的消耗；从 G1 提升到 G5 通常需要多次 roll，表中不是一次性总消耗。
 - `+`/`-` 表示相对 stock 的增益/惩罚；`设为` 表示该属性被直接设定为指定值（伤害类型占比、连发弹数等）；`消除衰减` 表示伤害衰减起点被推到最大值。
@@ -800,7 +800,7 @@ Multi-Cannon 另有 **红币预改造变体 Rapid Phase**（`wpn_rp`）。它属
 
 ## Merc 与预改造装备（满级实际属性）
 
-> 本节只列**满级实际属性**，不再列 G1–G5 逐级百分比表。来源：[EDSY `eddb.js`](https://edsy.org/eddb.js)（HTTP Last-Modified 2026-11-21，2026-11-30 抓取核对），红币单价来自 Almanac-Core / Inara（2026-11）。满级实际值 = 普通版 stock 基础值 × (1 + EDSY G5 高 roll %)；`连发速率` / `连发弹数` / `弹丸数` / `抖动` / 占比类为**固定值**（直接取 EDSY 值，不是百分比），以游戏内工程师界面为准。无对应 stock 的条目只列 EDSY 百分比。
+> 本节只列**满级实际属性**，不再列 G1–G5 逐级百分比表。来源：[EDSY `eddb.js`](https://edsy.org/eddb.js)（HTTP Last-Modified 2026-12-10；2026-12-19 补录 4.5.0.0 新增的 Rapid Plasma 与 Heat Efficient 5A/6A 三行），红币单价来自 Almanac-Core / Inara（2026-11；4.5.0.0 新增两件待核实）。满级实际值 = 普通版 stock 基础值 × (1 + EDSY G5 高 roll %)；`连发速率` / `连发弹数` / `弹丸数` / `抖动` / 占比类为**固定值**（直接取 EDSY 值，不是百分比），以游戏内工程师界面为准。无对应 stock 的条目只列 EDSY 百分比。
 
 > ⚠️ EDSY 百分比是**相对 stock 的累计值**，不是逐级叠加；G5 已包含 G1–G4 的修正，不要重复乘 G1。游戏内实际 roll 可能低于高 roll 值，以工程师界面为准。
 
@@ -827,8 +827,25 @@ Multi-Cannon 另有 **红币预改造变体 Rapid Phase**（`wpn_rp`）。它属
 | Exposing Missiles | 质量 8→10.8; 功耗 1.62→1.8225; 伤害 40→38.4; 热负荷 3.6→7.344; 连发间隔 3→2.895; 弹匣 6→6.9996; 备弹 36→38.0; 装填 12→11.4 | 800 红币 / 330* | 仅 G1 数据，G2–G5 待核实 |
 | Plasma Conversion（光束激光） | 功耗 +40%; 伤害 −11%; 热能占比 84.5% / 绝对伤害占比 15.5% | —（普通激光可直接改造） / 350 | 按 G1 买入计 340；占比为固定值 |
 | Expanded Cargo Rack（扩容货舱） | 货舱容量 +35% | — / — | CG/科技 broker 预改，非 Merc |
+| Rapid Plasma Accelerator (3B PA) | 伤害 83.40→66.72; 热负荷 21.75→22.40; 弹速 875→1,388.9 m/s; 连发间隔 3.450→2.760 s（射速 0.290→0.362/s）; 装填 6.0→4.8 s | 待核实 / 待核实 | 4.5.0.0 新增 MercGear；蓝图 `wpn_rpl`、EDSY 预改预设 `833200`；G5：伤害 −20%、热负荷 +3%、弹速 +58.73%、连发间隔 −20%、装填 −20%；DPS 24.17（不变）；EDSY TODO `merccoin 0,?` |
+| Heat Efficient Powerplant（5A，Super Low Emissions） | 质量 10.00→8.00; 完整度 106→86.07; 功率 20.40→18.10; 废热系数 0.40→0.10 | 待核实 / 194 | 4.5.0.0 新增 MercGear；蓝图 `cpp_he5`（Heat Efficient C5）、EDSY 预改预设 `415102`（5A）；G5：质量 −20%、完整度 −18.8%、功率 −11.28%、废热系数 −75% |
+| Heat Efficient Powerplant（6A，Super Low Emissions） | 质量 20.00→16.00; 完整度 124→100.69; 功率 25.20→22.36; 废热系数 0.40→0.10 | 待核实 / 194 | 4.5.0.0 新增 MercGear；蓝图 `cpp_he6`（Heat Efficient C6）、EDSY 预改预设 `416102`（6A）；百分比修正同 5A |
 
 > 价格口径：`模组价` 为 Outfitting 购买 MercGear 变体的红币价；`魔改总消耗` 为 G2–G5 红币总额（每级 g 次 roll，Σ g × 单价）。见 [[engineering#MercGear — Merc Coins 改造项目]] 的价格表。
+
+### 4.5.0.0 新增 MercGear 预改造蓝图（EDSY 2026-12-10）
+
+> EDSY `eddb.blueprint` 于 2026-12-10 快照新增的 3 条 Merc 预改造蓝图（对应 4.5.0.0 两件 Merc Gear 模块）；G1 为模块自带等级（`mats[0]` 为空对象），G2–G5 逐级消耗如下，材料为每次 roll、百分比为高 roll。红币单价取自 EDSY 行尾 `TODO: merccoin` 注释；Almanac-Core 尚未收录这两件，**模组价格与 `wpn_rpl` 的 G2+ 单价待核实**。
+
+| 蓝图 ID | 名称 | 适用（预改预设） | G1–G5 修正（高 roll） | 材料（每次 roll，G2 / G3 / G4 / G5） | EDSY merccoin |
+|---------|------|------------------|------------------------|----------------------------------------|---------------|
+| `wpn_rpl` | Rapid Plasma | 3B 固定 Plasma Accelerator（`833200`） | 伤害 −5/−6.67/−10/−15/−20%；热负荷 +1/+1/+1.34/+2/+3%；弹速 +10.2/+14.07/+22.7/+38.54/+58.73%；连发间隔 −5/−6.67/−10/−15/−20%；装填 −5/−6.67/−10/−15/−20% | G2：1× Mechanical Scrap、1× Vanadium、1× Conductive Components；G3：1× Mechanical Scrap、1× Vanadium、1× Electrochemical Arrays；G4：1× Mechanical Equipment、1× High Density Composites、1× Tin、1× Polymer Capacitors；G5：1× Mechanical Components、1× Proprietary Composites、1× Modified Embedded Firmware、1× Military Supercapacitors | `0,?`（G1 为 0，G2 起未知） |
+| `cpp_he5` | Heat Efficient (C5) | 5A Power Plant（`415102`） | 质量 −5/−6.67/−10/−15.04/−20%；完整度 −6.25/−6.25/−8.33/−12.5/−18.8%；功率 −3.75/−3.75/−5/−7.5/−11.28%；废热系数 −18.75/−25/−37.5/−56.39/−75% | G2：1× Sulphur、1× Iron、1× Conductive Components；G3：1× Iron、1× Conductive Components、1× Heat Exchangers；G4：1× Conductive Components、1× Heat Exchangers、1× Conductive Ceramics、1× Heat Vanes；G5：1× Decoded Emission Data、1× Chemical Manipulators、1× Proto Heat Radiators、1× Exquisite Focus Crystals | `0,5,8,15,20` |
+| `cpp_he6` | Heat Efficient (C6) | 6A Power Plant（`416102`） | 同 `cpp_he5` | 同 `cpp_he5` | `0,5,8,15,20` |
+
+> `cpp_he5` / `cpp_he6` 的 EDSY merccoin 注释为 `0,5,8,15,20`（G1 0、G2 5、G3 8、G4 15、G5 20 红币/roll），按每级 g 次 roll 计算 G2–G5 魔改总消耗 = 2×5 + 3×8 + 4×15 + 5×20 = **194** 红币。
+
+> EDSY `eddb.js` 将 `shotspd` 按普通百分比字段处理（`getBlueprintGradeRollAttrModifier` 对无 `modset`/`modadd`/`modmod` 标记的属性按 ÷100 倍率应用），故 `wpn_rpl` G5 +58.73% 换算为 875→1,388.9 m/s；若游戏内该字段显示为固定值，以游戏内为准。
 
 ## 装饰性与未实装条目
 
@@ -859,6 +876,7 @@ Multi-Cannon 另有 **红币预改造变体 Rapid Phase**（`wpn_rp`）。它属
 - `misc_agzr`（反守护者区域抗性）为 G1 一次性应用；EDSY 的 3 个材料对象已合并为单次消耗。
 - `wpn_fi`（Force Impact）在 EDSY 中材料全为空，保留数值但不保证可改造；红币成本 850 + 370 = 1220 来自 Inara/Almanac，材料消耗未知。
 - 红币逐级单价主要来自 Almanac-Core `blueprint-merc-coin-costs.jsonc`（转自 Inara）；Extended Cargo Rack 按 Inara 2026-11 现值更新。总消耗按每级 g 次 roll 计算。与游戏内界面冲突时，以游戏内为准。
+- EDSY 2026-12-10 快照新增 3 条 MercGear 预改造蓝图：`wpn_rpl`（Rapid Plasma，3B PA 预改 `833200`）、`cpp_he5` / `cpp_he6`（Heat Efficient C5/C6，5A/6A 发电机预改 `415102` / `416102`）。红币单价在 EDSY 仅为 TODO 注释：`wpn_rpl` 为 `0,?`（G2 起未知）；`cpp_he5` / `cpp_he6` 为 `0,5,8,15,20`（G2–G5 每次 roll 5/8/15/20，总消耗 **194**）。**Almanac-Core `pre-engineered.jsonc` 与 `blueprint-merc-coin-costs.jsonc`（2026-12-19 核对）尚未收录这两件，模组购买价与 Rapid Plasma 的 G2–G5 红币价待核实**，不要用估算值。
 - 预改造/Merc 分类依据 Operations 4.4.0.0 官方说明与 wiki MercGear 段；EDSY 本身不标注蓝图类型。
 
 ## 相关页面
@@ -871,7 +889,7 @@ Multi-Cannon 另有 **红币预改造变体 Rapid Phase**（`wpn_rp`）。它属
 
 ## 来源
 
-- EDSY `eddb.js` — https://edsy.org/eddb.js（HTTP Last-Modified 2026-10-21）
-- `raw/engineering/edsy-engineering.json` — 本页的机器可读原始提取
-- Almanac-Core `data/ships/pre-engineered.jsonc`、`blueprint-merc-coin-costs.jsonc` — https://github.com/Elite-Dangerous-Almanac/Almanac-Core （MercGear 商店价、逐级红币成本；2026-11 数据）
+- EDSY `eddb.js` — https://edsy.org/eddb.js（常规蓝图 HTTP Last-Modified 2026-10-21；2026-12-10 快照新增 `wpn_rpl`、`cpp_he5`、`cpp_he6`，2026-12-19 核对）
+- `raw/engineering/edsy-engineering.json` — 本页的机器可读原始提取（2026-11-21 快照、87 条；2026-12-10 新增 3 条仅见线上 EDSY，尚未写入 raw）
+- Almanac-Core `data/ships/pre-engineered.jsonc`、`blueprint-merc-coin-costs.jsonc` — https://github.com/Elite-Dangerous-Almanac/Almanac-Core （MercGear 商店价、逐级红币成本；本地数据 2026-11 快照；2026-12-19 核对尚未收录 4.5.0.0 两件）
 - `raw/engineering-manifest-{1-5}.md` — 旧版清单（保留作历史存档，冲突时以本页为准）

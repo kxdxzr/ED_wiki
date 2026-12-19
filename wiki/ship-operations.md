@@ -793,7 +793,7 @@ Operations 是**最多 4 人**（可单人，但更难）的多阶段 PvE 副本
 - **Operation Runner（行动母舰）**：不可驾驶的主力舰——小队的部署点、重生点与撤离点；免费维修/补弹/加油，死亡无惩罚
 - **奖励**：Cr + 飞船/地面工程材料 + **Merc Coins**（红币）；可兑换 MercGear 预改造装备、蓝图与地面装备改装
 - **八种行动**：生物危害清除、火场救援、漂泊寻获、快速反应、收复地点、战术肃清、最终清剿、围城解困
-- **MercGear**：共 15 件，详见 [[engineering#MercGear — Merc Coins 改造项目]]
+- **MercGear**：首发 15 件，后续追加至当前 22 件（含 4.5.0.0 新增 2 件：Rapid Plasma Accelerator、Super Low Emissions Powerplant），详见 [[engineering#MercGear — Merc Coins 改造项目]]
 
 ## 来源
 

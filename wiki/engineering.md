@@ -196,7 +196,7 @@ Rapid Phase 是 Operations 4.4 的预改造 Multi-Cannon 变体，不能用普�
 | G4 | +60% | +30% | +12% | -12% | 1× Zinc、1× Conductive Ceramics、1× Polymer Capacitors |
 | G5 | +70% | +35% | +15% | -15% | 1× Zirconium、1× Conductive Polymers、1× Modified Embedded Firmware |
 
-> ⚠️ 旧 `raw/engineering-manifest-3-weapons.md` 的 MC 段（伤害 +15%→+55%，Mechanical Scrap 系材料）与 EDSY/Inara 当前数据不符，已按 EDSY 更正。材料为每次 roll 消耗，G1→G5 需要多次 roll。完整 87 条蓝图见 [[engineering-blueprints]]，86 条实验效果见 [[engineering-experimental]]。
+> ⚠️ 旧 `raw/engineering-manifest-3-weapons.md` 的 MC 段（伤害 +15%→+55%，Mechanical Scrap 系材料）与 EDSY/Inara 当前数据不符，已按 EDSY 更正。材料为每次 roll 消耗，G1→G5 需要多次 roll。完整 90 条蓝图见 [[engineering-blueprints]]，86 条实验效果见 [[engineering-experimental]]。
 
 **实验效果**
 
@@ -548,7 +548,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 | 卷 | 文件 | 内容 |
 |------|------|------|
-| EDSY | [[engineering-blueprints]] | **当前权威**：87 条蓝图 G1-G5 数值与材料 |
+| EDSY | [[engineering-blueprints]] | **当前权威**：90 条蓝图 G1-G5 数值与材料 |
 | EDSY | [[engineering-experimental]] | **当前权威**：86 条实验效果与材料 |
 | I | `raw/engineering-manifest-1-core-internal.md` | Power Plant / Thrusters / FSD / Life Support / Power Distributor / Sensors |
 | II | `raw/engineering-manifest-2-optional-internal.md` | Shield Gen / SCB / Shield Booster / Armour / HRP / MRP / AFMU / Fuel Scoop / Refinery / DSS / Limpets |
@@ -615,7 +615,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 ## MercGear — Merc Coins 改造项目
 
-> Operations 系统 (Patch 4.4.0.0, 2026-06-30) 引入。红币（Merc Coins）为 Operations 专属货币——通过完成 Operations 获取，在 **Outfitting** 和 **Engineers** 处消费。初始版本为 8 种武器、2 种核心模块、3 种可选内部模块和 2 条蓝图；当前游戏内另可购买 High-Yield Enzyme Missile Rack、Overloaded Beam Laser、Regenerative Burst Laser、Force Impact Cannon、Exposing Missiles。行动机制与 Merc Coins 上限见 [[operations]]。
+> Operations 系统 (Patch 4.4.0.0, 2026-06-30) 引入。红币（Merc Coins）为 Operations 专属货币——通过完成 Operations 获取，在 **Outfitting** 和 **Engineers** 处消费。初始版本为 8 种武器、2 种核心模块、3 种可选内部模块和 2 条蓝图；当前游戏内另可购买 High-Yield Enzyme Missile Rack、Overloaded Beam Laser、Regenerative Burst Laser、Force Impact Cannon、Exposing Missiles。**4.5.0.0（2026-12-09，Law & Disorder）新增 2 件 Merc Gear**：**Rapid Plasma Accelerator**（3B 大型武器槽等离子加速器预改造）与 **Super Low Emissions Powerplant**（EDSY 名 **Heat Efficient**，5A/6A 发电机预改造）。EDSY 2026-12-10 快照已收录其蓝图（`wpn_rpl`、`cpp_he5`/`cpp_he6`）与预改预设（`833200`、`415102`、`416102`），但 Almanac-Core 尚未收录商店价，且 Rapid Plasma 的 G2+ 红币单价在 EDSY 仍为 `?`，相关价格标「待核实」。按名称计当前共 22 件 MercGear（2 条蓝图 + 14 种预改造武器 + 3 种预改造核心模块 + 3 种预改造可选内部模块）。行动机制与 Merc Coins 上限见 [[operations]]。
 >
 > **价格口径**：`模组价格` 为 Outfitting 购买 MercGear 变体的红币价；`魔改总消耗` 为 G1 → G5 的红币总额（G2–G5，每级需要 g 次 roll，每次按该级单价计：Σ g × 单价）。`合计` = 模组价格 + 魔改总消耗。MercGear 买入即为 G1，因此不计 G1；工程师关系不足时可能需要更多 roll。按此口径，一件顶端武器通常要 **1,000–1,400 红币** 才能买齐并升满。
 
@@ -647,8 +647,9 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | **Overloaded Beam Laser** | 4A 固定 | 950 | 415 | **1365** | +伤害（G5 +100%），+功耗/电容/热负荷 |
 | **Regenerative Burst Laser** | 2F 万向 | 750 | 330 | **1080** | +伤害（G5 +40%）/+射程（G5 +100%），+功耗/电容 |
 | **Force Impact Cannon** | 4B 固定 | 850 | 370 | **1220** | 伤害 −35%，动能/爆炸各 50%，+弹匣/备弹与持续输出 |
+| **Rapid Plasma Accelerator**（急速等离子加速器） | 3B 固定 | 待核实 | 待核实 | 待核实 | 4.5.0.0 新增。EDSY 预改 `833200` / 蓝图 `wpn_rpl`：G5 伤害 −20%、热负荷 +3%、弹速 +58.73%（EDSY 百分比口径，875→1,388.9 m/s）、连发间隔 −20%、装填 −20%；完整数值见 [[engineering-blueprints#4.5.0.0 新增 MercGear 预改造蓝图（EDSY 2026-12-10）]]、满级表见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]] |
 
-> 上表前 10 行为 4.4.0.0 初始的 8 种武器（Double Screaming Fragment Cannon 与 Lockdown Seeker 各有 2 个规格）；High-Yield Enzyme、Exposing Missiles、Overloaded Beam、Regenerative Burst、Force Impact 为当前游戏内新增的 MercGear 武器。所有 `魔改总消耗` 按每级 g 次 roll 的基准计算；完整逐级数值见 [[engineering-blueprints]] 对应小节。带 `*` 的 Exposing Missiles 魔改值仅见 Almanac 2026-08 快照，Inara 现页为占位值，待游戏内核实。
+> 上表前 10 行为 4.4.0.0 初始的 8 种武器（Double Screaming Fragment Cannon 与 Lockdown Seeker 各有 2 个规格）；High-Yield Enzyme、Exposing Missiles、Overloaded Beam、Regenerative Burst、Force Impact 为后续新增的 MercGear 武器；**第 16 行 Rapid Plasma Accelerator 为 4.5.0.0 新增**（模组价与 G2–G5 红币价在 EDSY 为 `TODO: merccoin 0,?`，Almanac-Core 尚未收录，待核实）。所有 `魔改总消耗` 按每级 g 次 roll 的基准计算；完整逐级数值见 [[engineering-blueprints]] 对应小节。带 `*` 的 Exposing Missiles 魔改值仅见 Almanac 2026-08 快照，Inara 现页为占位值，待游戏内核实。
 
 ### 红币装备满级属性
 
@@ -670,6 +671,10 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 | **Support Focused Power Distributor** | 4A | 450 | 140 | **590** | 同上 |
 | **Support Focused Power Distributor** | 6A | 550 | 140 | **690** | 同上 |
 | **Balanced Power Distributor** | 5A | 500 | 225 | **725** | 中等全属性提升+降低功耗。+质量/−完整性。通用升级 |
+| **Heat Efficient Powerplant**（Super Low Emissions / 超低排放发电装置） | 5A | 待核实 | 194 | 待核实 | 4.5.0.0 新增；EDSY 预改 `415102` / 蓝图 `cpp_he5`：G5 质量 10→8 t、完整度 106→86.07、功率 20.40→18.10 MW、废热系数 0.40→0.10 |
+| **Heat Efficient Powerplant**（Super Low Emissions / 超低排放发电装置） | 6A | 待核实 | 194 | 待核实 | 4.5.0.0 新增；EDSY 预改 `416102` / 蓝图 `cpp_he6`：G5 质量 20→16 t、完整度 124→100.69、功率 25.20→22.36 MW、废热系数 0.40→0.10 |
+
+> **4.5.0.0 新增 Heat Efficient 价格口径**：EDSY `eddb.js` 两个规格行尾均注 `TODO: merccoin 0,5,8,15,20`（G2 5、G3 8、G4 15、G5 20 红币/roll），故 G2–G5 魔改总消耗 = 2×5 + 3×8 + 4×15 + 5×20 = **194**；模组本身红币价 Almanac-Core 仍缺，待核实。两规格差异只在 stock 基础值，百分比修正相同。完整逐级数值与材料见 [[engineering-blueprints#Merc 与预改造装备（满级实际属性）]]。
 
 ### 预改造可选内部模块（Pre-Engineered Optional Modules）
 
@@ -693,7 +698,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 
 - [[ships]] — 飞船配置推荐（所有数据基于"完全改造"状态）
 - [[modules]] — 958 个模块变体的 stock 基础数值（改造前）
-- [[engineering-blueprints]] — 87 条工程蓝图 G1-G5 数值与材料（EDSY）
+- [[engineering-blueprints]] — 90 条工程蓝图 G1-G5 数值与材料（EDSY）
 - [[engineering-experimental]] — 86 条实验效果与材料（EDSY）
 - [[ship-operations]] — FSD改造对跳跃距离和操作效率的影响
 - [[odyssey]] — 地面套装与武器的工程改造
@@ -712,7 +717,7 @@ MC 还可用 Double Braced、Emissive Munitions、Flow Control、Multi-Servos、
 - `raw/engineering-manifest-3-weapons.md` — 武器改造完整材料清单
 - `raw/engineering-manifest-4-utilities.md` — 功能模块 + Odyssey 装备清单
 - `raw/engineering-manifest-5-odyssey.md` — Odyssey 地面工程完整清单
-- EDSY `eddb.js` — https://edsy.org/eddb.js （HTTP Last-Modified 2026-10-21；蓝图/实验效果/材料数值）
+- EDSY `eddb.js` — https://edsy.org/eddb.js （蓝图/实验效果/材料数值；常规数据 2026-10-21 快照，2026-12-19 按 HTTP Last-Modified 2026-12-10 快照补录 `wpn_rpl`、`cpp_he5`、`cpp_he6`）
 - `raw/engineering/edsy-engineering.json` — EDSY 工程数据的机器可读提取
 - Almanac-Core `data/ships/pre-engineered.jsonc`、`blueprint-merc-coin-costs.jsonc` — https://github.com/Elite-Dangerous-Almanac/Almanac-Core （MercGear 商店价、逐级红币成本；2026-11 数据）
 - Inara.cz Engineers — https://inara.cz/elite/engineers/ （实时数据源）

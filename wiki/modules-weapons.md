@@ -291,7 +291,7 @@ type: entity
 ## 4.5.0.0 新增武器槽模块（Law & Disorder）
 
 - **FSD 失稳器（Frame Shift Drive Destabiliser）**：水雷发射器，小 / 中 / 大型武器槽，全船可用；布设后在周围制造质量锁（EDSY `aoerng` 25 km 半径），阻止目标快速逃离，弹体可被击毁解除。**魔改**：EDSY 无 `noblueprints` 限制、看似可套用水雷发射器蓝图，但社区实测反馈游戏内**不能魔改**（用户口径，未获官方确认；见 [[modules]]）。
-- **急速等离子加速器（Rapid Plasma Accelerator）**：大型武器槽，Merc Gear 新模块；增加弹丸飞行时间与射速，更易命中。完整新模块清单见 [[modules]]。
+- **急速等离子加速器（Rapid Plasma Accelerator）**：大型武器槽，Merc Gear 新模块；增加弹丸飞行时间与射速，更易命中。EDSY 2026-12-10 快照已收录：3B 固定 Plasma Accelerator 预改（预设 `833200`、蓝图 `wpn_rpl`，`PlasmaAccelerator_Rapid`）；G5 满级伤害 83.40→66.72（−20%）、热负荷 21.75→22.40（+3%）、弹速 875→1,388.9 m/s（+58.73%，EDSY 百分比口径）、连发间隔 3.45→2.76 s（−20%）、装填 6.0→4.8 s（−20%），DPS 24.17 不变；G2–G5 红币单价在 EDSY 为 `TODO: merccoin 0,?`，模组价与逐级红币价待核实。完整数值见 [[engineering-blueprints#4.5.0.0 新增 MercGear 预改造蓝图（EDSY 2026-12-10）]]，完整新模块清单见 [[modules]]。
 
 ## 机制补充
 

@@ -5,6 +5,29 @@ type: log
 
 # 操作日志
 
+## [2026-12-19] mercgear-450-new-modules | 补录 4.5.0.0 两件新 Merc Gear 的 EDSY 蓝图与满级数值
+
+**操作类型**：用户指出 EDSY 已更新 4.5.0.0 两件新 Merc Gear 模块（Rapid Plasma Accelerator、Super Low Emissions Powerplant / Heat Efficient），要求更新 wiki。
+
+**核实（2026-12-19）**：
+- EDSY `eddb.js`（线上 HTTP `Last-Modified: 2026-12-10`，`version 425009902`）蓝图块由 87 条增至 **90 条**，新增 3 条 MercGear 预改造蓝图：`wpn_rpl`（Rapid Plasma，`fdname:'PlasmaAccelerator_Rapid'`）、`cpp_he5`（Heat Efficient (C5)，`PowerPlant_HeatEfficientS5C5`）、`cpp_he6`（Heat Efficient (C6)，`PowerPlant_HeatEfficientS6C5`）；预改模块预设 `833200`（3B 固定 Plasma Accelerator）、`415102`（5A Power Plant）、`416102`（6A Power Plant）。
+- `wpn_rpl` G1–G5 高 roll：伤害 −5/−6.67/−10/−15/−20%；热负荷 +1/+1/+1.34/+2/+3%；弹速 +10.2/+14.07/+22.7/+38.54/+58.73%；连发间隔与装填 −5/−6.67/−10/−15/−20%。材料 G2：Mechanical Scrap / Vanadium / Conductive Components；G3：Mechanical Scrap / Vanadium / Electrochemical Arrays；G4：Mechanical Equipment / High Density Composites / Tin / Polymer Capacitors；G5：Mechanical Components / Proprietary Composites / Modified Embedded Firmware / Military Supercapacitors（各 1）。EDSY 行尾 `TODO: merccoin 0,?`。
+- `cpp_he5` / `cpp_he6` G1–G5：质量 −5/−6.67/−10/−15.04/−20%；完整度 −6.25/−6.25/−8.33/−12.5/−18.8%；功率 −3.75/−3.75/−5/−7.5/−11.28%；废热系数 −18.75/−25/−37.5/−56.39/−75%。材料 G2：Sulphur / Iron / Conductive Components；G3：Iron / Conductive Components / Heat Exchangers；G4：Conductive Components / Heat Exchangers / Conductive Ceramics / Heat Vanes；G5：Decoded Emission Data / Chemical Manipulators / Proto Heat Radiators / Exquisite Focus Crystals（各 1）。EDSY 行尾 `TODO: merccoin 0,5,8,15,20` → G2–G5 每级 2/3/4/5 次 roll，总消耗 2×5+3×8+4×15+5×20 = **194 红币**。
+- Stock（`raw/module/`）：3B PA `83320` 质量 8 t、完整度 64、功耗 1.97 MW、伤害 83.4、电容消耗 13.6、热负荷 21.75、弹速 875 m/s、连发间隔 3.45 s、射速 0.29/s、装填 6 s、弹匣 5、备弹 100、DPS 24.174；5A PP `41510` 质量 10 t、完整度 106、功率 20.40 MW、废热系数 0.40；6A PP `41610` 质量 20 t、完整度 124、功率 25.20 MW、废热系数 0.40。
+- 满级实际值（stock × (1+G5%)）：Rapid Plasma 伤害 66.72、热负荷 22.40、弹速 1,388.9 m/s（`shotspd` 无 `modset`/`modadd`/`modmod` 标记，EDSY `getBlueprintGradeRollAttrModifier` 按 ÷100 百分比处理 → 875×1.5873；若游戏内为固定值以游戏内为准）、连发间隔 2.76 s（射速 0.362/s）、装填 4.8 s，DPS 24.17 不变。Heat Efficient 5A：质量 8.00、完整度 86.07、功率 18.10 MW、废热系数 0.10；6A：质量 16.00、完整度 100.69、功率 22.36 MW、废热系数 0.10。
+- Almanac-Core（2026-12-19 核对）：`data/ships/pre-engineered.jsonc`（69,084 字节）与 `blueprint-merc-coin-costs.jsonc`（3,362 字节）均未收录这两件；最近提交 `219e8325`（2026-12-13）仅依赖升级。**两件模组购买价与 Rapid Plasma 的 G2–G5 红币单价仍未知**，wiki 标「待核实」，不估算。
+
+**修改**：
+- `wiki/engineering-blueprints.md`：蓝图计数 87→90（预改造 14→17；合计 90）；Merc 满级实际属性表补 Rapid Plasma 与 Heat Efficient 5A/6A 三行；新增「4.5.0.0 新增 MercGear 预改造蓝图（EDSY 2026-12-10）」G1–G5 数值/材料/merccoin 表及 `shotspd` 口径注；数据缺口与来源补 2026-12-10 快照与 Almanac-Core 缺口（`raw/engineering/edsy-engineering.json` 仍为 2026-11-21 的 87 条快照）。
+- `wiki/engineering.md`：MercGear 段补 4.5.0.0 两件与 22 件总数；预改造武器槽表补 Rapid Plasma 行（模组价/魔改总消耗/合计待核实）；预改造核心模块表补 Heat Efficient 5A/6A 两行（魔改总消耗 194、模组价待核实）与价格口径注；87→90 引用与来源日期同步。
+- `wiki/modules.md`：4.5.0.0 段两处「EDSY 尚未收录」改为「EDSY 2026-12-10 快照已收录」，并在 Merc Gear 两件表下补 EDSY 蓝图/预设/G5 数值与待核实说明。
+- `wiki/modules-weapons.md` 第 294 行、`wiki/modules-core.md`「4.5.0.0 新增核心模块」：补对应 EDSY 蓝图 ID、预设与 G5 满级数值。
+- `wiki/unlockables.md`：红币渠道行补 4.5.0.0 两件模块；`wiki/operations.md`、`wiki/ship-operations.md`：MercGear 数量由「共 15 件」改为首发 15 件、当前 22 件（按名称计）。
+- `wiki/engineering-experimental.md`：90 条蓝图引用与来源注；`wiki/index.md`：modules / engineering / engineering-blueprints 摘要同步。
+- `wiki/log.md`：本条；`2026-12-10 raw-module-unify`、`edsy-new-modules`、`copperhead-edsy`、`copperhead-release` 条目中「Merc Gear 两件 EDSY 未收录/尚未收录」原句后行内追加取代标记（不改原文）。
+
+**备注**：`python audit/check_wiki.py` 0 errors。本地提交不推送。
+
 ## [2026-12-18] scan-remaining-unlockables | 复核其余【解锁】项是否实为兑换；修正 Caustic Sink 为 Cr 直接购买
 
 **操作类型**：回答用户「还有什么其他的可能也是兑换的吗」——逐项复核 `wiki/unlockables.md` 中仍标【解锁】的条目与其余科技经纪商装备。
@@ -840,7 +863,7 @@ python audit/ocr_docx.py raw/AX --batch --mode table --scale 2 --out raw/AX/_ocr
 - `wiki/modules.md` 及四个分类页：计数同步为 **958 变体 / 68 类型**（核心 294 / 可选 465 / 功能 37 / 武器 162）——顺带修正历史遗留的 965（2025-12-02 隐藏模块清理后 raw 实为 951，wiki 一直未同步）；各页小节标题补新模块名；4.5.0.0 段改为「已并入 raw/module 与分类表」。
 - `wiki/index.md`、`engineering.md`、`ship-operations.md`、`ships.md`：所有 965 引用改为 958，并注明新增 7 变体来源。
 
-**未改动**：`raw/module/isbs.json` 的 3 个 legacy 扫描仪仍不计入总数；Merc Gear 两件 EDSY 未收录；`wiki/log.md` 历史条目中的 965 保留。
+**未改动**：`raw/module/isbs.json` 的 3 个 legacy 扫描仪仍不计入总数；Merc Gear 两件 EDSY 未收录（此说法已被 `2026-12-19 mercgear-450-new-modules` 取代：EDSY 2026-12-10 快照已收录 `wpn_rpl`、`cpp_he5`/`cpp_he6` 蓝图与预改预设）；`wiki/log.md` 历史条目中的 965 保留。
 
 **验证**：`_index.json` == `_by_type.json`，7 个新 ID 在单类文件与两个聚合文件中均存在，无 `hidden` 标记；`python audit/check_wiki.py` 0 errors。本地提交不推送。
 
@@ -848,14 +871,14 @@ python audit/ocr_docx.py raw/AX --batch --mode table --scale 2 --out raw/AX/_ocr
 
 **操作类型**：用户问「edsy 更新以后，有没有新模组」。
 
-**核实**：逐项比对 EDSY 线上 `eddb.js`（2026-12-06）与本地 `raw/module/_index.json`（2026-10-21）。按 `(mtype, name, class, rating)` 对比，**真正新增 5 项**：4.5.0.0 的 4 个新模块（Manifest Scan Neutraliser 58053、Emissions Sink Stabiliser 13261、Scanner Scrambler 58064、FSD Destabiliser Mine Launcher 80192/80292/80392——前次提交已入 `modules.md`），以及 **5D Mk II Cargo Rack (Cap: 48)（id 540，190,000 Cr，`reserved:{63:1,18:1,19:1}` = Panther Clipper Mk II / Anaconda Mk II / Copperhead）**。排除项：3 个 Discovery Scanner 在 `/* removed, now built-in */` 注释块内；Anti-Corrosion Cargo Rack (Cap: 4) 标 `hidden:1 / never released`；`Limpet Control`（26191）标 `hidden:1 // bug?`。**Merc Gear 两件（Rapid Plasma Accelerator、Super Low Emissions Powerplant）EDSY 尚未收录**，仍按官方更新说明口径。
+**核实**：逐项比对 EDSY 线上 `eddb.js`（2026-12-06）与本地 `raw/module/_index.json`（2026-10-21）。按 `(mtype, name, class, rating)` 对比，**真正新增 5 项**：4.5.0.0 的 4 个新模块（Manifest Scan Neutraliser 58053、Emissions Sink Stabiliser 13261、Scanner Scrambler 58064、FSD Destabiliser Mine Launcher 80192/80292/80392——前次提交已入 `modules.md`），以及 **5D Mk II Cargo Rack (Cap: 48)（id 540，190,000 Cr，`reserved:{63:1,18:1,19:1}` = Panther Clipper Mk II / Anaconda Mk II / Copperhead）**。排除项：3 个 Discovery Scanner 在 `/* removed, now built-in */` 注释块内；Anti-Corrosion Cargo Rack (Cap: 4) 标 `hidden:1 / never released`；`Limpet Control`（26191）标 `hidden:1 // bug?`。**Merc Gear 两件（Rapid Plasma Accelerator、Super Low Emissions Powerplant）EDSY 尚未收录**（已被 `2026-12-19 mercgear-450-new-modules` 取代：EDSY 2026-12-10 快照已收录两件蓝图 `wpn_rpl`、`cpp_he5`/`cpp_he6` 与预改预设 `833200`、`415102`/`416102`），仍按官方更新说明口径。
 
 **修改**：
 - `wiki/modules-optional.md`：货架表新增 5D Mk II Cargo Rack（Cap: 48，190,000 Cr），变体数 17→18。
 - `wiki/modules.md`：Mk II 索引补 5D 货架、容量序列改为 48/96/192/384 t、兼容船补 Copperhead、型号数 28→29（35 条记录）；4.5.0.0 新增模块段补一句说明该货架同属 12-06 快照但不是 Law & Disorder 四新模块之一。
 - `wiki/index.md`：`modules` 摘要同步 29 个 Mk II 型号。
 
-**未改动**：`raw/module/` 本地快照（2026-10-21）保持原样，5D 货架以 12-06 快照补注在 wiki；Merc Gear 两件模块。
+**未改动**：`raw/module/` 本地快照（2026-10-21）保持原样，5D 货架以 12-06 快照补注在 wiki；Merc Gear 两件模块。（Merc Gear 两件 EDSY 未收录已过时，见 `2026-12-19 mercgear-450-new-modules`：EDSY 2026-12-10 快照已收录。）
 
 **备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
 
@@ -879,7 +902,7 @@ python audit/ocr_docx.py raw/AX --batch --mode table --scale 2 --out raw/AX/_ocr
 
 **操作类型**：用户指出「edsy 应该更新了 copperhead」。
 
-**核实**：下载 EDSY `eddb.js`（线上 `Last-Modified: 2026-12-06`）确认已收录 Copperhead：`id:19`、`fdname:'MediumSmuggler01'`、`retail:73,249,729`、`slots.hardpoint:[3,3,2,2,2,2]`、`utility:4`、核心 C6/C6/C5/C4/C7/C6/C5、可选内部 10 槽，并安装 SCO FSD。EDSY 同时也已收录 4 个新模块（Merc Gear 两件尚未收录）。按 `taleden/EDSY` 的 `getMassCurveMultiplier` / `getJumpDistance` / 护盾与装甲公式逐项重算，并用 Krait Mk II、Python Mk II、Anaconda Mk II 三艘对照验证：速度、助推、护盾、装甲、默认货舱、最远跳跃与现有表**逐项一致**（机动评分因新旧快照 raw 值微差有 ±1 浮动；Krait 的 FSD 数值在 12-06 快照略有变化）。
+**核实**：下载 EDSY `eddb.js`（线上 `Last-Modified: 2026-12-06`）确认已收录 Copperhead：`id:19`、`fdname:'MediumSmuggler01'`、`retail:73,249,729`、`slots.hardpoint:[3,3,2,2,2,2]`、`utility:4`、核心 C6/C6/C5/C4/C7/C6/C5、可选内部 10 槽，并安装 SCO FSD。EDSY 同时也已收录 4 个新模块（Merc Gear 两件尚未收录）。（已被 `2026-12-19 mercgear-450-new-modules` 取代：EDSY 2026-12-10 快照已收录两件蓝图与预改预设。）按 `taleden/EDSY` 的 `getMassCurveMultiplier` / `getJumpDistance` / 护盾与装甲公式逐项重算，并用 Krait Mk II、Python Mk II、Anaconda Mk II 三艘对照验证：速度、助推、护盾、装甲、默认货舱、最远跳跃与现有表**逐项一致**（机动评分因新旧快照 raw 值微差有 ±1 浮动；Krait 的 FSD 数值在 12-06 快照略有变化）。
 
 **修改**：
 - `raw/ship/`：新增 `Copperhead.json`，`_index.json` / `_by_class.json` / `_by_size.json` / `_bulkheads.json` 同步补 19 号船（保持原缩进与排序）；README 从 49 艘改为 50 艘并标明 Copperhead 取 2026-12-06 快照。
@@ -888,7 +911,7 @@ python audit/ocr_docx.py raw/AX --batch --mode table --scale 2 --out raw/AX/_ocr
 - `wiki/abbreviations.md`、`raw/glossary-zh-en.md`：Copperhead 词条补 EDSY stock 数值与 342 t 最大货舱。
 - `wiki/index.md`：ships / modules 摘要改为 50 艘、12 艘 SCO、含 EDSY 新模块数值。
 
-**未改动**：其余 49 艘数值仍取 2026-10-21 快照；Merc Gear 两模块 EDSY 未收录，保留官方更新说明口径；`upcoming.md` 历史记录。
+**未改动**：其余 49 艘数值仍取 2026-10-21 快照；Merc Gear 两模块 EDSY 未收录，保留官方更新说明口径；`upcoming.md` 历史记录。（Merc Gear 两模块 EDSY 未收录已被 `2026-12-19 mercgear-450-new-modules` 取代：EDSY 2026-12-10 快照已收录。）
 
 **备注**：校验 `python audit/check_wiki.py` 为 0 errors。本地提交不推送。
 

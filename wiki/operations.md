@@ -231,7 +231,7 @@ type: entity
 
 MercGear：
 
-- 共 **15 件**：2 个蓝图 + 8 个预改造武器槽 + 2 个预改造核心模块 + 3 个预改造可选内部模块
+- 首发 **15 件**：2 个蓝图 + 8 个预改造武器槽 + 2 个预改造核心模块 + 3 个预改造可选内部模块；后续追加 5 种预改造武器，4.5.0.0（2026-12-09）再新增 **2 件**（Rapid Plasma Accelerator、Super Low Emissions Powerplant / Heat Efficient）——当前共 **22 件**（按名称计：2 蓝图 + 14 预改造武器 + 3 预改造核心模块 + 3 预改造可选内部模块；新两件的商店价与 Rapid Plasma 逐级红币价待核实）
 - 所有 MercGear 为基础级，需拜访对应工程师进一步升级
 - 完整清单与效果见 [[engineering#MercGear — Merc Coins 改造项目]]
 - 蓝图数值见 [[engineering-blueprints]]

@@ -436,7 +436,7 @@ type: entity
 
 ## 4.5.0.0 新增核心模块（Law & Disorder）
 
-- **超低排放发电装置（Super Low Emissions Powerplant）**：Merc Gear 新模块，「低排放」发电装置的替代版本，显著降低废热系数（提升散热表现）。完整新模块清单见 [[modules]]。
+- **超低排放发电装置（Super Low Emissions Powerplant）**：Merc Gear 新模块，「低排放」发电装置的替代版本，显著降低废热系数（提升散热表现）。EDSY 2026-12-10 快照已收录（EDSY 蓝图名 **Heat Efficient**）：5A / 6A Power Plant 预改（预设 `415102` / `416102`；蓝图 `cpp_he5` / `cpp_he6`，`PowerPlant_HeatEfficientS5C5` / `S6C5`）；G5 满级：质量 −20%（10→8 t / 20→16 t）、完整度 −18.8%（106→86.07 / 124→100.69）、功率 −11.28%（20.40→18.10 MW / 25.20→22.36 MW）、废热系数 −75%（0.40→0.10）；EDSY 蓝图红币 `0,5,8,15,20`（G2–G5 每 roll）→ 总消耗 194 红币，模组价待核实。完整数值见 [[engineering-blueprints#4.5.0.0 新增 MercGear 预改造蓝图（EDSY 2026-12-10）]]，完整新模块清单见 [[modules]]。
 
 ## 机制补充
 

@@ -228,13 +228,13 @@ EDSY 的文字说明通常只有一句，上表已把可确认的触发条件、
 ## 相关页面
 
 - [[engineering]] — 工程改造总览、工程师解锁、材料采集
-- [[engineering-blueprints]] — 87 条蓝图的 G1-G5 数值与材料
+- [[engineering-blueprints]] — 90 条蓝图的 G1-G5 数值与材料
 - [[modules-weapons]]、[[modules-core]]、[[modules-optional]]、[[modules-utility]] — 模块 stock 基础数值
 - [[materials]] — 材料目录与来源
 
 ## 来源
 
-- EDSY `eddb.js` — https://edsy.org/eddb.js（HTTP Last-Modified 2026-10-21）
+- EDSY `eddb.js` — https://edsy.org/eddb.js（实验效果为 2026-10-21 快照；2026-12-10 快照新增的 3 条 Merc 预改造蓝图见 [[engineering-blueprints]]）
 - `raw/engineering/edsy-engineering.json` — 本页的机器可读原始提取
 - Frontier Forums, "Does the Scramble Spectrum stack?"（Mark Allen，2016-08-05）— https://forums.frontier.co.uk/threads/does-the-scramble-spectrum-stack.278530/
 - Frontier Forums, "Pulse vs. Burst for Scrambled Spectrum" — https://forums.frontier.co.uk/threads/pulse-vs-burst-for-scrambled-spectrum.434520/
