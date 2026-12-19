@@ -28,7 +28,7 @@ type: entity
 | **稀有商品刷功勋** | Powerplay 功勋路线：Ngurii 买 Soontill Relics，运到 200 ly 外的争取（Acquisition）星系出售 | [[guide-links#稀有商品刷功勋]] |
 | **模组简称速查** | 社区黑话与模组/武器缩写 | [[abbreviations]] |
 
-> 全部外部链接、入库状态与中队腾讯文档入口见 [[guide-links]]。
+> 全部外部链接与入库状态见 [[guide-links]]。
 
 ## 游戏模式
 
@@ -206,6 +206,6 @@ Community Goals (CG) 是全体玩家合作的游戏级事件——**每周四开
 - [[colonization]] — 殖民系统（核心终局内容）
 - [[factions]] — 派系与声望
 - [[tools-and-resources]] — 第三方工具汇总
-- [[guide-links]] — 攻略与资料链接库（视频教程、中队文档、社区攻略）
+- [[guide-links]] — 攻略与资料链接库（视频教程、社区攻略）
 - [[engineering]] — 飞船与装备工程改造
 - [[source-ed-steam-beginner-guide]] — 本页面的原始资料来源
