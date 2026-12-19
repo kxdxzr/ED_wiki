@@ -5,6 +5,16 @@ type: log
 
 # 操作日志
 
+## [2026-12-19] mercgear-450-crossrefs | 版本记录与 raw 引用同步 4.5.0.0 Merc Gear
+
+**操作类型**：补全 4.5.0.0 版本记录中遗漏的两件 Merc Gear，并在 `index.md` 的 raw 引用处注明 2026-12-10 新增 3 条蓝图尚未回写 raw。
+
+**修改**：
+- `wiki/version-history.md`：4.5.0.0 版本表行与「当前状态」补 `Copperhead、4 个新模块与 2 件 Merc Gear（Rapid Plasma Accelerator、Super Low Emissions Powerplant）`。
+- `wiki/index.md`：`raw/engineering/edsy-engineering.json` 参考行注明「2026-12-10 新增 3 条 MercGear 蓝图已补入 wiki，raw 尚未重抓」。
+
+**备注**：`python audit/check_wiki.py` 0 errors。本地提交不推送。
+
 ## [2026-12-19] mercgear-450-new-modules | 补录 4.5.0.0 两件新 Merc Gear 的 EDSY 蓝图与满级数值
 
 **操作类型**：用户指出 EDSY 已更新 4.5.0.0 两件新 Merc Gear 模块（Rapid Plasma Accelerator、Super Low Emissions Powerplant / Heat Efficient），要求更新 wiki。

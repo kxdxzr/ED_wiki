@@ -93,7 +93,7 @@ date: 2026-12-10
 | 2026-09-03 | 4.4.1.1 | Rhino 热修 | 钻机单次采集数 9→12；BT Easy 难度等调整（详见 [[operations]]） |
 | 2026-10-20 | 4.4.2.0 | Anaconda Mk II | Anaconda Mk II；旧船再平衡（Asp Scout、Federal Dropship、Imperial Clipper、Type-6、Type-7、Viper Mk IV、Sidewinder、Eagle、Caspian、Mandalay 的槽位/跳跃/护盾/机动）；切割工具追踪改进 |
 | 2026-10-23 | 4.4.2.1 | Anaconda Mk II Update 2 | 修复补丁；2026-11-22 抓取时的当前版本，现已由 4.5.0.0 取代 |
-| 2026-12-09 | 4.5.0.0 | 执法与秩序（Law & Disorder） | 犯罪/惩罚/海盗/走私重做、六档犯罪、UCB、Record Cleaner、Criminal 星系、Copperhead 与 4 个新模块；KWS / Interstellar Factors 移除、ATR 更名 Omnipol |
+| 2026-12-09 | 4.5.0.0 | 执法与秩序（Law & Disorder） | 犯罪/惩罚/海盗/走私重做、六档犯罪、UCB、Record Cleaner、Criminal 星系、Copperhead、4 个新模块与 2 件 Merc Gear（Rapid Plasma Accelerator、Super Low Emissions Powerplant）；KWS / Interstellar Factors 移除、ATR 更名 Omnipol |
 
 ## 2024–2026 新船与载具
 
@@ -118,7 +118,7 @@ date: 2026-12-10
 
 ## 当前状态（2026-12-10）
 
-- **最新版本**：**4.5.0.0（2026-12-09，执法与秩序 / Law & Disorder）**。主题是犯罪、惩罚、海盗与走私重做：六档犯罪、UCB、Record Cleaner、Criminal 星系、船体恶名度、Copperhead 与 4 个新模块；KWS 与 Interstellar Factors 已移除，ATR 更名为 Omnipol。详见 [[crime-and-punishment]]、[[upcoming]]。
+- **最新版本**：**4.5.0.0（2026-12-09，执法与秩序 / Law & Disorder）**。主题是犯罪、惩罚、海盗与走私重做：六档犯罪、UCB、Record Cleaner、Criminal 星系、船体恶名度、Copperhead、4 个新模块与 2 件 Merc Gear（Rapid Plasma Accelerator、Super Low Emissions Powerplant）；KWS 与 Interstellar Factors 已移除，ATR 更名为 Omnipol。详见 [[crime-and-punishment]]、[[upcoming]]。
 - **下一次主要更新**：待 Frontier 公布。4.5.0.0 的发布前瞻归档见 [[upcoming]]；相关页 [[crime-and-punishment]]、[[anarchy-factions]]。
 - **银河状态（3312）**：8 艘 Titan 全部被毁；Spire 全部休眠；Maelstrom 腐蚀云已消散；HIP 22460 于 3311-01-16 被 AXI/XSF 清除。Titan 墓地、Spire 与 Guardian 遗迹坐标见 [[alien-sites]]。
 - **殖民**：Trailblazers 后玩家已建立约 8 万个新星系（动态数字，来源为 2026-11 社区报道，非实时计数）；机制与规划见 [[colonization]]、[[colonization-planning]]。

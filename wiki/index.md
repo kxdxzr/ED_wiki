@@ -133,7 +133,7 @@ date: 2026-12-10
 | `raw/game_lore.md` | 完整世界观与历史背景——Elite系列前传、守护者与Thargoid远古史、三大超级大国历史、Thargoid战争全记录(3303-3310)、战后重建时代(3311+)、秘密组织与关键人物、**超光速引擎技术演进史（第十三章）**；已整理为 [[lore]] |
 | `raw/engineers-database.md` | 全工程师原始数据库——25位飞船工程师+13位地面工程师的完整位置/解锁/专长 |
 | `raw/engineering-manifest-{1-5}.md` | 工程改造完整清单（5卷）——G1-G5逐级材料/效果数据（旧存档，MC 段已被 EDSY 更正） |
-| `raw/engineering/edsy-engineering.json` | EDSY 工程数据机器可读提取——87 蓝图 + 86 实验效果的 ID/名称/中译/属性/材料/适用模块 |
+| `raw/engineering/edsy-engineering.json` | EDSY 工程数据机器可读提取——87 蓝图 + 86 实验效果的 ID/名称/中译/属性/材料/适用模块（2026-12-10 新增 3 条 MercGear 蓝图已补入 wiki，raw 尚未重抓，见 [[engineering-blueprints]]） |
 | `raw/commodities/` | Fandom 商品目录——404 种商品（261 标准 + 143 稀有），含 GAP、生产/消费经济、稀有商品销售点 |
 | `raw/materials/` | Fandom 材料目录——146 种材料（28 原始 + 71 制造 + 47 编码），含等级、工程/合成用途、来源 |
 | `raw/ship/_fandom_supplement.json` | 49 艘飞船的 Fandom 描述性补充——制造商、年份、尺寸、座位、SCO、游戏内描述；数值仍以 EDSY 为准 |
